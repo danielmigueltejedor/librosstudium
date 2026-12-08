@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-10-21T05:08:32.257841+00:00",
+  "run_at": "2026-12-08T19:51:17.200085+00:00",
   "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.0.0 (clang-2100.3.34.2)]",
   "packages": {
     "sympy": "1.14.0",
@@ -14,7 +14,7 @@
     {
       "id": "structures",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/audit-estructuras.py"
       ],
       "exit_code": 0,
@@ -24,30 +24,30 @@
     {
       "id": "structures-companions",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/audit-estructuras-companions.py"
       ],
       "exit_code": 0,
-      "script_sha256": "e38d51f8a2f173a98b14a7092e6792b514394d8b3e2c4da8df05e71db5e82ac9",
+      "script_sha256": "e606c3dae347222d51e2444267ec7959cca8a9fa88bb60b67936f01165221492",
       "output": "structures-companions.txt"
     },
     {
       "id": "turbomachinery",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/audit-turbomaquinas.py"
       ],
       "exit_code": 0,
-      "script_sha256": "cc22ec15a0c11efc6114fd4cc01427fe4c6a5af3d1222d5101a71f6fceace34c",
+      "script_sha256": "b6f25fa2e4ee78aaff5d087a813f4bffed09369bd04f999b2ae5e0f0a9ccd184",
       "output": "turbomachinery.txt"
     },
     {
       "id": "fluids-symbolic",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/mecanica-fluidos/scripts/verificaciones_simbolicas_fase6.py",
         "--json",
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/librosaeroespacial/reports/edition-v2/fluids-symbolic.json"
+        "/Users/danielmigueltejedor/.gemini/antigravity/scratch/librosstudium/reports/edition-v2/fluids-symbolic.json"
       ],
       "exit_code": 0,
       "script_sha256": "34f0a33ecd1f9a2a56d7542018d601a6480850eed9720bddeda0f9b4ee22421b",
@@ -56,17 +56,17 @@
     {
       "id": "fluids-bank",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/mecanica-fluidos/scripts/check_fluid_bank.py"
       ],
       "exit_code": 0,
-      "script_sha256": "fb37084559b2def282347f191425406450b3c11bb4987083c2b431e6487a09b1",
+      "script_sha256": "167f0661ecf96d3553ffb43ce45943bc85ddebee826e96310a69ef1f0a11a211",
       "output": "fluids-bank.txt"
     },
     {
       "id": "technology-models",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/tecnologia-aeroespacial/scripts/check_science.py"
       ],
       "exit_code": 0,
@@ -76,17 +76,17 @@
     {
       "id": "technology-bank",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/tecnologia-aeroespacial/scripts/check_bank.py"
       ],
       "exit_code": 0,
-      "script_sha256": "dcb58af12902bdd7ec0c796345eaab7bad3de2eb0da9d68852d4b72fa9f4e3b2",
+      "script_sha256": "73f86d9fe5fc16b11d90fe6732922014004421d6c4a92bb9eaa26c9b16567197",
       "output": "technology-bank.txt"
     },
     {
       "id": "rocket-models",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/motores-cohete/scripts/check_science.py"
       ],
       "exit_code": 0,
@@ -96,7 +96,7 @@
     {
       "id": "flight-models",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/mecanica-vuelo/scripts/verify_models.py"
       ],
       "exit_code": 0,
@@ -106,7 +106,7 @@
     {
       "id": "flight-additional",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/mecanica-vuelo/scripts/additional_checks.py"
       ],
       "exit_code": 0,
@@ -116,7 +116,7 @@
     {
       "id": "flight-bank",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/mecanica-vuelo/scripts/validate_problem_bank.py"
       ],
       "exit_code": 0,
@@ -126,7 +126,7 @@
     {
       "id": "flight-all-cases",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "books/mecanica-vuelo/scripts/validate_all_cases.py"
       ],
       "exit_code": 0,
@@ -136,7 +136,7 @@
     {
       "id": "independent-models",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/verify-library-models.py"
       ],
       "exit_code": 0,
@@ -146,7 +146,7 @@
     {
       "id": "figure-science",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/verify-figure-science.py"
       ],
       "exit_code": 0,
@@ -156,7 +156,7 @@
     {
       "id": "figure-review",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/audit-figure-review.py"
       ],
       "exit_code": 0,
@@ -166,7 +166,7 @@
     {
       "id": "preservation",
       "command": [
-        "/Users/danielmigueltejedor/Documents/Codex/2026-10-20/files-pasted-by-the-user-prompt/work/reader-runtime.nosync/bin/python",
+        "/Users/danielmigueltejedor/.gemini/antigravity/brain/99c60890-fe8d-4b29-8e5e-b58790ca0c50/scratch/audit-venv/bin/python",
         "scripts/check-library-preservation.py"
       ],
       "exit_code": 0,

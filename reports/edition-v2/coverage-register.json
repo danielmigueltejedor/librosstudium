@@ -185,17 +185,22 @@
       "Cristales, defectos y endurecimiento",
       "Propiedades específicas y restricciones",
       "Cómo conectar el capítulo con el mantenimiento",
+      "Método de selección para preguntas de examen",
       "Seleccionar significa traducir una función a restricciones",
       "Dispersión, escala y trazabilidad del dato"
     ],
     "worked_locations": [
       "M01. Una comparación que depende del criterio"
     ],
-    "proposed_locations": [],
+    "proposed_locations": [
+      "Método de selección para preguntas de examen"
+    ],
     "problem_identifiers": [
       "M01"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M01"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
@@ -212,6 +217,7 @@
       "Tensión como tensor",
       "Criterios y concentraciones",
       "Temperatura, tasa y dispersión",
+      "Ejercicio puente: tensiones principales y Von Mises",
       "Del tensor a la orientación de un plano",
       "Elasticidad tridimensional y restricción",
       "Tensión nominal, concentración y plasticidad"
@@ -223,7 +229,9 @@
     "problem_identifiers": [
       "M02"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M02"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
@@ -242,6 +250,7 @@
       "Tamaño crítico, carga crítica y sensibilidad",
       "Zona plástica y validez",
       "Cuando la elasticidad lineal resulta insuficiente",
+      "Protocolo de solución para fractura",
       "La competencia entre crecimiento de grieta y plasticidad",
       "Qué información lleva realmente un factor geométrico",
       "Del defecto observado a una decisión documentada"
@@ -253,7 +262,9 @@
     "problem_identifiers": [
       "M03"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M03"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
@@ -261,6 +272,30 @@
   {
     "book": "materiales-mantenimiento-motores",
     "index": 4,
+    "title": "Fractura: ampliación basada en las diapositivas del profesor",
+    "source": "books/materiales-mantenimiento-motores/content/fractura-docente-complemento.tex",
+    "official_or_editorial_group": "Bloque I: materiales",
+    "theory_sections": [
+      "Mapa del capítulo docente",
+      "Micromecanismos y temperatura",
+      "Tensión de cohesión y defectos",
+      "Derivación del criterio energético de Griffith",
+      "Campo del modo I y su alcance",
+      "Deformación plana y criterio de validez",
+      "Factores de intensidad de las geometrías del profesor",
+      "Magnitudes de diseño, detectar y mantener"
+    ],
+    "worked_locations": [],
+    "proposed_locations": [],
+    "problem_identifiers": [],
+    "shared_identifiers_in_companions": [],
+    "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
+    "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
+    "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
+  },
+  {
+    "book": "materiales-mantenimiento-motores",
+    "index": 5,
     "title": "Fatiga: iniciación, vida y propagación",
     "source": "books/materiales-mantenimiento-motores/content/c04.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -271,6 +306,7 @@
       "Daño acumulado y secuencia",
       "Propagación: ley de Paris",
       "De la propagación al intervalo de inspección",
+      "Curvas S--N: tres cálculos que no deben confundirse",
       "Ajuste de una curva y coherencia de sus coeficientes",
       "Secuencias variables y significado de una permanencia",
       "La integral de Paris como problema de sensibilidad"
@@ -282,14 +318,16 @@
     "problem_identifiers": [
       "M04"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M04"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 5,
+    "index": 6,
     "title": "Fluencia y vida a alta temperatura",
     "source": "books/materiales-mantenimiento-motores/content/c05.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -300,6 +338,7 @@
       "Estimación de deformación y relajación",
       "Larson--Miller y extrapolación",
       "Aplicación a aeromotores",
+      "Monocristales y mecanismos de fluencia: aclaración de examen",
       "Mecanismos, tamaño de grano y temperatura homóloga",
       "Cómo identificar una ley de Norton--Arrhenius",
       "Relajación bajo deformación impuesta"
@@ -311,14 +350,16 @@
     "problem_identifiers": [
       "M05"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M05"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 6,
+    "index": 7,
     "title": "Corrosión y degradación ambiental",
     "source": "books/materiales-mantenimiento-motores/content/c06.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -328,6 +369,7 @@
       "Corrosión bajo tensión y fatiga-corrosión",
       "Oxidación y corrosión caliente",
       "Inspección, prevención y registro",
+      "Corrosión galvánica: área anódica y área catódica",
       "La célula electroquímica y la geometría del ataque",
       "Daño ambiental que interactúa con tensiones",
       "Oxidación protectora y pérdida de protección"
@@ -339,14 +381,16 @@
     "problem_identifiers": [
       "M06"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M06"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 7,
+    "index": 8,
     "title": "Aleaciones metálicas aeroespaciales",
     "source": "books/materiales-mantenimiento-motores/content/c07.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -357,6 +401,7 @@
       "Titanio: fases alfa y beta",
       "Superaleaciones de níquel y cobalto",
       "Una selección explicada",
+      "Identificación de materiales sin respuestas absolutas",
       "Comparar familias sin convertirlas en recetas",
       "Discos y álabes: diferentes compromisos",
       "Aceros, inoxidables y coste de ciclo de vida"
@@ -368,14 +413,16 @@
     "problem_identifiers": [
       "M07"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M07"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 8,
+    "index": 9,
     "title": "Tratamientos térmicos y control microestructural",
     "source": "books/materiales-mantenimiento-motores/content/c08.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -386,6 +433,7 @@
       "Tiempo y temperatura no se intercambian libremente",
       "Procesamiento termomecánico y superficie",
       "Qué debe documentar un problema",
+      "Tratamiento térmico de aleaciones de fundición",
       "Un diagrama de equilibrio no es una historia de proceso",
       "Precipitación: nucleación, crecimiento y sobreenvejecimiento",
       "Control del proceso y de sus resultados"
@@ -397,14 +445,16 @@
     "problem_identifiers": [
       "M08"
     ],
-    "shared_identifiers_in_companions": [],
+    "shared_identifiers_in_companions": [
+      "M08"
+    ],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
     "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 9,
+    "index": 10,
     "title": "Materiales compuestos, laminados y uniones",
     "source": "books/materiales-mantenimiento-motores/content/c09.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -415,6 +465,7 @@
       "Fallo, delaminación y daño por impacto",
       "Sándwich, GLARE y materiales de motor",
       "Uniones adhesivas",
+      "Desmontar las trampas habituales de compuestos y adhesivos",
       "De una lámina a un laminado: qué se suma",
       "Cargas de matriz, interfaces y daño",
       "Sándwich, GLARE y uniones adhesivas"
@@ -433,7 +484,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 10,
+    "index": 11,
     "title": "Materiales y degradación de aeromotores",
     "source": "books/materiales-mantenimiento-motores/content/c10.tex",
     "official_or_editorial_group": "Bloque I: materiales",
@@ -444,6 +495,7 @@
       "Discos, carcasas y elementos de contacto",
       "Barreras térmicas y ambientales",
       "Del mecanismo al plan de seguimiento",
+      "Selección térmica por zonas del motor",
       "Un motor impone campos, no una sola temperatura",
       "Microestructura orientada, refrigeración y recubrimiento",
       "Un mapa de daño por componente"
@@ -462,10 +514,10 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 11,
+    "index": 12,
     "title": "Ensayos e inspección de materiales",
     "source": "books/materiales-mantenimiento-motores/content/c11.tex",
-    "official_or_editorial_group": "Bloque I: materiales",
+    "official_or_editorial_group": "Bloque II tema 1: marco y técnicas",
     "theory_sections": [
       "Medir propiedades e inspeccionar una pieza",
       "Indicación, evaluación y aceptación",
@@ -473,6 +525,7 @@
       "Técnicas volumétricas y electromagnéticas",
       "Termografía y emisión acústica",
       "Cómo cerrar una inspección",
+      "Elección de ensayos no destructivos en preguntas de teoría",
       "Detectabilidad, resolución y probabilidad",
       "Comparación por mecanismo físico",
       "Ensayar una propiedad y decidir aceptación"
@@ -480,7 +533,9 @@
     "worked_locations": [
       "M11. Dos defectos, dos preguntas"
     ],
-    "proposed_locations": [],
+    "proposed_locations": [
+      "Elección de ensayos no destructivos en preguntas de teoría"
+    ],
     "problem_identifiers": [
       "M11"
     ],
@@ -491,7 +546,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 12,
+    "index": 13,
     "title": "Fundamentos del mantenimiento aeronáutico",
     "source": "books/materiales-mantenimiento-motores/content/c12.tex",
     "official_or_editorial_group": "Bloque II tema 1: marco y técnicas",
@@ -502,6 +557,7 @@
       "Modo de fallo, tarea y eficacia",
       "Vida útil y límites",
       "Seguridad y factores humanos",
+      "Relación entre función, fallo y tarea de mantenimiento",
       "Una función, un fallo y una consecuencia",
       "Edad, condición y oportunidad de intervenir",
       "Mantenibilidad y tiempos de indisponibilidad"
@@ -520,7 +576,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 13,
+    "index": 14,
     "title": "Organismos, autoridades y responsabilidades",
     "source": "books/materiales-mantenimiento-motores/content/c13.tex",
     "official_or_editorial_group": "Bloque II tema 1: marco y técnicas",
@@ -531,6 +587,7 @@
       "Fabricante, titular de diseño y operador",
       "Cómo distinguir obligación y orientación",
       "Método de consulta",
+      "Ruta de consulta para un supuesto de autoridad competente",
       "Del marco internacional al expediente concreto",
       "Obligación, medio de cumplimiento y orientación",
       "Distribuir responsabilidades sin perder trazabilidad",
@@ -550,10 +607,10 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 14,
+    "index": 15,
     "title": "Marco europeo y lectura de normativa vigente",
     "source": "books/materiales-mantenimiento-motores/content/c14.tex",
-    "official_or_editorial_group": "Bloque II tema 1: marco y técnicas",
+    "official_or_editorial_group": "Bloque II tema 2: certificación",
     "theory_sections": [
       "Tres reglamentos, funciones diferentes",
       "Versiones utilizadas en esta edición",
@@ -561,6 +618,7 @@
       "Partes y reglas de aplicabilidad",
       "AMC, GM, CS y Easy Access Rules",
       "Cómo registrar una afirmación jurídica",
+      "Materiales normativos históricos y alcance de sus conclusiones",
       "Citar de forma reproducible",
       "La modificación de 2026 como ejercicio de control de versiones",
       "Matriz de aplicación"
@@ -579,10 +637,10 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 15,
+    "index": 16,
     "title": "Certificación de productos y diseño aprobado",
     "source": "books/materiales-mantenimiento-motores/content/c15.tex",
-    "official_or_editorial_group": "Bloque II tema 2: certificación",
+    "official_or_editorial_group": "Bloque II tema 3: aeronavegabilidad",
     "theory_sections": [
       "Qué acredita un certificado de tipo",
       "Base de certificación y demostración",
@@ -590,6 +648,7 @@
       "Motores: CS-E y piezas críticas",
       "Aeronavegabilidad continuada desde el diseño",
       "Certificación medioambiental",
+      "Cadena de una modificación: diseño, instalación y mantenimiento",
       "Base de certificación y demostración",
       "Tipo, ejemplar y configuración",
       "Información que continúa en servicio"
@@ -608,7 +667,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 16,
+    "index": 17,
     "title": "Aeronavegabilidad inicial y continuada",
     "source": "books/materiales-mantenimiento-motores/content/c16.tex",
     "official_or_editorial_group": "Bloque II tema 3: aeronavegabilidad",
@@ -620,6 +679,7 @@
       "AD, modificaciones y reparaciones",
       "Registros y transferencia",
       "Cómo resolver un caso de examen",
+      "ARC: revisión, expedición y extensión son actos distintos",
       "Relacionar documentación y estado físico",
       "Documentos con preguntas distintas",
       "Resolver una discrepancia de estado",
@@ -642,10 +702,10 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 17,
+    "index": 18,
     "title": "Programas de mantenimiento y control de vida",
     "source": "books/materiales-mantenimiento-motores/content/c17.tex",
-    "official_or_editorial_group": "Bloque II tema 3: aeronavegabilidad",
+    "official_or_editorial_group": "Bloque II tema 4: organizaciones y documentación",
     "theory_sections": [
       "Qué contiene un programa",
       "Fuentes y jerarquía práctica",
@@ -653,6 +713,7 @@
       "Componentes y límites de vida",
       "Fiabilidad y revisión del programa",
       "Trazabilidad de la ejecución",
+      "Vencimientos simultáneos: un caso resuelto",
       "De la fuente a la línea del programa",
       "Aeronave, motor y pieza tienen historias propias",
       "Actualizar sin borrar la justificación"
@@ -671,7 +732,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 18,
+    "index": 19,
     "title": "Organizaciones de mantenimiento: Parte 145",
     "source": "books/materiales-mantenimiento-motores/content/c18.tex",
     "official_or_editorial_group": "Bloque II tema 4: organizaciones y documentación",
@@ -683,6 +744,7 @@
       "Certificación de mantenimiento y registros",
       "Gestión de seguridad y cumplimiento",
       "Una organización que aprende",
+      "Parte 145 y sistema de gestión",
       "Relevo y captura de errores",
       "Herramientas y cadena de medida",
       "Contener el problema y eliminar su causa"
@@ -701,7 +763,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 19,
+    "index": 20,
     "title": "Personal, licencias y formación",
     "source": "books/materiales-mantenimiento-motores/content/c19.tex",
     "official_or_editorial_group": "Bloque II tema 4: organizaciones y documentación",
@@ -712,6 +774,7 @@
       "Habilitaciones, formación de tipo y continuidad",
       "Qué aporta Parte 147",
       "Cómo estudiar esta parte",
+      "Diferenciar licencia, formación y autorización",
       "Conocimientos, experiencia, tipo y autorización",
       "Formación y equivalencias demostradas",
       "Competencia continua y factores humanos"
@@ -730,7 +793,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 20,
+    "index": 21,
     "title": "Documentación técnica, configuración y registros",
     "source": "books/materiales-mantenimiento-motores/content/c20.tex",
     "official_or_editorial_group": "Bloque II tema 4: organizaciones y documentación",
@@ -741,6 +804,7 @@
       "Limitaciones, AD y SB",
       "Trazabilidad de componentes",
       "Registros legibles y control de cambios",
+      "Elección documental: respuesta razonada",
       "Efectividad y configuración",
       "Orden de trabajo y ejecución real",
       "Historial y corrección controlada"
@@ -759,10 +823,10 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 21,
+    "index": 22,
     "title": "Directivas de aeronavegabilidad: método y casos",
     "source": "books/materiales-mantenimiento-motores/content/c21.tex",
-    "official_or_editorial_group": "Bloque II tema 4: organizaciones y documentación",
+    "official_or_editorial_group": "Integración y profundización editorial de mantenimiento",
     "theory_sections": [
       "Una AD es una acción reglamentaria específica",
       "Aplicabilidad antes que calendario",
@@ -770,6 +834,7 @@
       "Qué contienen las ocho hojas aportadas",
       "Caso documental: FAA AD 2024-14-03",
       "Registro de cumplimiento",
+      "Tablas de AD por modelo: alcance del archivo histórico",
       "Una ficha de AD reproducible",
       "Alcance real de la publicación Garmin",
       "Disparadores, repetición y crédito"
@@ -788,7 +853,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 22,
+    "index": 23,
     "title": "Mantenimiento y monitorización de aeromotores",
     "source": "books/materiales-mantenimiento-motores/content/c22.tex",
     "official_or_editorial_group": "Integración y profundización editorial de mantenimiento",
@@ -799,6 +864,7 @@
       "Vibraciones y órdenes",
       "Temperaturas y rendimiento",
       "Diagnóstico y cierre",
+      "Interpretación de tendencias con variables de confusión",
       "Normalizar antes de comparar",
       "Frecuencia, orden y medida",
       "Aceite y boroscopia como evidencias complementarias",
@@ -818,7 +884,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 23,
+    "index": 24,
     "title": "Mantenimiento civil y militar",
     "source": "books/materiales-mantenimiento-motores/content/c23.tex",
     "official_or_editorial_group": "Integración y profundización editorial de mantenimiento",
@@ -828,6 +894,7 @@
       "MAWA, EDA y EMAR",
       "Particularidades operativas",
       "Reconocimiento y cooperación",
+      "Armonización militar frente a legislación nacional",
       "Similitud técnica y régimen jurídico",
       "Armonización y reconocimiento",
       "Configuración y misión"
@@ -846,7 +913,7 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 24,
+    "index": 25,
     "title": "Gestión, fiabilidad y soporte logístico",
     "source": "books/materiales-mantenimiento-motores/content/c24.tex",
     "official_or_editorial_group": "Integración y profundización editorial de mantenimiento",
@@ -857,6 +924,7 @@
       "Repuestos y tiempos de espera",
       "Coste y decisiones",
       "Cierre del ciclo de gestión",
+      "Fiabilidad condicional y su interpretación",
       "Definir el indicador",
       "Weibull y observación incompleta",
       "Recursos, repuestos y riesgo"
@@ -875,10 +943,10 @@
   },
   {
     "book": "materiales-mantenimiento-motores",
-    "index": 25,
+    "index": 26,
     "title": "Taller académico: programa y control de aeronavegabilidad",
     "source": "books/materiales-mantenimiento-motores/content/c25.tex",
-    "official_or_editorial_group": "Integración y profundización editorial de mantenimiento",
+    "official_or_editorial_group": "PENDING_MAPPING",
     "theory_sections": [
       "Alcance del trabajo",
       "Estructura del documento de programa",
@@ -889,6 +957,7 @@
       "Control de AD en el modelo",
       "Comprobaciones del modelo",
       "Errores habituales y entrega académica",
+      "Prueba de integridad de datos: desconocido no significa cero",
       "Modelo de datos antes de la hoja",
       "Fórmulas y estados",
       "Probar fronteras y conservar cambios"
@@ -901,6 +970,91 @@
       "T03",
       "T04"
     ],
+    "shared_identifiers_in_companions": [
+      "T01",
+      "T02",
+      "T03",
+      "T04"
+    ],
+    "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
+    "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
+    "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
+  },
+  {
+    "book": "materiales-mantenimiento-motores",
+    "index": 27,
+    "title": "Profundización aplicada: del material a la evidencia",
+    "source": "books/materiales-mantenimiento-motores/content/profundizacion-aplicada.tex",
+    "official_or_editorial_group": "PENDING_MAPPING",
+    "theory_sections": [
+      "Tensión multiaxial: del tensor al criterio de cedencia",
+      "Fractura: significado de la semilongitud y crecimiento",
+      "Fatiga S--N y daño de Miner",
+      "Compuestos: dos direcciones, dos idealizaciones",
+      "END y decisiones: del indicio a la trazabilidad",
+      "Cuatro casos de razonamiento normativo",
+      "Rúbrica para una respuesta de nivel alto"
+    ],
+    "worked_locations": [
+      "Ejemplo A. Cedencia frente a fractura",
+      "Ejemplo B. Integración comprobable"
+    ],
+    "proposed_locations": [],
+    "problem_identifiers": [],
+    "shared_identifiers_in_companions": [],
+    "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
+    "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
+    "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
+  },
+  {
+    "book": "materiales-mantenimiento-motores",
+    "index": 28,
+    "title": "Puente entre la teoría y los métodos de examen de Materiales",
+    "source": "books/materiales-mantenimiento-motores/content/refuerzo-docente-materiales.tex",
+    "official_or_editorial_group": "PENDING_MAPPING",
+    "theory_sections": [
+      "Ruta de estudio: qué aporta este capítulo",
+      "Introducción: aeronaves, componentes y elección de materiales",
+      "Concentradores y gráficas del formulario",
+      "Problema inverso: reducir la tensión concentrada",
+      "Formulación útil y límites de las estimaciones a fatiga",
+      "Límite experimental, estimación y ambiente",
+      "Construir e invertir el tramo S--N",
+      "Flexión y tracción combinadas: de la fuerza a la tensión",
+      "Fractura y propagación con carga mínima compresiva",
+      "Álabes rotatorios: cálculo de fluencia con el esfuerzo centrífugo",
+      "Degradación que las diapositivas tratan aparte",
+      "Galvanismo, intergranularidad y protección",
+      "Radiación y desgaste",
+      "END complementarios y Structural Health Monitoring (SHM)",
+      "Redes de Bragg en fibra óptica",
+      "CVM y piezoeléctricos",
+      "Autocomprobación antes de cerrar el estudio"
+    ],
+    "worked_locations": [],
+    "proposed_locations": [],
+    "problem_identifiers": [],
+    "shared_identifiers_in_companions": [],
+    "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
+    "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
+    "limits": "Literal headings/IDs only; no equivalence of competence inferred from equal identifiers or similar words. Chapters descriptive or normative need no artificial numerical quota."
+  },
+  {
+    "book": "materiales-mantenimiento-motores",
+    "index": 29,
+    "title": "Repaso teórico razonado y preguntas de desarrollo",
+    "source": "books/materiales-mantenimiento-motores/content/repaso-teorico-razonado.tex",
+    "official_or_editorial_group": "PENDING_MAPPING",
+    "theory_sections": [
+      "Materiales y daño",
+      "Aleaciones, compuestos y ensayos",
+      "Certificación y regulación aeronáutica",
+      "Gestión del mantenimiento y casos prácticos",
+      "Comprobación final antes del examen"
+    ],
+    "worked_locations": [],
+    "proposed_locations": [],
+    "problem_identifiers": [],
     "shared_identifiers_in_companions": [],
     "outcome": "LOCATED_NOT_SEMANTICALLY_APPROVED",
     "exam_skill_coverage": "PENDING_EXPERT_COMPARISON",
@@ -3077,7 +3231,7 @@
       "Autoevaluación"
     ],
     "worked_locations": [
-      "Problema resuelto: cálculo de una condición a 4.5 km"
+      "Problema resuelto: cálculo de una condición a 4,5 km"
     ],
     "proposed_locations": [
       "Ejercicios propuestos",

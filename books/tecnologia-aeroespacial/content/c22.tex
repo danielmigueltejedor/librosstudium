@@ -35,7 +35,7 @@ Un balance eléctrico necesita modos: normal, transitorio, fuente externa, pérd
 \section{La cadena de medida}
 Medir consiste en convertir una magnitud física en información con incertidumbre. Un sensor produce una respuesta; el acondicionamiento amplifica, filtra o compensa; la conversión y el cálculo aplican un modelo; la presentación comunica el resultado. Calibración establece una relación con una referencia dentro de condiciones conocidas. Resolución es el menor cambio representable; exactitud describe cercanía al valor de referencia; repetibilidad describe dispersión bajo condiciones similares. Ninguna de ellas sustituye a las demás.
 
-Un modelo lineal de sensor $y=Kx+b$ separa sensibilidad $K$ y sesgo $b$. Una lectura repetible puede estar desplazada por un sesgo. Filtrar ruido reduce variación, pero añade retardo y puede ocultar transitorios. La respuesta dinámica puede aproximarse por $\tau\dot y+y=Kx$ para un sistema de primer orden. La constante $\tau$ tiene unidades de tiempo; ante un escalón, tras una constante de tiempo se alcanza aproximadamente el $63.2\,\text{\%}$ del cambio final.
+Un modelo lineal de sensor $y=Kx+b$ separa sensibilidad $K$ y sesgo $b$. Una lectura repetible puede estar desplazada por un sesgo. Filtrar ruido reduce variación, pero añade retardo y puede ocultar transitorios. La respuesta dinámica puede aproximarse por $\tau\dot y+y=Kx$ para un sistema de primer orden. La constante $\tau$ tiene unidades de tiempo; ante un escalón, tras una constante de tiempo se alcanza aproximadamente el $63{,}2\,\text{\%}$ del cambio final.
 
 Una medida de presión dinámica ideal permite inferir la velocidad en flujo incompresible mediante
 \begin{equation}
@@ -55,7 +55,7 @@ La integración moderna combina información en pantallas y computadores. Esa co
 \section{Problema resuelto: reserva eléctrica y pérdidas}
 \textbf{1. Enunciado.} Una batería idealizada alimenta una barra esencial mediante convertidor. Estime autonomía y caída en una línea de la carga principal.
 
-\textbf{2. Datos.} Energía nominal $E_n=28\,\mathrm{V}\times24\,\mathrm{Ah}$; fracción utilizable $0.75$; rendimiento de conversión $0.90$; cargas de $180$, $120$ y $60\,\mathrm{W}$. Una línea a $28\,\mathrm{V}$ alimenta los $180\,\mathrm{W}$ y tiene resistencia total $0.08\,\Omega$.
+\textbf{2. Datos.} Energía nominal $E_n=28\,\mathrm{V}\times24\,\mathrm{Ah}$; fracción utilizable $0{,}75$; rendimiento de conversión $0{,}90$; cargas de $180$, $120$ y $60\,\mathrm{W}$. Una línea a $28\,\mathrm{V}$ alimenta los $180\,\mathrm{W}$ y tiene resistencia total $0{,}08\,\Omega$.
 
 \textbf{3. Incógnitas.} Energía entregable, autonomía ideal y estimación de caída y calentamiento en esa línea.
 
@@ -65,28 +65,28 @@ La integración moderna combina información en pantallas y computadores. Esa co
 
 \textbf{6. Modelo.} Conservación de energía y ley de Ohm en régimen continuo.
 
-\textbf{7. Ecuaciones.} $E_{\rm barra}=E_n(0.75)(0.90)$, $t=E_{\rm barra}/P$, $I\simeq P_1/28$, $\Delta V=IR$ y $P_R=I^2R$.
+\textbf{7. Ecuaciones.} $E_{\rm barra}=E_n(0{,}75)(0{,}90)$, $t=E_{\rm barra}/P$, $I\simeq P_1/28$, $\Delta V=IR$ y $P_R=I^2R$.
 
 \textbf{8. Despeje.} $P=180+120+60$. La energía en vatios hora dividida entre vatios da horas directamente.
 
-\textbf{9. Sustitución.} $E_n=672\,\mathrm{Wh}$, $E_{\rm barra}=453.6\,\mathrm{Wh}$ y $t=453.6/360$.
+\textbf{9. Sustitución.} $E_n=672\,\mathrm{Wh}$, $E_{\rm barra}=453{,}6\,\mathrm{Wh}$ y $t=453{,}6/360$.
 
-\textbf{10. Resultado.} $t=1.26\,\mathrm{h}=75.6\,\mathrm{min}$. Para la línea, $I\simeq6.429\,\mathrm{A}$, $\Delta V\simeq0.514\,\mathrm{V}$ y $P_R\simeq3.306\,\mathrm{W}$.
+\textbf{10. Resultado.} $t=1{,}26\,\mathrm{h}=75{,}6\,\mathrm{min}$. Para la línea, $I\simeq6.429\,\mathrm{A}$, $\Delta V\simeq0.514\,\mathrm{V}$ y $P_R\simeq3.306\,\mathrm{W}$.
 
-\textbf{11. Interpretación.} La energía nominal no equivale a energía utilizable por las cargas. La caída local es aproximadamente el $1.84\,\text{\%}$ de la tensión de barra; su aceptabilidad exige conocer el intervalo de alimentación del equipo.
+\textbf{11. Interpretación.} La energía nominal no equivale a energía utilizable por las cargas. La caída local es aproximadamente el $1{,}84\,\text{\%}$ de la tensión de barra; su aceptabilidad exige conocer el intervalo de alimentación del equipo.
 
-\textbf{12. Comprobación independiente.} Durante $1.26\,\mathrm{h}$, las cargas absorben $360(1.26)=453.6\,\mathrm{Wh}$. Aguas arriba del convertidor se requieren $504\,\mathrm{Wh}$, exactamente el $75\,\text{\%}$ de $672\,\mathrm{Wh}$. La potencia resistiva también satisface $P_R=I\Delta V$.
+\textbf{12. Comprobación independiente.} Durante $1{,}26\,\mathrm{h}$, las cargas absorben $360(1{,}26)=453{,}6\,\mathrm{Wh}$. Aguas arriba del convertidor se requieren $504\,\mathrm{Wh}$, exactamente el $75\,\text{\%}$ de $672\,\mathrm{Wh}$. La potencia resistiva también satisface $P_R=I\Delta V$.
 
 \textbf{13. Limitaciones.} Una carga de potencia constante aumenta corriente al caer tensión, por lo que la estimación local no es exacta. Temperatura, envejecimiento, picos y tensión mínima pueden reducir autonomía. No constituye una reserva reglamentaria.
 
 \section{Ejercicios propuestos y autoevaluación}
 \begin{enumerate}
 \item Básico. Calcule la intensidad de una carga continua de $560\,\mathrm{W}$ a $28\,\mathrm{V}$.
-\item Intermedio. Una resistencia de línea de $0.05\,\Omega$ transporta $30\,\mathrm{A}$. Determine caída y potencia perdida.
-\item Intermedio. Una sonda ideal mide $q=2500\,\mathrm{Pa}$ con $\rho=1.0\,\mathrm{kg/m^3}$. Estime velocidad y explique cómo cambia si la densidad real es $0.8\,\mathrm{kg/m^3}$ manteniendo $q$.
+\item Intermedio. Una resistencia de línea de $0{,}05\,\Omega$ transporta $30\,\mathrm{A}$. Determine caída y potencia perdida.
+\item Intermedio. Una sonda ideal mide $q=2500\,\mathrm{Pa}$ con $\rho=1{,}0\,\mathrm{kg/m^3}$. Estime velocidad y explique cómo cambia si la densidad real es $0{,}8\,\mathrm{kg/m^3}$ manteniendo $q$.
 \item Análisis. Dos indicadores digitales muestran el mismo error de altitud. Describa una causa común y una prueba conceptual de independencia que no dependa de su aspecto visual.
 \end{enumerate}
-\textbf{Guía de respuestas.} 1: $20\,\mathrm{A}$. 2: $1.5\,\mathrm{V}$ y $45\,\mathrm{W}$. 3: $70.71$ y $79.06\,\mathrm{m/s}$, dentro del modelo incompresible. 4: fuente estática, referencia o computador compartidos; hay que trazar sensores, alimentación y cálculo de cada canal.
+\textbf{Guía de respuestas.} 1: $20\,\mathrm{A}$. 2: $1{,}5\,\mathrm{V}$ y $45\,\mathrm{W}$. 3: $70{,}71$ y $79{,}06\,\mathrm{m/s}$, dentro del modelo incompresible. 4: fuente estática, referencia o computador compartidos; hay que trazar sensores, alimentación y cálculo de cada canal.
 
 \resumen{La energía eléctrica requiere fuentes, conversión, distribución y protección coordinadas. La autonomía es un balance de energía bajo condiciones definidas. La instrumentación convierte una magnitud en una estimación con sesgo, incertidumbre y respuesta temporal. Redundar pantallas solo aporta independencia cuando también se separan las causas de fallo relevantes.}
 \textbf{Autoevaluación.} ¿Por qué amperio hora no equivale a energía? ¿Qué diferencia entre resolución y exactitud puede afectar una decisión? ¿Por qué un acelerómetro requiere un modelo de gravedad para estimar movimiento?

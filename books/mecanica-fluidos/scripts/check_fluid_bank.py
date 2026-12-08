@@ -75,6 +75,6 @@ def model_checks():
 if __name__=='__main__':
     from make_fluid_books import exams
     validate(cases());validate([p for exam in exams() for p in exam]);model_checks()
-    result=dict(status='PASSED',problems=48,exam_variants=20,checks=len(records),reviewer='same authoring agent; two numerical routes and selected residuals, not independent scientific approval',records=records)
+    result=dict(status='PASSED',problems=48,exam_variants=30,checks=len(records),reviewer='same authoring agent; two numerical routes and selected residuals, not independent scientific approval',records=records)
     (ROOT/'reports/fluid-bank-checks.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(len(records),'checks passed')

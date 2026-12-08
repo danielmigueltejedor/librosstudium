@@ -3771,6 +3771,7 @@
     {
       "book": "motores-cohete",
       "key": "M03",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3805,6 +3806,7 @@
     {
       "book": "motores-cohete",
       "key": "M04",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3830,6 +3832,7 @@
     {
       "book": "motores-cohete",
       "key": "M05",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3846,6 +3849,7 @@
     {
       "book": "motores-cohete",
       "key": "M06",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3862,6 +3866,7 @@
     {
       "book": "motores-cohete",
       "key": "M07",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3896,6 +3901,7 @@
     {
       "book": "motores-cohete",
       "key": "M08",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3921,6 +3927,7 @@
     {
       "book": "motores-cohete",
       "key": "M09",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3946,6 +3953,7 @@
     {
       "book": "motores-cohete",
       "key": "M10",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3971,6 +3979,7 @@
     {
       "book": "motores-cohete",
       "key": "M11",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -3996,6 +4005,7 @@
     {
       "book": "motores-cohete",
       "key": "M12",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4030,6 +4040,7 @@
     {
       "book": "motores-cohete",
       "key": "M13",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4055,6 +4066,7 @@
     {
       "book": "motores-cohete",
       "key": "M14",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4080,6 +4092,7 @@
     {
       "book": "motores-cohete",
       "key": "M15",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4105,6 +4118,7 @@
     {
       "book": "motores-cohete",
       "key": "M16",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4121,6 +4135,7 @@
     {
       "book": "motores-cohete",
       "key": "M17",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4146,6 +4161,7 @@
     {
       "book": "motores-cohete",
       "key": "M18",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4171,6 +4187,7 @@
     {
       "book": "motores-cohete",
       "key": "M19",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4196,6 +4213,7 @@
     {
       "book": "motores-cohete",
       "key": "M20",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4212,6 +4230,7 @@
     {
       "book": "motores-cohete",
       "key": "M21",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4246,6 +4265,7 @@
     {
       "book": "motores-cohete",
       "key": "M22",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4262,6 +4282,7 @@
     {
       "book": "motores-cohete",
       "key": "M23",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4287,6 +4308,7 @@
     {
       "book": "motores-cohete",
       "key": "M24",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4300,10 +4322,10 @@
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.5e-05**2/(2*2e-09*0.05)",
-          "value": 1.125,
+          "expression": "1.5e-05**2/(2*2e-09*0.1)",
+          "value": 0.5625,
           "unit": "dimensionless",
-          "historic_expected": 1.1249999999999998,
+          "historic_expected": 0.5624999999999999,
           "historic_mismatch": false
         }
       ],
@@ -4312,6 +4334,7 @@
     {
       "book": "motores-cohete",
       "key": "M25",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4337,6 +4360,7 @@
     {
       "book": "motores-cohete",
       "key": "M26",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4371,6 +4395,7 @@
     {
       "book": "motores-cohete",
       "key": "M27",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4396,6 +4421,7 @@
     {
       "book": "motores-cohete",
       "key": "M28",
+      "kind": "manual",
       "steps": [
         {
           "index": 1,
@@ -4412,6 +4438,7 @@
     {
       "book": "motores-cohete",
       "key": "P01",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4437,6 +4464,7 @@
     {
       "book": "motores-cohete",
       "key": "P02",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4471,6 +4499,7 @@
     {
       "book": "motores-cohete",
       "key": "P03",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4496,23 +4525,33 @@
     {
       "book": "motores-cohete",
       "key": "P04",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2.38*2362+(46000-76000)*0.010199999999999999",
-          "value": 5315.5599999999995,
-          "unit": "N",
-          "historic_expected": 5315.5599999999995,
+          "expression": "2*(1520/2960)/(1+(1520/2960)**2)",
+          "value": 0.8127167630057803,
+          "unit": "dimensionless",
+          "historic_expected": 0.8127167630057803,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "5315.5599999999995/(2.38*9.80665)",
-          "value": 227.7463324813847,
-          "unit": "s",
-          "historic_expected": 227.74633248138468,
+          "expression": "18000.0/2960",
+          "value": 6.081081081081081,
+          "unit": "kg/s",
+          "historic_expected": 6.081081081081081,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "0.8127167630057803*0.52",
+          "value": 0.42261271676300577,
+          "unit": "dimensionless",
+          "historic_expected": 0.42261271676300577,
           "historic_mismatch": false
         }
       ],
@@ -4521,32 +4560,33 @@
     {
       "book": "motores-cohete",
       "key": "P05",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "8314.46261815324/23.7",
-          "value": 350.8212075170144,
-          "unit": "J/(kg*K)",
-          "historic_expected": 350.8212075170144,
+          "expression": "5100000.0*0.0034000000000000002/8.8",
+          "value": 1970.4545454545455,
+          "unit": "m/s",
+          "historic_expected": 1970.4545454545453,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2.175*sqrt(1.3*350.8212075170144*1444.7876871332737)",
-          "value": 1765.5331357781251,
-          "unit": "m/s",
-          "historic_expected": 1765.533135778125,
+          "expression": "27500/(5100000.0*0.0034000000000000002)",
+          "value": 1.5859284890426757,
+          "unit": "dimensionless",
+          "historic_expected": 1.585928489042676,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1520.2252325737288*1444.7876871332737+1765.533135778125**2/2",
-          "value": 3754956.3244571104,
-          "unit": "J/kg",
-          "historic_expected": 3754956.3244571104,
+          "expression": "1.585928489042676*1970.4545454545453/9.80665",
+          "value": 318.6613165556026,
+          "unit": "s",
+          "historic_expected": 318.6613165556025,
           "historic_mismatch": false
         }
       ],
@@ -4555,23 +4595,24 @@
     {
       "book": "motores-cohete",
       "key": "P06",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "4400/(1.8599999999999999*9.80665)",
-          "value": 241.22319016682175,
-          "unit": "s",
-          "historic_expected": 241.22319016682178,
+          "expression": "4800*(0.5*0.6+6.2+0.5*1.0)",
+          "value": 33600.0,
+          "unit": "N*s",
+          "historic_expected": 33600.0,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "sqrt(0.011600000000000001**2+0.007**2-2*0.25*0.011600000000000001*0.007)",
-          "value": 0.0119565881421081,
-          "unit": "dimensionless",
-          "historic_expected": 0.011956588142108098,
+          "expression": "33600.0/(14.1*9.80665)",
+          "value": 242.99620394367653,
+          "unit": "s",
+          "historic_expected": 242.99620394367653,
           "historic_mismatch": false
         }
       ],
@@ -4580,6 +4621,7 @@
     {
       "book": "motores-cohete",
       "key": "P07",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4614,6 +4656,7 @@
     {
       "book": "motores-cohete",
       "key": "P08",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4630,6 +4673,7 @@
     {
       "book": "motores-cohete",
       "key": "P09",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4655,32 +4699,24 @@
     {
       "book": "motores-cohete",
       "key": "P10",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "0.396144362659999*1987.2752074595976+(87239.98632659588-25000.0)*0.00095352",
-          "value": 846.5949422512354,
-          "unit": "N",
-          "historic_expected": 846.5949422512354,
+          "expression": "3500000.0*(1+(1.3-1)/2*4.110395858148023**2)**(-1.3/(1.3-1))",
+          "value": 14726.004824219848,
+          "unit": "Pa",
+          "historic_expected": 14726.004824219835,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2040000.0*0.000274/1411.000768120842",
-          "value": 0.39614436265999897,
-          "unit": "kg/s",
-          "historic_expected": 0.396144362659999,
-          "historic_mismatch": false
-        },
-        {
-          "index": 3,
-          "target": "y_3",
-          "expression": "1.5145894916474083*1411.000768120842",
-          "value": 2137.0869361022487,
-          "unit": "m/s",
-          "historic_expected": 2137.0869361022487,
+          "expression": "sqrt(2/(1.3-1)*((3500000.0/40530.0)**((1.3-1)/1.3)-1))",
+          "value": 3.4621069593652187,
+          "unit": "dimensionless",
+          "historic_expected": 3.4621069593652187,
           "historic_mismatch": false
         }
       ],
@@ -4689,23 +4725,33 @@
     {
       "book": "motores-cohete",
       "key": "P11",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "1004.5000000000001*763.2490816155602+303.6951362375421**2/2",
-          "value": 812799.07037,
-          "unit": "J/kg",
-          "historic_expected": 812799.07037,
+          "expression": "(1+cos(15.0*pi/180))/2",
+          "value": 0.9829629131445341,
+          "unit": "dimensionless",
+          "historic_expected": 0.9829629131445341,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "-287.0*log(0.6326968516500608)",
-          "value": 131.37823324331998,
-          "unit": "J/(kg*K)",
-          "historic_expected": 131.37823324331998,
+          "expression": "(0.3367491648096547-0.09)/(2*(sin(15.0*pi/180)/cos(15.0*pi/180)))",
+          "value": 0.4604402098974089,
+          "unit": "m",
+          "historic_expected": 0.46044020989740897,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "0.9829629131445341*15000+650.0",
+          "value": 15394.443697168012,
+          "unit": "N",
+          "historic_expected": 15394.443697168012,
           "historic_mismatch": false
         }
       ],
@@ -4714,32 +4760,33 @@
     {
       "book": "motores-cohete",
       "key": "P12",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "0.40901035351705767*1998.434646215612+(85906.63147250023-25000.0)*0.00098968",
-          "value": 877.6585361650875,
+          "expression": "47204.42929265807-101325*0.066",
+          "value": 40516.97929265807,
           "unit": "N",
-          "historic_expected": 877.6585361650875,
+          "historic_expected": 40516.97929265807,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2080000.0*0.000278/1413.7539429692815",
-          "value": 0.4090103535170576,
-          "unit": "kg/s",
-          "historic_expected": 0.40901035351705767,
+          "expression": "47204.42929265807-22632*0.066",
+          "value": 45710.71729265807,
+          "unit": "N",
+          "historic_expected": 45710.71729265807,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.517810141403375*1413.7539429692815",
-          "value": 2145.810072087784,
-          "unit": "m/s",
-          "historic_expected": 2145.8100720877837,
+          "expression": "(47204.42929265807-40516.97929265807)/40516.97929265807*100",
+          "value": 16.505302509587153,
+          "unit": "dimensionless",
+          "historic_expected": 16.505302509587146,
           "historic_mismatch": false
         }
       ],
@@ -4748,6 +4795,7 @@
     {
       "book": "motores-cohete",
       "key": "P13",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4782,32 +4830,33 @@
     {
       "book": "motores-cohete",
       "key": "P14",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.28/1.02)**(1/(1-0.352))",
-          "value": 1.4196314566587243,
-          "unit": "dimensionless",
-          "historic_expected": 1.4196314566587243,
+          "expression": "(3.2e-05*1740.0*1520.0*240.0)**(1/(1-0.36))",
+          "value": 5381033.712108809,
+          "unit": "Pa",
+          "historic_expected": 5381033.7121088095,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.28*1.4196314566587243**0.352",
-          "value": 1.4480240857918987,
-          "unit": "dimensionless",
-          "historic_expected": 1.4480240857918987,
+          "expression": "3.2e-05*(5381033.7121088095**0.36)",
+          "value": 0.00847737968861667,
+          "unit": "m/s",
+          "historic_expected": 0.00847737968861667,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.4196314566587243*1.02",
-          "value": 1.448024085791899,
-          "unit": "dimensionless",
-          "historic_expected": 1.4480240857918987,
+          "expression": "5381033.7121088095*0.0032/1520.0",
+          "value": 11.328492025492231,
+          "unit": "kg/s",
+          "historic_expected": 11.32849202549223,
           "historic_mismatch": false
         }
       ],
@@ -4816,32 +4865,33 @@
     {
       "book": "motores-cohete",
       "key": "P15",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.29/1.02)**(1/(1-0.354))",
-          "value": 1.4383962515666582,
-          "unit": "dimensionless",
-          "historic_expected": 1.4383962515666582,
+          "expression": "0.002/(1-0.42)",
+          "value": 0.0034482758620689655,
+          "unit": "1/K",
+          "historic_expected": 0.003448275862068965,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.29*1.4383962515666582**0.354",
-          "value": 1.4671641765979915,
-          "unit": "dimensionless",
-          "historic_expected": 1.4671641765979915,
+          "expression": "6000000.0*exp(0.003448275862068965*(-40))",
+          "value": 5226952.6175356135,
+          "unit": "Pa",
+          "historic_expected": 5226952.6175356135,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.4383962515666582*1.02",
-          "value": 1.4671641765979915,
-          "unit": "dimensionless",
-          "historic_expected": 1.4671641765979915,
+          "expression": "6000000.0*exp(0.003448275862068965*30)",
+          "value": 6653930.582466105,
+          "unit": "Pa",
+          "historic_expected": 6653930.582466104,
           "historic_mismatch": false
         }
       ],
@@ -4850,32 +4900,33 @@
     {
       "book": "motores-cohete",
       "key": "P16",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.3/1.02)**(1/(1-0.356))",
-          "value": 1.457391953236385,
+          "expression": "2*pi*0.22*1.4/(2*pi*0.07*1.4)",
+          "value": 3.142857142857143,
           "unit": "dimensionless",
-          "historic_expected": 1.4573919532363848,
+          "historic_expected": 3.1428571428571423,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.3*1.4573919532363848**0.356",
-          "value": 1.4865397923011128,
+          "expression": "(0.22**2-0.07**2)/0.22**2",
+          "value": 0.8987603305785123,
           "unit": "dimensionless",
-          "historic_expected": 1.4865397923011126,
+          "historic_expected": 0.8987603305785123,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.4573919532363848*1.02",
-          "value": 1.4865397923011126,
-          "unit": "dimensionless",
-          "historic_expected": 1.4865397923011126,
+          "expression": "(0.22-0.07)/0.0085",
+          "value": 17.64705882352941,
+          "unit": "s",
+          "historic_expected": 17.64705882352941,
           "historic_mismatch": false
         }
       ],
@@ -4884,32 +4935,24 @@
     {
       "book": "motores-cohete",
       "key": "P17",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.31/1.02)**(1/(1-0.358))",
-          "value": 1.4766231177802425,
-          "unit": "dimensionless",
-          "historic_expected": 1.4766231177802427,
+          "expression": "1.35*9000000.0*0.325/1250000000.0",
+          "value": 0.0031590000000000003,
+          "unit": "m",
+          "historic_expected": 0.003159,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.31*1.4766231177802427**0.358",
-          "value": 1.5061555801358475,
-          "unit": "dimensionless",
-          "historic_expected": 1.5061555801358475,
-          "historic_mismatch": false
-        },
-        {
-          "index": 3,
-          "target": "y_3",
-          "expression": "1.4766231177802427*1.02",
-          "value": 1.5061555801358475,
-          "unit": "dimensionless",
-          "historic_expected": 1.5061555801358475,
+          "expression": "7850.0*(2*pi*0.325*2.4*0.003159+2*pi*0.325**2*0.003159)",
+          "value": 137.99044608416165,
+          "unit": "kg",
+          "historic_expected": 137.99044608416165,
           "historic_mismatch": false
         }
       ],
@@ -4918,32 +4961,33 @@
     {
       "book": "motores-cohete",
       "key": "P18",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.32/1.02)**(1/(1-0.36))",
-          "value": 1.4960944061620984,
+          "expression": "((0.06+2*0.00018*45.0)/0.06)**2",
+          "value": 1.6129,
           "unit": "dimensionless",
-          "historic_expected": 1.4960944061620984,
+          "historic_expected": 1.6129,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.32*1.4960944061620984**0.36",
-          "value": 1.5260162942853404,
-          "unit": "dimensionless",
-          "historic_expected": 1.5260162942853404,
+          "expression": "5500000.0*(1.6129**(-1/(1-0.4)))",
+          "value": 2479421.0632078126,
+          "unit": "Pa",
+          "historic_expected": 2479421.0632078126,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.4960944061620984*1.02",
-          "value": 1.5260162942853404,
+          "expression": "1.6129**(-0.4/(1-0.4))",
+          "value": 0.727101496881433,
           "unit": "dimensionless",
-          "historic_expected": 1.5260162942853404,
+          "historic_expected": 0.727101496881433,
           "historic_mismatch": false
         }
       ],
@@ -4952,6 +4996,7 @@
     {
       "book": "motores-cohete",
       "key": "P19",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -4977,6 +5022,7 @@
     {
       "book": "motores-cohete",
       "key": "P20",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -5002,6 +5048,7 @@
     {
       "book": "motores-cohete",
       "key": "P21",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -5027,23 +5074,24 @@
     {
       "book": "motores-cohete",
       "key": "P22",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "6.4/(1+2.88)",
-          "value": 1.6494845360824744,
-          "unit": "kg/s",
-          "historic_expected": 1.6494845360824744,
+          "expression": "16.0/(0.72*sqrt(2*1140.0*810000.0))",
+          "value": 0.0005171035904835747,
+          "unit": "m^2",
+          "historic_expected": 0.0005171035904835748,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "(1.6494845360824744/850.0+4.750515463917526/1100.0)*104",
-          "value": 0.6509589282760903,
-          "unit": "m^3",
-          "historic_expected": 0.6509589282760901,
+          "expression": "6.4/(0.72*sqrt(2*810.0*810000.0))",
+          "value": 0.00024538468888886584,
+          "unit": "m^2",
+          "historic_expected": 0.00024538468888886584,
           "historic_mismatch": false
         }
       ],
@@ -5052,23 +5100,24 @@
     {
       "book": "motores-cohete",
       "key": "P23",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "4.5*1700000.0/(1000.0*0.72)",
-          "value": 10625.0,
-          "unit": "W",
-          "historic_expected": 10625.0,
+          "expression": "(2600000.0*1.3499999999999999/(2077.1*295.0))*(1.667/(1-2600000.0/28000000.0))",
+          "value": 10.526587609382577,
+          "unit": "kg",
+          "historic_expected": 10.526587609382577,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "10625.0/(0.95*0.8*220000.0)",
-          "value": 0.06354665071770335,
-          "unit": "kg/s",
-          "historic_expected": 0.06354665071770335,
+          "expression": "10.526587609382577*2077.1*295.0/28000000.0",
+          "value": 0.23036102362204722,
+          "unit": "m^3",
+          "historic_expected": 0.23036102362204722,
           "historic_mismatch": false
         }
       ],
@@ -5077,23 +5126,24 @@
     {
       "book": "motores-cohete",
       "key": "P24",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1152-290.0)/(1/2060+0.0015/18.0+1/5000.0)",
-          "value": 1121271.3113028836,
-          "unit": "W/m^2",
-          "historic_expected": 1121271.3113028836,
+          "expression": "(160.0*325.0+6.0*115.0)/(160.0+6.0)",
+          "value": 317.4096385542169,
+          "unit": "s",
+          "historic_expected": 317.4096385542169,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "0.15*2200.0*40.77350222919576",
-          "value": 13455.2557356346,
-          "unit": "W",
-          "historic_expected": 13455.255735634602,
+          "expression": "9.80665*(160.0*325.0+6.0*115.0)",
+          "value": 516712.38849999994,
+          "unit": "N",
+          "historic_expected": 516712.38849999994,
           "historic_mismatch": false
         }
       ],
@@ -5102,6 +5152,7 @@
     {
       "book": "motores-cohete",
       "key": "P25",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -5136,32 +5187,33 @@
     {
       "book": "motores-cohete",
       "key": "P26",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*2320/20800",
-          "value": 0.13384615384615384,
-          "unit": "N",
-          "historic_expected": 0.13384615384615384,
+          "expression": "300.0+0.72*1800/(0.0005*3200.0)",
+          "value": 1110.0,
+          "unit": "K",
+          "historic_expected": 1110.0,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*2320/20800**2",
-          "value": 6.43491124260355e-06,
-          "unit": "kg/s",
-          "historic_expected": 6.43491124260355e-06,
+          "expression": "sqrt(2*0.82*3200.0*1110.0)",
+          "value": 2413.561683487704,
+          "unit": "m/s",
+          "historic_expected": 2413.561683487704,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "20800*log(450.0/(450.0-0.24967455621301773))",
-          "value": 11.543715530119904,
-          "unit": "m/s",
-          "historic_expected": 11.543715530118977,
+          "expression": "0.0005*2413.561683487704",
+          "value": 1.206780841743852,
+          "unit": "N",
+          "historic_expected": 1.2067808417438521,
           "historic_mismatch": false
         }
       ],
@@ -5170,32 +5222,33 @@
     {
       "book": "motores-cohete",
       "key": "P27",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*2360/20900",
-          "value": 0.1355023923444976,
-          "unit": "N",
-          "historic_expected": 0.1355023923444976,
+          "expression": "sqrt(2*1.602176634e-19*1250.0/2.1801715597571356e-25)",
+          "value": 42862.733717687326,
+          "unit": "m/s",
+          "historic_expected": 42862.733717687326,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*2360/20900**2",
-          "value": 6.483368054760651e-06,
-          "unit": "kg/s",
-          "historic_expected": 6.483368054760651e-06,
+          "expression": "0.97*(1.7999999999999998*2.1801715597571356e-25/1.602176634e-19)*42862.733717687326",
+          "value": 0.10183671505298274,
+          "unit": "N",
+          "historic_expected": 0.10183671505298274,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "20900*log(450.0/(450.0-0.2522030173301893))",
-          "value": 11.716712656428571,
-          "unit": "m/s",
-          "historic_expected": 11.716712656431236,
+          "expression": "(4/9)*8.854187817e-12*sqrt(2*1.602176634e-19/2.1801715597571356e-25)*(1250.0**1.5)/(0.0012**2)",
+          "value": 146.41770628335738,
+          "unit": "A/m^2",
+          "historic_expected": 146.41770628335735,
           "historic_mismatch": false
         }
       ],
@@ -5204,32 +5257,33 @@
     {
       "book": "motores-cohete",
       "key": "P28",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*2400/21000",
-          "value": 0.13714285714285715,
-          "unit": "N",
-          "historic_expected": 0.13714285714285715,
+          "expression": "300.0*4.5",
+          "value": 1350.0,
+          "unit": "W",
+          "historic_expected": 1350.0,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*2400/21000**2",
-          "value": 6.530612244897959e-06,
-          "unit": "kg/s",
-          "historic_expected": 6.53061224489796e-06,
+          "expression": "sqrt(2*0.52*1350.0*4.8e-06)",
+          "value": 0.08209263060713794,
+          "unit": "N",
+          "historic_expected": 0.08209263060713792,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "21000*log(450.0/(450.0-0.2546938775510204))",
-          "value": 11.889079131699877,
-          "unit": "m/s",
-          "historic_expected": 11.889079131700676,
+          "expression": "sqrt(2*0.52*1350.0/4.8e-06)/9.80665",
+          "value": 1743.9830499188888,
+          "unit": "s",
+          "historic_expected": 1743.9830499188886,
           "historic_mismatch": false
         }
       ],
@@ -5238,32 +5292,24 @@
     {
       "book": "motores-cohete",
       "key": "P29",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*2440/21100",
-          "value": 0.13876777251184833,
+          "expression": "1e-7*(log(3.6)+0.75)*5000.0**2",
+          "value": 5.077334613655161,
           "unit": "N",
-          "historic_expected": 0.13876777251184835,
+          "historic_expected": 5.07733461365516,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*2440/21100**2",
-          "value": 6.576671683025988e-06,
-          "unit": "kg/s",
-          "historic_expected": 6.576671683025989e-06,
-          "historic_mismatch": false
-        },
-        {
-          "index": 3,
-          "target": "y_3",
-          "expression": "21100*log(450.0/(450.0-0.25714786280631613))",
-          "value": 12.060823912202544,
-          "unit": "m/s",
-          "historic_expected": 12.060823912201506,
+          "expression": "0.5*0.0007*(5.07733461365516/0.0007)**2/0.35",
+          "value": 52610.87097759346,
+          "unit": "W",
+          "historic_expected": 52610.870977593455,
           "historic_mismatch": false
         }
       ],
@@ -5272,32 +5318,33 @@
     {
       "book": "motores-cohete",
       "key": "P30",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*2480/21200",
-          "value": 0.14037735849056604,
-          "unit": "N",
-          "historic_expected": 0.14037735849056604,
+          "expression": "sqrt(398600441800000.0/6771000.0)-sqrt(398600441800000.0/42164140.0)",
+          "value": 4597.9374687565205,
+          "unit": "m/s",
+          "historic_expected": 4597.9374687565205,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*2480/21200**2",
-          "value": 6.621573513705945e-06,
-          "unit": "kg/s",
-          "historic_expected": 6.6215735137059454e-06,
+          "expression": "2200.0*(1-exp(-4597.9374687565205/(3000.0*9.80665)))",
+          "value": 318.3087360401425,
+          "unit": "kg",
+          "historic_expected": 318.3087360401423,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "21200*log(450.0/(450.0-0.25956568173727307))",
-          "value": 12.231955785467223,
-          "unit": "m/s",
-          "historic_expected": 12.231955785469623,
+          "expression": "318.3087360401423*3000.0*9.80665/(0.36000000000000004*86400)",
+          "value": 301.0746881064874,
+          "unit": "dimensionless",
+          "historic_expected": 301.0746881064874,
           "historic_mismatch": false
         }
       ],
@@ -5306,6 +5353,7 @@
     {
       "book": "motores-cohete",
       "key": "P31",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -5331,6 +5379,7 @@
     {
       "book": "motores-cohete",
       "key": "P32",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -5365,6 +5414,7 @@
     {
       "book": "motores-cohete",
       "key": "P33",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
@@ -5390,32 +5440,24 @@
     {
       "book": "motores-cohete",
       "key": "P34",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2450.0*log(1137.0/437.0)",
-          "value": 2342.7274817046173,
-          "unit": "m/s",
-          "historic_expected": 2342.7274817046177,
+          "expression": "exp(9200.0/(2*3100.0))",
+          "value": 4.40998358725937,
+          "unit": "dimensionless",
+          "historic_expected": 4.40998358725937,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2900.0*log(301.0/105.0)",
-          "value": 3054.134752314922,
-          "unit": "m/s",
-          "historic_expected": 3054.1347523149216,
-          "historic_mismatch": false
-        },
-        {
-          "index": 3,
-          "target": "y_3",
-          "expression": "2342.7274817046177+3054.1347523149216",
-          "value": 5396.862234019539,
-          "unit": "m/s",
-          "historic_expected": 5396.86223401954,
+          "expression": "500.0/(((1-0.1*4.40998358725937)/4.40998358725937)**2)",
+          "value": 31118.437662647266,
+          "unit": "kg",
+          "historic_expected": 31118.437662647262,
           "historic_mismatch": false
         }
       ],
@@ -5424,23 +5466,24 @@
     {
       "book": "motores-cohete",
       "key": "P35",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2970*log(1170/377)",
-          "value": 3363.5661058210594,
+          "expression": "sqrt(398600441800000.0/6671000.0)",
+          "value": 7729.891847355842,
           "unit": "m/s",
-          "historic_expected": 3363.5661058210594,
+          "historic_expected": 7729.891847355842,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "377*(exp(1800.0/2970)-1)",
-          "value": 314.1146946086483,
-          "unit": "kg",
-          "historic_expected": 314.1146946086483,
+          "expression": "7729.891847355842+1200.0+180.0+80.0-465.1*cos(5.2*pi/180)",
+          "value": 8726.706013559555,
+          "unit": "m/s",
+          "historic_expected": 8726.706013559555,
           "historic_mismatch": false
         }
       ],
@@ -5449,23 +5492,24 @@
     {
       "book": "motores-cohete",
       "key": "P36",
+      "kind": "bank",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2450.0*log(438/322.8)-9.80665*57.6",
-          "value": 182.8425962525983,
+          "expression": "2043.1722133147396+1419.2846761176006",
+          "value": 3462.45688943234,
           "unit": "m/s",
-          "historic_expected": 182.84259625259858,
+          "historic_expected": 3462.45688943234,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "438-2.0*57.6",
-          "value": 322.8,
+          "expression": "1600.0*exp(3462.45688943234/(360.0*9.80665))",
+          "value": 4266.356296976928,
           "unit": "kg",
-          "historic_expected": 322.8,
+          "historic_expected": 4266.356296976927,
           "historic_mismatch": false
         }
       ],
@@ -5474,6 +5518,7 @@
     {
       "book": "motores-cohete",
       "key": "S1.1",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
@@ -5508,6 +5553,7 @@
     {
       "book": "motores-cohete",
       "key": "S1.2",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
@@ -5542,6 +5588,7 @@
     {
       "book": "motores-cohete",
       "key": "S1.3",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
@@ -5567,6 +5614,7 @@
     {
       "book": "motores-cohete",
       "key": "S1.4",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
@@ -5601,6 +5649,7 @@
     {
       "book": "motores-cohete",
       "key": "S1.5",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
@@ -5635,32 +5684,24 @@
     {
       "book": "motores-cohete",
       "key": "S2.1",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "0.5997199177833754*2130.0204825468572+(72525.9775235314-25000.0)*0.00154048",
-          "value": 1350.6285265253564,
-          "unit": "N",
-          "historic_expected": 1350.6285265253564,
+          "expression": "1004.5000000000001*1197.0907157748693+328.3478497390945**2/2",
+          "value": 1256383.7792099998,
+          "unit": "J/kg",
+          "historic_expected": 1256383.77921,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2620000.0*0.000332/1450.4103902618665",
-          "value": 0.5997199177833754,
-          "unit": "kg/s",
-          "historic_expected": 0.5997199177833754,
-          "historic_mismatch": false
-        },
-        {
-          "index": 3,
-          "target": "y_3",
-          "expression": "1.5527321421472413*1450.4103902618665",
-          "value": 2252.098832263924,
-          "unit": "m/s",
-          "historic_expected": 2252.098832263924,
+          "expression": "-287.0*log(0.3199716715691549)",
+          "value": 327.0430474611384,
+          "unit": "J/(kg*K)",
+          "historic_expected": 327.0430474611384,
           "historic_mismatch": false
         }
       ],
@@ -5669,32 +5710,33 @@
     {
       "book": "motores-cohete",
       "key": "S2.2",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.54/1.02)**(1/(1-0.404))",
-          "value": 1.9961917829752196,
-          "unit": "dimensionless",
-          "historic_expected": 1.9961917829752196,
+          "expression": "(3.2e-05*1740.0*1520.0*280.0)**(1/(1-0.39999999999999997))",
+          "value": 19550959.518524066,
+          "unit": "Pa",
+          "historic_expected": 19550959.518524054,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.54*1.9961917829752196**0.404",
-          "value": 2.036115618634724,
-          "unit": "dimensionless",
-          "historic_expected": 2.036115618634724,
+          "expression": "3.2e-05*(19550959.518524054**0.39999999999999997)",
+          "value": 0.026400807404454107,
+          "unit": "m/s",
+          "historic_expected": 0.026400807404454104,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.9961917829752196*1.02",
-          "value": 2.036115618634724,
-          "unit": "dimensionless",
-          "historic_expected": 2.036115618634724,
+          "expression": "19550959.518524054*0.0032/1520.0",
+          "value": 41.159914775840114,
+          "unit": "kg/s",
+          "historic_expected": 41.159914775840114,
           "historic_mismatch": false
         }
       ],
@@ -5703,23 +5745,24 @@
     {
       "book": "motores-cohete",
       "key": "S2.3",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "8.3/(1+3.26)",
-          "value": 1.9483568075117375,
-          "unit": "kg/s",
-          "historic_expected": 1.9483568075117375,
+          "expression": "(1186-290.0)/(1/2230+0.0015/18.0+1/5000.0)",
+          "value": 1224438.7702992545,
+          "unit": "W/m^2",
+          "historic_expected": 1224438.7702992545,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "(1.9483568075117375/850.0+6.351643192488263/1100.0)*123",
-          "value": 0.9921678843112149,
-          "unit": "m^3",
-          "historic_expected": 0.9921678843112148,
+          "expression": "0.15*2200.0*44.52504619270016",
+          "value": 14693.265243591053,
+          "unit": "W",
+          "historic_expected": 14693.265243591053,
           "historic_mismatch": false
         }
       ],
@@ -5728,32 +5771,33 @@
     {
       "book": "motores-cohete",
       "key": "S2.4",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*2960/22400",
-          "value": 0.15857142857142856,
-          "unit": "N",
-          "historic_expected": 0.15857142857142856,
+          "expression": "sqrt(2*1.602176634e-19*1100.0/2.1801715597571356e-25)",
+          "value": 40208.80834771114,
+          "unit": "m/s",
+          "historic_expected": 40208.80834771114,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*2960/22400**2",
-          "value": 7.079081632653061e-06,
-          "unit": "kg/s",
-          "historic_expected": 7.079081632653061e-06,
+          "expression": "0.97*(1.7999999999999998*2.1801715597571356e-25/1.602176634e-19)*40208.80834771114",
+          "value": 0.09553130664263161,
+          "unit": "N",
+          "historic_expected": 0.09553130664263162,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "22400*log(450.0/(450.0-0.28599489795918365))",
-          "value": 14.24071625811794,
-          "unit": "m/s",
-          "historic_expected": 14.240716258116551,
+          "expression": "(4/9)*8.854187817e-12*sqrt(2*1.602176634e-19/2.1801715597571356e-25)*(1100.0**1.5)/(0.0012**2)",
+          "value": 120.8697454040837,
+          "unit": "A/m^2",
+          "historic_expected": 120.86974540408367,
           "historic_mismatch": false
         }
       ],
@@ -5762,32 +5806,24 @@
     {
       "book": "motores-cohete",
       "key": "S2.5",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2450.0*log(1200.0/455.0)",
-          "value": 2375.959571221596,
+          "expression": "2450.0*log(445/327.0)-9.80665*59.0",
+          "value": 176.28722260901773,
           "unit": "m/s",
-          "historic_expected": 2375.959571221596,
+          "historic_expected": 176.2872226090177,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2900.0*log(310.0/105.0)",
-          "value": 3139.5746472328387,
-          "unit": "m/s",
-          "historic_expected": 3139.574647232839,
-          "historic_mismatch": false
-        },
-        {
-          "index": 3,
-          "target": "y_3",
-          "expression": "2375.959571221596+3139.574647232839",
-          "value": 5515.534218454435,
-          "unit": "m/s",
-          "historic_expected": 5515.534218454435,
+          "expression": "445-2.0*59.0",
+          "value": 327.0,
+          "unit": "kg",
+          "historic_expected": 327.0,
           "historic_mismatch": false
         }
       ],
@@ -5796,32 +5832,33 @@
     {
       "book": "motores-cohete",
       "key": "S3.1",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "0.6384199047484678*2151.486019787393+(70706.23976832016-25000.0)*0.00165528",
-          "value": 1449.2081243840325,
-          "unit": "N",
-          "historic_expected": 1449.2081243840325,
+          "expression": "(1+cos(15.0*pi/180))/2",
+          "value": 0.9829629131445341,
+          "unit": "dimensionless",
+          "historic_expected": 0.9829629131445341,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2720000.0*0.000342/1457.0974261313281",
-          "value": 0.6384199047484678,
-          "unit": "kg/s",
-          "historic_expected": 0.6384199047484678,
+          "expression": "(0.37416573867739417-0.1)/(2*(sin(15.0*pi/180)/cos(15.0*pi/180)))",
+          "value": 0.5116002332193433,
+          "unit": "m",
+          "historic_expected": 0.5116002332193433,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "1.55788627062267*1457.0974261313281",
-          "value": 2269.992075129626,
-          "unit": "m/s",
-          "historic_expected": 2269.992075129626,
+          "expression": "0.9829629131445341*15500+650.0",
+          "value": 15885.925153740278,
+          "unit": "N",
+          "historic_expected": 15885.925153740278,
           "historic_mismatch": false
         }
       ],
@@ -5830,32 +5867,33 @@
     {
       "book": "motores-cohete",
       "key": "S3.2",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "(1.59/1.02)**(1/(1-0.41400000000000003))",
-          "value": 2.133069659949977,
-          "unit": "dimensionless",
-          "historic_expected": 2.1330696599499768,
+          "expression": "0.002/(1-0.42)",
+          "value": 0.0034482758620689655,
+          "unit": "1/K",
+          "historic_expected": 0.003448275862068965,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "1.59*2.1330696599499768**0.41400000000000003",
-          "value": 2.1757310531489766,
-          "unit": "dimensionless",
-          "historic_expected": 2.175731053148976,
+          "expression": "6000000.0*exp(0.003448275862068965*(-40))",
+          "value": 5226952.6175356135,
+          "unit": "Pa",
+          "historic_expected": 5226952.6175356135,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "2.1330696599499768*1.02",
-          "value": 2.175731053148976,
-          "unit": "dimensionless",
-          "historic_expected": 2.175731053148976,
+          "expression": "6000000.0*exp(0.003448275862068965*30)",
+          "value": 6653930.582466105,
+          "unit": "Pa",
+          "historic_expected": 6653930.582466104,
           "historic_mismatch": false
         }
       ],
@@ -5864,23 +5902,24 @@
     {
       "book": "motores-cohete",
       "key": "S3.3",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "8.8/(1+3.36)",
-          "value": 2.0183486238532113,
-          "unit": "kg/s",
-          "historic_expected": 2.0183486238532113,
+          "expression": "6.800000000000001*2160000.0/(1000.0*0.72)",
+          "value": 20400.000000000004,
+          "unit": "W",
+          "historic_expected": 20400.000000000004,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "(2.0183486238532113/850.0+6.781651376146789/1100.0)*128",
-          "value": 1.093077172153265,
-          "unit": "m^3",
-          "historic_expected": 1.093077172153265,
+          "expression": "20400.000000000004/(0.95*0.8*220000.0)",
+          "value": 0.12200956937799046,
+          "unit": "kg/s",
+          "historic_expected": 0.12200956937799046,
           "historic_mismatch": false
         }
       ],
@@ -5889,32 +5928,33 @@
     {
       "book": "motores-cohete",
       "key": "S3.4",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2*0.6*3160/22900",
-          "value": 0.16558951965065502,
-          "unit": "N",
-          "historic_expected": 0.16558951965065502,
+          "expression": "350.0*5.0",
+          "value": 1750.0,
+          "unit": "W",
+          "historic_expected": 1750.0,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2*0.6*3160/22900**2",
-          "value": 7.230983390858298e-06,
-          "unit": "kg/s",
-          "historic_expected": 7.230983390858298e-06,
+          "expression": "sqrt(2*0.52*1750.0*5.199999999999999e-06)",
+          "value": 0.09728309205612247,
+          "unit": "N",
+          "historic_expected": 0.09728309205612247,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "22900*log(450.0/(450.0-0.2957472206861044))",
-          "value": 15.055195252721544,
-          "unit": "m/s",
-          "historic_expected": 15.055195252720784,
+          "expression": "sqrt(2*0.52*1750.0/5.199999999999999e-06)/9.80665",
+          "value": 1907.7143503510079,
+          "unit": "s",
+          "historic_expected": 1907.7143503510079,
           "historic_mismatch": false
         }
       ],
@@ -5923,32 +5963,468 @@
     {
       "book": "motores-cohete",
       "key": "S3.5",
+      "kind": "exams",
       "steps": [
         {
           "index": 1,
           "target": "y_1",
-          "expression": "2450.0*log(1235.0/465.0)",
-          "value": 2393.1326665130673,
+          "expression": "3100*log(1300/390)",
+          "value": 3732.3156934104018,
           "unit": "m/s",
-          "historic_expected": 2393.132666513067,
+          "historic_expected": 3732.3156934104018,
           "historic_mismatch": false
         },
         {
           "index": 2,
           "target": "y_2",
-          "expression": "2900.0*log(315.0/105.0)",
-          "value": 3185.975637137518,
-          "unit": "m/s",
-          "historic_expected": 3185.9756371375183,
+          "expression": "390*(exp(1800.0/3100)-1)",
+          "value": 307.0045233031604,
+          "unit": "kg",
+          "historic_expected": 307.00452330316045,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S4.1",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "4700000.0*(1+(1.3-1)/2*4.376078931430404**2)**(-1.3/(1.3-1))",
+          "value": 13308.531582546715,
+          "unit": "Pa",
+          "historic_expected": 13308.531582546722,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "sqrt(2/(1.3-1)*((4700000.0/40530.0)**((1.3-1)/1.3)-1))",
+          "value": 3.646821964568655,
+          "unit": "dimensionless",
+          "historic_expected": 3.646821964568655,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S4.2",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "2*pi*0.24*1.4/(2*pi*0.08*1.4)",
+          "value": 3.0,
+          "unit": "dimensionless",
+          "historic_expected": 2.9999999999999996,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "(0.24**2-0.08**2)/0.24**2",
+          "value": 0.8888888888888888,
+          "unit": "dimensionless",
+          "historic_expected": 0.888888888888889,
           "historic_mismatch": false
         },
         {
           "index": 3,
           "target": "y_3",
-          "expression": "2393.132666513067+3185.9756371375183",
-          "value": 5579.108303650585,
+          "expression": "(0.24-0.08)/0.0085",
+          "value": 18.823529411764703,
+          "unit": "s",
+          "historic_expected": 18.823529411764703,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S4.3",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "20.0/(0.72*sqrt(2*1140.0*990000.0))",
+          "value": 0.0005846722456975945,
+          "unit": "m^2",
+          "historic_expected": 0.0005846722456975945,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "8.0/(0.72*sqrt(2*810.0*990000.0))",
+          "value": 0.00027744850307129303,
+          "unit": "m^2",
+          "historic_expected": 0.00027744850307129303,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S4.4",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "300.0+0.72*1500/(0.00045*3200.0)",
+          "value": 1050.0,
+          "unit": "K",
+          "historic_expected": 1050.0,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "sqrt(2*0.82*3200.0*1050.0)",
+          "value": 2347.4241201793934,
           "unit": "m/s",
-          "historic_expected": 5579.108303650585,
+          "historic_expected": 2347.4241201793934,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "0.00045*2347.4241201793934",
+          "value": 1.056340854080727,
+          "unit": "N",
+          "historic_expected": 1.056340854080727,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S4.5",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "exp(9200.0/(2*3200.0))",
+          "value": 4.21015725614396,
+          "unit": "dimensionless",
+          "historic_expected": 4.21015725614396,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "500.0/(((1-0.11*4.21015725614396)/4.21015725614396)**2)",
+          "value": 30747.358890400377,
+          "unit": "kg",
+          "historic_expected": 30747.358890400385,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S5.1",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "47204.42929265807-101325*0.066",
+          "value": 40516.97929265807,
+          "unit": "N",
+          "historic_expected": 40516.97929265807,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "47204.42929265807-22632*0.066",
+          "value": 45710.71729265807,
+          "unit": "N",
+          "historic_expected": 45710.71729265807,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "(47204.42929265807-40516.97929265807)/40516.97929265807*100",
+          "value": 16.505302509587153,
+          "unit": "dimensionless",
+          "historic_expected": 16.505302509587146,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S5.2",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "1.35*8000000.0*0.3/1250000000.0",
+          "value": 0.002592,
+          "unit": "m",
+          "historic_expected": 0.002592,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "7850.0*(2*pi*0.3*2.4*0.002592+2*pi*0.3**2*0.002592)",
+          "value": 103.55463474661802,
+          "unit": "kg",
+          "historic_expected": 103.55463474661804,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S5.3",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "(2600000.0*1.3499999999999999/(2077.1*295.0))*(1.667/(1-2600000.0/28000000.0))",
+          "value": 10.526587609382577,
+          "unit": "kg",
+          "historic_expected": 10.526587609382577,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "10.526587609382577*2077.1*295.0/28000000.0",
+          "value": 0.23036102362204722,
+          "unit": "m^3",
+          "historic_expected": 0.23036102362204722,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S5.4",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "1e-7*(log(4.0)+0.75)*5500.0**2",
+          "value": 6.462290442387669,
+          "unit": "N",
+          "historic_expected": 6.462290442387671,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "0.5*0.00075*(6.462290442387671/0.00075)**2/0.35",
+          "value": 79545.13859385722,
+          "unit": "W",
+          "historic_expected": 79545.13859385723,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S5.5",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "sqrt(398600441800000.0/6671000.0)",
+          "value": 7729.891847355842,
+          "unit": "m/s",
+          "historic_expected": 7729.891847355842,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "7729.891847355842+1150.0+160.0+80.0-465.1*cos(28.5*pi/180)",
+          "value": 8711.154008256763,
+          "unit": "m/s",
+          "historic_expected": 8711.154008256763,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S6.1",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "4500000.0*0.003/8.8",
+          "value": 1534.090909090909,
+          "unit": "m/s",
+          "historic_expected": 1534.090909090909,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "25700/(4500000.0*0.003)",
+          "value": 1.9037037037037037,
+          "unit": "dimensionless",
+          "historic_expected": 1.9037037037037037,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "1.9037037037037037*1534.090909090909/9.80665",
+          "value": 297.8034849265086,
+          "unit": "s",
+          "historic_expected": 297.8034849265086,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S6.2",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "((0.06999999999999999+2*0.00018*45.0)/0.06999999999999999)**2",
+          "value": 1.5164163265306123,
+          "unit": "dimensionless",
+          "historic_expected": 1.5164163265306125,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "5500000.0*(1.5164163265306125**(-1/(1-0.4)))",
+          "value": 2747885.316840908,
+          "unit": "Pa",
+          "historic_expected": 2747885.316840908,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "1.5164163265306125**(-0.4/(1-0.4))",
+          "value": 0.7576251196165996,
+          "unit": "dimensionless",
+          "historic_expected": 0.7576251196165996,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S6.3",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "(140.0*315.0+5.2*115.0)/(140.0+5.2)",
+          "value": 307.8374655647383,
+          "unit": "s",
+          "historic_expected": 307.8374655647383,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "9.80665*(140.0*315.0+5.2*115.0)",
+          "value": 438337.6417,
+          "unit": "N",
+          "historic_expected": 438337.6417,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S6.4",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "sqrt(398600441800000.0/6771000.0)-sqrt(398600441800000.0/42164140.0)",
+          "value": 4597.9374687565205,
+          "unit": "m/s",
+          "historic_expected": 4597.9374687565205,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "2000.0*(1-exp(-4597.9374687565205/(2800.0*9.80665)))",
+          "value": 308.36166505353407,
+          "unit": "kg",
+          "historic_expected": 308.3616650535341,
+          "historic_mismatch": false
+        },
+        {
+          "index": 3,
+          "target": "y_3",
+          "expression": "308.3616650535341*2800.0*9.80665/(0.32*86400)",
+          "value": 306.2494857954381,
+          "unit": "dimensionless",
+          "historic_expected": 306.2494857954381,
+          "historic_mismatch": false
+        }
+      ],
+      "non_scalar_results": []
+    },
+    {
+      "book": "motores-cohete",
+      "key": "S6.5",
+      "kind": "exams",
+      "steps": [
+        {
+          "index": 1,
+          "target": "y_1",
+          "expression": "2043.1722133147396+1419.2846761176006",
+          "value": 3462.45688943234,
+          "unit": "m/s",
+          "historic_expected": 3462.45688943234,
+          "historic_mismatch": false
+        },
+        {
+          "index": 2,
+          "target": "y_2",
+          "expression": "1600.0*exp(3462.45688943234/(360.0*9.80665))",
+          "value": 4266.356296976928,
+          "unit": "kg",
+          "historic_expected": 4266.356296976927,
           "historic_mismatch": false
         }
       ],

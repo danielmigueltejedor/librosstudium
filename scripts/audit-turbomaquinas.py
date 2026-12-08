@@ -20,6 +20,10 @@ def ck(name,ok,route):
 rows=json.loads((BOOK/'reports/problem-bank-public.json').read_text())['problems']
 printed=(BOOK/'publication/problemas-resueltos.tex').read_text()
 manual=(BOOK/'publication/turbomaquinas-ule-2026.tex').read_text()
+def has_printed_num(val, text):
+    s = format(val, '.10g')
+    return s in text or s.replace('.', '{,}') in text or s.replace('.', ',') in text
+
 for p in rows:
     ck(p['key']+' appears in compiled source',p['key'] in printed,'bank-to-publication identifier')
     vals={n:Q(v,u) for n,v,u,_ in p['given']}
@@ -31,7 +35,7 @@ for p in rows:
     d={n:v for n,v,u,_ in p['given']};v={s['symbol']:s['value'] for s in p['computed']}
     if p['key'].startswith(('C03-01-','C16-01-','C18-01-')):
         required={'C03-01':'Tout','C16-01':'crs','C18-01':'U'}[p['key'][:-2]]
-        ck(p['key']+' requested result printed',required in v and format(v[required],'.10g') in printed and format(v[required],'.10g') in manual,'requested magnitude present in bank and both publications')
+        ck(p['key']+' requested result printed',required in v and has_printed_num(v[required],printed) and has_printed_num(v[required],manual),'requested magnitude present in bank and both publications')
         if required=='Tout':ck(p['key']+' temperature energy',math.isclose(d['cp']*(v['Tout']-d['Tin']),v['wc'],rel_tol=1e-12),'specific work versus real total-temperature rise')
         elif required=='crs':ck(p['key']+' radial continuity',math.isclose(d['rs']*v['crs'],d['re']*d['cr'],rel_tol=1e-12),'constant-width radial mass balance')
         else:ck(p['key']+' relative triangle',math.isclose(math.atan((v['ct']-v['U'])/d['cx']),v['beta'],rel_tol=1e-12),'relative triangle reconstructed with printed blade speed')

@@ -42,11 +42,11 @@ El caso usa una entrada elemental equivalente a vapor de agua y restringe produc
 
 La llamada de la API utilizada recibe presión en \textbf{bar}. Introducir pascales directamente representaría una presión un factor $10^5$ mayor. Las propiedades caloríficas devueltas se interpretan en $\mathrm{kJ/(kg\,K)}$, y la masa molar numérica en $\mathrm{kg/kmol}$. El cambio a SI para otros cálculos debe hacerse antes de sustituir en ecuaciones de energía.
 \section{Resultados y comprobaciones}
-A 1 bar, la fracción molar de agua obtenida fue aproximadamente 0.999669 a 1500 K, 0.909005 a 2500 K y 0.231186 a 3500 K. El aumento de temperatura promueve disociación en el conjunto de especies considerado. La masa molar de la mezcla baja de aproximadamente 18.0133 a $11.1708\,\mathrm{kg/kmol}$ entre esos extremos. Son resultados de equilibrio del caso definido, no datos experimentales ni prestaciones de propulsión.
+A 1 bar, la fracción molar de agua obtenida fue aproximadamente 0,999669 a 1500 K, 0,909005 a 2500 K y 0,231186 a 3500 K. El aumento de temperatura promueve disociación en el conjunto de especies considerado. La masa molar de la mezcla baja de aproximadamente 18,0133 a $11{,}1708\,\mathrm{kg/kmol}$ entre esos extremos. Son resultados de equilibrio del caso definido, no datos experimentales ni prestaciones de propulsión.
 
 En cada estado se comprobó convergencia, suma de fracciones molares igual a uno dentro de $10^{-8}$ y cociente de átomos H/O igual a dos dentro de $10^{-7}$. Una segunda ejecución en el mismo entorno reprodujo los seis registros exactamente. Esa repetición comprueba reproducibilidad local de entradas y software; no constituye validación independiente del modelo ni de la base de propiedades.
 
-La capacidad calorífica de equilibrio puede superar mucho la congelada porque parte de la energía añadida modifica composición. A 2500 K y 1 bar se obtuvieron aproximadamente $c_{p,fr}=3.0414$ y $c_{p,eq}=6.7104\,\mathrm{kJ/(kg\,K)}$. No son dos mediciones contradictorias: corresponden a restricciones distintas sobre la respuesta composicional.
+La capacidad calorífica de equilibrio puede superar mucho la congelada porque parte de la energía añadida modifica composición. A 2500 K y 1 bar se obtuvieron aproximadamente $c_{p,fr}=3{,}0414$ y $c_{p,eq}=6{,}7104\,\mathrm{kJ/(kg\,K)}$. No son dos mediciones contradictorias: corresponden a restricciones distintas sobre la respuesta composicional.
 \section{Cómo no utilizar la salida}
 El exponente isentrópico que muestra CEA no debe introducirse sin más en una expansión de gamma constante. Tampoco se deduce un rendimiento real comparando una temperatura CEA con una temperatura puntual medida en una cámara no uniforme. Hace falta especificar qué magnitudes se comparan y con qué incertidumbre.
 
@@ -58,7 +58,7 @@ El siguiente paso científico para ampliar este ejemplo sería contrastar propie
 \begin{enumerate}
 \item Escriba la matriz elemental de las seis especies y compruebe que todas conservan H y O en las reacciones independientes.
 \item Explique por qué un cálculo TP no determina por sí mismo una temperatura adiabática.
-\item Convierta $3.0414\,\mathrm{kJ/(kg\,K)}$ a SI y calcule el error de usar ese número sin conversión en un balance en julios.
+\item Convierta $3{,}0414\,\mathrm{kJ/(kg\,K)}$ a SI y calcule el error de usar ese número sin conversión en un balance en julios.
 \item Proponga un control adicional de resultados y distinga si verifica aritmética, conservación, reproducibilidad o validación experimental.
 \end{enumerate}
 \resumen{El equilibrio químico minimiza un potencial sujeto a conservación elemental. TP, HP y expansión de tobera son problemas distintos. CEA se ejecutó realmente en seis estados y se repitió; sus resultados permanecen limitados al conjunto de especies, unidades y condiciones declaradas.}

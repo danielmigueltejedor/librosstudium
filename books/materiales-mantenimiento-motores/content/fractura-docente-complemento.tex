@@ -76,18 +76,18 @@ La diapositiva 33 incluye asimismo un ajuste polinómico y una aproximación den
 
 Para grieta \emph{simple de borde} de longitud $a$ y razón $x=a/W$, el ajuste escrito en la diapositiva 33 es:
 \begin{equation}
-Y_{\mathrm b}(x)=1.12-0.231x+10.55x^2-21.72x^3+30.39x^4,
+Y_{\mathrm b}(x)=1{,}12-0.231x+10.55x^2-21.72x^3+30.39x^4,
 \qquad 0\le x\lesssim0.6.
 \label{eq:clase-borde}
 \end{equation}
-El valor $1.12$ es el límite de grieta corta, no una corrección fija para grietas largas. Las dos grietas de borde opuestas requieren el factor distinto de la diapositiva 34, que depende del ligamento remanente.
+El valor $1{,}12$ es el límite de grieta corta, no una corrección fija para grietas largas. Las dos grietas de borde opuestas requieren el factor distinto de la diapositiva 34, que depende del ligamento remanente.
 
 Una \emph{grieta circular interna} idealizada (circular en su plano, no agujero redondo) tiene $K_I=(2/\pi)\sigma\sqrt{\pi a}$ con $a$ radio. La grieta elíptica interna depende del punto del frente y de la proporción entre ejes; no asignar $Y=1$ sin justificarlo. Tampoco confundir $K_t$ del agujero redondo de la diapositiva 21 con intensidad de grieta.
 
 Una probeta compacta CT utiliza una normalización específica:
 \[
 K_I=\frac{P}{B\sqrt W}f(a/W),\quad
-f(x)=\frac{(2+x)(0.886+4.64x-13.32x^2+14.72x^3-5.60x^4)}
+f(x)=\frac{(2+x)(0{,}886+4.64x-13.32x^2+14.72x^3-5.60x^4)}
 {(1-x)^{3/2}}.
 \]
 La fórmula se aplica a su geometría y rango de calibración; no basta introducir en ella la carga de una chapa. La probeta de flexión SENB exige el vano y el factor de la figura de la diapositiva 35; el doble voladizo DCB se relaciona con rigidez de brazos, carga, grieta y estado plano (diapositiva 36). Para ambos se explican y se fijan primero los significados de $P,B,W,a,S,h$ del dibujo; no se copia el coeficiente de CT por analogía.
@@ -104,6 +104,6 @@ Si $Y=Y(a/W)$, el tamaño crítico exige resolver la ecuación implícita; la lo
 Un plan tolerante al daño considera solicitación adversa, tamaño crítico, crecimiento por fatiga y capacidad real de END; un equipo nominalmente capaz de ver un tamaño no demuestra detección del cien por cien. Las inspecciones son periódicas por riesgo y datos de crecimiento, y el cálculo académico no es instrucción de aeronavegabilidad.
 
 \repaso{¿Por qué un $K_t$ conocido no sustituye a $Y$?}{$K_t$ compara máxima tensión elástica y tensión nominal de una entalla; $Y$ corrige la intensidad del campo singular de una grieta. La igualdad de dimensiones no implica igualdad de modelos.}
-\repaso{Una grieta central mide $8\,\mathrm{mm}$ de extremo a extremo. ¿Qué se utiliza en $K_I=Y\sigma\sqrt{\pi a}$?}{Se usa $a=4\,\mathrm{mm}=0.004\,\mathrm m$ si el factor corresponde a longitud total $2a$; otra geometría exige redefinir el parámetro.}
+\repaso{Una grieta central mide $8\,\mathrm{mm}$ de extremo a extremo. ¿Qué se utiliza en $K_I=Y\sigma\sqrt{\pi a}$?}{Se usa $a=4\,\mathrm{mm}=0{,}004\,\mathrm m$ si el factor corresponde a longitud total $2a$; otra geometría exige redefinir el parámetro.}
 \resumen{El procedimiento completo es: geometría y convención de longitudes, solicitación y $Y$, cálculo de $K_I$, comparación con resistencia aplicable, validez de MFEL, unidades, interpretación y límite de la conclusión.}
 \fuentes{Pablo Rodríguez González, \textit{Mecánica de la fractura}, presentación docente ULE de 46 diapositivas facilitada para esta revisión; páginas 4--15, 19--25, 27--36, 37--43. Fundamentos contrastados: Roylance, \textit{Introduction to Fracture Mechanics} \cite{MIT-FRAC}. Se distingue el texto visible de la presentación de las correcciones de convención y advertencias inferidas.}

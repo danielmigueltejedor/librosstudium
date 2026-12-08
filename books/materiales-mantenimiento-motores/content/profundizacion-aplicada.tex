@@ -17,7 +17,7 @@ El criterio de Von Mises surge de la parte desviadora del estado tensional:
 \label{eq:av-matmo-mises}
 \end{equation}
 \caso{Ejemplo A. Cedencia frente a fractura}
-{Con datos ficticios $\sigma_x=120\,\mathrm{MPa}$, $\sigma_y=-40\,\mathrm{MPa}$ y $\tau_{xy}=30\,\mathrm{MPa}$, el centro es $40\,\mathrm{MPa}$ y el radio $85.440\,\mathrm{MPa}$. Se obtiene $\sigma_1=125.440\,\mathrm{MPa}$, $\sigma_2=-45.440\,\mathrm{MPa}$ y $\sigma_{\mathrm{VM}}=153.297\,\mathrm{MPa}$. Para un metal compatible con el criterio, un límite elástico de $200\,\mathrm{MPa}$ no predice cedencia en ese punto idealizado. Nada se ha demostrado sobre fatiga, fractura o concentración geométrica.}
+{Con datos ficticios $\sigma_x=120\,\mathrm{MPa}$, $\sigma_y=-40\,\mathrm{MPa}$ y $\tau_{xy}=30\,\mathrm{MPa}$, el centro es $40\,\mathrm{MPa}$ y el radio $85{,}440\,\mathrm{MPa}$. Se obtiene $\sigma_1=125{,}440\,\mathrm{MPa}$, $\sigma_2=-45{,}440\,\mathrm{MPa}$ y $\sigma_{\mathrm{VM}}=153{,}297\,\mathrm{MPa}$. Para un metal compatible con el criterio, un límite elástico de $200\,\mathrm{MPa}$ no predice cedencia en ese punto idealizado. Nada se ha demostrado sobre fatiga, fractura o concentración geométrica.}
 \paragraph{Pregunta de teoría.} ¿Por qué la principal máxima y Von Mises son distintas? Porque describen magnitudes diferentes derivadas del tensor y se comparan con criterios de daño diferentes.
 
 \section{Fractura: significado de la semilongitud y crecimiento}
@@ -58,9 +58,9 @@ N=\frac{\ln(a_f/a_i)}{C\pi(Y\Delta\sigma)^2}.
 \label{eq:av-matmo-paris2}
 \end{equation}
 \caso{Ejemplo B. Integración comprobable}
-{Para $Y=1.05$, $\Delta\sigma=80\,\mathrm{MPa}$, $C=10^{-11}\,\mathrm{m\,ciclo^{-1}}(\mathrm{MPa}\sqrt{\mathrm m})^{-2}$, $a_i=1\,\mathrm{mm}$ y $a_f=4\,\mathrm{mm}$,
+{Para $Y=1{,}05$, $\Delta\sigma=80\,\mathrm{MPa}$, $C=10^{-11}\,\mathrm{m\,ciclo^{-1}}(\mathrm{MPa}\sqrt{\mathrm m})^{-2}$, $a_i=1\,\mathrm{mm}$ y $a_f=4\,\mathrm{mm}$,
 \[
-N=\frac{\ln4}{10^{-11}\pi(1.05\cdot80)^2}\simeq6.254\times10^6\ \mathrm{ciclos}.
+N=\frac{\ln4}{10^{-11}\pi(1{,}05\cdot80)^2}\simeq6.254\times10^6\ \mathrm{ciclos}.
 \]
 La tasa de crecimiento y el número de ciclos solo representan ese intervalo idealizado. No se han incluido iniciación, umbral, propagación rápida, dispersión, temperatura o carga variable.}
 \paragraph{Comprobación de coherencia.} Para $m=2$ se obtiene una dependencia logarítmica con $a_f/a_i$, no proporcional al tamaño final. La unidad de $C$ debe elegirse según el exponente y las unidades de $\Delta K$.
@@ -86,7 +86,7 @@ b=\frac{\ln(\sigma_{a2}/\sigma_{a1})}{\ln(N_2/N_1)},\qquad
 \caption{Curva S--N conceptual en escala logarítmica. No representa mediciones de un material real.}
 \label{fig:av-matmo-basquin}
 \end{figure}
-La regla lineal de Miner acumula fracciones $D=\sum_i n_i/N_i$. Si un bloque tiene $12\,000/100\,000$ y otro $9\,000/30\,000$, resulta $D=0.12+0.30=0.42$. Su complemento aritmético no es una probabilidad de supervivencia ni un factor de seguridad. El orden de los bloques, las tensiones medias y el ambiente requieren otros modelos o datos.
+La regla lineal de Miner acumula fracciones $D=\sum_i n_i/N_i$. Si un bloque tiene $12\,000/100\,000$ y otro $9\,000/30\,000$, resulta $D=0{,}12+0{,}30=0{,}42$. Su complemento aritmético no es una probabilidad de supervivencia ni un factor de seguridad. El orden de los bloques, las tensiones medias y el ambiente requieren otros modelos o datos.
 
 \section{Compuestos: dos direcciones, dos idealizaciones}
 Con $V_f$ fracción volumétrica de fibra y $V_m=1-V_f$, bajo deformación común longitudinal se utiliza:
@@ -94,7 +94,7 @@ Con $V_f$ fracción volumétrica de fibra y $V_m=1-V_f$, bajo deformación comú
 E_L=V_fE_f+V_mE_m,\qquad
 E_T^{\mathrm{ideal}}=\left(V_f/E_f+V_m/E_m\right)^{-1}.
 \end{equation}
-La segunda es una cota/idealización de igual tensión y no una predicción universal de cada módulo transversal. Para $V_f=0.55$, $E_f=200\,\mathrm{GPa}$ y $E_m=3\,\mathrm{GPa}$ se obtiene $E_L=111.35\,\mathrm{GPa}$ y $E_T^{\mathrm{ideal}}=6.547\,\mathrm{GPa}$. Para $\rho_f=1800$ y $\rho_m=1200\,\mathrm{kg\,m^{-3}}$ se obtiene $\rho=1530\,\mathrm{kg\,m^{-3}}$. Los vacíos, la interfase y el laminado real modifican la respuesta.
+La segunda es una cota/idealización de igual tensión y no una predicción universal de cada módulo transversal. Para $V_f=0{,}55$, $E_f=200\,\mathrm{GPa}$ y $E_m=3\,\mathrm{GPa}$ se obtiene $E_L=111{,}35\,\mathrm{GPa}$ y $E_T^{\mathrm{ideal}}=6{,}547\,\mathrm{GPa}$. Para $\rho_f=1800$ y $\rho_m=1200\,\mathrm{kg\,m^{-3}}$ se obtiene $\rho=1530\,\mathrm{kg\,m^{-3}}$. Los vacíos, la interfase y el laminado real modifican la respuesta.
 \paragraph{Distinción de examen.} Fallo adhesivo es separación en la interfaz; cohesivo es rotura dentro del adhesivo; del sustrato es rotura del material unido. La matriz de un compuesto participa en la transmisión de cargas, no es un mero separador pasivo.
 
 \section{END y decisiones: del indicio a la trazabilidad}

@@ -44,24 +44,24 @@ Longitud & 1 mm $=10^{-3}$ m & mm$^2=10^{-6}$ m$^2$\\
 Área & 1 cm$^2=10^{-4}$ m$^2$ & diámetro se eleva al cuadrado\\
 Energía & 1 kJ $=10^3$ J & capacidad calorífica también\\
 Potencia & 1 kW $=10^3$ W & W $=$ J/s\\
-Temperatura & $T/\mathrm K=t/{}^\circ\mathrm C+273.15$ & cocientes sólo en K\\
+Temperatura & $T/\mathrm K=t/{}^\circ\mathrm C+273{,}15$ & cocientes sólo en K\\
 Ángulo & 1 grado $=\pi/180$ rad & derivadas requieren convenio\\
 Masa molar & 1 kg/kmol $=10^{-3}$ kg/mol & elegir $R_u$ coherente\\
 Impulso & 1 mN s $=10^{-3}$ N s & no es una fuerza\\\bottomrule
 \end{tabular}\end{center}
 La presión absoluta no puede ser negativa en los modelos ideales de este manual. Una presión manométrica puede ser negativa respecto al ambiente; se convierte antes de usar una ecuación de estado. Una diferencia de temperaturas tiene el mismo valor numérico en kelvin y grados Celsius, pero una temperatura absoluta y sus cocientes no.
 
-La energía por ion adquirida por una carga simple a través de un voltio es 1 eV. Se convierte a julios mediante $1.602176634\times10^{-19}$ J/eV. Si una temperatura electrónica se expresa como energía, $k_BT_e=E_e$, el paso a kelvin divide por $k_B$. Los argumentos de logaritmos, exponenciales y funciones trigonométricas deben ser adimensionales; un ángulo expresado en grados se convierte antes de introducirlo en funciones que esperan radianes.
+La energía por ion adquirida por una carga simple a través de un voltio es 1 eV. Se convierte a julios mediante $1{,}602176634\times10^{-19}$ J/eV. Si una temperatura electrónica se expresa como energía, $k_BT_e=E_e$, el paso a kelvin divide por $k_B$. Los argumentos de logaritmos, exponenciales y funciones trigonométricas deben ser adimensionales; un ángulo expresado en grados se convierte antes de introducirlo en funciones que esperan radianes.
 \chapter{Constantes y referencias físicas}\label{app:constants}
 \begin{center}\begin{tabular}{lll}\toprule
 Referencia & Valor usado & Naturaleza\\\midrule
-$g_0$ & $9.80665\,\mathrm{m/s^2}$ & convencional\\
-$R_u$ & $8.31446261815324\,\mathrm{J/(mol\,K)}$ & $N_Ak_B$, exacto\\
-$k_B$ & $1.380649\times10^{-23}\,\mathrm{J/K}$ & exacto SI\\
-$e$ & $1.602176634\times10^{-19}\,\mathrm C$ & exacto SI\\
-$N_A$ & $6.02214076\times10^{23}\,\mathrm{mol^{-1}}$ & exacto SI\\
-$\mathrm u$ & $1.66053906892\times10^{-27}\,\mathrm{kg}$ & CODATA 2022\\
-$\epsilon_0$ & $8.8541878188\times10^{-12}\,\mathrm{F/m}$ & CODATA 2022\\
+$g_0$ & $9{,}80665\,\mathrm{m/s^2}$ & convencional\\
+$R_u$ & $8{,}31446261815324\,\mathrm{J/(mol\,K)}$ & $N_Ak_B$, exacto\\
+$k_B$ & $1{,}380649\times10^{-23}\,\mathrm{J/K}$ & exacto SI\\
+$e$ & $1{,}602176634\times10^{-19}\,\mathrm C$ & exacto SI\\
+$N_A$ & $6{,}02214076\times10^{23}\,\mathrm{mol^{-1}}$ & exacto SI\\
+$\mathrm u$ & $1{,}66053906892\times10^{-27}\,\mathrm{kg}$ & CODATA 2022\\
+$\epsilon_0$ & $8{,}8541878188\times10^{-12}\,\mathrm{F/m}$ & CODATA 2022\\
 \bottomrule\end{tabular}\end{center}
 Las constantes definitorias del SI se contrastaron con BIPM. La unidad de masa atómica y permitividad se consultaron en el listado NIST/CODATA 2022; tienen incertidumbre y no son exactas. En los casos docentes se utilizan sus cifras centrales, cuya incertidumbre resulta despreciable frente a la de los modelos elegidos.\cite{BIPM-SI,NIST-U}
 
@@ -71,9 +71,9 @@ No se usa $g_0$ como una ley de gravedad local universal. En trayectoria se decl
 La tabla siguiente define \emph{modelos} para cálculo, no propiedades certificadas de combustiones. A partir de $R$ y gamma se deducen $c_p=\gamma R/(\gamma-1)$ y $c_v=R/(\gamma-1)$.
 \begin{center}\begin{tabular}{rrrr}\toprule
 $R$ (J/(kg K)) & $\gamma$ & $c_p$ (J/(kg K)) & $c_v$ (J/(kg K))\\\midrule
-287 & 1.40 & 1004.5 & 717.5\\
-350 & 1.32 & 1443.75 & 1093.75\\
-400 & 1.25 & 2000 & 1600\\\bottomrule\end{tabular}\end{center}
+287 & 1,40 & 1004,5 & 717,5\\
+350 & 1,32 & 1443,75 & 1093,75\\
+400 & 1,25 & 2000 & 1600\\\bottomrule\end{tabular}\end{center}
 La aproximación se utiliza sólo en los intervalos y ejemplos declarados. Las dos últimas filas no se atribuyen a una mezcla química concreta. Para un gas de composición fija pero capacidad variable se integra $\int c_p(T)dT$ y $\int c_p(T)dT/T$ en lugar de aplicar potencias constantes.
 \section{Equilibrio de agua ejecutado con CEA}
 \input{cea-table.tex}

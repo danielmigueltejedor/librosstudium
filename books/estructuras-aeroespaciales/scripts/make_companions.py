@@ -39,6 +39,8 @@ PAPERS = [
     ['PRB-0152','PRB-0202','PRB-0123','PRB-0225','PRB-0239'],
     ['PRB-0150','PRB-0192','PRB-0165','PRB-0224','PRB-0236'],
     ['PRB-0153','PRB-0207','PRB-0212','PRB-0216','PRB-0175'],
+    ['PRB-0149','PRB-0187','PRB-0156','PRB-0166','PRB-0173'],
+    ['PRB-0154','PRB-0157','PRB-0167','PRB-0124','PRB-0139'],
 ]
 ORIGINAL_FIGURES = {}
 TITLES = {
@@ -235,7 +237,7 @@ BACK=r'''\backmatter
 \chapter*{Procedencia y comprobaciones}\addcontentsline{toc}{chapter}{Procedencia y comprobaciones}
 La fuente de estos cuadernos es el banco público de ejercicios originales del manual de Teoría de Estructuras de esta colección, segunda edición completa. Se conserva en \path{reports/bundle-audit/structures-problem-bank.json}, dentro del repositorio \url{https://github.com/danielmigueltejedor/librosaeroespacial}. Los enunciados se han hecho autónomos retirando remisiones como «el ejemplo anterior» cuando los datos ya estaban presentes. Los esquemas de pared delgada se trazan desde las coordenadas del banco y sus flechas fijan el recorrido de las leyes de flujo.
 
-Las ecuaciones y resultados son derivados de los modelos escritos; sus interpretaciones son condicionales. El informe reproducible registra 405 controles sobre los 105 casos, incluyendo aritmética con redondeo, ocho geometrías de cortante y contrastes seleccionados de energía y elasticidad. Los simulacros seleccionan veinte de esos mismos casos, sin atribuirles variantes numéricas ni comprobaciones independientes adicionales.
+Las ecuaciones y resultados son derivados de los modelos escritos; sus interpretaciones son condicionales. El informe reproducible registra 405 controles sobre los 105 casos, incluyendo aritmética con redondeo, ocho geometrías de cortante y contrastes seleccionados de energía y elasticidad. Los seis simulacros seleccionan treinta de esos mismos casos, sin atribuirles variantes numéricas ni comprobaciones independientes adicionales.
 
 Revisión y maquetación: 18 de octubre de 2026. Las comprobaciones las realizó el mismo agente autor en una pasada de cálculo distinta. No se atribuye revisión académica independiente ni validación experimental. La bibliografía de teoría y sus condiciones de uso se conservan en el manual; este cuaderno no incorpora nuevas fuentes teóricas ni sustituye la lectura del modelo.
 '''
@@ -248,14 +250,14 @@ def shell(kind,subtitle,body):
 \renewcommand{\studiumvolumetype}{'''+kind+r'''}
 \hypersetup{pdftitle={Teoría de Estructuras - '''+subtitle+r'''}}
 \begin{document}
-\studiumcover{TEORÍA\\DE ESTRUCTURAS}{'''+subtitle+'}{'+('PROBLEMAS RESUELTOS' if kind=='problemas' else 'SIMULACROS')+r'''}
+\studiumcover{TEORÍA\\DE ESTRUCTURAS}{'''+subtitle+'}{'+('PROBLEMAS RESUELTOS' if kind=='problemas' else 'SIMULACROS DE EXAMEN')+r'''}
 \frontmatter
 \studiumreadingguide
 '''+FRONT+body+BACK+r'\end{document}'+'\n'
 
 def write():
     bank=json.loads(BANK.read_text())['problems']; lookup={p['id']:p for p in bank}
-    assert len(bank)==105 and len(set(sum(PAPERS,[])))==20
+    assert len(bank)==105 and len(set(sum(PAPERS,[])))==30
     assert {lookup[i]['ch'] for i in sum(PAPERS,[])}=={f'c{i:02d}' for i in range(1,9)}
     (BOOK/'content').mkdir(exist_ok=True)
     collect_manual_figures(bank)
@@ -266,12 +268,12 @@ def write():
         parts += [worked(p,closing=CHECKS[i-1] if j==len(group)-1 else None) for j,p in enumerate(group)]
     (BOOK/'content/problem-solutions.tex').write_text('\n\n'.join(parts)+'\n')
     (BOOK/'latex/problemas.tex').write_text(shell('problemas','105 problemas resueltos',r'\tableofcontents\mainmatter\input{../content/problem-solutions.tex}'+'\n'))
-    parts=[r'''\noindent Cuatro simulacros de \textbf{150 minutos y diez puntos}. Son selecciones de entrenamiento del banco de problemas, con los mismos datos, no exámenes oficiales ni variantes inéditas. Los cuatro cubren conjuntamente los ocho temas; cada prueba combina cinco casos de varios capítulos. Las soluciones aparecen en la segunda parte.
+    parts=[r'''\noindent Seis simulacros de \textbf{150 minutos y diez puntos}. Son selecciones de entrenamiento del banco de problemas, con los mismos datos, no exámenes oficiales ni variantes inéditas. Los seis cubren conjuntamente los ocho temas de la guía docente ULE 2026/2027; cada prueba combina cinco casos de varios capítulos. Las soluciones aparecen en la segunda parte.
 \tableofcontents\mainmatter\part{Enunciados}
 ''']
     for i,ids in enumerate(PAPERS,1):
         parts += [r'\chapter{Simulacro '+str(i)+'}',r'\objetivos{Trabaja sin consultar las soluciones; reserva 25 minutos por problema y 25 minutos para comprobaciones.}',
-                  r'Calculadora y una hoja propia de fórmulas permitidas. Cada problema vale 2 puntos: hipótesis y planteamiento, 0.5; desarrollo, 0.75; resultado con unidades, 0.5; comprobación e interpretación, 0.25. Penaliza un error arrastrado una sola vez si el procedimiento posterior es coherente. El tiempo y la rúbrica son propuestas de entrenamiento.']
+                  r'Calculadora y una hoja propia de fórmulas permitidas. Cada problema vale 2 puntos: hipótesis y planteamiento, 0{,}5; desarrollo, 0{,}75; resultado con unidades, 0{,}5; comprobación e interpretación, 0{,}25. Penaliza un error arrastrado una sola vez si el procedimiento posterior es coherente. El tiempo y la rúbrica son propuestas de entrenamiento.']
         for j,id in enumerate(ids,1):
             p=lookup[id]
             # Manual drawings can contain solved reactions or stress values;
@@ -284,8 +286,8 @@ def write():
         parts += [r'\chapter{Soluciones del simulacro '+str(i)+'}',r'\objetivos{Contrasta primero el modelo y después las cifras; aplica la rúbrica del enunciado.}']
         parts += [worked(lookup[id],True) for id in ids]
     (BOOK/'content/exam-papers-and-solutions.tex').write_text('\n\n'.join(parts)+'\n')
-    (BOOK/'latex/simulacros.tex').write_text(shell('simulacros','Cuatro simulacros de entrenamiento y soluciones',r'\input{../content/exam-papers-and-solutions.tex}'+'\n'))
+    (BOOK/'latex/simulacros.tex').write_text(shell('simulacros','Seis simulacros originales, soluciones razonadas y criterios de corrección',r'\input{../content/exam-papers-and-solutions.tex}'+'\n'))
     (BOOK/'content/exam-selections.json').write_text(json.dumps({'source':str(BANK.relative_to(ROOT)),'kind':'selections, same case data, not new variants','duration_minutes':150,'points':10,'papers':PAPERS},indent=2)+'\n')
-    print('Rendered 105 solutions and four training papers selecting twenty cases')
+    print('Rendered 105 solutions and six training papers selecting thirty cases')
 
 if __name__=='__main__':write()

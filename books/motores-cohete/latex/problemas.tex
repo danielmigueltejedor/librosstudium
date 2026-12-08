@@ -2,30 +2,24 @@
 \hypersetup{pdftitle={PROBLEMAS RESUELTOS DE MOTORES COHETE},pdfauthor={Daniel Miguel Tejedor}}
 \renewcommand{\studiumvolumetype}{problemas}
 \begin{document}
-\studiumcover{MOTORES COHETE}{Problemas resueltos y comprobaciones}{PROBLEMAS RESUELTOS}
+\studiumcover{MOTORES COHETE}{36 problemas resueltos diferenciados por bloques de la guía ULE}{PROBLEMAS RESUELTOS}
 \frontmatter
 \studiumreadingguide
 \chapter*{Presentación y alcance}
 \addcontentsline{toc}{chapter}{Presentación y alcance}
-Este volumen pertenece al proyecto independiente de Motores Cohete, Universidad de León, curso 2026/2027. Es una elaboración original de apoyo al estudio, sin atribución de autoría ni aval a la Universidad. Los controles ejecutados y su alcance se detallan en los informes, junto con las comprobaciones pendientes.
+Este volumen pertenece a la edición unificada 2026/2027 de \emph{Motores Cohete}, Universidad de León (0710342). Es una elaboración original de apoyo al estudio, sin atribución de autoría ni aval institucional. Los controles simbólicos y numéricos ejecutados y su alcance se detallan en los informes del repositorio.
 
-La estructura académica conserva los seis bloques de la guía oficial. Los 28 capítulos, los problemas y los simulacros son decisiones editoriales. Los documentos proporcionados se abrieron y contrastaron; los manuscritos estudiantiles se usan para analizar competencias y posibles errores, sin copiar páginas, figuras ni enunciados extensos.
+La estructura conserva los seis bloques de la guía docente oficial 2026/2027. Este cuaderno reúne 36 problemas originales completamente diferenciados (P01--P36, seis por bloque) que cubren desde los fundamentos propulsivos y toberas reales hasta granos sólidos, inyectores, presurización, ciclos de turbobomba, propulsión eléctrica (electrotérmica, iónica, Hall y MPD) y actuaciones de lanzadores multietapa.
 
-Los modelos se acompañan de hipótesis y límites. La reproducción aritmética, el álgebra simbólica, las dimensiones, la conservación y la validación experimental son niveles diferentes. Una solución de equilibrio o una curva ideal no se presenta como un ensayo real.
-
-La procedencia técnica y los controles ejecutados se conservan en el repositorio del libro.
-
-Se adopta $g_0=9.80665\,\mathrm{m/s^2}$ y unidades SI. Los decimales adicionales de algunas soluciones facilitan comprobar cálculos; no representan precisión experimental. Los niveles básico, intermedio, avanzado y de examen son orientativos.
-
-Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos y no reproducen exámenes oficiales. Se recomienda intentar cada enunciado antes de leer su desarrollo; las comprobaciones explicitan qué se ha conservado y qué queda fuera del modelo.
+Se adopta $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$ y unidades del Sistema Internacional. Se recomienda resolver cada enunciado antes de consultar el desarrollo y las comprobaciones.
 \tableofcontents
 \mainmatter
 \chapter{Bloque 1. Introducción y fundamentos}
 \section{P01. Momento y presión en dos ambientes}
 \begin{studiumworked}{P01. Momento y presión en dos ambientes · Básico}
-\textbf{Enunciado.} Una descarga académica uniforme tiene caudal $1.99\,\mathrm{kg/s}$, rapidez $2281\,\mathrm{m/s}$, presión de salida $43\,\mathrm{kPa}$ y área $0.0096\,\mathrm{m^2}$. El ambiente tiene $79\,\mathrm{kPa}$. Determine empuje, velocidad efectiva e impulso específico, y repita para vacío conservando el estado interno.
+\textbf{Enunciado.} Una descarga académica uniforme tiene caudal $1{,}99\,\mathrm{kg/s}$, rapidez $2281\,\mathrm{m/s}$, presión de salida $43\,\mathrm{kPa}$ y área $0{,}0096\,\mathrm{m^2}$. El ambiente tiene $79\,\mathrm{kPa}$. Determine empuje, velocidad efectiva e impulso específico, y repita para vacío conservando el estado interno.
 
-\textbf{Datos.} Caudal total: $1.99\,\mathrm{kg/s}$; Rapidez axial: $2281\,\mathrm{m/s}$; Salida: $43000\,\mathrm{Pa}$; Ambiente: $79000\,\mathrm{Pa}$; Área de salida: $0.0096\,\mathrm{m^2}$.
+\textbf{Datos.} Caudal total: $1{,}99\,\mathrm{kg/s}$; Rapidez axial: $2281\,\mathrm{m/s}$; Salida: $43000\,\mathrm{Pa}$; Ambiente: $79000\,\mathrm{Pa}$; Área de salida: $0{,}0096\,\mathrm{m^2}$.
 
 \textbf{Incógnitas.} F, c, Isp y cambio a vacío.
 
@@ -37,25 +31,25 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[F_v-F=p_aA_e\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La contribución cinética es $1.99$ por $2281$, igual a $4539.19\,\mathrm{N}$. La presión aporta $(43000-79000)0.0096=-345.6$ N.
-\item Sumar ambas da $4193.59\,\mathrm{N}$. Dividir por $1.99\,\mathrm{kg/s}$ produce $2107.332\,\mathrm{m/s}$; dividir después por $g_0$ produce $214.888\,\mathrm{s}$.
-\item En vacío se conserva la descarga y se elimina únicamente $-p_aA_e$. Resulta $4951.99\,\mathrm{N}$, con $253.75\,\mathrm{s}$. No se impone adaptación para efectuar ninguno de los dos cálculos.
+\item La contribución cinética es $1{,}99$ por $2281$, igual a $4539{,}19\,\mathrm{N}$. La presión aporta $(43000-79000)0{,}0096=-345{,}6$ N.
+\item Sumar ambas da $4193{,}59\,\mathrm{N}$. Dividir por $1{,}99\,\mathrm{kg/s}$ produce $2107{,}332\,\mathrm{m/s}$; dividir después por $g_0$ produce $214{,}888\,\mathrm{s}$.
+\item En vacío se conserva la descarga y se elimina únicamente $-p_aA_e$. Resulta $4951{,}99\,\mathrm{N}$, con $253{,}75\,\mathrm{s}$. No se impone adaptación para efectuar ninguno de los dos cálculos.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P01.tex}
-\textbf{Resultados.} $F=4193.59$ N; $c=2107.332$ m/s; $I_{sp}=214.888$ s; $F_v=4951.99$ N.
+\textbf{Resultados.} $F=4193{,}59$ N; $c=2107{,}332$ m/s; $I_{sp}=214{,}888$ s; $F_v=4951{,}99$ N.
 
 \textbf{Interpretación.} La rapidez física permanece fija, pero el impulso específico cambia con el ambiente porque incluye el empuje de presión. Un cociente de presiones no se deduce de haber calculado un empuje positivo.
 
-\textbf{Comprobación.} La diferencia a vacío es $758.4\,\mathrm{N}$ y coincide con $p_aA_e$. Recuperar $g_0I_{sp}$ debe dar $F/\dot m$, no necesariamente $v_e$.
+\textbf{Comprobación.} La diferencia a vacío es $758{,}4\,\mathrm{N}$ y coincide con $p_aA_e$. Recuperar $g_0I_{sp}$ debe dar $F/\dot m$, no necesariamente $v_e$.
 
 \textbf{Límites.} No se han establecido dimensiones de garganta ni un mapa de régimen; no es una predicción de separación ni de estabilidad de un motor.
 \end{studiumworked}
 \section{P02. Dos rutas para la velocidad de una expansión}
 \begin{studiumworked}{P02. Dos rutas para la velocidad de una expansión · Básico}
-\textbf{Enunciado.} Un gas académico de $\gamma=1.3$ y masa molar $23.4\,\mathrm{kg/kmol}$ tiene $T_0=2440$ K y $p_0=2.50$ MPa. Una sección isentrópica alcanza $M=2.1$. Halle $R,c_p,T,p,u$ y verifique energía.
+\textbf{Enunciado.} Un gas académico de $\gamma=1{,}3$ y masa molar $23{,}4\,\mathrm{kg/kmol}$ tiene $T_0=2440$ K y $p_0=2{,}50$ MPa. Una sección isentrópica alcanza $M=2{,}1$. Halle $R,c_p,T,p,u$ y verifique energía.
 
-\textbf{Datos.} Exponente constante: $1.3$; Masa molar: $23.4\,\mathrm{kg/kmol}$; Temperatura total: $2440\,\mathrm{K}$; Presión total: $2.500000\times10^{6}\,\mathrm{Pa}$; Mach: $2.1$.
+\textbf{Datos.} Exponente constante: $1{,}3$; Masa molar: $23{,}4\,\mathrm{kg/kmol}$; Temperatura total: $2440\,\mathrm{K}$; Presión total: $2{,}500000\times10^{6}\,\mathrm{Pa}$; Mach: $2{,}1$.
 
 \textbf{Incógnitas.} Propiedades específicas y estado estático.
 
@@ -68,25 +62,25 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[u=M\sqrt{\gamma RT}=\sqrt{2c_p(T_0-T)}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Se usa $R_u=8314.462618$ J/(kmol K), coherente con kg/kmol. Así $R=355.3189$ J/(kg K) y $c_p=1539.715$ J/(kg K).
-\item El factor de remanso es $1.6615$. Dividir $T_0$ da $1468.553\,\mathrm{K}$; la potencia isentrópica da $276.9737\,\mathrm{kPa}$.
-\item Con la temperatura estática, la ruta acústica da $1729.597\,\mathrm{m/s}$. La ruta energética usa el descenso $c_p(T_0-T)$ y produce el mismo valor. Usar $T_0$ dentro del sonido de la sección daría otra rapidez incompatible.
+\item Se usa $R_u=8314{,}462618$ J/(kmol K), coherente con kg/kmol. Así $R=355{,}3189$ J/(kg K) y $c_p=1539{,}715$ J/(kg K).
+\item El factor de remanso es $1{,}6615$. Dividir $T_0$ da $1468{,}553\,\mathrm{K}$; la potencia isentrópica da $276{,}9737\,\mathrm{kPa}$.
+\item Con la temperatura estática, la ruta acústica da $1729{,}597\,\mathrm{m/s}$. La ruta energética usa el descenso $c_p(T_0-T)$ y produce el mismo valor. Usar $T_0$ dentro del sonido de la sección daría otra rapidez incompatible.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P02.tex}
-\textbf{Resultados.} $T=1468.553$ K; $p=2.769737\times10^{5}$ Pa; $u=1729.597$ m/s.
+\textbf{Resultados.} $T=1468{,}553$ K; $p=2{,}769737\times10^{5}$ Pa; $u=1729{,}597$ m/s.
 
 \textbf{Interpretación.} El gas acelera y enfría, pero su temperatura total permanece fija. La presión total se mantiene sólo porque se ha supuesto isentropía.
 
-\textbf{Comprobación.} $c_pT+u^2/2=c_pT_0=3.756905\times10^{6}$ J/kg. La entropía calculada mediante $c_p\ln(T/T_0)-R\ln(p/p_0)$ es cero dentro de redondeo.
+\textbf{Comprobación.} $c_pT+u^2/2=c_pT_0=3{,}756905\times10^{6}$ J/kg. La entropía calculada mediante $c_p\ln(T/T_0)-R\ln(p/p_0)$ es cero dentro de redondeo.
 
 \textbf{Límites.} No se modela química ni variación calorífica; gamma es un dato académico, no una propiedad universal de productos reales.
 \end{studiumworked}
 \section{P03. Incertidumbre de un cociente correlacionado}
 \begin{studiumworked}{P03. Incertidumbre de un cociente correlacionado · Intermedio}
-\textbf{Enunciado.} Se miden $F=4250$ N y $\dot m=1.8$ kg/s. Sus incertidumbres estándar relativas son $1.1$\,\% y 0.7\,\%, con correlación $r=0.25$. Estime $I_{sp}$ y su incertidumbre linealizada; compare con asumir independencia.
+\textbf{Enunciado.} Se miden $F=4250$ N y $\dot m=1{,}8$ kg/s. Sus incertidumbres estándar relativas son $1{,}1$\,\% y 0,7\,\%, con correlación $r=0{,}25$. Estime $I_{sp}$ y su incertidumbre linealizada; compare con asumir independencia.
 
-\textbf{Datos.} Empuje: $4250\,\mathrm{N}$; Caudal: $1.8\,\mathrm{kg/s}$; Incertidumbre relativa: $0.011$; Incertidumbre relativa: $0.007$; Correlación: $0.25$.
+\textbf{Datos.} Empuje: $4250\,\mathrm{N}$; Caudal: $1{,}8\,\mathrm{kg/s}$; Incertidumbre relativa: $0{,}011$; Incertidumbre relativa: $0{,}007$; Correlación: $0{,}25$.
 
 \textbf{Incógnitas.} Impulso específico e incertidumbre estándar.
 
@@ -98,12 +92,12 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \textbf{Desarrollo.}
 \begin{enumerate}
 \item Las sensibilidades son $\partial I/\partial F=1/(g_0\dot m)$ y $\partial I/\partial\dot m=-F/(g_0\dot m^2)$. Sus signos opuestos explican el signo negativo de la covarianza.
-\item La sustitución da $I_{sp}=240.7663$ s y $u_I/I_{sp}=\sqrt{0.011^2+0.007^2-2(0.25)(0.011)(0.007)}=0.01146734$.
-\item Multiplicar por el valor central da $2.760951\,\mathrm{s}$. Si se impone $r=0$, la incertidumbre relativa sería $1.30384$\,\%; esa diferencia no es una mejora del sensor sino un cambio del modelo de correlación.
+\item La sustitución da $I_{sp}=240{,}7663$ s y $u_I/I_{sp}=\sqrt{0{,}011^2+0{,}007^2-2(0{,}25)(0{,}011)(0{,}007)}=0{,}01146734$.
+\item Multiplicar por el valor central da $2{,}760951\,\mathrm{s}$. Si se impone $r=0$, la incertidumbre relativa sería $1{,}30384$\,\%; esa diferencia no es una mejora del sensor sino un cambio del modelo de correlación.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P03.tex}
-\textbf{Resultados.} $I_{sp}=240.7663$ s; $u(I_{sp})=2.760951$ s.
+\textbf{Resultados.} $I_{sp}=240{,}7663$ s; $u(I_{sp})=2{,}760951$ s.
 
 \textbf{Interpretación.} Las variaciones comunes de empuje y caudal pueden compensarse parcialmente en su cociente. La incertidumbre instrumental no cuantifica por sí sola error de modelo físico.
 
@@ -111,102 +105,99 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 
 \textbf{Límites.} No es un intervalo de confianza expandido; no se asigna cobertura sin una distribución y factor definidos.
 \end{studiumworked}
-\section{P04. Momento y presión en dos ambientes}
-\begin{studiumworked}{P04. Momento y presión en dos ambientes · Intermedio}
-\textbf{Enunciado.} Una descarga académica uniforme tiene caudal $2.38\,\mathrm{kg/s}$, rapidez $2362\,\mathrm{m/s}$, presión de salida $46\,\mathrm{kPa}$ y área $0.0102\,\mathrm{m^2}$. El ambiente tiene $76\,\mathrm{kPa}$. Determine empuje, velocidad efectiva e impulso específico, y repita para vacío conservando el estado interno.
+\section{P04. Rendimiento propulsivo, térmico y global en vuelo}
+\begin{studiumworked}{P04. Rendimiento propulsivo, térmico y global en vuelo · Intermedio}
+\textbf{Enunciado.} Un cohete en vuelo a velocidad $u=1520$ m/s genera un empuje de $18000\,\mathrm{N}$ con velocidad efectiva de escape $c=2960$ m/s y rendimiento interno térmico $\eta_{th}=0{,}52$. Determine el caudal másico, la potencia propulsiva útil, la potencia cinética del chorro, el rendimiento propulsivo $\eta_p$ y el rendimiento global $\eta_o$.
 
-\textbf{Datos.} Caudal total: $2.38\,\mathrm{kg/s}$; Rapidez axial: $2362\,\mathrm{m/s}$; Salida: $46000\,\mathrm{Pa}$; Ambiente: $76000\,\mathrm{Pa}$; Área de salida: $0.0102\,\mathrm{m^2}$.
+\textbf{Datos.} Velocidad de vuelo: $1520\,\mathrm{m/s}$; Velocidad efectiva: $2960\,\mathrm{m/s}$; Empuje: $18000\,\mathrm{N}$; Rendimiento térmico: $0{,}52$.
 
-\textbf{Incógnitas.} F, c, Isp y cambio a vacío.
+\textbf{Incógnitas.} Caudal, potencias y rendimientos propulsivo y global.
 
-\textbf{Hipótesis.} Estacionario, axial y salida uniforme. Estado interno invariable y flujo adherido supuesto; no se prueba su régimen con los datos disponibles.
+\textbf{Hipótesis.} Flujo estacionario unidimensional, $p_e=p_a$ o velocidad efectiva equivalente constante. Sin pérdidas externas de instalación.
 
-\textbf{Modelo físico.} Balance de momento respecto al ambiente.
-\[F=\dot m v_e+(p_e-p_a)A_e\]
-\[c=F/\dot m,\quad I_{sp}=c/g_0\]
-\[F_v-F=p_aA_e\]
+\textbf{Modelo físico.} Balance energético en referencia fija al suelo.
+\[\eta_p=\frac{2(u/c)}{1+(u/c)^2},\quad \eta_o=\eta_{th}\eta_p\]
+\[\dot m=F/c,\quad P_u=Fu,\quad P_j=\tfrac{1}{2}\dot m c^2\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La contribución cinética es $2.38$ por $2362$, igual a $5621.56\,\mathrm{N}$. La presión aporta $(46000-76000)0.0102=-306$ N.
-\item Sumar ambas da $5315.56\,\mathrm{N}$. Dividir por $2.38\,\mathrm{kg/s}$ produce $2233.429\,\mathrm{m/s}$; dividir después por $g_0$ produce $227.7463\,\mathrm{s}$.
-\item En vacío se conserva la descarga y se elimina únicamente $-p_aA_e$. Resulta $6090.76\,\mathrm{N}$, con $260.9599\,\mathrm{s}$. No se impone adaptación para efectuar ninguno de los dos cálculos.
+\item La relación de velocidades es $u/c=0{,}5135135$. Sustituyendo en la expresión de rendimiento propulsivo del cohete resulta $\eta_p=0{,}8127168$.
+\item El caudal másico vale $\dot m=F/c=6{,}081081$ kg/s. La potencia propulsiva útil es $P_u=Fu=2{,}736000\times10^{7}$ W y la potencia cinética del chorro respecto al vehículo es $P_j=\tfrac{1}{2}\dot m c^2=2{,}664000\times10^{7}$ W.
+\item La potencia química consumida es $P_{quim}=P_j/\eta_{th}=5{,}123077\times10^{7}$ W y el rendimiento global resulta $\eta_o=\eta_{th}\eta_p=0{,}4226127$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P04.tex}
-\textbf{Resultados.} $F=5315.56$ N; $c=2233.429$ m/s; $I_{sp}=227.7463$ s; $F_v=6090.76$ N.
+\textbf{Resultados.} $\dot m=6{,}081081$ kg/s; $\eta_p=0{,}8127168$; $\eta_o=0{,}4226127$.
 
-\textbf{Interpretación.} La rapidez física permanece fija, pero el impulso específico cambia con el ambiente porque incluye el empuje de presión. Un cociente de presiones no se deduce de haber calculado un empuje positivo.
+\textbf{Interpretación.} El rendimiento propulsivo del cohete alcanza la unidad cuando $u=c$, situación en la que el chorro queda en reposo respecto a tierra y toda su energía cinética se transfiere al vehículo.
 
-\textbf{Comprobación.} La diferencia a vacío es $775.2\,\mathrm{N}$ y coincide con $p_aA_e$. Recuperar $g_0I_{sp}$ debe dar $F/\dot m$, no necesariamente $v_e$.
+\textbf{Comprobación.} Verificar que $\eta_p=P_u/(P_j+\tfrac{1}{2}\dot m u^2)=Fu/(\tfrac{1}{2}\dot m(c^2+u^2))$ reproduce el mismo valor numérico.
 
-\textbf{Límites.} No se han establecido dimensiones de garganta ni un mapa de régimen; no es una predicción de separación ni de estabilidad de un motor.
+\textbf{Límites.} No incluye pérdidas por sobreexpansión ni variación de velocidad durante la combustión.
 \end{studiumworked}
-\section{P05. Dos rutas para la velocidad de una expansión}
-\begin{studiumworked}{P05. Dos rutas para la velocidad de una expansión · Avanzado}
-\textbf{Enunciado.} Un gas académico de $\gamma=1.3$ y masa molar $23.7\,\mathrm{kg/kmol}$ tiene $T_0=2470$ K y $p_0=2.50$ MPa. Una sección isentrópica alcanza $M=2.175$. Halle $R,c_p,T,p,u$ y verifique energía.
+\section{P05. \texorpdfstring{Desacoplamiento entre cámara ($c^*$) y tobera ($C_F$)}{Desacoplamiento entre cámara (c^*) y tobera (C_F)}}
+\begin{studiumworked}{P05. Desacoplamiento entre cámara ($c^*$) y tobera ($C_F$) · Avanzado}
+\textbf{Enunciado.} En un ensayo estacionario en banco se miden presión de cámara $p_c=5{,}1$ MPa, área de garganta $A_t=0{,}0034$ m$^2$, caudal másico $\dot m=8{,}8$ kg/s y empuje $F=27500$ N. Calcule la velocidad característica $c^*$, el coeficiente de empuje $C_F$, la velocidad efectiva $c$ y el impulso específico $I_{sp}$, comprobando la identidad fundamental $c=C_Fc^*$.
 
-\textbf{Datos.} Exponente constante: $1.3$; Masa molar: $23.7\,\mathrm{kg/kmol}$; Temperatura total: $2470\,\mathrm{K}$; Presión total: $2.500000\times10^{6}\,\mathrm{Pa}$; Mach: $2.175$.
+\textbf{Datos.} Presión de cámara: $5{,}100000\times10^{6}\,\mathrm{Pa}$; Área de garganta: $0{,}0034\,\mathrm{m^2}$; Caudal másico: $8{,}8\,\mathrm{kg/s}$; Empuje medido: $27500\,\mathrm{N}$.
 
-\textbf{Incógnitas.} Propiedades específicas y estado estático.
+\textbf{Incógnitas.} c*, CF, c e Isp.
 
-\textbf{Hipótesis.} Gas caloríficamente perfecto de composición fija. Expansión adiabática reversible, sin trabajo ni altura.
+\textbf{Hipótesis.} Garganta ahogada y flujo estacionario unidimensional. Presión de cámara total equivalente y área de garganta geométrica efectiva.
 
-\textbf{Modelo físico.} Energía y relaciones de remanso.
-\[R=R_u/\mathcal M,\quad c_p=\gamma R/(\gamma-1)\]
-\[T=T_0/[1+(\gamma-1)M^2/2]\]
-\[p=p_0(T/T_0)^{\gamma/(\gamma-1)}\]
-\[u=M\sqrt{\gamma RT}=\sqrt{2c_p(T_0-T)}\]
+\textbf{Modelo físico.} Factorización de prestaciones en cámara y tobera.
+\[c^*=\frac{p_c A_t}{\dot m},\quad C_F=\frac{F}{p_c A_t}\]
+\[c=\frac{F}{\dot m}=C_F c^*,\quad I_{sp}=\frac{C_F c^*}{g_0}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Se usa $R_u=8314.462618$ J/(kmol K), coherente con kg/kmol. Así $R=350.8212$ J/(kg K) y $c_p=1520.225$ J/(kg K).
-\item El factor de remanso es $1.709594$. Dividir $T_0$ da $1444.788\,\mathrm{K}$; la potencia isentrópica da $244.7583\,\mathrm{kPa}$.
-\item Con la temperatura estática, la ruta acústica da $1765.533\,\mathrm{m/s}$. La ruta energética usa el descenso $c_p(T_0-T)$ y produce el mismo valor. Usar $T_0$ dentro del sonido de la sección daría otra rapidez incompatible.
+\item El producto $p_c A_t$ es $17340\,\mathrm{N}$. Dividir por el caudal proporciona $c^*=1970{,}455$ m/s.
+\item El coeficiente de empuje es $C_F=F/(p_c A_t)=1{,}585928$.
+\item El producto $C_F c^*=3125$ m/s coincide exactamente con $F/\dot m$, dando $I_{sp}=318{,}6613$ s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P05.tex}
-\textbf{Resultados.} $T=1444.788$ K; $p=2.447583\times10^{5}$ Pa; $u=1765.533$ m/s.
+\textbf{Resultados.} $c^*=1970{,}455$ m/s; $C_F=1{,}585928$; $I_{sp}=318{,}6613$ s.
 
-\textbf{Interpretación.} El gas acelera y enfría, pero su temperatura total permanece fija. La presión total se mantiene sólo porque se ha supuesto isentropía.
+\textbf{Interpretación.} $c^*$ evalúa la calidad termoquímica de la combustión en cámara independientemente de la tobera, mientras que $C_F$ mide la amplificación del empuje debida a la expansión en la tobera.
 
-\textbf{Comprobación.} $c_pT+u^2/2=c_pT_0=3.754956\times10^{6}$ J/kg. La entropía calculada mediante $c_p\ln(T/T_0)-R\ln(p/p_0)$ es cero dentro de redondeo.
+\textbf{Comprobación.} Comprobar $C_F c^* = F/\dot m$ y verificar que $c^*$ tiene unidades de velocidad (m/s) y $C_F$ es adimensional.
 
-\textbf{Límites.} No se modela química ni variación calorífica; gamma es un dato académico, no una propiedad universal de productos reales.
+\textbf{Límites.} Los valores medidos en banco incluyen pérdidas reales de combustión y fricción sin separarlas del ideal sin un cálculo termoquímico de referencia.
 \end{studiumworked}
-\section{P06. Incertidumbre de un cociente correlacionado}
-\begin{studiumworked}{P06. Incertidumbre de un cociente correlacionado · De examen}
-\textbf{Enunciado.} Se miden $F=4400$ N y $\dot m=1.86$ kg/s. Sus incertidumbres estándar relativas son $1.16$\,\% y 0.7\,\%, con correlación $r=0.25$. Estime $I_{sp}$ y su incertidumbre linealizada; compare con asumir independencia.
+\section{P06. Impulso total e impulso específico medio en curva trapezoidal}
+\begin{studiumworked}{P06. Impulso total e impulso específico medio en curva trapezoidal · De examen}
+\textbf{Enunciado.} Un motor cohete sigue una curva idealizada de empuje trapezoidal con rampa lineal de encendido de $0{,}6\,\mathrm{s}$ hasta $F_{\max}=4800$ N, meseta constante de $6{,}2\,\mathrm{s}$ y cola de apagado lineal de $1\,\mathrm{s}$, consumiendo una masa total de propulsante $m_p=14{,}1$ kg. Calcule el impulso total $I_t$, el tiempo de acción, el empuje medio y el impulso específico medio.
 
-\textbf{Datos.} Empuje: $4400\,\mathrm{N}$; Caudal: $1.86\,\mathrm{kg/s}$; Incertidumbre relativa: $0.0116$; Incertidumbre relativa: $0.007$; Correlación: $0.25$.
+\textbf{Datos.} Empuje de meseta: $4800\,\mathrm{N}$; Rampa encendido: $0{,}6\,\mathrm{s}$; Meseta: $6{,}2\,\mathrm{s}$; Cola apagado: $1\,\mathrm{s}$; Masa propulsante: $14{,}1\,\mathrm{kg}$.
 
-\textbf{Incógnitas.} Impulso específico e incertidumbre estándar.
+\textbf{Incógnitas.} It, F\_med e Isp medio.
 
-\textbf{Hipótesis.} Perturbaciones pequeñas y modelo diferenciable. g0 convencional; correlación proporcionada.
+\textbf{Hipótesis.} Empuje axial y gravedad convencional $g_0$. Perfil lineal a tramos sin oscilaciones transitorias.
 
-\textbf{Modelo físico.} Propagación mediante gradiente y covarianza.
-\[I_{sp}=F/(g_0\dot m)\]
-\[(u_I/I_{sp})^2=u_F^2/F^2+u_m^2/\dot m^2-2r(u_F/F)(u_m/\dot m)\]
+\textbf{Modelo físico.} Integración temporal del empuje.
+\[I_t=\int_0^{t_a} F(t)\,dt = F_{\max}\left(\tfrac{1}{2}t_1+t_2+\tfrac{1}{2}t_3\right)\]
+\[\overline{F}=\frac{I_t}{t_a},\quad \overline{I}_{sp}=\frac{I_t}{m_p g_0}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Las sensibilidades son $\partial I/\partial F=1/(g_0\dot m)$ y $\partial I/\partial\dot m=-F/(g_0\dot m^2)$. Sus signos opuestos explican el signo negativo de la covarianza.
-\item La sustitución da $I_{sp}=241.2232$ s y $u_I/I_{sp}=\sqrt{0.0116^2+0.007^2-2(0.25)(0.0116)(0.007)}=0.01195659$.
-\item Multiplicar por el valor central da $2.884206\,\mathrm{s}$. Si se impone $r=0$, la incertidumbre relativa sería $1.354843$\,\%; esa diferencia no es una mejora del sensor sino un cambio del modelo de correlación.
+\item El área bajo la curva de empuje (dos triángulos más el rectángulo central) da $I_t=33600$ N s.
+\item El tiempo total de acción es $t_a=7{,}8$ s, por lo que el empuje medio resulta $\overline{F}=4307{,}692$ N.
+\item Dividiendo el impulso total por el peso del propulsante $m_p g_0$ se obtiene $\overline{I}_{sp}=242{,}9962$ s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P06.tex}
-\textbf{Resultados.} $I_{sp}=241.2232$ s; $u(I_{sp})=2.884206$ s.
+\textbf{Resultados.} $I_t=33600$ N s; $\overline{F}=4307{,}692$ N; $\overline{I}_{sp}=242{,}9962$ s.
 
-\textbf{Interpretación.} Las variaciones comunes de empuje y caudal pueden compensarse parcialmente en su cociente. La incertidumbre instrumental no cuantifica por sí sola error de modelo físico.
+\textbf{Interpretación.} El impulso total representa la cantidad de movimiento total cedida por el motor; la rampa de encendido y la cola de apagado reducen el empuje medio frente al de meseta.
 
-\textbf{Comprobación.} La matriz de correlación es admisible porque $|r|\leq1$. El radicando es no negativo y el resultado conserva unidad de segundos.
+\textbf{Comprobación.} Comprobar $I_t = \overline{F}\,t_a$ y que $\overline{F} < F_{\max}$.
 
-\textbf{Límites.} No es un intervalo de confianza expandido; no se asigna cobertura sin una distribución y factor definidos.
+\textbf{Límites.} En ensayos reales el tiempo de combustión y el tiempo de acción se definen mediante umbrales convencionales (por ejemplo 10\,\% de la presión máxima).
 \end{studiumworked}
 \chapter{Bloque 2. Toberas}
 \section{P07. Tobera de Laval: geometría, régimen y prestaciones}
 \begin{studiumworked}{P07. Tobera de Laval: geometría, régimen y prestaciones · Básico}
-\textbf{Enunciado.} Un modelo de gas tiene $\gamma=1.32$, $R=350$ J/(kg K), $T_c=2545$ K y $p_c=1.98$ MPa, magnitudes totales. La garganta tiene $2.680000\times10^{-4}\,\mathrm{m^2}$ y $A_e/A_t=3.36$. Para ambiente de 25 kPa, obtenga Mach, estado de salida, caudal, $c^*$, $C_F$, empuje e $I_{sp}$. Compruebe los umbrales ideales y calcule la prestación en vacío.
+\textbf{Enunciado.} Un modelo de gas tiene $\gamma=1{,}32$, $R=350$ J/(kg K), $T_c=2545$ K y $p_c=1{,}98$ MPa, magnitudes totales. La garganta tiene $2{,}680000\times10^{-4}\,\mathrm{m^2}$ y $A_e/A_t=3{,}36$. Para ambiente de 25 kPa, obtenga Mach, estado de salida, caudal, $c^*$, $C_F$, empuje e $I_{sp}$. Compruebe los umbrales ideales y calcule la prestación en vacío.
 
-\textbf{Datos.} Exponente: $1.32$; Constante específica: $350\,\mathrm{J\,kg^{-1}\,K^{-1}}$; Temperatura total: $2545\,\mathrm{K}$; Presión total: $1.980000\times10^{6}\,\mathrm{Pa}$; Garganta: $2.680000\times10^{-4}\,\mathrm{m^2}$; Expansión: $3.36$; Ambiente: $25000\,\mathrm{Pa}$.
+\textbf{Datos.} Exponente: $1{,}32$; Constante específica: $350\,\mathrm{J/(kg\,K)}$; Temperatura total: $2545\,\mathrm{K}$; Presión total: $1{,}980000\times10^{6}\,\mathrm{Pa}$; Garganta: $2{,}680000\times10^{-4}\,\mathrm{m^2}$; Expansión: $3{,}36$; Ambiente: $25000\,\mathrm{Pa}$.
 
 \textbf{Incógnitas.} Estado, descarga, régimen ideal y prestaciones.
 
@@ -219,15 +210,15 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[C_F=F/(p_cA_t),\quad I_{sp}=F/(g_0\dot m)\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La raíz supersónica es $M_e=2.644849$. La raíz subsónica de igual área es $0.1769573$. De ella resulta primer bloqueo a $p_b/p_c=0.9795955$; un choque normal en salida daría $0.3530501$.
-\item El ambiente tiene $p_a/p_c=0.01262626$, por debajo del umbral de choque en salida. Es compatible con divergente supersónico en el modelo unidimensional. Eso no comprueba separación viscosa.
-\item La relación térmica da $1200.904\,\mathrm{K}$ y la isentrópica $89366.56\,\mathrm{Pa}$. Con la temperatura estática, $v_e=1970.045$ m/s. El área de salida es $\varepsilon A_t=9.004800\times10^{-4}$ m$^2$.
-\item El caudal crítico se obtiene de $c^*=1406.861$ m/s, luego $\dot m=0.3771801$ kg/s. El término cinético es $743.0618\,\mathrm{N}$ y el de presión $57.9608\,\mathrm{N}$.
-\item La suma produce $801.0226\,\mathrm{N}$; las divisiones definitorias dan $C_F=1.509541$ e $I_{sp}=216.5585$ s. Para vacío se suma $p_aA_e$ y resulta $823.5346\,\mathrm{N}$, con $I_{sp,v}=222.6447$ s.
+\item La raíz supersónica es $M_e=2{,}644849$. La raíz subsónica de igual área es $0{,}1769573$. De ella resulta primer bloqueo a $p_b/p_c=0{,}9795955$; un choque normal en salida daría $0{,}3530501$.
+\item El ambiente tiene $p_a/p_c=0{,}01262626$, por debajo del umbral de choque en salida. Es compatible con divergente supersónico en el modelo unidimensional. Eso no comprueba separación viscosa.
+\item La relación térmica da $1200{,}904\,\mathrm{K}$ y la isentrópica $89366{,}56\,\mathrm{Pa}$. Con la temperatura estática, $v_e=1970{,}045$ m/s. El área de salida es $\varepsilon A_t=9{,}004800\times10^{-4}$ m$^2$.
+\item El caudal crítico se obtiene de $c^*=1406{,}861$ m/s, luego $\dot m=0{,}3771801$ kg/s. El término cinético es $743{,}0618\,\mathrm{N}$ y el de presión $57{,}9608\,\mathrm{N}$.
+\item La suma produce $801{,}0226\,\mathrm{N}$; las divisiones definitorias dan $C_F=1{,}509541$ e $I_{sp}=216{,}5585$ s. Para vacío se suma $p_aA_e$ y resulta $823{,}5346\,\mathrm{N}$, con $I_{sp,v}=222{,}6447$ s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P07.tex}
-\textbf{Resultados.} $M_e=2.644849$; $\dot m=0.3771801$ kg/s; $F=801.0226$ N; $C_F=1.509541$; $I_{sp}=216.5585$ s.
+\textbf{Resultados.} $M_e=2{,}644849$; $\dot m=0{,}3771801$ kg/s; $F=801{,}0226$ N; $C_F=1{,}509541$; $I_{sp}=216{,}5585$ s.
 
 \textbf{Interpretación.} La geometría fija una presión de salida que no se ha igualado al ambiente. La denominación subexpandida o sobreexpandida se decide comparando esas presiones; el vacío cambia empuje de presión.
 
@@ -237,9 +228,9 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \end{studiumworked}
 \section{P08. Dos raíces y primer bloqueo}
 \begin{studiumworked}{P08. Dos raíces y primer bloqueo · Básico}
-\textbf{Enunciado.} Una tobera ideal tiene $A_e/A_t=2.9$ y $\gamma=1.4$. Calcule las dos raíces de salida para garganta sónica y la contrapresión relativa de primer bloqueo. Compare con una convergente simple.
+\textbf{Enunciado.} Una tobera ideal tiene $A_e/A_t=2{,}9$ y $\gamma=1{,}4$. Calcule las dos raíces de salida para garganta sónica y la contrapresión relativa de primer bloqueo. Compare con una convergente simple.
 
-\textbf{Datos.} Expansión: $2.9$; Exponente: $1.4$.
+\textbf{Datos.} Expansión: $2{,}9$; Exponente: $1{,}4$.
 
 \textbf{Incógnitas.} Magnitudes solicitadas y cierre físico.
 
@@ -250,13 +241,13 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[(p_b/p_0)_{inicio}=[1+(\gamma-1)M_{e,sub}^2/2]^{-\gamma/(\gamma-1)}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La inversión se encierra en dos intervalos distintos: $(0,1)$ y $(1,\infty)$. Las raíces son $0.2046076$ y $2.601474$, respectivamente.
-\item El primer bloqueo usa la raíz subsónica del divergente. Sustituirla da $p_b/p_0=0.9712387$. Para una convergente simple el umbral sería $0.5282818$.
+\item La inversión se encierra en dos intervalos distintos: $(0,1)$ y $(1,\infty)$. Las raíces son $0{,}2046076$ y $2{,}601474$, respectivamente.
+\item El primer bloqueo usa la raíz subsónica del divergente. Sustituirla da $p_b/p_0=0{,}9712387$. Para una convergente simple el umbral sería $0{,}5282818$.
 \item La diferencia aparece porque el divergente subsónico recupera presión después del mínimo sónico. Ninguno de esos valores es automáticamente la presión adaptada de la rama supersónica.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P08.tex}
-\textbf{Resultados.} $M_{sub}=0.2046076$; $M_{sup}=2.601474$; $(p_b/p_0)_{inicio}=0.9712387$.
+\textbf{Resultados.} $M_{sub}=0{,}2046076$; $M_{sup}=2{,}601474$; $(p_b/p_0)_{inicio}=0{,}9712387$.
 
 \textbf{Interpretación.} El resultado corresponde a las hipótesis indicadas; su interpretación requiere conservar fronteras y unidades.
 
@@ -266,9 +257,9 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \end{studiumworked}
 \section{P09. Salto normal y degradación de presión total}
 \begin{studiumworked}{P09. Salto normal y degradación de presión total · Intermedio}
-\textbf{Enunciado.} Un gas académico con $\gamma=1.4$, $R=287$ J/(kg K), $M_1=2.13$, $T_1=411$ K y $p_1=30$ kPa cruza un choque normal estacionario. Determine $M_2,p_2,T_2$, relación de presiones totales y generación específica de entropía.
+\textbf{Enunciado.} Un gas académico con $\gamma=1{,}4$, $R=287$ J/(kg K), $M_1=2{,}13$, $T_1=411$ K y $p_1=30$ kPa cruza un choque normal estacionario. Determine $M_2,p_2,T_2$, relación de presiones totales y generación específica de entropía.
 
-\textbf{Datos.} Mach anterior: $2.13$; Temperatura anterior: $411\,\mathrm{K}$; Presión anterior: $30000\,\mathrm{Pa}$; Exponente: $1.4$; Constante: $287\,\mathrm{J\,kg^{-1}\,K^{-1}}$.
+\textbf{Datos.} Mach anterior: $2{,}13$; Temperatura anterior: $411\,\mathrm{K}$; Presión anterior: $30000\,\mathrm{Pa}$; Exponente: $1{,}4$; Constante: $287\,\mathrm{J/(kg\,K)}$.
 
 \textbf{Incógnitas.} Estado posterior y entropía.
 
@@ -281,123 +272,113 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[\Delta s=-R\ln(p_{02}/p_{01})\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Eliminar velocidad posterior mediante continuidad permite obtener $\rho_2/\rho_1=2.854324$. El balance de momento da $p_2/p_1=5.126383$ y la ecuación de estado $T_2/T_1=1.796006$.
-\item Se obtiene $M_2=0.5568298$, $p_2=1.537915\times10^{5}$ Pa y $T_2=738.1586$ K. Las velocidades son $865.5765\,\mathrm{m/s}$ y $303.251\,\mathrm{m/s}$, respectivamente.
-\item Calcular remanso a cada lado produce $p_{02}/p_{01}=0.6602883$. Por tanto $\Delta s=-287\ln(0.6602883)=119.1276$ J/(kg K).
+\item Eliminar velocidad posterior mediante continuidad permite obtener $\rho_2/\rho_1=2{,}854324$. El balance de momento da $p_2/p_1=5{,}126383$ y la ecuación de estado $T_2/T_1=1{,}796006$.
+\item Se obtiene $M_2=0{,}5568298$, $p_2=1{,}537915\times10^{5}$ Pa y $T_2=738{,}1586$ K. Las velocidades son $865{,}5765\,\mathrm{m/s}$ y $303{,}251\,\mathrm{m/s}$, respectivamente.
+\item Calcular remanso a cada lado produce $p_{02}/p_{01}=0{,}6602883$. Por tanto $\Delta s=-287\ln(0{,}6602883)=119{,}1276$ J/(kg K).
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P09.tex}
-\textbf{Resultados.} $M_2=0.5568298$; $p_2=1.537915\times10^{5}$ Pa; $T_2=738.1586$ K; $\Delta s=119.1276$ J/(kg K).
+\textbf{Resultados.} $M_2=0{,}5568298$; $p_2=1{,}537915\times10^{5}$ Pa; $T_2=738{,}1586$ K; $\Delta s=119{,}1276$ J/(kg K).
 
 \textbf{Interpretación.} La temperatura estática aumenta al convertir movimiento en entalpía. La energía total se conserva, pero la presión total baja: no es una expansión isentrópica.
 
-\textbf{Comprobación.} Las entalpías totales coinciden en $7.874609\times10^{5}\,\mathrm{J/kg}$. La ruta $c_p\ln(T_2/T_1)-R\ln(p_2/p_1)$ recupera la misma entropía positiva.
+\textbf{Comprobación.} Las entalpías totales coinciden en $7{,}874609\times10^{5}\,\mathrm{J/kg}$. La ruta $c_p\ln(T_2/T_1)-R\ln(p_2/p_1)$ recupera la misma entropía positiva.
 
 \textbf{Límites.} La disociación, calor a pared y frentes oblicuos no están modelados. El resultado no localiza el choque dentro de una tobera.
 \end{studiumworked}
-\section{P10. Tobera de Laval: geometría, régimen y prestaciones}
-\begin{studiumworked}{P10. Tobera de Laval: geometría, régimen y prestaciones · Intermedio}
-\textbf{Enunciado.} Un modelo de gas tiene $\gamma=1.32$, $R=350$ J/(kg K), $T_c=2560$ K y $p_c=2.04$ MPa, magnitudes totales. La garganta tiene $2.740000\times10^{-4}\,\mathrm{m^2}$ y $A_e/A_t=3.48$. Para ambiente de 25 kPa, obtenga Mach, estado de salida, caudal, $c^*$, $C_F$, empuje e $I_{sp}$. Compruebe los umbrales ideales y calcule la prestación en vacío.
+\section{P10. Sobreexpansión y criterio de separación de Summerfield}
+\begin{studiumworked}{P10. Sobreexpansión y criterio de separación de Summerfield · Intermedio}
+\textbf{Enunciado.} Una tobera de gran relación de expansión $\varepsilon=18$ opera a nivel del mar ($p_a=101325$ Pa) con $p_c=3{,}5$ MPa y $\gamma=1{,}3$. Determine el Mach y la presión de salida isentrópicos, evalúe $p_e/p_a$ frente al criterio empírico orientativo de Summerfield ($p_{\mathrm{sep}}\approx 0{,}4\,p_a$) y estime el Mach y la relación de áreas local donde se iniciaría la separación.
 
-\textbf{Datos.} Exponente: $1.32$; Constante específica: $350\,\mathrm{J\,kg^{-1}\,K^{-1}}$; Temperatura total: $2560\,\mathrm{K}$; Presión total: $2.040000\times10^{6}\,\mathrm{Pa}$; Garganta: $2.740000\times10^{-4}\,\mathrm{m^2}$; Expansión: $3.48$; Ambiente: $25000\,\mathrm{Pa}$.
+\textbf{Datos.} Presión cámara: $3{,}500000\times10^{6}\,\mathrm{Pa}$; Relación de áreas: $18$; Exponente: $1{,}3$; Presión ambiente: $1{,}013250\times10^{5}\,\mathrm{Pa}$.
 
-\textbf{Incógnitas.} Estado, descarga, régimen ideal y prestaciones.
+\textbf{Incógnitas.} Me, pe, criterio Summerfield y sección de separación.
 
-\textbf{Hipótesis.} Gas caloríficamente perfecto. Garganta ahogada, salida candidata supersónica; separación viscosa fuera del modelo.
+\textbf{Hipótesis.} Flujo isentrópico hasta el plano de separación; gas caloríficamente perfecto. Criterio de Summerfield usado como referencia orientativa de primera estimación.
 
-\textbf{Modelo físico.} Área-Mach, conservación de energía y momento.
-\[\varepsilon=\frac1{M_e}\left[\frac2{\gamma+1}(1+\frac{\gamma-1}2M_e^2)\right]^{(\gamma+1)/[2(\gamma-1)]}\]
-\[T_e=T_c/[1+(\gamma-1)M_e^2/2],\quad p_e=p_c(T_e/T_c)^{\gamma/(\gamma-1)}\]
-\[\dot m=p_cA_t/c^*,\quad F=\dot m v_e+(p_e-p_a)A_e\]
-\[C_F=F/(p_cA_t),\quad I_{sp}=F/(g_0\dot m)\]
+\textbf{Modelo físico.} Relación área--Mach y umbral de separación de flujo.
+\[p_e/p_c=\left(1+\frac{\gamma-1}{2}M_e^2\right)^{-\gamma/(\gamma-1)}\]
+\[p_{\mathrm{sep}}\approx 0{,}4\,p_a \implies M_{\mathrm{sep}}=\sqrt{\frac{2}{\gamma-1}\left[\left(\frac{p_c}{p_{\mathrm{sep}}}\right)^{(\gamma-1)/\gamma}-1\right]}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La raíz supersónica es $M_e=2.677602$. La raíz subsónica de igual área es $0.1706389$. De ella resulta primer bloqueo a $p_b/p_c=0.9810096$; un choque normal en salida daría $0.3429954$.
-\item El ambiente tiene $p_a/p_c=0.0122549$, por debajo del umbral de choque en salida. Es compatible con divergente supersónico en el modelo unidimensional. Eso no comprueba separación viscosa.
-\item La relación térmica da $1192.29\,\mathrm{K}$ y la isentrópica $87239.99\,\mathrm{Pa}$. Con la temperatura estática, $v_e=1987.275$ m/s. El área de salida es $\varepsilon A_t=9.535200\times10^{-4}$ m$^2$.
-\item El caudal crítico se obtiene de $c^*=1411.001$ m/s, luego $\dot m=0.3961444$ kg/s. El término cinético es $787.2479\,\mathrm{N}$ y el de presión $59.34707\,\mathrm{N}$.
-\item La suma produce $846.5949\,\mathrm{N}$; las divisiones definitorias dan $C_F=1.514589$ e $I_{sp}=217.9222$ s. Para vacío se suma $p_aA_e$ y resulta $870.4329\,\mathrm{N}$, con $I_{sp,v}=224.0584$ s.
+\item Resolviendo la relación área--Mach en la rama supersónica para $\varepsilon=18$ resulta $M_e=4{,}110396$ y $p_e=14726$ Pa.
+\item El cociente $p_e/p_a=0{,}1453344$ queda por debajo de $0{,}4$: el flujo está fuertemente sobreexpandido y es susceptible de desprenderse dentro del divergente.
+\item Imponiendo $p_{\mathrm{sep}}=0{,}4\,p_a=40530$ Pa se obtiene $M_{\mathrm{sep}}=3{,}462107$ y una relación de áreas local $A_{\mathrm{sep}}/A_t=8{,}726853<\varepsilon$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P10.tex}
-\textbf{Resultados.} $M_e=2.677602$; $\dot m=0.3961444$ kg/s; $F=846.5949$ N; $C_F=1.514589$; $I_{sp}=217.9222$ s.
+\textbf{Resultados.} $M_e=4{,}110396$; $p_e=14726$ Pa; $p_e/p_a=0{,}1453344$; $M_{\mathrm{sep}}=3{,}462107$; $\varepsilon_{\mathrm{sep}}=8{,}726853$.
 
-\textbf{Interpretación.} La geometría fija una presión de salida que no se ha igualado al ambiente. La denominación subexpandida o sobreexpandida se decide comparando esas presiones; el vacío cambia empuje de presión.
+\textbf{Interpretación.} Una tobera diseñada para vacío o gran altitud sufre separación interna en tierra, lo que induce cargas laterales asimétricas y vibraciones estructurales severas.
 
-\textbf{Comprobación.} Sustituir Mach debe recuperar la relación de áreas. El caudal calculado con densidad, rapidez y área de salida coincide con el de garganta; $C_Fc^*=g_0I_{sp}$. Las dos rutas de velocidad cierran energía.
+\textbf{Comprobación.} Verificar que $A_{\mathrm{sep}}/A_t < A_e/A_t$ y que $p_{\mathrm{sep}} > p_e$.
 
-\textbf{Límites.} No se predicen capa límite, cargas laterales ni química. La compatibilidad de umbrales es del modelo inviscido y no una garantía de adherencia real.
+\textbf{Límites.} El criterio de Summerfield no sustituye a modelos de interacción choque--capa límite (Kalt--Badal, Schmucker) ni predice el régimen de separación restringida (RSS).
 \end{studiumworked}
-\section{P11. Salto normal y degradación de presión total}
-\begin{studiumworked}{P11. Salto normal y degradación de presión total · Avanzado}
-\textbf{Enunciado.} Un gas académico con $\gamma=1.4$, $R=287$ J/(kg K), $M_1=2.19$, $T_1=413$ K y $p_1=30$ kPa cruza un choque normal estacionario. Determine $M_2,p_2,T_2$, relación de presiones totales y generación específica de entropía.
+\section{P11. Tobera cónica frente a campana: divergencia y longitud}
+\begin{studiumworked}{P11. Tobera cónica frente a campana: divergencia y longitud · Avanzado}
+\textbf{Enunciado.} Una tobera cónica de semiángulo $\alpha=15^\circ$ tiene diámetro de garganta $D_t=0{,}09$ m y relación de áreas $\varepsilon=14$. El empuje ideal unidimensional consta de $F_{\mathrm{cin}}=15000$ N y término de presión $F_p=650$ N. Calcule el diámetro de salida, la longitud del divergente cónico, la longitud equivalente de una campana al 80\,\%, el factor de divergencia $\lambda$ y la pérdida axial de empuje.
 
-\textbf{Datos.} Mach anterior: $2.19$; Temperatura anterior: $413\,\mathrm{K}$; Presión anterior: $30000\,\mathrm{Pa}$; Exponente: $1.4$; Constante: $287\,\mathrm{J\,kg^{-1}\,K^{-1}}$.
+\textbf{Datos.} Diámetro garganta: $0{,}09\,\mathrm{m}$; Expansión: $14$; Semiángulo cónico: $15\,\mathrm{degree}$; Empuje cinético: $15000\,\mathrm{N}$; Empuje presión: $650\,\mathrm{N}$.
 
-\textbf{Incógnitas.} Estado posterior y entropía.
+\textbf{Incógnitas.} De, L\_con, L\_bell, lambda y F\_real.
 
-\textbf{Hipótesis.} Gas caloríficamente perfecto; choque plano. Adiabático y sin trabajo; no se conserva presión total.
+\textbf{Hipótesis.} Chorro cónico de fuente puntual con velocidad uniforme en módulo. Corrección geométrica aplicada únicamente al término de cantidad de movimiento.
 
-\textbf{Modelo físico.} Rankine--Hugoniot y segunda ley.
-\[\rho_1u_1=\rho_2u_2,\quad p_1+\rho_1u_1^2=p_2+\rho_2u_2^2\]
-\[h_1+u_1^2/2=h_2+u_2^2/2\]
-\[M_2^2=\frac{1+(\gamma-1)M_1^2/2}{\gamma M_1^2-(\gamma-1)/2}\]
-\[\Delta s=-R\ln(p_{02}/p_{01})\]
+\textbf{Modelo físico.} Geometría cónica y factor de divergencia.
+\[D_e=D_t\sqrt{\varepsilon},\quad L_{\mathrm{con}}=\frac{D_e-D_t}{2\tan\alpha}\]
+\[\lambda=\frac{1+\cos\alpha}{2},\quad F=\lambda F_{\mathrm{cin}}+F_p\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Eliminar velocidad posterior mediante continuidad permite obtener $\rho_2/\rho_1=2.937557$. El balance de momento da $p_2/p_1=5.428783$ y la ecuación de estado $T_2/T_1=1.848061$.
-\item Se obtiene $M_2=0.5484029$, $p_2=1.628635\times10^{5}$ Pa y $T_2=763.2491$ K. Las velocidades son $892.1217\,\mathrm{m/s}$ y $303.6951\,\mathrm{m/s}$, respectivamente.
-\item Calcular remanso a cada lado produce $p_{02}/p_{01}=0.6326969$. Por tanto $\Delta s=-287\ln(0.6326969)=131.3782$ J/(kg K).
+\item El diámetro de salida es $D_e=0{,}3367492$ m y la longitud del cono resulta $L_{\mathrm{con}}=0{,}4604402$ m (una campana del 80\,\% acorta el divergente a $L_{\mathrm{camp}}=0{,}3683522$ m).
+\item El factor de divergencia vale $\lambda=(1+\cos 15^\circ)/2=0{,}9829629$.
+\item El empuje axial corregido es $F=15394{,}44$ N frente al ideal de $15650\,\mathrm{N}$, con una pérdida de $255{,}5563\,\mathrm{N}$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P11.tex}
-\textbf{Resultados.} $M_2=0.5484029$; $p_2=1.628635\times10^{5}$ Pa; $T_2=763.2491$ K; $\Delta s=131.3782$ J/(kg K).
+\textbf{Resultados.} $D_e=0{,}3367492$ m; $L_{\mathrm{con}}=0{,}4604402$ m; $\lambda=0{,}9829629$; $F=15394{,}44$ N.
 
-\textbf{Interpretación.} La temperatura estática aumenta al convertir movimiento en entalpía. La energía total se conserva, pero la presión total baja: no es una expansión isentrópica.
+\textbf{Interpretación.} Un semiángulo mayor acorta y aligera la tobera, pero aumenta la componente radial desperdiciada; el contorno de campana parabólica logra un compromiso más favorable entre masa y rendimiento.
 
-\textbf{Comprobación.} Las entalpías totales coinciden en $8.127991\times10^{5}\,\mathrm{J/kg}$. La ruta $c_p\ln(T_2/T_1)-R\ln(p_2/p_1)$ recupera la misma entropía positiva.
+\textbf{Comprobación.} Comprobar que para $\alpha\to 0$, $\lambda\to 1$ y $L_{\mathrm{con}}\to\infty$.
 
-\textbf{Límites.} La disociación, calor a pared y frentes oblicuos no están modelados. El resultado no localiza el choque dentro de una tobera.
+\textbf{Límites.} No incluye pérdidas por fricción de capa límite, que disminuyen al acortar el divergente.
 \end{studiumworked}
-\section{P12. Tobera de Laval: geometría, régimen y prestaciones}
-\begin{studiumworked}{P12. Tobera de Laval: geometría, régimen y prestaciones · De examen}
-\textbf{Enunciado.} Un modelo de gas tiene $\gamma=1.32$, $R=350$ J/(kg K), $T_c=2570$ K y $p_c=2.08$ MPa, magnitudes totales. La garganta tiene $2.780000\times10^{-4}\,\mathrm{m^2}$ y $A_e/A_t=3.56$. Para ambiente de 25 kPa, obtenga Mach, estado de salida, caudal, $c^*$, $C_F$, empuje e $I_{sp}$. Compruebe los umbrales ideales y calcule la prestación en vacío.
+\section{P12. \texorpdfstring{Variación de empuje y $C_F$ con la altitud (nivel del mar a vacío)}{Variación de empuje y C_F con la altitud (nivel del mar a vacío)}}
+\begin{studiumworked}{P12. Variación de empuje y $C_F$ con la altitud (nivel del mar a vacío) · De examen}
+\textbf{Enunciado.} Un motor de gas con $\gamma=1{,}28$, $R=340$ J/(kg K), $T_c=3100$ K y $p_c=5{,}0$ MPa emplea una tobera de $A_t=0{,}0055$ m$^2$ y $\varepsilon=12$. Suponiendo flujo adherido en todo el ascenso, calcule $F$, $C_F$ e $I_{sp}$ a nivel del mar ($101{,}325$ kPa), en la tropopausa ($22{,}632$ kPa) y en vacío, así como la ganancia porcentual total.
 
-\textbf{Datos.} Exponente: $1.32$; Constante específica: $350\,\mathrm{J\,kg^{-1}\,K^{-1}}$; Temperatura total: $2570\,\mathrm{K}$; Presión total: $2.080000\times10^{6}\,\mathrm{Pa}$; Garganta: $2.780000\times10^{-4}\,\mathrm{m^2}$; Expansión: $3.56$; Ambiente: $25000\,\mathrm{Pa}$.
+\textbf{Datos.} Presión cámara: $5{,}000000\times10^{6}\,\mathrm{Pa}$; Garganta: $0{,}0055\,\mathrm{m^2}$; Expansión: $12$.
 
-\textbf{Incógnitas.} Estado, descarga, régimen ideal y prestaciones.
+\textbf{Incógnitas.} F, CF e Isp en tres altitudes.
 
-\textbf{Hipótesis.} Gas caloríficamente perfecto. Garganta ahogada, salida candidata supersónica; separación viscosa fuera del modelo.
+\textbf{Hipótesis.} Garganta ahogada y flujo supersónico adherido en el divergente. Presión de cámara y caudal másico independientes de la presión ambiente.
 
-\textbf{Modelo físico.} Área-Mach, conservación de energía y momento.
-\[\varepsilon=\frac1{M_e}\left[\frac2{\gamma+1}(1+\frac{\gamma-1}2M_e^2)\right]^{(\gamma+1)/[2(\gamma-1)]}\]
-\[T_e=T_c/[1+(\gamma-1)M_e^2/2],\quad p_e=p_c(T_e/T_c)^{\gamma/(\gamma-1)}\]
-\[\dot m=p_cA_t/c^*,\quad F=\dot m v_e+(p_e-p_a)A_e\]
-\[C_F=F/(p_cA_t),\quad I_{sp}=F/(g_0\dot m)\]
+\textbf{Modelo físico.} Variación del término de presión $(p_e-p_a)A_e$.
+\[F(p_a)=\dot m v_e+(p_e-p_a)A_e = F_{\mathrm{vac}}-p_a A_e\]
+\[C_F(p_a)=C_{F,\mathrm{vac}}-\frac{p_a}{p_c}\varepsilon\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La raíz supersónica es $M_e=2.698761$. La raíz subsónica de igual área es $0.1666756$. De ella resulta primer bloqueo a $p_b/p_c=0.9818717$; un choque normal en salida daría $0.3366042$.
-\item El ambiente tiene $p_a/p_c=0.01201923$, por debajo del umbral de choque en salida. Es compatible con divergente supersónico en el modelo unidimensional. Eso no comprueba separación viscosa.
-\item La relación térmica da $1186.886\,\mathrm{K}$ y la isentrópica $85906.63\,\mathrm{Pa}$. Con la temperatura estática, $v_e=1998.435$ m/s. El área de salida es $\varepsilon A_t=9.896800\times10^{-4}$ m$^2$.
-\item El caudal crítico se obtiene de $c^*=1413.754$ m/s, luego $\dot m=0.4090104$ kg/s. El término cinético es $817.3805\,\mathrm{N}$ y el de presión $60.27808\,\mathrm{N}$.
-\item La suma produce $877.6585\,\mathrm{N}$; las divisiones definitorias dan $C_F=1.51781$ e $I_{sp}=218.8117$ s. Para vacío se suma $p_aA_e$ y resulta $902.4005\,\mathrm{N}$, con $I_{sp,v}=224.9802$ s.
+\item La expansión isentrópica fija $M_e=3{,}673295$, $p_e=39{,}14467$ kPa, $\dot m=17{,}77597$ kg/s y $A_e=0{,}066$ m$^2$.
+\item A nivel del mar $F_{\mathrm{NM}}=40516{,}98$ N ($C_F=1{,}473345$, $I_{sp}=232{,}4251$ s). En tropopausa sube a $F_{11}=45710{,}72$ N ($I_{sp}=262{,}2189$ s).
+\item En vacío se alcanza $F_{\mathrm{vac}}=47204{,}43$ N ($C_F=1{,}716525$, $I_{sp}=270{,}7876$ s), un incremento del 16,5053\,\% respecto al despegue.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P12.tex}
-\textbf{Resultados.} $M_e=2.698761$; $\dot m=0.4090104$ kg/s; $F=877.6585$ N; $C_F=1.51781$; $I_{sp}=218.8117$ s.
+\textbf{Resultados.} $F_{\mathrm{NM}}=40516{,}98$ N; $F_{11}=45710{,}72$ N; $F_{\mathrm{vac}}=47204{,}43$ N (+16,5053\,\%).
 
-\textbf{Interpretación.} La geometría fija una presión de salida que no se ha igualado al ambiente. La denominación subexpandida o sobreexpandida se decide comparando esas presiones; el vacío cambia empuje de presión.
+\textbf{Interpretación.} A medida que el lanzador asciende disminuye la contrapresión ambiente $p_a$, eliminando la penalización $-p_a A_e$ y aumentando tanto el empuje como el impulso específico a caudal constante.
 
-\textbf{Comprobación.} Sustituir Mach debe recuperar la relación de áreas. El caudal calculado con densidad, rapidez y área de salida coincide con el de garganta; $C_Fc^*=g_0I_{sp}$. Las dos rutas de velocidad cierran energía.
+\textbf{Comprobación.} Comprobar $F_{\mathrm{vac}}-F_{\mathrm{NM}} = p_{a,\mathrm{NM}} A_e$ exactamente.
 
-\textbf{Límites.} No se predicen capa límite, cargas laterales ni química. La compatibilidad de umbrales es del modelo inviscido y no una garantía de adherencia real.
+\textbf{Límites.} En toberas convencionales de geometría fija la adaptación perfecta solo ocurre a una única altitud; las toberas aerospike o extensibles mitigan esta pérdida.
 \end{studiumworked}
 \chapter{Bloque 3. Motores de propulsante sólido}
 \section{P13. Superficie y garganta variables: modelo normalizado}
 \begin{studiumworked}{P13. Superficie y garganta variables: modelo normalizado · Básico}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0.35$. Entre dos estados el área activa se multiplica por $1.27$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0{,}35$. Entre dos estados el área activa se multiplica por $1{,}27$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
 
-\textbf{Datos.} Exponente local: $0.35$; Razón de área activa: $1.27$; Razón de garganta: $1.02$.
+\textbf{Datos.} Exponente local: $0{,}35$; Razón de área activa: $1{,}27$; Razón de garganta: $1{,}02$.
 
 \textbf{Incógnitas.} Cocientes de presión, regresión, masa y empuje.
 
@@ -410,13 +391,13 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[\dot m_2/\dot m_1=P\tau,\quad F_2/F_1=P\tau\ (C_F\ fijo)\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0.35}=1.27/1.02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
-\item Sustituir da $P=1.401093$. La regresión aumenta por un factor $P^n=1.125287$. El caudal generado cambia por $\alpha P^n=1.429115$.
-\item La descarga produce independientemente $P\tau=1.429115$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
+\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0{,}35}=1{,}27/1{,}02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
+\item Sustituir da $P=1{,}401093$. La regresión aumenta por un factor $P^n=1{,}125287$. El caudal generado cambia por $\alpha P^n=1{,}429115$.
+\item La descarga produce independientemente $P\tau=1{,}429115$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P13.tex}
-\textbf{Resultados.} $p_2/p_1=1.401093$; $r_{b,2}/r_{b,1}=1.125287$; $\dot m_2/\dot m_1=F_2/F_1=1.429115$.
+\textbf{Resultados.} $p_2/p_1=1{,}401093$; $r_{b,2}/r_{b,1}=1{,}125287$; $\dot m_2/\dot m_1=F_2/F_1=1{,}429115$.
 
 \textbf{Interpretación.} El aumento de garganta compensa parte del efecto de área activa. La hipótesis de CF fijo es adicional y podría fallar si cambia la expansión o presión ambiente.
 
@@ -424,167 +405,157 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 
 \textbf{Límites.} No se incluye almacenamiento, erosión predictiva, cinética de superficie ni inestabilidad acústica. Un exponente local no es una garantía de estabilidad real.
 \end{studiumworked}
-\section{P14. Superficie y garganta variables: modelo normalizado}
-\begin{studiumworked}{P14. Superficie y garganta variables: modelo normalizado · Básico}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0.352$. Entre dos estados el área activa se multiplica por $1.28$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\section{P14. \texorpdfstring{Presión de equilibrio de Vieille y relación de Klemmung $K_n$}{Presión de equilibrio de Vieille y relación de Klemmung K_n}}
+\begin{studiumworked}{P14. Presión de equilibrio de Vieille y relación de Klemmung $K_n$ · Básico}
+\textbf{Enunciado.} Un motor de propulsante sólido compuesto tiene $\rho_p=1740$ kg/m$^3$, $c^*=1520$ m/s y ley de regresión de Vieille $r_b=a\,p_c^n$ con $a=3{,}200000\times10^{-5}$ m/(s Pa$^n$) y $n=0{,}36$. Para una relación de áreas $K_n=A_b/A_t=240$ y garganta $A_t=0{,}0032$ m$^2$, calcule la presión de cámara en equilibrio $p_c$, la velocidad de regresión $r_b$ y el caudal másico.
 
-\textbf{Datos.} Exponente local: $0.352$; Razón de área activa: $1.28$; Razón de garganta: $1.02$.
+\textbf{Datos.} Coeficiente de Vieille: $3{,}200000\times10^{-5}\,\mathrm{m/(s\,Pa^n)}$; Exponente de presión: $0{,}36$; Densidad propulsante: $1740\,\mathrm{kg/m^3}$; Velocidad característica: $1520\,\mathrm{m/s}$; Relación Ab/At: $240$.
 
-\textbf{Incógnitas.} Cocientes de presión, regresión, masa y empuje.
+\textbf{Incógnitas.} pc, rb y mdot en equilibrio.
 
-\textbf{Hipótesis.} Cuasiestacionario; descarga ahogada. Propiedades y CF fijos; ejemplo normalizado sin asignación a propulsante real.
+\textbf{Hipótesis.} Combustión estacionaria, gas ideal en garganta ahogada y $n<1$. Sin erosión de garganta ni combustión erosiva por flujo transversal.
 
-\textbf{Modelo físico.} Equilibrio de generación y descarga.
-\[\rho_pA_br_{ref}(p_c/p_{ref})^n=p_cA_t/c^*\]
-\[P^{1-n}=\frac{A_{b,2}/A_{b,1}}{A_{t,2}/A_{t,1}}\]
-\[P=(\alpha/\tau)^{1/(1-n)},\quad r_{b,2}/r_{b,1}=P^n\]
-\[\dot m_2/\dot m_1=P\tau,\quad F_2/F_1=P\tau\ (C_F\ fijo)\]
+\textbf{Modelo físico.} Igualación del caudal generado y descargado.
+\[\rho_p A_b a p_c^n = \frac{p_c A_t}{c^*} \implies p_c = \left(a\,\rho_p\,c^*\,K_n\right)^{1/(1-n)}\]
+\[r_b = a\,p_c^n,\quad \dot m = \frac{p_c A_t}{c^*}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0.352}=1.28/1.02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
-\item Sustituir da $P=1.419631$. La regresión aumenta por un factor $P^n=1.131269$. El caudal generado cambia por $\alpha P^n=1.448024$.
-\item La descarga produce independientemente $P\tau=1.448024$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
+\item Sustituyendo $a\rho_p c^* K_n=20312{,}06$ y elevando a $1/(1-n)=1{,}5625$ se obtiene $p_c=5{,}381034$ MPa.
+\item La velocidad de regresión correspondiente es $r_b=8{,}47738$ mm/s.
+\item El caudal másico por la garganta es $\dot m=p_c A_t/c^*=11{,}32849$ kg/s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P14.tex}
-\textbf{Resultados.} $p_2/p_1=1.419631$; $r_{b,2}/r_{b,1}=1.131269$; $\dot m_2/\dot m_1=F_2/F_1=1.448024$.
+\textbf{Resultados.} $p_c=5{,}381034$ MPa; $r_b=8{,}47738$ mm/s; $\dot m=11{,}32849$ kg/s.
 
-\textbf{Interpretación.} El aumento de garganta compensa parte del efecto de área activa. La hipótesis de CF fijo es adicional y podría fallar si cambia la expansión o presión ambiente.
+\textbf{Interpretación.} Un pequeño cambio en $K_n$ se amplifica en presión por el exponente $1/(1-n)>1$; por ello los propulsantes operativos buscan exponentes $n$ moderados (0,3--0,5).
 
-\textbf{Comprobación.} El cierre $\alpha P^n=P\tau$ se verifica por ambas rutas. Todos los cocientes son adimensionales. Para $\alpha=\tau=1$ se recupera equilibrio inicial.
+\textbf{Comprobación.} Comprobar que el caudal generado $\rho_p A_b r_b={num(md_gen)}$ kg/s coincide exactamente con el descargado $p_c A_t/c^*$.
 
-\textbf{Límites.} No se incluye almacenamiento, erosión predictiva, cinética de superficie ni inestabilidad acústica. Un exponente local no es una garantía de estabilidad real.
+\textbf{Límites.} Si $n\geq 1$ el punto de equilibrio es inestable y conduce a sobrepresión catastrófica o apagado.
 \end{studiumworked}
-\section{P15. Superficie y garganta variables: modelo normalizado}
-\begin{studiumworked}{P15. Superficie y garganta variables: modelo normalizado · Intermedio}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0.354$. Entre dos estados el área activa se multiplica por $1.29$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\section{P15. \texorpdfstring{Sensibilidad térmica $\sigma_p$ y $\pi_K$ en motor sólido}{Sensibilidad térmica sigma_p y pi_K en motor sólido}}
+\begin{studiumworked}{P15. Sensibilidad térmica $\sigma_p$ y $\pi_K$ en motor sólido · Intermedio}
+\textbf{Enunciado.} Un propulsante sólido tiene sensibilidad de velocidad de regresión a la temperatura inicial $\sigma_p=0{,}002$ K$^{-1}$ y exponente $n=0{,}42$. A temperatura de referencia $T_{i,\mathrm{ref}}=20^\circ$C el motor opera a $p_c=6{,}0$ MPa. Determine la sensibilidad de presión $\pi_K$ y estime la presión de cámara en los extremos operativos de $-20^\circ$C y $+50^\circ$C.
 
-\textbf{Datos.} Exponente local: $0.354$; Razón de área activa: $1.29$; Razón de garganta: $1.02$.
+\textbf{Datos.} Sensibilidad térmica de rb: $0{,}002\,\mathrm{1/K}$; Exponente de presión: $0{,}42$; Presión de referencia: $6{,}000000\times10^{6}\,\mathrm{Pa}$.
 
-\textbf{Incógnitas.} Cocientes de presión, regresión, masa y empuje.
+\textbf{Incógnitas.} pi\_K, pc(-20 C) y pc(+50 C).
 
-\textbf{Hipótesis.} Cuasiestacionario; descarga ahogada. Propiedades y CF fijos; ejemplo normalizado sin asignación a propulsante real.
+\textbf{Hipótesis.} Relación $K_n$, $\rho_p$ y $c^*$ constantes en el rango térmico. Modelo exponencial $\pi_K = \sigma_p/(1-n)$ constante en el intervalo.
 
-\textbf{Modelo físico.} Equilibrio de generación y descarga.
-\[\rho_pA_br_{ref}(p_c/p_{ref})^n=p_cA_t/c^*\]
-\[P^{1-n}=\frac{A_{b,2}/A_{b,1}}{A_{t,2}/A_{t,1}}\]
-\[P=(\alpha/\tau)^{1/(1-n)},\quad r_{b,2}/r_{b,1}=P^n\]
-\[\dot m_2/\dot m_1=P\tau,\quad F_2/F_1=P\tau\ (C_F\ fijo)\]
+\textbf{Modelo físico.} Sensibilidad del equilibrio de cámara frente a $T_i$.
+\[\pi_K = \left(\frac{1}{p_c}\frac{\partial p_c}{\partial T_i}\right)_{K_n} = \frac{\sigma_p}{1-n}\]
+\[p_c(T_i) = p_{c,\mathrm{ref}}\exp\!\left[\pi_K(T_i-T_{i,\mathrm{ref}})\right]\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0.354}=1.29/1.02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
-\item Sustituir da $P=1.438396$. La regresión aumenta por un factor $P^n=1.137337$. El caudal generado cambia por $\alpha P^n=1.467164$.
-\item La descarga produce independientemente $P\tau=1.467164$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
+\item Dividiendo $\sigma_p$ por $1-n=0{,}58$ resulta $\pi_K=0{,}003448276$ K$^{-1}$ (0,3448276\,\% por kelvin).
+\item En frío ($\Delta T=-40$ K) la presión cae a $p_c(-20^\circ\mathrm{C})=5{,}226953$ MPa.
+\item En caliente ($\Delta T=+30$ K) la presión asciende a $p_c(+50^\circ\mathrm{C})=6{,}653931$ MPa, lo que supone una relación caliente/frío de 1.273004.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P15.tex}
-\textbf{Resultados.} $p_2/p_1=1.438396$; $r_{b,2}/r_{b,1}=1.137337$; $\dot m_2/\dot m_1=F_2/F_1=1.467164$.
+\textbf{Resultados.} $\pi_K=0{,}003448276$ K$^{-1}$; $p_c(-20^\circ\mathrm{C})=5{,}226953$ MPa; $p_c(+50^\circ\mathrm{C})=6{,}653931$ MPa.
 
-\textbf{Interpretación.} El aumento de garganta compensa parte del efecto de área activa. La hipótesis de CF fijo es adicional y podría fallar si cambia la expansión o presión ambiente.
+\textbf{Interpretación.} El almacenamiento térmico extremo condiciona el diseño estructural de la carcasa (caso caliente, presión máxima) y el empuje mínimo al despegue (caso frío, mayor tiempo de combustión).
 
-\textbf{Comprobación.} El cierre $\alpha P^n=P\tau$ se verifica por ambas rutas. Todos los cocientes son adimensionales. Para $\alpha=\tau=1$ se recupera equilibrio inicial.
+\textbf{Comprobación.} Verificar que el factor $1/(1-n)$ amplifica $\pi_K$ respecto a $\sigma_p$ y que el producto $p_c\cdot t_b$ permanece aproximadamente proporcional al impulso total invariante.
 
-\textbf{Límites.} No se incluye almacenamiento, erosión predictiva, cinética de superficie ni inestabilidad acústica. Un exponente local no es una garantía de estabilidad real.
+\textbf{Límites.} En algunos propulsantes de doble base $\sigma_p$ varía con la temperatura y la presión.
 \end{studiumworked}
-\section{P16. Superficie y garganta variables: modelo normalizado}
-\begin{studiumworked}{P16. Superficie y garganta variables: modelo normalizado · Intermedio}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0.356$. Entre dos estados el área activa se multiplica por $1.3$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\section{P16. Geometría de grano cilíndrico perforado y fracción volumétrica}
+\begin{studiumworked}{P16. Geometría de grano cilíndrico perforado y fracción volumétrica · Intermedio}
+\textbf{Enunciado.} Un grano sólido cilíndrico de longitud $L=1{,}4$ m, radio exterior $R=0{,}22$ m y canal circular interno $r_0=0{,}07$ m tiene ambos extremos inhibidos y la superficie exterior pegada a la carcasa. Con $\rho_p=1750$ kg/m$^3$ y velocidad media de regresión $\overline{r}_b=8{,}5$ mm/s, calcule el espesor de quemado (\emph{web}), las áreas inicial y final, la relación de progresividad, la fracción de carga volumétrica, la masa de propulsante y el tiempo estimado de combustión.
 
-\textbf{Datos.} Exponente local: $0.356$; Razón de área activa: $1.3$; Razón de garganta: $1.02$.
+\textbf{Datos.} Radio exterior: $0{,}22\,\mathrm{m}$; Radio canal interno: $0{,}07\,\mathrm{m}$; Longitud grano: $1{,}4\,\mathrm{m}$; Densidad: $1750\,\mathrm{kg/m^3}$.
 
-\textbf{Incógnitas.} Cocientes de presión, regresión, masa y empuje.
+\textbf{Incógnitas.} web, Ab0, Abf, VLF, mp y tb.
 
-\textbf{Hipótesis.} Cuasiestacionario; descarga ahogada. Propiedades y CF fijos; ejemplo normalizado sin asignación a propulsante real.
+\textbf{Hipótesis.} Combustión paralela en capas según la ley de Piobert; extremos perfectamente inhibidos. Velocidad media de regresión conocida como estimación de tiempo de quemado.
 
-\textbf{Modelo físico.} Equilibrio de generación y descarga.
-\[\rho_pA_br_{ref}(p_c/p_{ref})^n=p_cA_t/c^*\]
-\[P^{1-n}=\frac{A_{b,2}/A_{b,1}}{A_{t,2}/A_{t,1}}\]
-\[P=(\alpha/\tau)^{1/(1-n)},\quad r_{b,2}/r_{b,1}=P^n\]
-\[\dot m_2/\dot m_1=P\tau,\quad F_2/F_1=P\tau\ (C_F\ fijo)\]
+\textbf{Modelo físico.} Geometría de regresión radial hacia el exterior.
+\[w=R-r_0,\quad A_b(r)=2\pi r L,\quad \frac{A_{b,\mathrm{f}}}{A_{b,0}}=\frac{R}{r_0}\]
+\[\mathrm{VLF}=\frac{R^2-r_0^2}{R^2},\quad m_p=\rho_p \pi(R^2-r_0^2)L,\quad t_b\approx \frac{w}{\overline{r}_b}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0.356}=1.3/1.02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
-\item Sustituir da $P=1.457392$. La regresión aumenta por un factor $P^n=1.143492$. El caudal generado cambia por $\alpha P^n=1.48654$.
-\item La descarga produce independientemente $P\tau=1.48654$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
+\item El espesor de quemado es $w=R-r_0=0{,}15$ m. Las áreas inicial y final valen $A_{b,0}=0{,}6157522$ m$^2$ y $A_{b,\mathrm{f}}=1{,}935221$ m$^2$, dando una progresividad $A_{b,\mathrm{f}}/A_{b,0}=3{,}142857$.
+\item La fracción de carga volumétrica es $\mathrm{VLF}=0{,}8987603$ y la masa de propulsante resulta $m_p=334{,}8152$ kg.
+\item El tiempo estimado de combustión es $t_b=w/\overline{r}_b=17{,}64706$ s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P16.tex}
-\textbf{Resultados.} $p_2/p_1=1.457392$; $r_{b,2}/r_{b,1}=1.143492$; $\dot m_2/\dot m_1=F_2/F_1=1.48654$.
+\textbf{Resultados.} $w=0{,}15$ m; $A_{b,\mathrm{f}}/A_{b,0}=3{,}142857$; $\mathrm{VLF}=0{,}8987603$; $m_p=334{,}8152$ kg; $t_b=17{,}64706$ s.
 
-\textbf{Interpretación.} El aumento de garganta compensa parte del efecto de área activa. La hipótesis de CF fijo es adicional y podría fallar si cambia la expansión o presión ambiente.
+\textbf{Interpretación.} Al crecer el perímetro del canal, la combustión es fuertemente progresiva (la presión aumenta durante el quemado); para lograr una curva neutra se emplean secciones en estrella o ranuras longitudinales.
 
-\textbf{Comprobación.} El cierre $\alpha P^n=P\tau$ se verifica por ambas rutas. Todos los cocientes son adimensionales. Para $\alpha=\tau=1$ se recupera equilibrio inicial.
+\textbf{Comprobación.} Comprobar que la integral $\int_{r_0}^R 2\pi r L\,dr$ coincide exactamente con el volumen de propulsante $V_p$.
 
-\textbf{Límites.} No se incluye almacenamiento, erosión predictiva, cinética de superficie ni inestabilidad acústica. Un exponente local no es una garantía de estabilidad real.
+\textbf{Límites.} Ignora la variación de $r_b$ con la presión creciente y el volumen de residuos no quemados (\emph{slivers}).
 \end{studiumworked}
-\section{P17. Superficie y garganta variables: modelo normalizado}
-\begin{studiumworked}{P17. Superficie y garganta variables: modelo normalizado · Avanzado}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0.358$. Entre dos estados el área activa se multiplica por $1.31$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\section{P17. Dimensionamiento preliminar de carcasa cilíndrica a presión}
+\begin{studiumworked}{P17. Dimensionamiento preliminar de carcasa cilíndrica a presión · Avanzado}
+\textbf{Enunciado.} La carcasa cilíndrica de un motor sólido de diámetro medio $D=0{,}65$ m y longitud cilíndrica $L=2{,}4$ m soporta una presión máxima esperada $p_{\max}=9$ MPa. Se construye en acero de alta resistencia ($\sigma_y=1250$ MPa, $\rho_m=7850$ kg/m$^3$) con factor de seguridad $\mathrm{FS}=1{,}35$. Determine el espesor mínimo de pared cilíndrica, las tensiones circunferencial y longitudinal en operación, y la masa estructural estimada incluyendo dos fondos semiesféricos de espesor $t/2$.
 
-\textbf{Datos.} Exponente local: $0.358$; Razón de área activa: $1.31$; Razón de garganta: $1.02$.
+\textbf{Datos.} Presión máxima: $9{,}000000\times10^{6}\,\mathrm{Pa}$; Diámetro medio: $0{,}65\,\mathrm{m}$; Longitud cilíndrica: $2{,}4\,\mathrm{m}$; Límite elástico: $1{,}250000\times10^{9}\,\mathrm{Pa}$; Factor seguridad: $1{,}35$.
 
-\textbf{Incógnitas.} Cocientes de presión, regresión, masa y empuje.
+\textbf{Incógnitas.} t, tensiones y masa de carcasa.
 
-\textbf{Hipótesis.} Cuasiestacionario; descarga ahogada. Propiedades y CF fijos; ejemplo normalizado sin asignación a propulsante real.
+\textbf{Hipótesis.} Recipiente de pared delgada ($t\ll R$), régimen elástico lineal y carga puramente de presión interna. Se desprecian aberturas de tobera, bridas y aislante térmico interno.
 
-\textbf{Modelo físico.} Equilibrio de generación y descarga.
-\[\rho_pA_br_{ref}(p_c/p_{ref})^n=p_cA_t/c^*\]
-\[P^{1-n}=\frac{A_{b,2}/A_{b,1}}{A_{t,2}/A_{t,1}}\]
-\[P=(\alpha/\tau)^{1/(1-n)},\quad r_{b,2}/r_{b,1}=P^n\]
-\[\dot m_2/\dot m_1=P\tau,\quad F_2/F_1=P\tau\ (C_F\ fijo)\]
+\textbf{Modelo físico.} Teoría de membrana en cilindros y esferas.
+\[\sigma_\theta=\frac{p_{\max} R}{t},\quad \sigma_z=\frac{p_{\max} R}{2t},\quad t=\frac{\mathrm{FS}\,p_{\max} R}{\sigma_y}\]
+\[m_{\mathrm{carc}}=\rho_m\left(2\pi R L t + 4\pi R^2 \tfrac{t}{2}\right)\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0.358}=1.31/1.02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
-\item Sustituir da $P=1.476623$. La regresión aumenta por un factor $P^n=1.149737$. El caudal generado cambia por $\alpha P^n=1.506156$.
-\item La descarga produce independientemente $P\tau=1.506156$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
+\item El espesor mínimo por tensión circunferencial es $t=3{,}159$ mm, cumpliendo $t/R=0{,}00972\ll 0{,}1$ (pared delgada).
+\item A la presión máxima operativa, $\sigma_\theta=925{,}9259$ MPa y $\sigma_z=462{,}963$ MPa.
+\item La masa del tramo cilíndrico es $121{,}5329\,\mathrm{kg}$ y la de los dos fondos semiesféricos $16{,}45758\,\mathrm{kg}$, totalizando $m_{\mathrm{carc}}=137{,}9904$ kg.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P17.tex}
-\textbf{Resultados.} $p_2/p_1=1.476623$; $r_{b,2}/r_{b,1}=1.149737$; $\dot m_2/\dot m_1=F_2/F_1=1.506156$.
+\textbf{Resultados.} $t=3{,}159$ mm; $\sigma_\theta=925{,}9259$ MPa; $m_{\mathrm{carc}}=137{,}9904$ kg.
 
-\textbf{Interpretación.} El aumento de garganta compensa parte del efecto de área activa. La hipótesis de CF fijo es adicional y podría fallar si cambia la expansión o presión ambiente.
+\textbf{Interpretación.} En una esfera la tensión de membrana es la mitad que la circunferencial de un cilindro del mismo radio, permitiendo reducir a la mitad el espesor teórico de los fondos.
 
-\textbf{Comprobación.} El cierre $\alpha P^n=P\tau$ se verifica por ambas rutas. Todos los cocientes son adimensionales. Para $\alpha=\tau=1$ se recupera equilibrio inicial.
+\textbf{Comprobación.} Comprobar que $\sigma_y/\sigma_\theta = \mathrm{FS} = 1{,}35$ exactamente y que el criterio de von Mises ($\sigma_{\mathrm{vM}}=\frac{\sqrt{3}}{2}\sigma_\theta$) deja un margen adicional.
 
-\textbf{Límites.} No se incluye almacenamiento, erosión predictiva, cinética de superficie ni inestabilidad acústica. Un exponente local no es una garantía de estabilidad real.
+\textbf{Límites.} En diseño real deben sumarse boquillas, soldaduras, cargas de vuelo (flexión/compresión) y el recubrimiento aislante EPDM.
 \end{studiumworked}
-\section{P18. Superficie y garganta variables: modelo normalizado}
-\begin{studiumworked}{P18. Superficie y garganta variables: modelo normalizado · De examen}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0.36$. Entre dos estados el área activa se multiplica por $1.32$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\section{P18. Erosión de garganta y caída de presión en grano neutro}
+\begin{studiumworked}{P18. Erosión de garganta y caída de presión en grano neutro · De examen}
+\textbf{Enunciado.} Un motor sólido de combustión neutra ($A_b$ constante) parte con garganta de grafito de diámetro $D_{t,0}=60$ mm y presión $p_{c,0}=5{,}5$ MPa ($n=0{,}40$). Durante $t_b=45$ s la garganta se erosiona radialmente a ritmo medio $0{,}18$ mm/s. Calcule el diámetro final $D_{t,\mathrm{f}}$, la relación de áreas de garganta $\tau=A_{t,\mathrm{f}}/A_{t,0}$, la presión final $p_{c,\mathrm{f}}$ y la relación de empuje final respecto al inicial (con $C_F$ constante).
 
-\textbf{Datos.} Exponente local: $0.36$; Razón de área activa: $1.32$; Razón de garganta: $1.02$.
+\textbf{Datos.} Diámetro inicial: $0{,}06\,\mathrm{m}$; Tasa erosión radial: $1{,}800000\times10^{-4}\,\mathrm{m/s}$; Duración: $45\,\mathrm{s}$; Exponente: $0{,}4$.
 
-\textbf{Incógnitas.} Cocientes de presión, regresión, masa y empuje.
+\textbf{Incógnitas.} Dtf, tau, pcf y Ff/F0.
 
-\textbf{Hipótesis.} Cuasiestacionario; descarga ahogada. Propiedades y CF fijos; ejemplo normalizado sin asignación a propulsante real.
+\textbf{Hipótesis.} Combustión neutra, propiedades termoquímicas y $C_F$ constantes. Erosión radial uniforme en la sección de garganta.
 
-\textbf{Modelo físico.} Equilibrio de generación y descarga.
-\[\rho_pA_br_{ref}(p_c/p_{ref})^n=p_cA_t/c^*\]
-\[P^{1-n}=\frac{A_{b,2}/A_{b,1}}{A_{t,2}/A_{t,1}}\]
-\[P=(\alpha/\tau)^{1/(1-n)},\quad r_{b,2}/r_{b,1}=P^n\]
-\[\dot m_2/\dot m_1=P\tau,\quad F_2/F_1=P\tau\ (C_F\ fijo)\]
+\textbf{Modelo físico.} Equilibrio de presión con garganta creciente.
+\[D_{t,\mathrm{f}}=D_{t,0}+2\dot r_{\mathrm{er}}t_b,\quad \tau=\left(\frac{D_{t,\mathrm{f}}}{D_{t,0}}\right)^2\]
+\[\frac{p_{c,\mathrm{f}}}{p_{c,0}}=\tau^{-1/(1-n)},\quad \frac{F_{\mathrm{f}}}{F_0}=\frac{p_{c,\mathrm{f}}A_{t,\mathrm{f}}}{p_{c,0}A_{t,0}}=\tau^{-n/(1-n)}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Dividir los equilibrios elimina los parámetros dimensionales comunes. Queda $P^{1-0.36}=1.32/1.02$. Se despeja elevando a $1/(1-n)$, porque $n<1$.
-\item Sustituir da $P=1.496094$. La regresión aumenta por un factor $P^n=1.156073$. El caudal generado cambia por $\alpha P^n=1.526016$.
-\item La descarga produce independientemente $P\tau=1.526016$, igual al caudal generado. Con $C_F$ fijo, $F=C_Fp_cA_t$ da el mismo factor de empuje; usar sólo $P$ omitiría el cambio de garganta.
+\item El diámetro final de garganta es $D_{t,\mathrm{f}}=76{,}2$ mm, aumentando el área por un factor $\tau=1{,}6129$.
+\item Con $1/(1-n)=1{,}6667$, la presión cae a $p_{c,\mathrm{f}}=2{,}479421$ MPa ($p_{c,\mathrm{f}}/p_{c,0}=0{,}4508038$).
+\item El empuje varía como $F_{\mathrm{f}}/F_0=\tau^{-n/(1-n)}=0{,}7271015$: cae menos que la presión porque el mayor área de garganta compensa parcialmente el descenso de $p_c$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P18.tex}
-\textbf{Resultados.} $p_2/p_1=1.496094$; $r_{b,2}/r_{b,1}=1.156073$; $\dot m_2/\dot m_1=F_2/F_1=1.526016$.
+\textbf{Resultados.} $D_{t,\mathrm{f}}=76{,}2$ mm; $\tau=1{,}6129$; $p_{c,\mathrm{f}}=2{,}479421$ MPa; $F_{\mathrm{f}}/F_0=0{,}7271015$.
 
-\textbf{Interpretación.} El aumento de garganta compensa parte del efecto de área activa. La hipótesis de CF fijo es adicional y podría fallar si cambia la expansión o presión ambiente.
+\textbf{Interpretación.} La erosión reduce $K_n$, deprimiendo la presión de cámara y la relación de expansión efectiva $A_e/A_t$, por lo que se emplean insertos refractarios de carbono--carbono o tungsteno.
 
-\textbf{Comprobación.} El cierre $\alpha P^n=P\tau$ se verifica por ambas rutas. Todos los cocientes son adimensionales. Para $\alpha=\tau=1$ se recupera equilibrio inicial.
+\textbf{Comprobación.} Comprobar $P\tau = \tau^{-n/(1-n)} = {num(Fratio)}$ por ambas rutas.
 
-\textbf{Límites.} No se incluye almacenamiento, erosión predictiva, cinética de superficie ni inestabilidad acústica. Un exponente local no es una garantía de estabilidad real.
+\textbf{Límites.} En un motor real la erosión reduce también $\varepsilon$ y modifica $C_F$ ligeramente.
 \end{studiumworked}
 \chapter{Bloque 4. Motores de propulsante líquido}
 \section{P19. Dos corrientes, duración y volumen almacenado}
 \begin{studiumworked}{P19. Dos corrientes, duración y volumen almacenado · Básico}
-\textbf{Enunciado.} Un sistema académico de dos líquidos consume $6.1\,\mathrm{kg/s}$ durante $101\,\mathrm{s}$, con relación másica oxidante/combustible $2.82$. A sus estados de referencia, las densidades son 1100 y 850 kg/m$^3$. Determine caudales separados, masas consumidas, volúmenes y densidad equivalente.
+\textbf{Enunciado.} Un sistema académico de dos líquidos consume $6{,}1\,\mathrm{kg/s}$ durante $101\,\mathrm{s}$, con relación másica oxidante/combustible $2{,}82$. A sus estados de referencia, las densidades son 1100 y 850 kg/m$^3$. Determine caudales separados, masas consumidas, volúmenes y densidad equivalente.
 
-\textbf{Datos.} Caudal total: $6.1\,\mathrm{kg/s}$; Relación de mezcla: $2.82$; Duración: $101\,\mathrm{s}$; Densidad oxidante: $1100\,\mathrm{kg/m^3}$; Densidad combustible: $850\,\mathrm{kg/m^3}$.
+\textbf{Datos.} Caudal total: $6{,}1\,\mathrm{kg/s}$; Relación de mezcla: $2{,}82$; Duración: $101\,\mathrm{s}$; Densidad oxidante: $1100\,\mathrm{kg/m^3}$; Densidad combustible: $850\,\mathrm{kg/m^3}$.
 
 \textbf{Incógnitas.} Caudales, masas y volúmenes.
 
@@ -596,25 +567,25 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[\rho_{eq}=(1+\mathcal R)/(1/\rho_f+\mathcal R/\rho_o)\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Se despeja combustible de $\dot m=(1+\mathcal R)\dot m_f$. Resulta $1.596859\,\mathrm{kg/s}$; multiplicar por la relación da $4.503141\,\mathrm{kg/s}$ de oxidante.
-\item Integrar caudales constantes durante $101\,\mathrm{s}$ da $161.2827\,\mathrm{kg}$ y $454.8173\,\mathrm{kg}$. Dividir por densidades produce $0.1897444\,\mathrm{m^3}$ y $0.4134703\,\mathrm{m^3}$.
-\item La suma de volúmenes es $0.6032146\,\mathrm{m^3}$; dividir la masa total por ese volumen da $1021.361\,\mathrm{kg/m^3}$. No se ha promediado aritméticamente densidades.
+\item Se despeja combustible de $\dot m=(1+\mathcal R)\dot m_f$. Resulta $1{,}596859\,\mathrm{kg/s}$; multiplicar por la relación da $4{,}503141\,\mathrm{kg/s}$ de oxidante.
+\item Integrar caudales constantes durante $101\,\mathrm{s}$ da $161{,}2827\,\mathrm{kg}$ y $454{,}8173\,\mathrm{kg}$. Dividir por densidades produce $0{,}1897444\,\mathrm{m^3}$ y $0{,}4134703\,\mathrm{m^3}$.
+\item La suma de volúmenes es $0{,}6032146\,\mathrm{m^3}$; dividir la masa total por ese volumen da $1021{,}361\,\mathrm{kg/m^3}$. No se ha promediado aritméticamente densidades.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P19.tex}
-\textbf{Resultados.} $\dot m_f=1.596859$ kg/s; $\dot m_o=4.503141$ kg/s; $V_p=0.6032146$ m$^3$; $\rho_{eq}=1021.361$ kg/m$^3$.
+\textbf{Resultados.} $\dot m_f=1{,}596859$ kg/s; $\dot m_o=4{,}503141$ kg/s; $V_p=0{,}6032146$ m$^3$; $\rho_{eq}=1021{,}361$ kg/m$^3$.
 
 \textbf{Interpretación.} La densidad equivalente es masa dividida por suma de volúmenes separados; no implica mezcla física en un depósito. La relación dada es másica y no coincide con relación volumétrica.
 
-\textbf{Comprobación.} Los caudales suman $6.1\,\mathrm{kg/s}$ y su cociente es $2.82$. La densidad equivalente queda entre ambas densidades positivas.
+\textbf{Comprobación.} Los caudales suman $6{,}1\,\mathrm{kg/s}$ y su cociente es $2{,}82$. La densidad equivalente queda entre ambas densidades positivas.
 
 \textbf{Límites.} No se predice combustión ni prestación. Si la mezcla o caudal varían, cada corriente se integra de forma independiente.
 \end{studiumworked}
 \section{P20. Pared y refrigerante: cierre térmico}
 \begin{studiumworked}{P20. Pared y refrigerante: cierre térmico · Básico}
-\textbf{Enunciado.} Una pared plana académica tiene espesor 1.50 mm y $k=18$ W/(m K). El gas tiene $T_{aw}=1144$ K y $h_g=2020$ W/(m$^2$ K); el refrigerante, 290 K y $h_l=5000$ W/(m$^2$ K). Para área 0.012 m$^2$, caudal 0.15 kg/s y $c_p=2200$ J/(kg K), obtenga flujo, temperaturas de caras y aumento térmico del refrigerante.
+\textbf{Enunciado.} Una pared plana académica tiene espesor 1,50 mm y $k=18$ W/(m K). El gas tiene $T_{aw}=1144$ K y $h_g=2020$ W/(m$^2$ K); el refrigerante, 290 K y $h_l=5000$ W/(m$^2$ K). Para área 0,012 m$^2$, caudal 0,15 kg/s y $c_p=2200$ J/(kg K), obtenga flujo, temperaturas de caras y aumento térmico del refrigerante.
 
-\textbf{Datos.} Convección gas: $2020\,\mathrm{W\,m^{-2}\,K^{-1}}$; Convección líquido: $5000\,\mathrm{W\,m^{-2}\,K^{-1}}$; Espesor: $0.0015\,\mathrm{m}$; Conductividad: $18\,\mathrm{W\,m^{-1}\,K^{-1}}$; Recuperación: $1144\,\mathrm{K}$; Refrigerante: $290\,\mathrm{K}$.
+\textbf{Datos.} Convección gas: $2020\,\mathrm{W/(m^2\,K)}$; Convección líquido: $5000\,\mathrm{W/(m^2\,K)}$; Espesor: $0{,}0015\,\mathrm{m}$; Conductividad: $18\,\mathrm{W/(m\,K)}$; Recuperación: $1144\,\mathrm{K}$; Refrigerante: $290\,\mathrm{K}$.
 
 \textbf{Incógnitas.} q, temperaturas de pared y potencia.
 
@@ -626,25 +597,25 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[\dot Q=q^{\prime\prime}A,\quad \Delta T_l=\dot Q/(\dot m_lc_{p,l})\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Las resistencias suman $7.783828\times10^{-4}\,\mathrm{m^2K/W}$. Dividir el salto $854\,\mathrm{K}$ da $1.097146\times10^{6}\,\mathrm{W/m^2}$.
-\item La caída del lado gas es $543.1418\,\mathrm{K}$, la de pared $91.42887\,\mathrm{K}$ y la del refrigerante $219.4293\,\mathrm{K}$. Así las caras quedan a $600.8582\,\mathrm{K}$ y $509.4293\,\mathrm{K}$.
-\item Multiplicar por área da $13165.76\,\mathrm{W}$. El balance del refrigerante produce $\Delta T=13165.76/(0.15\cdot2200)=39.89624$ K. Esa subida pequeña se compara con el salto gas-líquido para valorar la temperatura representativa inicial.
+\item Las resistencias suman $7{,}783828\times10^{-4}\,\mathrm{m^2K/W}$. Dividir el salto $854\,\mathrm{K}$ da $1{,}097146\times10^{6}\,\mathrm{W/m^2}$.
+\item La caída del lado gas es $543{,}1418\,\mathrm{K}$, la de pared $91{,}42887\,\mathrm{K}$ y la del refrigerante $219{,}4293\,\mathrm{K}$. Así las caras quedan a $600{,}8582\,\mathrm{K}$ y $509{,}4293\,\mathrm{K}$.
+\item Multiplicar por área da $13165{,}76\,\mathrm{W}$. El balance del refrigerante produce $\Delta T=13165{,}76/(0{,}15\cdot2200)=39{,}89624$ K. Esa subida pequeña se compara con el salto gas-líquido para valorar la temperatura representativa inicial.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P20.tex}
-\textbf{Resultados.} $q^{\prime\prime}=1.097146\times10^{6}$ W/m$^2$; $T_{wg}=600.8582$ K; $T_{wl}=509.4293$ K; $\Delta T_l=39.89624$ K.
+\textbf{Resultados.} $q^{\prime\prime}=1{,}097146\times10^{6}$ W/m$^2$; $T_{wg}=600{,}8582$ K; $T_{wl}=509{,}4293$ K; $\Delta T_l=39{,}89624$ K.
 
 \textbf{Interpretación.} Las temperaturas metálicas se calculan entre las del gas y líquido. La potencia total y la temperatura local de pared son restricciones distintas.
 
-\textbf{Comprobación.} $h_g(T_{aw}-T_{wg})=k(T_{wg}-T_{wl})/\delta=h_l(T_{wl}-T_l)=1.097146\times10^{6}$ W/m$^2$. El calor absorbido coincide con $\dot m c_p\Delta T$.
+\textbf{Comprobación.} $h_g(T_{aw}-T_{wg})=k(T_{wg}-T_{wl})/\delta=h_l(T_{wl}-T_l)=1{,}097146\times10^{6}$ W/m$^2$. El calor absorbido coincide con $\dot m c_p\Delta T$.
 
 \textbf{Límites.} No se comprueban ebullición, resistencia del material ni geometría de un motor; si la subida del líquido fuese grande, habría que resolver la variación axial.
 \end{studiumworked}
 \section{P21. Demanda de bomba y cierre de eje}
 \begin{studiumworked}{P21. Demanda de bomba y cierre de eje · Intermedio}
-\textbf{Enunciado.} Una bomba académica eleva presión en $1.66\,\mathrm{MPa}$ para caudal $4.3\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0.72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0.80 y transmisión 0.95. Halle potencia demandada y caudal de turbina para equilibrio de eje.
+\textbf{Enunciado.} Una bomba académica eleva presión en $1{,}66\,\mathrm{MPa}$ para caudal $4{,}3\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0.72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0,80 y transmisión 0.95. Halle potencia demandada y caudal de turbina para equilibrio de eje.
 
-\textbf{Datos.} Caudal líquido: $4.3\,\mathrm{kg/s}$; Salto presión: $1.660000\times10^{6}\,\mathrm{Pa}$; Densidad: $1000\,\mathrm{kg/m^3}$; Rendimiento bomba: $0.72$.
+\textbf{Datos.} Caudal líquido: $4{,}3\,\mathrm{kg/s}$; Salto presión: $1{,}660000\times10^{6}\,\mathrm{Pa}$; Densidad: $1000\,\mathrm{kg/m^3}$; Rendimiento bomba: $0{,}72$.
 
 \textbf{Incógnitas.} Potencia y caudal de turbina.
 
@@ -656,116 +627,113 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[\dot m_t=P_p/(\eta_m\eta_t\Delta h_{is})\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item El trabajo hidráulico ideal es $1660\,\mathrm{J/kg}$; dividir por 0.72 aumenta la demanda a $2305.556\,\mathrm{J/kg}$. Multiplicar por caudal produce $9913.889\,\mathrm{W}$.
-\item El salto útil entregado al eje por kg de gas de turbina es $0.95\cdot0.80\cdot220000=1.672000\times10^{5}$ J/kg. Dividir la demanda por ese valor da $0.05929359\,\mathrm{kg/s}$.
+\item El trabajo hidráulico ideal es $1660\,\mathrm{J/kg}$; dividir por 0,72 aumenta la demanda a $2305{,}556\,\mathrm{J/kg}$. Multiplicar por caudal produce $9913{,}889\,\mathrm{W}$.
+\item El salto útil entregado al eje por kg de gas de turbina es $0{,}95\cdot0.80\cdot220000=1{,}672000\times10^{5}$ J/kg. Dividir la demanda por ese valor da $0{,}05929359\,\mathrm{kg/s}$.
 \item El salto se convirtió de kJ/kg a J/kg antes de sustituir. El rendimiento de bomba divide la demanda y el de turbina multiplica la capacidad: invertirlos permitiría obtener trabajo útil mayor que el disponible.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P21.tex}
-\textbf{Resultados.} $P_p=9913.889$ W; $\dot m_t=0.05929359$ kg/s.
+\textbf{Resultados.} $P_p=9913{,}889$ W; $\dot m_t=0{,}05929359$ kg/s.
 
 \textbf{Interpretación.} El balance energético cierra un eje idealizado, pero todavía faltan presiones que permitan la expansión y el destino de la corriente de turbina.
 
-\textbf{Comprobación.} $0.95\dot m_t0.80\Delta h_{is}=9913.889$ W. Todos los rendimientos están entre cero y uno, y potencia tiene dimensión de trabajo por tiempo.
+\textbf{Comprobación.} $0{,}95\dot m_t0.80\Delta h_{is}=9913{,}889$ W. Todos los rendimientos están entre cero y uno, y potencia tiene dimensión de trabajo por tiempo.
 
 \textbf{Límites.} No se comprueba cavitación, velocidad de giro, resistencia ni cierre completo de un ciclo de motor.
 \end{studiumworked}
-\section{P22. Dos corrientes, duración y volumen almacenado}
-\begin{studiumworked}{P22. Dos corrientes, duración y volumen almacenado · Intermedio}
-\textbf{Enunciado.} Un sistema académico de dos líquidos consume $6.4\,\mathrm{kg/s}$ durante $104\,\mathrm{s}$, con relación másica oxidante/combustible $2.88$. A sus estados de referencia, las densidades son 1100 y 850 kg/m$^3$. Determine caudales separados, masas consumidas, volúmenes y densidad equivalente.
+\section{P22. Dimensionamiento de placa inyectora de propulsante líquido}
+\begin{studiumworked}{P22. Dimensionamiento de placa inyectora de propulsante líquido · Intermedio}
+\textbf{Enunciado.} Una cámara de propulsante líquido opera a $p_c=4{,}5$ MPa con caída de presión en inyectores fijada en el 18\,\% de $p_c$ para desacoplar oscilaciones acústicas. Se inyectan $\dot m_o=16$ kg/s de oxidante ($\rho_o=1140$ kg/m$^3$) y $\dot m_f=6{,}4$ kg/s de combustible ($\rho_f=810$ kg/m$^3$) a través de orificios con $C_d=0{,}72$. Calcule $\Delta p_{\mathrm{iny}}$, las áreas totales de inyección $A_o$ y $A_f$, el número aproximado de orificios si $d_o=2{,}2$ mm y $d_f=1{,}8$ mm, y las velocidades medias de chorro.
 
-\textbf{Datos.} Caudal total: $6.4\,\mathrm{kg/s}$; Relación de mezcla: $2.88$; Duración: $104\,\mathrm{s}$; Densidad oxidante: $1100\,\mathrm{kg/m^3}$; Densidad combustible: $850\,\mathrm{kg/m^3}$.
+\textbf{Datos.} Presión cámara: $4{,}500000\times10^{6}\,\mathrm{Pa}$; Caudal oxidante: $16\,\mathrm{kg/s}$; Caudal combustible: $6{,}4\,\mathrm{kg/s}$; Coeficiente descarga: $0{,}72$.
 
-\textbf{Incógnitas.} Caudales, masas y volúmenes.
+\textbf{Incógnitas.} dp\_iny, Ao, Af, No, Nf y velocidades.
 
-\textbf{Hipótesis.} Régimen constante y sólo dos corrientes. Densidades de referencia constantes; no se incluyen espacio de gas, estructura ni reservas.
+\textbf{Hipótesis.} Flujo incompresible estacionario a través de orificios cortos sin cavitación. Misma caída de presión nominal en ambos colectores.
 
-\textbf{Modelo físico.} Conservación de masa y volumen de líquidos separados.
-\[\dot m_f=\dot m/(1+\mathcal R),\quad \dot m_o=\mathcal R\dot m_f\]
-\[m_i=\dot m_it,\quad V_i=m_i/\rho_i\]
-\[\rho_{eq}=(1+\mathcal R)/(1/\rho_f+\mathcal R/\rho_o)\]
+\textbf{Modelo físico.} Ecuación de descarga hidráulica de orificios.
+\[\dot m_i = C_d A_i \sqrt{2\rho_i\Delta p_{\mathrm{iny}}},\quad N_i = \frac{A_i}{\pi d_i^2/4}\]
+\[v_i = \frac{\dot m_i}{\rho_i A_i} = C_d\sqrt{\frac{2\Delta p_{\mathrm{iny}}}{\rho_i}}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Se despeja combustible de $\dot m=(1+\mathcal R)\dot m_f$. Resulta $1.649485\,\mathrm{kg/s}$; multiplicar por la relación da $4.750515\,\mathrm{kg/s}$ de oxidante.
-\item Integrar caudales constantes durante $104\,\mathrm{s}$ da $171.5464\,\mathrm{kg}$ y $494.0536\,\mathrm{kg}$. Dividir por densidades produce $0.2018193\,\mathrm{m^3}$ y $0.4491396\,\mathrm{m^3}$.
-\item La suma de volúmenes es $0.6509589\,\mathrm{m^3}$; dividir la masa total por ese volumen da $1022.492\,\mathrm{kg/m^3}$. No se ha promediado aritméticamente densidades.
+\item La caída de presión en inyector es $\Delta p_{\mathrm{iny}}=0{,}18\,p_c=810$ kPa.
+\item Despejando áreas se obtienen $A_o=5{,}171036$ cm$^2$ y $A_f=2{,}453847$ cm$^2$, equivalentes a unos 136 orificios de oxidante y 96 de combustible.
+\item Las velocidades efectivas en la salida son $v_o=27{,}14173$ m/s y $v_f=32{,}19938$ m/s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P22.tex}
-\textbf{Resultados.} $\dot m_f=1.649485$ kg/s; $\dot m_o=4.750515$ kg/s; $V_p=0.6509589$ m$^3$; $\rho_{eq}=1022.492$ kg/m$^3$.
+\textbf{Resultados.} $\Delta p_{\mathrm{iny}}=810$ kPa; $A_o=5{,}171036$ cm$^2$ (136 orif.); $A_f=2{,}453847$ cm$^2$ (96 orif.).
 
-\textbf{Interpretación.} La densidad equivalente es masa dividida por suma de volúmenes separados; no implica mezcla física en un depósito. La relación dada es másica y no coincide con relación volumétrica.
+\textbf{Interpretación.} Imponer $\Delta p_{\mathrm{iny}}/p_c$ entre 15\,\% y 25\,\% frena el acoplamiento chugging entre la alimentación y la cámara, aunque aumenta la presión exigida a bombas o depósitos.
 
-\textbf{Comprobación.} Los caudales suman $6.4\,\mathrm{kg/s}$ y su cociente es $2.88$. La densidad equivalente queda entre ambas densidades positivas.
+\textbf{Comprobación.} Comprobar $C_d\sqrt{2\Delta p/\rho_o} = {num(Cd*math.sqrt(2*dp/rhoo))}$ m/s coincide con $\dot m_o/(\rho_o A_o)$.
 
-\textbf{Límites.} No se predice combustión ni prestación. Si la mezcla o caudal varían, cada corriente se integra de forma independiente.
+\textbf{Límites.} No incluye verificación de cavitación en los orificios ni criterios de atomización por número de Weber.
 \end{studiumworked}
-\section{P23. Demanda de bomba y cierre de eje}
-\begin{studiumworked}{P23. Demanda de bomba y cierre de eje · Avanzado}
-\textbf{Enunciado.} Una bomba académica eleva presión en $1.7\,\mathrm{MPa}$ para caudal $4.5\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0.72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0.80 y transmisión 0.95. Halle potencia demandada y caudal de turbina para equilibrio de eje.
+\section{P23. Presurización por gas inerte (helio): masa y volumen de botella}
+\begin{studiumworked}{P23. Presurización por gas inerte (helio): masa y volumen de botella · Avanzado}
+\textbf{Enunciado.} Un sistema alimentado por presión expulsa un volumen total de propulsante $V_p=1{,}35$ m$^3$ manteniendo una presión en depósitos $p_t=2{,}6$ MPa. El gas presurizante es helio ($\gamma=1{,}667$, $R_g=2077{,}1$ J/(kg K)) almacenado inicialmente a $p_0=28{,}0$ MPa y $T_0=295$ K. Bajo expansión adiabática sin transferencia de calor a las paredes, calcule la masa de helio necesaria $m_g$, el volumen de la botella $V_0$ y compárelo con el límite isotérmico.
 
-\textbf{Datos.} Caudal líquido: $4.5\,\mathrm{kg/s}$; Salto presión: $1.700000\times10^{6}\,\mathrm{Pa}$; Densidad: $1000\,\mathrm{kg/m^3}$; Rendimiento bomba: $0.72$.
+\textbf{Datos.} Presión depósitos: $2{,}600000\times10^{6}\,\mathrm{Pa}$; Volumen propulsante: $1{,}35\,\mathrm{m^3}$; Presión botella: $2{,}800000\times10^{7}\,\mathrm{Pa}$; Temperatura inicial: $295\,\mathrm{K}$.
 
-\textbf{Incógnitas.} Potencia y caudal de turbina.
+\textbf{Incógnitas.} m\_g y V\_0 adiabático frente a isotérmico.
 
-\textbf{Hipótesis.} Líquido incompresible; régimen estacionario. Rendimientos definidos respecto al mismo balance; sin otros auxiliares.
+\textbf{Hipótesis.} Gas ideal sin disolución en el propulsante, sin transferencia de calor ni colapso de gas por enfriamiento criogénico. Presión final en botella igual a $p_t$ (regulador sin caída mínima residual).
 
-\textbf{Modelo físico.} Trabajo de presión y potencia de eje.
-\[w_p=\Delta p/(\rho\eta_p),\quad P_p=\dot m w_p\]
-\[P_t=\eta_m\dot m_t\eta_t\Delta h_{is}\]
-\[\dot m_t=P_p/(\eta_m\eta_t\Delta h_{is})\]
+\textbf{Modelo físico.} Balance de energía del sistema abierto botella + depósito.
+\[m_{g,\mathrm{ad}} = \frac{p_t V_p}{R_g T_0}\frac{\gamma}{1 - p_t/p_0},\qquad V_0 = \frac{m_{g,\mathrm{ad}} R_g T_0}{p_0}\]
+\[m_{g,\mathrm{iso}} = \frac{p_t V_p}{R_g T_0}\frac{1}{1 - p_t/p_0}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item El trabajo hidráulico ideal es $1700\,\mathrm{J/kg}$; dividir por 0.72 aumenta la demanda a $2361.111\,\mathrm{J/kg}$. Multiplicar por caudal produce $10625\,\mathrm{W}$.
-\item El salto útil entregado al eje por kg de gas de turbina es $0.95\cdot0.80\cdot220000=1.672000\times10^{5}$ J/kg. Dividir la demanda por ese valor da $0.06354665\,\mathrm{kg/s}$.
-\item El salto se convirtió de kJ/kg a J/kg antes de sustituir. El rendimiento de bomba divide la demanda y el de turbina multiplica la capacidad: invertirlos permitiría obtener trabajo útil mayor que el disponible.
+\item El factor de aprovechamiento de botella es $1-p_t/p_0=0{,}9071429$. En régimen adiabático se requieren $m_{g,\mathrm{ad}}=10{,}52659$ kg de helio.
+\item El volumen de botella correspondiente a $28$ MPa y $295$ K es $V_0=0{,}230361$ m$^3$ (230,361 litros).
+\item En el límite isotérmico la masa bajaría a $m_{g,\mathrm{iso}}=6{,}31469$ kg, un factor $\gamma=1{,}667$ menor porque la expansión adiabática enfría el gas en la botella.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P23.tex}
-\textbf{Resultados.} $P_p=10625$ W; $\dot m_t=0.06354665$ kg/s.
+\textbf{Resultados.} $m_{g,\mathrm{ad}}=10{,}52659$ kg; $V_0=0{,}230361$ m$^3$; $m_{g,\mathrm{iso}}=6{,}31469$ kg.
 
-\textbf{Interpretación.} El balance energético cierra un eje idealizado, pero todavía faltan presiones que permitan la expansión y el destino de la corriente de turbina.
+\textbf{Interpretación.} El helio minimiza la masa de gas gracias a su bajísima masa molar ($R_g$ muy alto), pero su elevado $\gamma$ acentúa el enfriamiento adiabático durante la descarga.
 
-\textbf{Comprobación.} $0.95\dot m_t0.80\Delta h_{is}=10625$ W. Todos los rendimientos están entre cero y uno, y potencia tiene dimensión de trabajo por tiempo.
+\textbf{Comprobación.} Comprobar $m_{g,\mathrm{ad}}/m_{g,\mathrm{iso}}=\gamma=1{,}667$ y que $V_0 < V_p$.
 
-\textbf{Límites.} No se comprueba cavitación, velocidad de giro, resistencia ni cierre completo de un ciclo de motor.
+\textbf{Límites.} Un diseño real incorpora presión residual de regulador, factor de compresibilidad $Z>1$ del helio a 28 MPa y calentamiento o enfriamiento por contacto con los propulsantes.
 \end{studiumworked}
-\section{P24. Pared y refrigerante: cierre térmico}
-\begin{studiumworked}{P24. Pared y refrigerante: cierre térmico · De examen}
-\textbf{Enunciado.} Una pared plana académica tiene espesor 1.50 mm y $k=18$ W/(m K). El gas tiene $T_{aw}=1152$ K y $h_g=2060$ W/(m$^2$ K); el refrigerante, 290 K y $h_l=5000$ W/(m$^2$ K). Para área 0.012 m$^2$, caudal 0.15 kg/s y $c_p=2200$ J/(kg K), obtenga flujo, temperaturas de caras y aumento térmico del refrigerante.
+\section{P24. \texorpdfstring{Ciclo de generador de gas: penalización de $I_{sp}$ efectivo}{Ciclo de generador de gas: penalización de I_sp efectivo}}
+\begin{studiumworked}{P24. Ciclo de generador de gas: penalización de $I_{sp}$ efectivo · De examen}
+\textbf{Enunciado.} Un motor de propulsante líquido de ciclo abierto (generador de gas) quema $\dot m_{\mathrm{cam}}=160$ kg/s en la cámara principal con $I_{sp,\mathrm{cam}}=325$ s, mientras que $\dot m_{\mathrm{gg}}=6$ kg/s alimentan la turbina de la turbobomba y se descargan por un escape auxiliar con $I_{sp,\mathrm{gg}}=115$ s. Calcule el caudal total, el empuje total, el impulso específico efectivo del conjunto y la penalización porcentual respecto a un ciclo cerrado ideal.
 
-\textbf{Datos.} Convección gas: $2060\,\mathrm{W\,m^{-2}\,K^{-1}}$; Convección líquido: $5000\,\mathrm{W\,m^{-2}\,K^{-1}}$; Espesor: $0.0015\,\mathrm{m}$; Conductividad: $18\,\mathrm{W\,m^{-1}\,K^{-1}}$; Recuperación: $1152\,\mathrm{K}$; Refrigerante: $290\,\mathrm{K}$.
+\textbf{Datos.} Caudal cámara: $160\,\mathrm{kg/s}$; Isp cámara: $325\,\mathrm{s}$; Caudal generador gas: $6\,\mathrm{kg/s}$; Isp escape turbina: $115\,\mathrm{s}$.
 
-\textbf{Incógnitas.} q, temperaturas de pared y potencia.
+\textbf{Incógnitas.} md\_tot, F\_tot, Isp\_eff y penalización.
 
-\textbf{Hipótesis.} Estacionario unidimensional, propiedades constantes. Sin radiación ni almacenamiento; temperatura de refrigerante representativa.
+\textbf{Hipótesis.} Descargas axiales alineadas; régimen estacionario. Comparación directa frente a igual $I_{sp,\mathrm{cam}}$ sin pérdidas de derivación.
 
-\textbf{Modelo físico.} Resistencias térmicas y balance de entalpía.
-\[q^{\prime\prime}=(T_{aw}-T_l)/(1/h_g+\delta/k+1/h_l)\]
-\[T_{wg}=T_{aw}-q^{\prime\prime}/h_g,\quad T_{wl}=T_l+q^{\prime\prime}/h_l\]
-\[\dot Q=q^{\prime\prime}A,\quad \Delta T_l=\dot Q/(\dot m_lc_{p,l})\]
+\textbf{Modelo físico.} Ponderación másica de impulsos específicos.
+\[F_{\mathrm{tot}} = g_0(\dot m_{\mathrm{cam}} I_{sp,\mathrm{cam}} + \dot m_{\mathrm{gg}} I_{sp,\mathrm{gg}})\]
+\[I_{sp,\mathrm{ef}} = \frac{\dot m_{\mathrm{cam}} I_{sp,\mathrm{cam}} + \dot m_{\mathrm{gg}} I_{sp,\mathrm{gg}}}{\dot m_{\mathrm{cam}}+\dot m_{\mathrm{gg}}}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Las resistencias suman $7.687702\times10^{-4}\,\mathrm{m^2K/W}$. Dividir el salto $862\,\mathrm{K}$ da $1.121271\times10^{6}\,\mathrm{W/m^2}$.
-\item La caída del lado gas es $544.3065\,\mathrm{K}$, la de pared $93.43928\,\mathrm{K}$ y la del refrigerante $224.2543\,\mathrm{K}$. Así las caras quedan a $607.6935\,\mathrm{K}$ y $514.2543\,\mathrm{K}$.
-\item Multiplicar por área da $13455.26\,\mathrm{W}$. El balance del refrigerante produce $\Delta T=13455.26/(0.15\cdot2200)=40.7735$ K. Esa subida pequeña se compara con el salto gas-líquido para valorar la temperatura representativa inicial.
+\item El caudal total es $\dot m_{\mathrm{tot}}=166$ kg/s (el generador de gas consume el 3,614458\,\% del propulsante).
+\item El empuje principal es $509{,}9458\,\mathrm{kN}$ y el auxiliar $6{,}766589\,\mathrm{kN}$, sumando $F_{\mathrm{tot}}=516{,}7124$ kN.
+\item El impulso específico efectivo desciende a $I_{sp,\mathrm{ef}}=317{,}4096$ s, una penalización del 2,335496\,\% frente a un ciclo de combustión escalonada donde todo el gas expande por la tobera principal.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P24.tex}
-\textbf{Resultados.} $q^{\prime\prime}=1.121271\times10^{6}$ W/m$^2$; $T_{wg}=607.6935$ K; $T_{wl}=514.2543$ K; $\Delta T_l=40.7735$ K.
+\textbf{Resultados.} $F_{\mathrm{tot}}=516{,}7124$ kN; $I_{sp,\mathrm{ef}}=317{,}4096$ s (-2,335496\,\%).
 
-\textbf{Interpretación.} Las temperaturas metálicas se calculan entre las del gas y líquido. La potencia total y la temperatura local de pared son restricciones distintas.
+\textbf{Interpretación.} El ciclo de generador de gas sacrifica entre un 1\,\% y un 4\,\% de $I_{sp}$ a cambio de menor presión en bombas, desarrollo más sencillo y menor riesgo mecánico que la combustión escalonada.
 
-\textbf{Comprobación.} $h_g(T_{aw}-T_{wg})=k(T_{wg}-T_{wl})/\delta=h_l(T_{wl}-T_l)=1.121271\times10^{6}$ W/m$^2$. El calor absorbido coincide con $\dot m c_p\Delta T$.
+\textbf{Comprobación.} Verificar que $I_{sp,\mathrm{gg}} < I_{sp,\mathrm{ef}} < I_{sp,\mathrm{cam}}$.
 
-\textbf{Límites.} No se comprueban ebullición, resistencia del material ni geometría de un motor; si la subida del líquido fuese grande, habría que resolver la variación axial.
+\textbf{Límites.} En un motor real la comparación con ciclo cerrado también depende de la presión de cámara alcanzable y la masa seca de las turbobombas.
 \end{studiumworked}
 \chapter{Bloque 5. Propulsión eléctrica}
 \section{P25. Potencia, empuje y duración de maniobra}
 \begin{studiumworked}{P25. Potencia, empuje y duración de maniobra · Básico}
-\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2280\,\mathrm{W}$ con rendimiento cinético 0.60 y escape axial uniforme a $20700\,\mathrm{m/s}$. Funciona $38700\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2280\,\mathrm{W}$ con rendimiento cinético 0,60 y escape axial uniforme a $20700\,\mathrm{m/s}$. Funciona $38700\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
 
-\textbf{Datos.} Potencia eléctrica: $2280\,\mathrm{W}$; Rendimiento cinético: $0.6$; Rapidez uniforme: $20700\,\mathrm{m/s}$; Duración: $38700\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
+\textbf{Datos.} Potencia eléctrica: $2280\,\mathrm{W}$; Rendimiento cinético: $0{,}6$; Rapidez uniforme: $20700\,\mathrm{m/s}$; Duración: $38700\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
 
 \textbf{Incógnitas.} Prestaciones instantáneas e integradas.
 
@@ -777,175 +745,165 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[m_p=\dot mt,\quad I=Ft,\quad \Delta v=v_e\ln[m_0/(m_0-m_p)]\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La potencia dirigida es $1368\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6.385213\times10^{-6}$ kg/s y multiplicar por velocidad produce $0.1321739\,\mathrm{N}$.
-\item La conversión convencional da $I_{sp}=2110.813$ s. En el intervalo se consumen $0.2471078\,\mathrm{kg}$ y el impulso es $5115.13\,\mathrm{N s}$. La masa final es $449.7529\,\mathrm{kg}$, positiva.
-\item La integración de masa variable da $11.37008\,\mathrm{m/s}$. La aproximación $I/m_0=11.36696$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
-\item Al duplicar rapidez, el empuje baja a $0.06608696\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
+\item La potencia dirigida es $1368\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6{,}385213\times10^{-6}$ kg/s y multiplicar por velocidad produce $0{,}1321739\,\mathrm{N}$.
+\item La conversión convencional da $I_{sp}=2110{,}813$ s. En el intervalo se consumen $0{,}2471078\,\mathrm{kg}$ y el impulso es $5115{,}13\,\mathrm{N s}$. La masa final es $449{,}7529\,\mathrm{kg}$, positiva.
+\item La integración de masa variable da $11{,}37008\,\mathrm{m/s}$. La aproximación $I/m_0=11{,}36696$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
+\item Al duplicar rapidez, el empuje baja a $0{,}06608696\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P25.tex}
-\textbf{Resultados.} $F=0.1321739$ N; $\dot m=6.385213\times10^{-6}$ kg/s; $m_p=0.2471078$ kg; $\Delta v=11.37008$ m/s.
+\textbf{Resultados.} $F=0{,}1321739$ N; $\dot m=6{,}385213\times10^{-6}$ kg/s; $m_p=0{,}2471078$ kg; $\Delta v=11{,}37008$ m/s.
 
 \textbf{Interpretación.} El impulso específico alto reduce consumo dentro del modelo, pero la potencia limita fuerza. La masa del sistema eléctrico sigue incluida en la masa inicial del vehículo.
 
-\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1368$ W y $I=m_pv_e=5115.13$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
+\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1368$ W y $I=m_pv_e=5115{,}13$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
 
 \textbf{Límites.} No incluye gravedad, variación de potencia, divergencia, masa variable de otros consumibles ni trayectoria orbital real.
 \end{studiumworked}
-\section{P26. Potencia, empuje y duración de maniobra}
-\begin{studiumworked}{P26. Potencia, empuje y duración de maniobra · Básico}
-\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2320\,\mathrm{W}$ con rendimiento cinético 0.60 y escape axial uniforme a $20800\,\mathrm{m/s}$. Funciona $38800\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+\section{P26. Propulsor electrotérmico (arcjet): calentamiento y expansión}
+\begin{studiumworked}{P26. Propulsor electrotérmico (arcjet): calentamiento y expansión · Básico}
+\textbf{Enunciado.} Un propulsor electrotérmico académico recibe $P_{el}=1800$ W con eficiencia de transferencia térmica $\eta_{th}=0{,}72$, calentando $\dot m=0{,}5$ g/s de gas ($c_p=3200$ J/(kg K)) desde $T_{\mathrm{in}}=300$ K. El gas se expande en vacío con rendimiento de conversión entálpica en tobera $\eta_n=0{,}82$. Determine la temperatura total alcanzada $T_0$, la velocidad de escape $v_e$, el empuje, el impulso específico y el rendimiento global $\eta_o$.
 
-\textbf{Datos.} Potencia eléctrica: $2320\,\mathrm{W}$; Rendimiento cinético: $0.6$; Rapidez uniforme: $20800\,\mathrm{m/s}$; Duración: $38800\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
+\textbf{Datos.} Potencia eléctrica: $1800\,\mathrm{W}$; Eficiencia térmica: $0{,}72$; Caudal: $5{,}000000\times10^{-4}\,\mathrm{kg/s}$; Calor específico: $3200\,\mathrm{J/(kg\,K)}$.
 
-\textbf{Incógnitas.} Prestaciones instantáneas e integradas.
+\textbf{Incógnitas.} T0, ve, F, Isp y eta\_o.
 
-\textbf{Hipótesis.} Haz axial monocinético, sin presión de salida. Potencia, velocidad y rendimiento constantes; masa consumida positiva menor que m0.
+\textbf{Hipótesis.} Gas caloríficamente perfecto sin disociación explícita; expansión a vacío completa con pérdida global $\eta_n$. Temperatura inicial despreciable en energía frente al aporte eléctrico, incluida explícitamente en $T_0$.
 
-\textbf{Modelo físico.} Energía cinética, momento y masa variable.
-\[P_j=\eta P_{el}=\dot m v_e^2/2,\quad F=\dot m v_e\]
-\[F=2\eta P_{el}/v_e,\quad \dot m=2\eta P_{el}/v_e^2\]
-\[m_p=\dot mt,\quad I=Ft,\quad \Delta v=v_e\ln[m_0/(m_0-m_p)]\]
+\textbf{Modelo físico.} Balance térmico y expansión entálpica.
+\[T_0 = T_{\mathrm{in}} + \frac{\eta_{th}P_{el}}{\dot m c_p},\qquad v_e = \sqrt{2\eta_n c_p T_0}\]
+\[F=\dot m v_e,\quad I_{sp}=\frac{v_e}{g_0},\quad \eta_o=\frac{\tfrac{1}{2}\dot m v_e^2}{P_{el}}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La potencia dirigida es $1392\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6.434911\times10^{-6}$ kg/s y multiplicar por velocidad produce $0.1338462\,\mathrm{N}$.
-\item La conversión convencional da $I_{sp}=2121.01$ s. En el intervalo se consumen $0.2496746\,\mathrm{kg}$ y el impulso es $5193.231\,\mathrm{N s}$. La masa final es $449.7503\,\mathrm{kg}$, positiva.
-\item La integración de masa variable da $11.54372\,\mathrm{m/s}$. La aproximación $I/m_0=11.54051$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
-\item Al duplicar rapidez, el empuje baja a $0.06692308\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
+\item La potencia térmica transferida al flujo es $1296\,\mathrm{W}$, elevando la temperatura de remanso a $T_0=1110$ K.
+\item La velocidad de escape en vacío resulta $v_e=2413{,}562$ m/s ($I_{sp}=246{,}1148$ s).
+\item El empuje es $F=1{,}206781$ N y el rendimiento global $\eta_o=0{,}8090667$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P26.tex}
-\textbf{Resultados.} $F=0.1338462$ N; $\dot m=6.434911\times10^{-6}$ kg/s; $m_p=0.2496746$ kg; $\Delta v=11.54372$ m/s.
+\textbf{Resultados.} $T_0=1110$ K; $v_e=2413{,}562$ m/s; $F=1{,}206781$ N; $I_{sp}=246{,}1148$ s; $\eta_o=0{,}8090667$.
 
-\textbf{Interpretación.} El impulso específico alto reduce consumo dentro del modelo, pero la potencia limita fuerza. La masa del sistema eléctrico sigue incluida en la masa inicial del vehículo.
+\textbf{Interpretación.} Los propulsores electrotérmicos ofrecen relaciones empuje/potencia mayores que los iónicos, pero su $I_{sp}$ queda limitado por las pérdidas por congelación química y la temperatura admisible en electrodos y paredes.
 
-\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1392$ W y $I=m_pv_e=5193.231$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
+\textbf{Comprobación.} Comprobar $\eta_o = \eta_n(\eta_{th} + \dot m c_p T_{\mathrm{in}}/P_{el})$ y que el balance energético cierra.
 
-\textbf{Límites.} No incluye gravedad, variación de potencia, divergencia, masa variable de otros consumibles ni trayectoria orbital real.
+\textbf{Límites.} En arcjets reales la ionización, disociación y flujo viscoso en gargantas milimétricas reducen el rendimiento efectivo.
 \end{studiumworked}
-\section{P27. Potencia, empuje y duración de maniobra}
-\begin{studiumworked}{P27. Potencia, empuje y duración de maniobra · Intermedio}
-\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2360\,\mathrm{W}$ con rendimiento cinético 0.60 y escape axial uniforme a $20900\,\mathrm{m/s}$. Funciona $38900\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+\section{P27. Propulsor electrostático iónico de xenón y límite de Child--Langmuir}
+\begin{studiumworked}{P27. Propulsor electrostático iónico de xenón y límite de Child--Langmuir · Intermedio}
+\textbf{Enunciado.} Un motor iónico de rejillas acelera iones Xe$^+$ ($m_i=131{,}293$ u) con un voltaje de haz $V_b=1250$ V y corriente $I_b=1{,}8$ A. La utilización de propulsante es $\eta_u=0{,}88$, el factor de divergencia axial $\lambda=0{,}97$ y la separación entre rejillas $d=1{,}2$ mm. Calcule la velocidad iónica $v_i$, el empuje $F$, el $I_{sp}$, la potencia del haz y la densidad de corriente límite de carga espacial de Child--Langmuir $j_{\mathrm{CL}}$.
 
-\textbf{Datos.} Potencia eléctrica: $2360\,\mathrm{W}$; Rendimiento cinético: $0.6$; Rapidez uniforme: $20900\,\mathrm{m/s}$; Duración: $38900\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
+\textbf{Datos.} Voltaje de haz: $1250\,\mathrm{V}$; Corriente de haz: $1{,}8\,\mathrm{A}$; Utilización: $0{,}88$; Separación rejillas: $0{,}0012\,\mathrm{m}$.
 
-\textbf{Incógnitas.} Prestaciones instantáneas e integradas.
+\textbf{Incógnitas.} vi, F, Isp, P\_beam y j\_CL.
 
-\textbf{Hipótesis.} Haz axial monocinético, sin presión de salida. Potencia, velocidad y rendimiento constantes; masa consumida positiva menor que m0.
+\textbf{Hipótesis.} Iones monocargados, emisión fría sin velocidad inicial y geometría plana 1D para Child--Langmuir. Sin iones doblemente cargados ni pérdida por intercambio de carga.
 
-\textbf{Modelo físico.} Energía cinética, momento y masa variable.
-\[P_j=\eta P_{el}=\dot m v_e^2/2,\quad F=\dot m v_e\]
-\[F=2\eta P_{el}/v_e,\quad \dot m=2\eta P_{el}/v_e^2\]
-\[m_p=\dot mt,\quad I=Ft,\quad \Delta v=v_e\ln[m_0/(m_0-m_p)]\]
+\textbf{Modelo físico.} Aceleración electrostática y ley de Child--Langmuir.
+\[v_i=\sqrt{\frac{2qV_b}{m_i}},\quad \dot m_i=\frac{I_b m_i}{q},\quad F=\lambda\dot m_i v_i\]
+\[j_{\mathrm{CL}}=\frac{4}{9}\varepsilon_0\sqrt{\frac{2q}{m_i}}\frac{V_b^{3/2}}{d^2}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La potencia dirigida es $1416\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6.483368\times10^{-6}$ kg/s y multiplicar por velocidad produce $0.1355024\,\mathrm{N}$.
-\item La conversión convencional da $I_{sp}=2131.207$ s. En el intervalo se consumen $0.252203\,\mathrm{kg}$ y el impulso es $5271.043\,\mathrm{N s}$. La masa final es $449.7478\,\mathrm{kg}$, positiva.
-\item La integración de masa variable da $11.71671\,\mathrm{m/s}$. La aproximación $I/m_0=11.71343$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
-\item Al duplicar rapidez, el empuje baja a $0.0677512\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
+\item La velocidad de los iones acelerados es $v_i=42862{,}73$ m/s y el caudal iónico $\dot m_i=2{,}449361$ mg/s (total $2{,}783365\,\mathrm{mg/s}$).
+\item El empuje resulta $F=101{,}8367$ mN, el impulso específico $I_{sp}=3730{,}9$ s y la potencia del haz $P_b=I_b V_b=2250$ W.
+\item La densidad límite de Child--Langmuir para $d=1{,}2$ mm es $j_{\mathrm{CL}}=146{,}4177$ A/m$^2$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P27.tex}
-\textbf{Resultados.} $F=0.1355024$ N; $\dot m=6.483368\times10^{-6}$ kg/s; $m_p=0.252203$ kg; $\Delta v=11.71671$ m/s.
+\textbf{Resultados.} $v_i=42862{,}73$ m/s; $F=101{,}8367$ mN; $I_{sp}=3730{,}9$ s; $j_{\mathrm{CL}}=146{,}4177$ A/m$^2$.
 
-\textbf{Interpretación.} El impulso específico alto reduce consumo dentro del modelo, pero la potencia limita fuerza. La masa del sistema eléctrico sigue incluida en la masa inicial del vehículo.
+\textbf{Interpretación.} El límite de carga espacial de Child--Langmuir restringe la densidad de empuje de los motores iónicos de rejillas, obligando a diámetros de haz amplios para elevar el empuje.
 
-\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1416$ W y $I=m_pv_e=5271.043$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
+\textbf{Comprobación.} Comprobar que $\tfrac{1}{2}\dot m_i v_i^2 = I_b V_b = {num(Pbeam)}$ W exactamente.
 
-\textbf{Límites.} No incluye gravedad, variación de potencia, divergencia, masa variable de otros consumibles ni trayectoria orbital real.
+\textbf{Límites.} En rejillas reales la transparencia geométrica y la tensión negativa de la rejilla aceleradora modifican la corriente máxima extraíble.
 \end{studiumworked}
-\section{P28. Potencia, empuje y duración de maniobra}
-\begin{studiumworked}{P28. Potencia, empuje y duración de maniobra · Intermedio}
-\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2400\,\mathrm{W}$ con rendimiento cinético 0.60 y escape axial uniforme a $21000\,\mathrm{m/s}$. Funciona $39000\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+\section{P28. Propulsor de efecto Hall (HET): empuje y relación empuje/potencia}
+\begin{studiumworked}{P28. Propulsor de efecto Hall (HET): empuje y relación empuje/potencia · Intermedio}
+\textbf{Enunciado.} Un propulsor de efecto Hall de xenón opera con tensión de descarga $V_d=300$ V, corriente $I_d=4{,}5$ A, caudal másico anódico $\dot m_a=4{,}8$ mg/s y rendimiento anódico global $\eta_a=0{,}52$. Determine la potencia de descarga, la velocidad efectiva, el empuje, el impulso específico y la relación empuje/potencia en mN/kW.
 
-\textbf{Datos.} Potencia eléctrica: $2400\,\mathrm{W}$; Rendimiento cinético: $0.6$; Rapidez uniforme: $21000\,\mathrm{m/s}$; Duración: $39000\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
+\textbf{Datos.} Tensión descarga: $300\,\mathrm{V}$; Corriente descarga: $4{,}5\,\mathrm{A}$; Caudal anódico: $4{,}800000\times10^{-6}\,\mathrm{kg/s}$; Rendimiento anódico: $0{,}52$.
 
-\textbf{Incógnitas.} Prestaciones instantáneas e integradas.
+\textbf{Incógnitas.} Pd, ve, F, Isp y F/P.
 
-\textbf{Hipótesis.} Haz axial monocinético, sin presión de salida. Potencia, velocidad y rendimiento constantes; masa consumida positiva menor que m0.
+\textbf{Hipótesis.} Flujo estacionario en canal anular cuasineutro (sin límite de Child--Langmuir). Caudal de cátodo y potencia de bobinas magnéticas no incluidos en el balance anódico.
 
-\textbf{Modelo físico.} Energía cinética, momento y masa variable.
-\[P_j=\eta P_{el}=\dot m v_e^2/2,\quad F=\dot m v_e\]
-\[F=2\eta P_{el}/v_e,\quad \dot m=2\eta P_{el}/v_e^2\]
-\[m_p=\dot mt,\quad I=Ft,\quad \Delta v=v_e\ln[m_0/(m_0-m_p)]\]
+\textbf{Modelo físico.} Balance global de propulsor de plasma cuasineutro.
+\[P_d = V_d I_d,\qquad v_e = \sqrt{\frac{2\eta_a P_d}{\dot m_a}}\]
+\[F = \dot m_a v_e = \sqrt{2\eta_a P_d \dot m_a},\qquad I_{sp}=\frac{v_e}{g_0}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La potencia dirigida es $1440\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6.530612\times10^{-6}$ kg/s y multiplicar por velocidad produce $0.1371429\,\mathrm{N}$.
-\item La conversión convencional da $I_{sp}=2141.404$ s. En el intervalo se consumen $0.2546939\,\mathrm{kg}$ y el impulso es $5348.571\,\mathrm{N s}$. La masa final es $449.7453\,\mathrm{kg}$, positiva.
-\item La integración de masa variable da $11.88908\,\mathrm{m/s}$. La aproximación $I/m_0=11.88571$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
-\item Al duplicar rapidez, el empuje baja a $0.06857143\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
+\item La potencia de descarga es $P_d=V_d I_d=1350$ W.
+\item La velocidad efectiva vale $v_e=17102{,}63$ m/s ($I_{sp}=1743{,}983$ s) y el empuje $F=82{,}09263$ mN.
+\item La relación empuje/potencia resulta $F/P_d=60{,}80936$ mN/kW, superior a la de un motor iónico de mayor $I_{sp}$.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P28.tex}
-\textbf{Resultados.} $F=0.1371429$ N; $\dot m=6.530612\times10^{-6}$ kg/s; $m_p=0.2546939$ kg; $\Delta v=11.88908$ m/s.
+\textbf{Resultados.} $P_d=1350$ W; $F=82{,}09263$ mN; $I_{sp}=1743{,}983$ s; $F/P_d=60{,}80936$ mN/kW.
 
-\textbf{Interpretación.} El impulso específico alto reduce consumo dentro del modelo, pero la potencia limita fuerza. La masa del sistema eléctrico sigue incluida en la masa inicial del vehículo.
+\textbf{Interpretación.} Al mantenerse el plasma eléctricamente cuasineutro en la zona de aceleración, el propulsor Hall supera la restricción de Child--Langmuir y alcanza mayor densidad de empuje en el rango de 1500--2500 s.
 
-\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1440$ W y $I=m_pv_e=5348.571$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
+\textbf{Comprobación.} Comprobar $F v_e / (2 P_d) = \eta_a = 0{,}52$ exactamente.
 
-\textbf{Límites.} No incluye gravedad, variación de potencia, divergencia, masa variable de otros consumibles ni trayectoria orbital real.
+\textbf{Límites.} Para el balance de sistema completo debe añadirse el caudal del cátodo neutralizador (5--10\,\%) y las pérdidas de la unidad PPU.
 \end{studiumworked}
-\section{P29. Potencia, empuje y duración de maniobra}
-\begin{studiumworked}{P29. Potencia, empuje y duración de maniobra · Avanzado}
-\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2440\,\mathrm{W}$ con rendimiento cinético 0.60 y escape axial uniforme a $21100\,\mathrm{m/s}$. Funciona $39100\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+\section{P29. Propulsor electromagnético MPD: ley de Maecker}
+\begin{studiumworked}{P29. Propulsor electromagnético MPD: ley de Maecker · Avanzado}
+\textbf{Enunciado.} Un propulsor magnetoplasmadinámico (MPD) de campo autoinducido tiene relación de radios ánodo/cátodo $r_a/r_c=3{,}6$, opera a una corriente de descarga $I=5000$ A con caudal $\dot m=0{,}7$ g/s y rendimiento global $\eta=0{,}35$. Usando la ecuación de Maecker $F=\frac{\mu_0}{4\pi}\left(\ln\frac{r_a}{r_c}+\frac{3}{4}\right)I^2$, calcule el coeficiente $b$, el empuje electromagnético, la velocidad de escape, el $I_{sp}$ y la potencia eléctrica requerida.
 
-\textbf{Datos.} Potencia eléctrica: $2440\,\mathrm{W}$; Rendimiento cinético: $0.6$; Rapidez uniforme: $21100\,\mathrm{m/s}$; Duración: $39100\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
+\textbf{Datos.} Relación ra/rc: $3{,}6$; Corriente descarga: $5000\,\mathrm{A}$; Caudal: $7{,}000000\times10^{-4}\,\mathrm{kg/s}$; Rendimiento: $0{,}35$.
 
-\textbf{Incógnitas.} Prestaciones instantáneas e integradas.
+\textbf{Incógnitas.} b, F, ve, Isp y Pel.
 
-\textbf{Hipótesis.} Haz axial monocinético, sin presión de salida. Potencia, velocidad y rendimiento constantes; masa consumida positiva menor que m0.
+\textbf{Hipótesis.} Aceleración puramente electromagnética (fuerza de Lorentz $\mathbf{J}\times\mathbf{B}$), despreciando empuje electrotérmico. Corriente por debajo del umbral de inestabilidad (\emph{onset}).
 
-\textbf{Modelo físico.} Energía cinética, momento y masa variable.
-\[P_j=\eta P_{el}=\dot m v_e^2/2,\quad F=\dot m v_e\]
-\[F=2\eta P_{el}/v_e,\quad \dot m=2\eta P_{el}/v_e^2\]
-\[m_p=\dot mt,\quad I=Ft,\quad \Delta v=v_e\ln[m_0/(m_0-m_p)]\]
+\textbf{Modelo físico.} Ley de Maecker de empuje autoinducido.
+\[b=\frac{\mu_0}{4\pi}\left(\ln\frac{r_a}{r_c}+\frac{3}{4}\right),\qquad F=b I^2\]
+\[v_e=\frac{F}{\dot m},\quad P_{el}=\frac{\tfrac{1}{2}\dot m v_e^2}{\eta}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La potencia dirigida es $1464\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6.576672\times10^{-6}$ kg/s y multiplicar por velocidad produce $0.1387678\,\mathrm{N}$.
-\item La conversión convencional da $I_{sp}=2151.601$ s. En el intervalo se consumen $0.2571479\,\mathrm{kg}$ y el impulso es $5425.82\,\mathrm{N s}$. La masa final es $449.7429\,\mathrm{kg}$, positiva.
-\item La integración de masa variable da $12.06082\,\mathrm{m/s}$. La aproximación $I/m_0=12.05738$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
-\item Al duplicar rapidez, el empuje baja a $0.06938389\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
+\item Con $\mu_0/(4\pi)=10^{-7}$ N/A$^2$, el coeficiente geométrico es $b=2{,}030934\times10^{-7}$ N/A$^2$.
+\item El empuje electromagnético alcanza $F=b I^2=5{,}077335$ N, con velocidad de escape $v_e=7253{,}335$ m/s ($I_{sp}=739{,}6343$ s).
+\item La potencia eléctrica demandada es $P_{el}=52{,}61087$ kW (tensión efectiva $V\approx 10{,}52217$ V).
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P29.tex}
-\textbf{Resultados.} $F=0.1387678$ N; $\dot m=6.576672\times10^{-6}$ kg/s; $m_p=0.2571479$ kg; $\Delta v=12.06082$ m/s.
+\textbf{Resultados.} $b=2{,}030934\times10^{-7}$ N/A$^2$; $F=5{,}077335$ N; $I_{sp}=739{,}6343$ s; $P_{el}=52{,}61087$ kW.
 
-\textbf{Interpretación.} El impulso específico alto reduce consumo dentro del modelo, pero la potencia limita fuerza. La masa del sistema eléctrico sigue incluida en la masa inicial del vehículo.
+\textbf{Interpretación.} El escalado cuadrático $F\propto I^2$ permite al MPD procesar potencias de cientos de kilovatios o megavatios en un volumen compacto, siendo candidato para misiones interplanetarias pesadas.
 
-\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1464$ W y $I=m_pv_e=5425.82$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
+\textbf{Comprobación.} Comprobar dimensiones de $\mu_0 I^2$: $(\mathrm{N/A^2})\cdot\mathrm{A^2}=\mathrm{N}$, exacto.
 
-\textbf{Límites.} No incluye gravedad, variación de potencia, divergencia, masa variable de otros consumibles ni trayectoria orbital real.
+\textbf{Límites.} Por encima de la corriente crítica de \emph{onset} aparece erosión severa de electrodos e inestabilidades de plasma.
 \end{studiumworked}
-\section{P30. Potencia, empuje y duración de maniobra}
-\begin{studiumworked}{P30. Potencia, empuje y duración de maniobra · De examen}
-\textbf{Enunciado.} Un propulsor eléctrico académico recibe $2480\,\mathrm{W}$ con rendimiento cinético 0.60 y escape axial uniforme a $21200\,\mathrm{m/s}$. Funciona $39200\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+\section{P30. Transferencia en espiral de bajo empuje (Edelbaum LEO--GEO)}
+\begin{studiumworked}{P30. Transferencia en espiral de bajo empuje (Edelbaum LEO--GEO) · De examen}
+\textbf{Enunciado.} Un satélite de masa inicial $m_0=2200$ kg emplea propulsión eléctrica con $I_{sp}=3000$ s y empuje continuo tangencial $F=0{,}36$ N para ascender en espiral coplanar desde una órbita circular de radio $r_1=6771$ km hasta órbita geoestacionaria ($r_2=42164{,}14$ km). Utilizando el resultado de Edelbaum para espirales cuasicirculares coplanares ($\Delta V=v_1-v_2$), calcule $\Delta V$, la masa de propulsante consumida y la duración de la transferencia en días.
 
-\textbf{Datos.} Potencia eléctrica: $2480\,\mathrm{W}$; Rendimiento cinético: $0.6$; Rapidez uniforme: $21200\,\mathrm{m/s}$; Duración: $39200\,\mathrm{s}$; Masa inicial: $450\,\mathrm{kg}$.
+\textbf{Datos.} Masa inicial: $2200\,\mathrm{kg}$; Impulso específico: $3000\,\mathrm{s}$; Empuje continuo: $0{,}36\,\mathrm{N}$.
 
-\textbf{Incógnitas.} Prestaciones instantáneas e integradas.
+\textbf{Incógnitas.} dV, mp y tiempo en días.
 
-\textbf{Hipótesis.} Haz axial monocinético, sin presión de salida. Potencia, velocidad y rendimiento constantes; masa consumida positiva menor que m0.
+\textbf{Hipótesis.} Empuje tangencial continuo, aceleración muy inferior a la gravedad local y transferencia coplanar sin eclipses. Sin perturbaciones $J_2$ ni degradación de paneles solares en los cinturones de Van Allen.
 
-\textbf{Modelo físico.} Energía cinética, momento y masa variable.
-\[P_j=\eta P_{el}=\dot m v_e^2/2,\quad F=\dot m v_e\]
-\[F=2\eta P_{el}/v_e,\quad \dot m=2\eta P_{el}/v_e^2\]
-\[m_p=\dot mt,\quad I=Ft,\quad \Delta v=v_e\ln[m_0/(m_0-m_p)]\]
+\textbf{Modelo físico.} Aproximación de espiral cuasicircular de Edelbaum y Tsiolkovski.
+\[\Delta V_{\mathrm{esp}} = \sqrt{\frac{\mu}{r_1}} - \sqrt{\frac{\mu}{r_2}}\]
+\[m_p = m_0\left[1-\exp\!\left(-\frac{\Delta V_{\mathrm{esp}}}{g_0 I_{sp}}\right)\right],\qquad t_{\mathrm{tr}}=\frac{m_p}{\dot m}=\frac{m_p\,g_0 I_{sp}}{F}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La potencia dirigida es $1488\,\mathrm{W}$. Despejar del balance de energía da $\dot m=6.621574\times10^{-6}$ kg/s y multiplicar por velocidad produce $0.1403774\,\mathrm{N}$.
-\item La conversión convencional da $I_{sp}=2161.798$ s. En el intervalo se consumen $0.2595657\,\mathrm{kg}$ y el impulso es $5502.792\,\mathrm{N s}$. La masa final es $449.7404\,\mathrm{kg}$, positiva.
-\item La integración de masa variable da $12.23196\,\mathrm{m/s}$. La aproximación $I/m_0=12.22843$ m/s es algo menor porque ignora el incremento de aceleración al reducir masa.
-\item Al duplicar rapidez, el empuje baja a $0.07018868\,\mathrm{N}$ y el caudal a la cuarta parte. No se ha mejorado simultáneamente tiempo de maniobra y consumo.
+\item Las velocidades circulares son $v_1=7672{,}599$ m/s y $v_2=3074{,}661$ m/s, por lo que $\Delta V_{\mathrm{esp}}=4597{,}937$ m/s (superior a los $\approx 3857$ m/s de Hohmann por pérdida gravitatoria en espiral).
+\item Gracias al alto $I_{sp}$, la masa de propulsante es solo $m_p=318{,}3087$ kg (14,46858\,\% de $m_0$).
+\item Con caudal $\dot m=F/(g_0 I_{sp})=12{,}23659$ mg/s, la maniobra dura $t_{\mathrm{tr}}=301{,}0747$ días.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P30.tex}
-\textbf{Resultados.} $F=0.1403774$ N; $\dot m=6.621574\times10^{-6}$ kg/s; $m_p=0.2595657$ kg; $\Delta v=12.23196$ m/s.
+\textbf{Resultados.} $\Delta V=4597{,}937$ m/s; $m_p=318{,}3087$ kg; $t_{\mathrm{tr}}=301{,}0747$ días.
 
-\textbf{Interpretación.} El impulso específico alto reduce consumo dentro del modelo, pero la potencia limita fuerza. La masa del sistema eléctrico sigue incluida en la masa inicial del vehículo.
+\textbf{Interpretación.} La propulsión eléctrica exige más $\Delta V$ que una transferencia impulsiva de Hohmann, pero ahorra una gran fracción de propulsante a costa de tiempos de transferencia de meses.
 
-\textbf{Comprobación.} $Fv_e/2=\eta P_{el}=1488$ W y $I=m_pv_e=5502.792$ N s. Para consumo pequeño, la solución logarítmica tiende a $I/m_0$.
+\textbf{Comprobación.} Comprobar $m_0 - m_p = m_f$ y verificar $c\ln(m_0/m_f) = \Delta V_{\mathrm{esp}}$.
 
-\textbf{Límites.} No incluye gravedad, variación de potencia, divergencia, masa variable de otros consumibles ni trayectoria orbital real.
+\textbf{Límites.} En misiones reales los eclipses terrestres interrumpen el empuje y prolongan la duración real.
 \end{studiumworked}
 \chapter{Bloque 6. Vehículos propulsados por motores cohete}
 \section{P31. Capacidad de una etapa y masa requerida}
@@ -964,13 +922,13 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \[m_{p,req}=m_f[\exp(\Delta v_{req}/c)-1]\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Integrar $dv=-c\,dm/m$ entre las dos masas da $\Delta v=2930\ln(1130/373)=3247.596$ m/s.
-\item La masa consumida inicial es $757\,\mathrm{kg}$ y su fracción $0.6699115$. Para el objetivo distinto se despeja exponenciando el cociente adimensional $1800/2930$.
-\item La nueva masa inicial es $689.4629\,\mathrm{kg}$; restar la masa final da $316.4629\,\mathrm{kg}$ de propulsante. Esa masa no debe sumarse a la masa inicial anterior: corresponde a un presupuesto nuevo con la misma masa final.
+\item Integrar $dv=-c\,dm/m$ entre las dos masas da $\Delta v=2930\ln(1130/373)=3247{,}596$ m/s.
+\item La masa consumida inicial es $757\,\mathrm{kg}$ y su fracción $0{,}6699115$. Para el objetivo distinto se despeja exponenciando el cociente adimensional $1800/2930$.
+\item La nueva masa inicial es $689{,}4629\,\mathrm{kg}$; restar la masa final da $316{,}4629\,\mathrm{kg}$ de propulsante. Esa masa no debe sumarse a la masa inicial anterior: corresponde a un presupuesto nuevo con la misma masa final.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P31.tex}
-\textbf{Resultados.} $\Delta v=3247.596$ m/s; fracción consumida $0.6699115$; $m_{p,req}=316.4629$ kg.
+\textbf{Resultados.} $\Delta v=3247{,}596$ m/s; fracción consumida $0{,}6699115$; $m_{p,req}=316{,}4629$ kg.
 
 \textbf{Interpretación.} El resultado es capacidad ideal, no velocidad orbital ni garantía de lanzamiento. Cambiar masa seca o pérdidas cambiaría el presupuesto inverso.
 
@@ -995,12 +953,12 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \textbf{Desarrollo.}
 \begin{enumerate}
 \item Antes de la primera combustión hay $1123\,\mathrm{kg}$. Al agotarla quedan $433\,\mathrm{kg}$, incluidos $134\,\mathrm{kg}$ secos de esa etapa. Separarla deja $299\,\mathrm{kg}$, que es la masa inicial de segunda.
-\item Al terminar la segunda quedan $105\,\mathrm{kg}$. Los logaritmos son $2450\ln(1123/433)=2334.902$ m/s y $2900\ln(299/105)=3034.801$ m/s.
-\item Sumar da $5369.703\,\mathrm{m/s}$. Usar $299\,\mathrm{kg}$ en el denominador del primer logaritmo daría $6276.924\,\mathrm{m/s}$, un exceso de $907.2207\,\mathrm{m/s}$. Ese exceso atribuye a la separación un efecto propulsivo que el modelo no contiene.
+\item Al terminar la segunda quedan $105\,\mathrm{kg}$. Los logaritmos son $2450\ln(1123/433)=2334{,}902$ m/s y $2900\ln(299/105)=3034{,}801$ m/s.
+\item Sumar da $5369{,}703\,\mathrm{m/s}$. Usar $299\,\mathrm{kg}$ en el denominador del primer logaritmo daría $6276{,}924\,\mathrm{m/s}$, un exceso de $907{,}2207\,\mathrm{m/s}$. Ese exceso atribuye a la separación un efecto propulsivo que el modelo no contiene.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P32.tex}
-\textbf{Resultados.} $\Delta v_1=2334.902$ m/s; $\Delta v_2=3034.801$ m/s; total $5369.703$ m/s.
+\textbf{Resultados.} $\Delta v_1=2334{,}902$ m/s; $\Delta v_2=3034{,}801$ m/s; total $5369{,}703$ m/s.
 
 \textbf{Interpretación.} La segunda etapa acelera una masa inferior gracias al desprendimiento previo. La velocidad no salta al separar masa seca sin impulso.
 
@@ -1010,9 +968,9 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \end{studiumworked}
 \section{P33. Ascenso vertical elemental y duración}
 \begin{studiumworked}{P33. Ascenso vertical elemental y duración · Intermedio}
-\textbf{Enunciado.} Un modelo vertical inicia con masa $435\,\mathrm{kg}$, consume 2 kg/s durante $57\,\mathrm{s}$ y tiene $c=2450$ m/s. Considere gravedad constante $g=9.80665$ m/s$^2$, sin resistencia. Halle empuje, masa final, incremento ideal, contribución gravitatoria e incremento de velocidad. Compruebe empuje-peso inicial.
+\textbf{Enunciado.} Un modelo vertical inicia con masa $435\,\mathrm{kg}$, consume 2 kg/s durante $57\,\mathrm{s}$ y tiene $c=2450$ m/s. Considere gravedad constante $g=9{,}80665$ m/s$^2$, sin resistencia. Halle empuje, masa final, incremento ideal, contribución gravitatoria e incremento de velocidad. Compruebe empuje-peso inicial.
 
-\textbf{Datos.} Masa inicial: $435\,\mathrm{kg}$; Consumo: $2\,\mathrm{kg/s}$; Duración: $57\,\mathrm{s}$; Velocidad efectiva: $2450\,\mathrm{m/s}$; Gravedad del modelo: $9.80665\,\mathrm{m/s^2}$.
+\textbf{Datos.} Masa inicial: $435\,\mathrm{kg}$; Consumo: $2\,\mathrm{kg/s}$; Duración: $57\,\mathrm{s}$; Velocidad efectiva: $2450\,\mathrm{m/s}$; Gravedad del modelo: $9{,}80665\,\mathrm{m/s^2}$.
 
 \textbf{Incógnitas.} Incremento real del modelo y viabilidad inicial.
 
@@ -1025,12 +983,12 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 \textbf{Desarrollo.}
 \begin{enumerate}
 \item La masa final es $435-2(57)=321$ kg, positiva. El empuje es $2450\cdot2=4900$ N.
-\item La integral propulsiva vale $744.567\,\mathrm{m/s}$. La proyección gravitatoria vertical de este caso es $g t_b=558.979$ m/s, por lo que el incremento neto es $185.588\,\mathrm{m/s}$.
-\item Inicialmente $F/(m_0g)=1.148646>1$. La aceleración inicial es $1.457718\,\mathrm{m/s^2}$ y la final $5.458148\,\mathrm{m/s^2}$. Empuje constante no produce aceleración constante.
+\item La integral propulsiva vale $744{,}567\,\mathrm{m/s}$. La proyección gravitatoria vertical de este caso es $g t_b=558{,}979$ m/s, por lo que el incremento neto es $185{,}588\,\mathrm{m/s}$.
+\item Inicialmente $F/(m_0g)=1{,}148646>1$. La aceleración inicial es $1{,}457718\,\mathrm{m/s^2}$ y la final $5{,}458148\,\mathrm{m/s^2}$. Empuje constante no produce aceleración constante.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P33.tex}
-\textbf{Resultados.} $m_f=321$ kg; $\Delta v_{ideal}=744.567$ m/s; $\Delta v_g=558.979$ m/s; $v_b-v_0=185.588$ m/s.
+\textbf{Resultados.} $m_f=321$ kg; $\Delta v_{ideal}=744{,}567$ m/s; $\Delta v_g=558{,}979$ m/s; $v_b-v_0=185{,}588$ m/s.
 
 \textbf{Interpretación.} La duración introduce una diferencia respecto a capacidad ideal. Esta velocidad sigue sin demostrar inserción orbital: el movimiento es vertical y el campo se ha simplificado.
 
@@ -1038,94 +996,91 @@ Este cuaderno añade 36 problemas con datos nuevos. Los niveles son orientativos
 
 \textbf{Límites.} El término gt no es una pérdida gravitatoria universal. No se modela curvatura, rotación, resistencia ni guiado.
 \end{studiumworked}
-\section{P34. Dos etapas: separación sin impulso}
-\begin{studiumworked}{P34. Dos etapas: separación sin impulso · Intermedio}
-\textbf{Enunciado.} Un vehículo ideal lleva carga de 65 kg. La primera etapa tiene masa seca $136\,\mathrm{kg}$ y propulsante $700\,\mathrm{kg}$, con $c_1=2450$ m/s. La segunda tiene 40 kg secos y $196\,\mathrm{kg}$ de propulsante, con $c_2=2900$ m/s. Calcule masas de inicio y fin de cada combustión y delta-v total. Cuantifique el error de retirar la masa seca de primera etapa antes de terminar su combustión.
+\section{P34. Optimización de lanzador de dos etapas iguales frente a etapa única}
+\begin{studiumworked}{P34. Optimización de lanzador de dos etapas iguales frente a etapa única · Intermedio}
+\textbf{Enunciado.} Un lanzador debe entregar una carga útil $m_L=500$ kg con un presupuesto total $\Delta V=9200$ m/s usando dos etapas en serie con idéntica velocidad efectiva $c=3100$ m/s e idéntico coeficiente estructural $\varepsilon_s=m_s/(m_s+m_p)=0{,}1$. Calcule la relación de masas óptima por etapa $R$, la fracción de carga útil global $m_L/m_0$, la masa inicial total $m_0$, y demuestre si una única etapa (SSTO) sería físicamente viable con esos parámetros.
 
-\textbf{Datos.} Seca primera: $136\,\mathrm{kg}$; Propulsante primera: $700\,\mathrm{kg}$; Seca segunda: $40\,\mathrm{kg}$; Propulsante segunda: $196\,\mathrm{kg}$; Carga: $65\,\mathrm{kg}$.
+\textbf{Datos.} Velocidad efectiva: $3100\,\mathrm{m/s}$; Coeficiente estructural: $0{,}1$; Presupuesto dV: $9200\,\mathrm{m/s}$; Carga útil: $500\,\mathrm{kg}$.
 
-\textbf{Incógnitas.} Masas anidadas y delta-v por etapa.
+\textbf{Incógnitas.} R, mL/m0, m0 y viabilidad SSTO.
 
-\textbf{Hipótesis.} Etapas en serie, sin pérdidas ni reservas. Separación sin velocidad relativa; velocidades efectivas constantes.
+\textbf{Hipótesis.} Dos etapas con igual $c$ e igual $\varepsilon_s$; optimización por multiplicadores de Lagrange -> igual reparto de $\Delta V$. Sin pérdidas externas adicionales al presupuesto dado.
 
-\textbf{Modelo físico.} Tsiolkovski por intervalos y contabilidad de masas.
-\[m_{01}=s_1+p_1+s_2+p_2+m_L,\quad m_{f1}=s_1+s_2+p_2+m_L\]
-\[m_{02}=s_2+p_2+m_L,\quad m_{f2}=s_2+m_L\]
-\[\Delta v=c_1\ln(m_{01}/m_{f1})+c_2\ln(m_{02}/m_{f2})\]
+\textbf{Modelo físico.} Optimización de etapas en serie.
+\[R = \exp\!\left(\frac{\Delta V}{2c}\right),\qquad \frac{m_L}{m_0} = \left(\frac{1-\varepsilon_s R}{R}\right)^2\]
+\[\text{Viabilidad SSTO: } \varepsilon_s \exp(\Delta V/c) < 1\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Antes de la primera combustión hay $1137\,\mathrm{kg}$. Al agotarla quedan $437\,\mathrm{kg}$, incluidos $136\,\mathrm{kg}$ secos de esa etapa. Separarla deja $301\,\mathrm{kg}$, que es la masa inicial de segunda.
-\item Al terminar la segunda quedan $105\,\mathrm{kg}$. Los logaritmos son $2450\ln(1137/437)=2342.727$ m/s y $2900\ln(301/105)=3054.135$ m/s.
-\item Sumar da $5396.862\,\mathrm{m/s}$. Usar $301\,\mathrm{kg}$ en el denominador del primer logaritmo daría $6310.278\,\mathrm{m/s}$, un exceso de $913.4162\,\mathrm{m/s}$. Ese exceso atribuye a la separación un efecto propulsivo que el modelo no contiene.
+\item Por simetría óptima, cada etapa aporta $\Delta V/2=4600$ m/s, con relación de masas $R=4{,}409984$.
+\item La fracción útil por etapa es $(1-\varepsilon_s R)/R=0{,}1267582$, dando una fracción global $m_L/m_0=0{,}01606764$ y una masa al despegue $m_0=31118{,}44$ kg.
+\item En una sola etapa se requeriría $R_1=\exp(\Delta V/c)=19{,}44796$ y $\varepsilon_s R_1=1{,}944796>1$: el numerador $1-\varepsilon_s R_1$ es negativo, demostrando que el SSTO es matemáticamente inviable con estos parámetros.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P34.tex}
-\textbf{Resultados.} $\Delta v_1=2342.727$ m/s; $\Delta v_2=3054.135$ m/s; total $5396.862$ m/s.
+\textbf{Resultados.} $R=4{,}409984$; $m_L/m_0=0{,}01606764$; $m_0=31118{,}44$ kg; SSTO inviable ($\varepsilon_s R_1=1{,}944796>1$).
 
-\textbf{Interpretación.} La segunda etapa acelera una masa inferior gracias al desprendimiento previo. La velocidad no salta al separar masa seca sin impulso.
+\textbf{Interpretación.} El desprendimiento de estructura seca vacía convierte una misión imposible en una etapa en un lanzador completamente factible con dos etapas.
 
-\textbf{Comprobación.} Las diferencias de masa de cada combustión son exactamente sus propulsantes. La diferencia entre fin de primera y comienzo de segunda es exactamente $136\,\mathrm{kg}$.
+\textbf{Comprobación.} Comprobar $2c\ln R = 9200$ m/s y que $1-\varepsilon_s R > 0$ en cada etapa.
 
-\textbf{Límites.} No representa consumo paralelo, trayectoria, masa de interetapas no incluida ni variación de prestaciones con ambiente.
+\textbf{Límites.} En lanzadores reales las etapas suelen tener distintos $c$ y $\varepsilon_s$, resolviéndose la optimización con una ecuación acoplada de Lagrange.
 \end{studiumworked}
-\section{P35. Capacidad de una etapa y masa requerida}
-\begin{studiumworked}{P35. Capacidad de una etapa y masa requerida · Avanzado}
-\textbf{Enunciado.} Una etapa ideal tiene velocidad efectiva $2970\,\mathrm{m/s}$, masa inicial $1170\,\mathrm{kg}$ y final de combustión $377\,\mathrm{kg}$. Halle delta-v y fracción consumida. Para conservar esa masa final y exigir 1800 m/s, determine masa propulsante necesaria.
+\section{P35. \texorpdfstring{Presupuesto completo de $\Delta V$ a órbita LEO y rotación terrestre}{Presupuesto completo de Delta V a órbita LEO y rotación terrestre}}
+\begin{studiumworked}{P35. Presupuesto completo de $\Delta V$ a órbita LEO y rotación terrestre · Avanzado}
+\textbf{Enunciado.} Un lanzador despega hacia el este desde latitud $\varphi=5{,}2^\circ$ hacia una órbita circular LEO de altitud $h=300$ km ($r=6671$ km). Se estiman pérdidas gravitatorias $\Delta V_g=1200$ m/s, aerodinámicas $\Delta V_D=180$ m/s y de guiado/presión $\Delta V_s=80$ m/s. Tomando la velocidad ecuatorial terrestre como $465{,}1$ m/s, calcule la velocidad orbital, el aporte de la rotación terrestre y el $\Delta V$ total propulsivo requerido.
 
-\textbf{Datos.} Velocidad efectiva: $2970\,\mathrm{m/s}$; Masa inicial: $1170\,\mathrm{kg}$; Masa final: $377\,\mathrm{kg}$; Objetivo ideal: $1800\,\mathrm{m/s}$.
+\textbf{Datos.} Radio orbital: $6{,}671000\times10^{6}\,\mathrm{m}$; Pérdida gravitatoria: $1200\,\mathrm{m/s}$; Pérdida aerodinámica: $180\,\mathrm{m/s}$; Latitud lanzamiento: $5{,}2\,\mathrm{degree}$.
 
-\textbf{Incógnitas.} Capacidad ideal y masa inversa.
+\textbf{Incógnitas.} v\_orb, v\_rot y dV\_req.
 
-\textbf{Hipótesis.} Rectilíneo sin fuerzas externas; c constante. Masa final incluye todos los elementos unidos al terminar.
+\textbf{Hipótesis.} Lanzamiento directo hacia el este (inclinación igual a la latitud del cosmódromo). Pérdidas aditivas de ingeniería preliminar; Tierra esférica.
 
-\textbf{Modelo físico.} Conservación de momento con masa variable.
-\[m\,dv=-c\,dm,\quad \Delta v=c\ln(m_0/m_f)\]
-\[m_{0,req}=m_f\exp(\Delta v_{req}/c)\]
-\[m_{p,req}=m_f[\exp(\Delta v_{req}/c)-1]\]
+\textbf{Modelo físico.} Balance energético de inserción orbital.
+\[v_{\mathrm{orb}}=\sqrt{\frac{\mu}{r}},\qquad v_{\mathrm{rot}}=v_{\mathrm{eq}}\cos\varphi\]
+\[\Delta V_{\mathrm{req}} = v_{\mathrm{orb}} + \Delta V_g + \Delta V_D + \Delta V_s - v_{\mathrm{rot}}\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item Integrar $dv=-c\,dm/m$ entre las dos masas da $\Delta v=2970\ln(1170/377)=3363.566$ m/s.
-\item La masa consumida inicial es $793\,\mathrm{kg}$ y su fracción $0.6777778$. Para el objetivo distinto se despeja exponenciando el cociente adimensional $1800/2970$.
-\item La nueva masa inicial es $691.1147\,\mathrm{kg}$; restar la masa final da $314.1147\,\mathrm{kg}$ de propulsante. Esa masa no debe sumarse a la masa inicial anterior: corresponde a un presupuesto nuevo con la misma masa final.
+\item La velocidad circular a $300$ km es $v_{\mathrm{orb}}=7729{,}892$ m/s.
+\item La rotación terrestre aporta hacia el este $v_{\mathrm{rot}}=465{,}1\cos(5{,}2^\circ)=463{,}1858$ m/s.
+\item Sumando pérdidas y descontando el impulso rotacional se obtiene $\Delta V_{\mathrm{req}}=8726{,}706$ m/s.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P35.tex}
-\textbf{Resultados.} $\Delta v=3363.566$ m/s; fracción consumida $0.6777778$; $m_{p,req}=314.1147$ kg.
+\textbf{Resultados.} $v_{\mathrm{orb}}=7729{,}892$ m/s; $v_{\mathrm{rot}}=463{,}1858$ m/s; $\Delta V_{\mathrm{req}}=8726{,}706$ m/s.
 
-\textbf{Interpretación.} El resultado es capacidad ideal, no velocidad orbital ni garantía de lanzamiento. Cambiar masa seca o pérdidas cambiaría el presupuesto inverso.
+\textbf{Interpretación.} Lanzar cerca del ecuador hacia el este maximiza $v_{\mathrm{rot}}$ y reduce el $\Delta V$ propulsivo exigido; en cambio una órbita polar o retrógrada pierde o invierte esta ventaja.
 
-\textbf{Comprobación.} Sustituir $m_{0,req}/m_f=\exp(1800/c)$ recupera exactamente 1800 m/s. El logaritmo recibe un cociente positivo mayor que uno.
+\textbf{Comprobación.} Verificar que las pérdidas totales ({q(dvg+dvd+dvs,"m/s")}) representan en torno al 18\,\% de $v_{\mathrm{orb}}$, acorde con lanzadores químicos típicos.
 
-\textbf{Límites.} No hay separación de etapas ni fuerzas externas. La masa final se ha fijado como dato y no se recalcula estructura al cambiar propulsante.
+\textbf{Límites.} El desglose exacto de pérdidas depende de la ley de guiado, relación empuje/peso y perfil aerodinámico.
 \end{studiumworked}
-\section{P36. Ascenso vertical elemental y duración}
-\begin{studiumworked}{P36. Ascenso vertical elemental y duración · De examen}
-\textbf{Enunciado.} Un modelo vertical inicia con masa $438\,\mathrm{kg}$, consume 2 kg/s durante $57.6\,\mathrm{s}$ y tiene $c=2450$ m/s. Considere gravedad constante $g=9.80665$ m/s$^2$, sin resistencia. Halle empuje, masa final, incremento ideal, contribución gravitatoria e incremento de velocidad. Compruebe empuje-peso inicial.
+\section{P36. Maniobra orbital de Hohmann con etapa química (dos encendidos)}
+\begin{studiumworked}{P36. Maniobra orbital de Hohmann con etapa química (dos encendidos) · De examen}
+\textbf{Enunciado.} Una etapa superior de propulsante líquido ($I_{sp}=360$ s) transfiere una masa final en órbita destino $m_f=1600$ kg desde una órbita circular de radio $r_1=6671$ km hasta $r_2=26560$ km mediante dos encendidos impulsivos de Hohmann. Calcule $\Delta V_1$, $\Delta V_2$, el propulsante consumido en el segundo encendido (circularización), el propulsante del primer encendido (inyección) y la masa inicial en LEO.
 
-\textbf{Datos.} Masa inicial: $438\,\mathrm{kg}$; Consumo: $2\,\mathrm{kg/s}$; Duración: $57.6\,\mathrm{s}$; Velocidad efectiva: $2450\,\mathrm{m/s}$; Gravedad del modelo: $9.80665\,\mathrm{m/s^2}$.
+\textbf{Datos.} Impulso específico: $360\,\mathrm{s}$; Masa final destino: $1600\,\mathrm{kg}$; Radio inicial: $6{,}671000\times10^{6}\,\mathrm{m}$; Radio final: $2{,}656000\times10^{7}\,\mathrm{m}$.
 
-\textbf{Incógnitas.} Incremento real del modelo y viabilidad inicial.
+\textbf{Incógnitas.} dV1, dV2, mp2, mp1 y m0.
 
-\textbf{Hipótesis.} Movimiento vertical y empuje ascendente. g constante, atmósfera y suelo omitidos; datos elegidos con empuje inicial superior al peso.
+\textbf{Hipótesis.} Dos cuerpos, maniobra coplanar y encendidos impulsivos con masa seca fija incluida en $m_f$. Mismo $I_{sp}$ en ambos encendidos.
 
-\textbf{Modelo físico.} Ecuación de masa variable con gravedad.
-\[m(t)=m_0-\dot m_pt,\quad F=c\dot m_p\]
-\[\dot v=c\dot m_p/m(t)-g\]
-\[v_b-v_0=c\ln[m_0/(m_0-\dot m_pt_b)]-gt_b\]
+\textbf{Modelo físico.} Ecuación vis-viva y Tsiolkovski hacia atrás.
+\[\Delta V_1=\sqrt{\mu\!\left(\tfrac{2}{r_1}-\tfrac{1}{a_t}\right)}-\sqrt{\frac{\mu}{r_1}},\quad \Delta V_2=\sqrt{\frac{\mu}{r_2}}-\sqrt{\mu\!\left(\tfrac{2}{r_2}-\tfrac{1}{a_t}\right)}\]
+\[m_{p2}=m_f(e^{\Delta V_2/c}-1),\quad m_{p1}=(m_f+m_{p2})(e^{\Delta V_1/c}-1)\]
 \textbf{Desarrollo.}
 \begin{enumerate}
-\item La masa final es $438-2(57.6)=322.8$ kg, positiva. El empuje es $2450\cdot2=4900$ N.
-\item La integral propulsiva vale $747.7056\,\mathrm{m/s}$. La proyección gravitatoria vertical de este caso es $g t_b=564.863$ m/s, por lo que el incremento neto es $182.8426\,\mathrm{m/s}$.
-\item Inicialmente $F/(m_0g)=1.140778>1$. La aceleración inicial es $1.380565\,\mathrm{m/s^2}$ y la final $5.373028\,\mathrm{m/s^2}$. Empuje constante no produce aceleración constante.
+\item Los impulsos valen $\Delta V_1=2043{,}172$ m/s y $\Delta V_2=1419{,}285$ m/s ($\Delta V_{\mathrm{tot}}=3462{,}457$ m/s).
+\item Resolviendo de atrás hacia delante, el segundo encendido consume $m_{p2}=791{,}743$ kg (masa antes de circularizar: $2391{,}743\,\mathrm{kg}$).
+\item El primer encendido debe acelerar tanto $m_f$ como $m_{p2}$, consumiendo $m_{p1}=1874{,}613$ kg y fijando la masa inicial en LEO en $m_0=4266{,}356$ kg.
 \end{enumerate}
 \textbf{Operaciones para contrastar el cálculo.}
 \input{../solutions/generated/P36.tex}
-\textbf{Resultados.} $m_f=322.8$ kg; $\Delta v_{ideal}=747.7056$ m/s; $\Delta v_g=564.863$ m/s; $v_b-v_0=182.8426$ m/s.
+\textbf{Resultados.} $\Delta V_1=2043{,}172$ m/s; $\Delta V_2=1419{,}285$ m/s; $m_{p2}=791{,}743$ kg; $m_{p1}=1874{,}613$ kg; $m_0=4266{,}356$ kg.
 
-\textbf{Interpretación.} La duración introduce una diferencia respecto a capacidad ideal. Esta velocidad sigue sin demostrar inserción orbital: el movimiento es vertical y el campo se ha simplificado.
+\textbf{Interpretación.} En una maniobra multi-encendido sin soltar masa seca intermedia, la masa inicial total depende únicamente de $\Delta V_1+\Delta V_2$, pero calcular hacia atrás permite dimensionar cada encendido por separado.
 
-\textbf{Comprobación.} Integrar numéricamente $F/(m_0-\dot m t)-g$ debe coincidir con la forma logarítmica. Al hacer $g\to0$ se recupera Tsiolkovski.
+\textbf{Comprobación.} Comprobar $m_f\exp((\Delta V_1+\Delta V_2)/c)={num(m_final*math.exp(dvtot/c))}$ kg coincide exactamente con $m_0$.
 
-\textbf{Límites.} El término gt no es una pérdida gravitatoria universal. No se modela curvatura, rotación, resistencia ni guiado.
+\textbf{Límites.} En encendidos largos hay que corregir las pérdidas por arco finito (pérdida de gravedad por empuje finito).
 \end{studiumworked}
-\section*{Verificación y consulta}\addcontentsline{toc}{chapter}{Verificación y consulta} Todos los pasos numéricos declarados de estos problemas se reproducen mediante el registro de comprobaciones. La consistencia de los modelos principales se contrasta con conservación y rutas alternativas. Eso no equivale a validación experimental. Las fuentes, derivaciones y hoja de fórmulas se encuentran en el manual; los scripts y registros están en el paquete editable.\end{document}
+\end{document}

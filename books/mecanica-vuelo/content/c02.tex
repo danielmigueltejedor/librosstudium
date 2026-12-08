@@ -45,7 +45,7 @@ C_{bn}C_{bn}^{T}=T_1T_2T_3T_3^TT_2^TT_1^T=I,
 \end{equation}
 La inversa es $C_{nb}=C_{bn}^T$. En consecuencia, se conserva $\vect v\cdot\vect v$. Una matriz con determinante $-1$ puede conservar normas, pero incluye una reflexión y no describe sólo una rotación de una terna dextrógira.
 
-\caso{Ejemplo: gravedad en actitud de cabeceo}{Para $\phi=0$, $\theta=10^\circ$, la gravedad local $\vect g^n=(0,0,g)^T$ tiene componentes $\vect g^b=(-g\sin10^\circ,0,g\cos10^\circ)^T=(-1.703,0,9.658)\SIu{m\,s^{-2}}$. El morro alto hace que la gravedad frene en $x_b$. La norma sigue siendo $9.80665\SIu{m\,s^{-2}}$. Si el primer componente resultase positivo, habría un error de signo o se estaría usando la transformación inversa.}
+\caso{Ejemplo: gravedad en actitud de cabeceo}{Para $\phi=0$, $\theta=10^\circ$, la gravedad local $\vect g^n=(0,0,g)^T$ tiene componentes $\vect g^b=(-g\sin10^\circ,0,g\cos10^\circ)^T=(-1{,}703,0,9{,}658)\SIu{m\,s^{-2}}$. El morro alto hace que la gravedad frene en $x_b$. La norma sigue siendo $9{,}80665\SIu{m\,s^{-2}}$. Si el primer componente resultase positivo, habría un error de signo o se estaría usando la transformación inversa.}
 
 \section{Velocidad angular y ángulos de Euler}
 Las derivadas de los ángulos no son las componentes de velocidad angular, porque las tres rotaciones se producen alrededor de ejes diferentes. Sumando sus vectores expresados en cuerpo se obtiene
@@ -99,6 +99,6 @@ Su transpuesta transforma componentes NED a cuerpo. Las fórmulas cambian de sig
 \verifica{Las matrices Euler y viento han sido contrastadas simbólicamente en ortogonalidad y dirección de la velocidad; también se ensayaron 200 transformaciones numéricas de ida y vuelta. La representación de cuaterniones se presenta como ampliación con su convención explícita; no se identifica automáticamente con el orden interno de cualquier programa.}
 \input{content/t02}
 
-\repaso{Con $\alpha=8^\circ$, $\beta=0$ y $V=70\SIu{m\,s^{-1}}$, ¿es $w_a$ negativo porque el avión asciende?}{No. $w_a=V\sin\alpha=9.74\SIu{m\,s^{-1}}$ es positivo en cuerpo. La velocidad vertical sobre el terreno depende además de la actitud y del viento.}
+\repaso{Con $\alpha=8^\circ$, $\beta=0$ y $V=70\SIu{m\,s^{-1}}$, ¿es $w_a$ negativo porque el avión asciende?}{No. $w_a=V\sin\alpha=9{,}74\SIu{m\,s^{-1}}$ es positivo en cuerpo. La velocidad vertical sobre el terreno depende además de la actitud y del viento.}
 \resumen{Una transformación necesita ejes, sentido, orden y referencia de los ángulos. Las rotaciones propias conservan normas y tienen determinante unidad. Los ángulos de Euler parametrizan la actitud con singularidades; los aerodinámicos describen la velocidad relativa al aire.}
-\fuentes{How, MIT 16.333, lección 3, pp. internas 3--1 a 3--9 (Euler y cuaterniones); lección 4, pp. 4--2 a 4--4 (ejes). Las matrices se derivan y comprueban en el proyecto. La notación se declara de nuevo para evitar trasladar signos de otros convenios.}
+\fuentes{How, MIT 16,333, lección 3, pp. internas 3--1 a 3--9 (Euler y cuaterniones); lección 4, pp. 4--2 a 4--4 (ejes). Las matrices se derivan y comprueban en el proyecto. La notación se declara de nuevo para evitar trasladar signos de otros convenios.}

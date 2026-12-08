@@ -1,0 +1,111 @@
+{
+  "schema": "studium-ule-guia-docente/v1",
+  "course": {
+    "code": "0710312",
+    "name": "Tecnología Aeroespacial",
+    "degree": "Graduado en Ingeniería Aeroespacial",
+    "institution": "Universidad de León",
+    "academic_year": "2026-2027",
+    "year": 2,
+    "semester": 1,
+    "credits_ects": 6,
+    "language": "CASTELLANO",
+    "modality": "Presencial"
+  },
+  "official_source": {
+    "api_url": "https://guiadocenteapi.unileon.es/syllabuses/downloadPdf/2026-2027/0710312",
+    "cvd": "3377-3956-4176*4D5A-4337",
+    "signed_utc": "2026-08-18T15:43:13Z",
+    "pages": 7,
+    "verified_from_downloaded_pdf": true
+  },
+  "methodologies": {
+    "lectures": {"contact": 28, "noncontact": 42, "total": 70},
+    "problem_based_learning": {"contact": 20, "noncontact": 30, "total": 50},
+    "laboratory_practices": {"contact": 8, "noncontact": 12, "total": 20},
+    "mixed_exams": {"contact": 3, "noncontact": 4.5, "total": 7.5},
+    "tutoring": {"contact": 1, "noncontact": 1.5, "total": 2.5},
+    "contact_total": 60,
+    "noncontact_total": 90,
+    "total_hours": 150
+  },
+  "assessment": {
+    "mixed_written_exams_weight": 0.85,
+    "laboratory_practices_weight": 0.15,
+    "practices_mandatory_both_calls": true,
+    "practices_retained_in_second_call": true,
+    "minimum_grade_per_phase_note": "Podrá establecerse un requisito de nota mínima para cualquiera de las fases del proceso de evaluación."
+  },
+  "blocks": [
+    {
+      "id": "B1",
+      "title": "Bloque I: Historia",
+      "topics": [{"id": "T01", "title": "Historia de la aeronáutica y el espacio"}],
+      "manual_chapters": [1, 2],
+      "problem_ids": [],
+      "exam_ids": ["Simulacro 1"]
+    },
+    {
+      "id": "B2",
+      "title": "Bloque II: Atmósfera",
+      "topics": [{"id": "T02", "title": "Atmósfera estándar, atmósfera real y meteorología básica"}],
+      "manual_chapters": [3, 4, 5],
+      "problem_ids": ["P01", "P02", "P03", "P04", "P05", "P13", "P31"],
+      "exam_ids": ["Simulacro 1", "Simulacro 6"]
+    },
+    {
+      "id": "B3",
+      "title": "Bloque III: Principios del vuelo",
+      "topics": [
+        {"id": "T03", "title": "Conceptos fundamentales de la mecánica de fluidos"},
+        {"id": "T04", "title": "Aerodinámica"},
+        {"id": "T05", "title": "Principios de la mecánica del vuelo"}
+      ],
+      "manual_chapters": [6, 7, 8, 9, 10, 11, 12],
+      "problem_ids": ["P06", "P07", "P08", "P09", "P10", "P11", "P12", "P14", "P15", "P16", "P17", "P18", "P19", "P20", "P21", "P22", "P23", "P24", "P25", "P26"],
+      "exam_ids": ["Simulacro 1", "Simulacro 2", "Simulacro 3"]
+    },
+    {
+      "id": "B4",
+      "title": "Bloque IV: Las aeronaves y sus sistemas",
+      "topics": [
+        {"id": "T06", "title": "Elementos estructurales"},
+        {"id": "T07", "title": "Materiales aeroespaciales"},
+        {"id": "T08", "title": "Sistemas de la aeronave"}
+      ],
+      "manual_chapters": [16, 17, 21, 22, 23, 24, 25],
+      "problem_ids": ["P30", "P32", "P33"],
+      "exam_ids": ["Simulacro 3", "Simulacro 5"]
+    },
+    {
+      "id": "B5",
+      "title": "Bloque V: Sistemas propulsivos",
+      "topics": [
+        {"id": "T09", "title": "Sistemas propulsivos basados en motor alternativo"},
+        {"id": "T10", "title": "Sistemas propulsivos basados en motor a reacción y cohete"}
+      ],
+      "manual_chapters": [18, 19, 20],
+      "problem_ids": ["P29", "P34", "P35"],
+      "exam_ids": ["Simulacro 3", "Simulacro 4"]
+    },
+    {
+      "id": "B6",
+      "title": "Bloque VI: Aeropuertos y navegación aérea",
+      "topics": [
+        {"id": "T11", "title": "Aeropuertos"},
+        {"id": "T12", "title": "Sistemas de ayuda a la navegación aérea"}
+      ],
+      "manual_chapters": [13, 14],
+      "problem_ids": ["P27", "P36"],
+      "exam_ids": ["Simulacro 6"]
+    },
+    {
+      "id": "B7",
+      "title": "Bloque VII: Espacio",
+      "topics": [{"id": "T13", "title": "Sistema Solar, leyes de Kepler y entorno espacial"}],
+      "manual_chapters": [15],
+      "problem_ids": ["P28", "P37"],
+      "exam_ids": ["Simulacro 3", "Simulacro 6"]
+    }
+  ]
+}

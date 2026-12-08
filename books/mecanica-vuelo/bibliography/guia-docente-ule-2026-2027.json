@@ -1,0 +1,96 @@
+{
+  "schema": "studium-ule-guia-docente/v1",
+  "course": {
+    "code": "0710325",
+    "name": "Mecánica de Vuelo",
+    "degree": "Graduado en Ingeniería Aeroespacial",
+    "institution": "Universidad de León",
+    "academic_year": "2026-2027",
+    "year": 3,
+    "semester": 1,
+    "credits_ects": 6,
+    "language": "CASTELLANO",
+    "modality": "Presencial"
+  },
+  "official_source": {
+    "api_url": "https://guiadocenteapi.unileon.es/syllabuses/downloadPdf/2026-2027/0710325",
+    "cvd": "7834-6843-3177*7154-6874",
+    "signed_utc": "2026-08-18T15:47:56Z",
+    "pages": 5,
+    "verified_from_downloaded_pdf": true
+  },
+  "methodologies": {
+    "lectures": {"contact": 31, "noncontact": 46.5, "total": 77.5},
+    "problem_based_learning": {"contact": 20, "noncontact": 30, "total": 50},
+    "informatics_practices": {"contact": 8, "noncontact": 12, "total": 20},
+    "tutoring": {"contact": 1, "noncontact": 1.5, "total": 2.5},
+    "contact_total": 60,
+    "noncontact_total": 90,
+    "total_hours": 150
+  },
+  "assessment": {
+    "mixed_written_exams_weight": 0.90,
+    "flight_simulator_data_analysis_weight": 0.10,
+    "practices_mandatory": true,
+    "practices_retained_in_second_call": true,
+    "minimum_grade_per_part_note": "La calificación final de la asignatura podrá requerir la obtención de una calificación mínima en cualquiera de las partes que integran la evaluación."
+  },
+  "blocks": [
+    {
+      "id": "B1",
+      "title": "Bloque I: Introducción a la mecánica de vuelo",
+      "topics": [{"id": "T1.1", "title": "Introducción a la mecánica de vuelo"}],
+      "manual_chapters": [1, 2, 3]
+    },
+    {
+      "id": "B2",
+      "title": "Bloque II: Ecuaciones del movimiento",
+      "topics": [
+        {"id": "T2.1", "title": "Fuerzas aerodinámicas y propulsivas"},
+        {"id": "T2.2", "title": "Ecuaciones generales del movimiento de un avión simétrico"}
+      ],
+      "manual_chapters": [4, 5, 6]
+    },
+    {
+      "id": "B3",
+      "title": "Bloque III: Actuaciones de planeadores",
+      "topics": [{"id": "T3.3", "title": "Planeador: actuaciones del punto e integrales, alcance y autonomía"}],
+      "manual_chapters": [7, 8, 9]
+    },
+    {
+      "id": "B4",
+      "title": "Bloque IV: Actuaciones de aerorreactores",
+      "topics": [
+        {"id": "T4.1", "title": "Vuelo a nivel: crucero, alcance, autonomía, velocidad máxima y techo"},
+        {"id": "T4.2", "title": "Vuelo en ascenso y descenso"},
+        {"id": "T4.3", "title": "Vuelo en viraje simétrico a nivel"}
+      ],
+      "manual_chapters": [10, 11, 12, 13, 14]
+    },
+    {
+      "id": "B5",
+      "title": "Bloque V: Actuaciones de aviones propulsados a hélice",
+      "topics": [{"id": "T5.1", "title": "Operación mixta de aviones a hélice: crucero, ascenso/descenso y viraje"}],
+      "manual_chapters": [15, 16]
+    },
+    {
+      "id": "B6",
+      "title": "Bloque VI: Operaciones de aeronaves",
+      "topics": [
+        {"id": "T6.1", "title": "Actuaciones de despegue"},
+        {"id": "T6.2", "title": "Actuaciones de aterrizaje"}
+      ],
+      "manual_chapters": [17, 18]
+    },
+    {
+      "id": "B7",
+      "title": "Bloque V (VII en secuencia): Estabilidad estática del avión",
+      "topics": [
+        {"id": "T7.1", "title": "Vuelo simétrico rectilíneo: estabilidad estática longitudinal y derivadas"},
+        {"id": "T7.2", "title": "Vuelo no simétrico rectilíneo: estabilidad estática lateral-direccional y derivadas"}
+      ],
+      "manual_chapters": [19, 20],
+      "editorial_extension_chapters": [21, 22, 23]
+    }
+  ]
+}

@@ -61,7 +61,7 @@ La configuración importa tanto como el resultado. Un balance válido para una v
 
 \textbf{1. Enunciado.} Una fuente eléctrica de tierra alimenta cargas mediante un convertidor. Se desea saber si soporta una carga transitoria adicional y qué reserva necesita una batería si no puede hacerlo.
 
-\textbf{2. Datos.} Potencia máxima continua de fuente $P_s=30\,\mathrm{kW}$; rendimiento de conversión $\eta=0.92$; cargas de barra $P_1=12$, $P_2=8$ y $P_3=4\,\mathrm{kW}$. Una carga adicional demanda $6\,\mathrm{kW}$ durante $20\,\mathrm{s}$. La batería que cubra déficit tendría rendimiento de entrega $0.90$.
+\textbf{2. Datos.} Potencia máxima continua de fuente $P_s=30\,\mathrm{kW}$; rendimiento de conversión $\eta=0{,}92$; cargas de barra $P_1=12$, $P_2=8$ y $P_3=4\,\mathrm{kW}$. Una carga adicional demanda $6\,\mathrm{kW}$ durante $20\,\mathrm{s}$. La batería que cubra déficit tendría rendimiento de entrega $0{,}90$.
 
 \textbf{3. Incógnitas.} Demanda normal a la fuente, margen, déficit durante transitorio y energía mínima extraída del almacenamiento.
 
@@ -75,13 +75,13 @@ La configuración importa tanto como el resultado. Un balance válido para una v
 
 \textbf{8. Despeje.} La comparación del déficit se hace en la barra: no se resta una potencia de entrada de una carga definida a la salida.
 
-\textbf{9. Sustitución.} $P_{\rm barra}=24\,\mathrm{kW}$, $P_{\rm entrada}=24/0.92$ y $P_{\rm disp}=0.92(30)=27.6\,\mathrm{kW}$. La demanda transitoria de barra es $30\,\mathrm{kW}$.
+\textbf{9. Sustitución.} $P_{\rm barra}=24\,\mathrm{kW}$, $P_{\rm entrada}=24/0{,}92$ y $P_{\rm disp}=0{,}92(30)=27{,}6\,\mathrm{kW}$. La demanda transitoria de barra es $30\,\mathrm{kW}$.
 
-\textbf{10. Resultado.} Demanda normal de fuente $26.087\,\mathrm{kW}$ y margen de entrada $3.913\,\mathrm{kW}$. En el transitorio faltan $2.4\,\mathrm{kW}$ en barra; la batería debe extraer al menos $53.333\,\mathrm{kJ}=14.815\,\mathrm{Wh}$.
+\textbf{10. Resultado.} Demanda normal de fuente $26{,}087\,\mathrm{kW}$ y margen de entrada $3{,}913\,\mathrm{kW}$. En el transitorio faltan $2{,}4\,\mathrm{kW}$ en barra; la batería debe extraer al menos $53{,}333\,\mathrm{kJ}=14{,}815\,\mathrm{Wh}$.
 
 \textbf{11. Interpretación.} La energía requerida es pequeña comparada con muchas reservas, pero esto no demuestra capacidad de entregar la potencia transitoria. La compatibilidad de fuente y conversores sigue siendo necesaria.
 
-\textbf{12. Comprobación independiente.} Durante el transitorio, la carga consume $600\,\mathrm{kJ}$; la fuente aporta a la barra $552\,\mathrm{kJ}$ y la batería $48\,\mathrm{kJ}$ útiles. La suma cierra. Dividir $48\,\mathrm{kJ}$ entre $0.90$ recupera la energía extraída calculada.
+\textbf{12. Comprobación independiente.} Durante el transitorio, la carga consume $600\,\mathrm{kJ}$; la fuente aporta a la barra $552\,\mathrm{kJ}$ y la batería $48\,\mathrm{kJ}$ útiles. La suma cierra. Dividir $48\,\mathrm{kJ}$ entre $0{,}90$ recupera la energía extraída calculada.
 
 \textbf{13. Limitaciones.} No se comprueban caída de tensión, corriente máxima, reparto dinámico, refrigeración ni lógica de conexión. Si no existe batería compatible, el balance señala la necesidad de reducir demanda o cambiar la fuente, sin definir una actuación operativa.
 
@@ -90,12 +90,12 @@ La configuración importa tanto como el resultado. Un balance válido para una v
 
 \section{Ejercicios propuestos y autoevaluación}
 \begin{enumerate}
-\item Básico. Una unidad entrega $18\,\mathrm{kW}$ útiles con rendimiento $0.90$. Determine potencia absorbida y pérdida térmica.
-\item Intermedio. Un cuerpo de masa $2000\,\mathrm{kg}$ se remolca lentamente en horizontal con coeficiente de resistencia de rodadura ideal $0.02$. Estime la fuerza, sin atribuirla a una aeronave real.
-\item Intermedio. Dos canales hipotéticos fallan independientemente con probabilidad $0.01$ cada uno en un intervalo. Calcule la pérdida simultánea y explique qué cambia con una causa común.
+\item Básico. Una unidad entrega $18\,\mathrm{kW}$ útiles con rendimiento $0{,}90$. Determine potencia absorbida y pérdida térmica.
+\item Intermedio. Un cuerpo de masa $2000\,\mathrm{kg}$ se remolca lentamente en horizontal con coeficiente de resistencia de rodadura ideal $0{,}02$. Estime la fuerza, sin atribuirla a una aeronave real.
+\item Intermedio. Dos canales hipotéticos fallan independientemente con probabilidad $0{,}01$ cada uno en un intervalo. Calcule la pérdida simultánea y explique qué cambia con una causa común.
 \item Análisis. Un calefactor funciona correctamente aislado, pero al integrarlo reinicia una pantalla. Proponga relaciones causales entre fuente, línea, transitorio y pantalla que deban comprobarse.
 \end{enumerate}
-\textbf{Guía de respuestas.} 1: $20\,\mathrm{kW}$ de entrada y $2\,\mathrm{kW}$ de pérdida. 2: $392.27\,\mathrm{N}$ con $g_0$. 3: $10^{-4}$ bajo independencia; una causa común requiere otro modelo. 4: caída de tensión, impedancia de línea, corriente de conexión, regulación o interferencia; el cumplimiento individual no cierra la interfaz.
+\textbf{Guía de respuestas.} 1: $20\,\mathrm{kW}$ de entrada y $2\,\mathrm{kW}$ de pérdida. 2: $392{,}27\,\mathrm{N}$ con $g_0$. 3: $10^{-4}$ bajo independencia; una causa común requiere otro modelo. 4: caída de tensión, impedancia de línea, corriente de conexión, regulación o interferencia; el cumplimiento individual no cierra la interfaz.
 
 \resumen{Los equipos de tierra aportan recursos mediante interfaces con límites propios. Integrar consiste en hacer coincidir energía, masa, información y condiciones entre componentes y modos. Los balances necesitan transitorios, refrigeración y configuración. La redundancia solo puede evaluarse siguiendo dependencias y causas comunes, y la evidencia debe vincular requisitos con comprobaciones concretas.}
 \textbf{Autoevaluación.} ¿Qué diferencia entre verificación y validación afecta al diseño de un ensayo? ¿Por qué potencia disponible no garantiza refrigeración? ¿Cómo puede una causa común anular la ventaja de dos fuentes?

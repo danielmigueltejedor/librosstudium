@@ -80,10 +80,12 @@ def diagrams(st):
     out=r'\begin{center}\begin{tikzpicture}[>=stealth,font=\small]'
     for j,q in enumerate(st,1):
         x,y,u=q['x']*scale,q['y']*scale,q['U']*scale
+        c_label = 'midway,below,yshift=-3pt' if y < 0 else ('midway,below right,yshift=-7pt' if 0 < y < .85 else 'midway,below right')
+        w_label = 'midway,above,yshift=4pt' if y > u else 'midway,above right'
         out+=fr'\begin{{scope}}[xshift={(j-1)*4.0:.2f}cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{{$x$}};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{{$\theta$}};'
-        out+=fr'\draw[->,very thick,blue!65!black] (0,0)--({x:.4f},{y:.4f}) node[midway,below right]{{$C_{j}$}};'
+        out+=fr'\draw[->,very thick,blue!65!black] (0,0)--({x:.4f},{y:.4f}) node[{c_label}]{{$C_{j}$}};'
         out+=fr'\draw[->,very thick,orange!80!black] (0,0)--(0,{u:.4f}) node[midway,left]{{$U$}};'
-        out+=fr'\draw[->,very thick,teal!70!black] (0,{u:.4f})--({x:.4f},{y:.4f}) node[midway,above right]{{$W_{j}$}};'
+        out+=fr'\draw[->,very thick,teal!70!black] (0,{u:.4f})--({x:.4f},{y:.4f}) node[{w_label}]{{$W_{j}$}};'
         out+=fr'\node[font=\footnotesize] at (1.1,-2.2) {{Estación {j}}};\end{{scope}}'
     return out+r'\end{tikzpicture}\end{center}\textit{Triángulos a la misma escala: $\vec C=\vec U+\vec W$; el eje tangencial positivo apunta en el sentido de giro.}'
 def station_tables(st,geo):

@@ -2,7 +2,7 @@
   "date": "2026-10-19",
   "baseline_commit": "1beabb98e96320e25fec131e96eba350f9227a83",
   "reviewer": "Same authoring model, visual inspection in this conversation; no independent reviewer",
-  "scope": "358 pre-existing representations previously reviewed and preserved; 3 additional MATMO TikZ diagrams visually inspected in a faithful standalone pdfLaTeX rendering on 2026-10-24. Independent scientific approval is still pending.",
+  "scope": "358 pre-existing representations previously reviewed and preserved; 3 additional MATMO TikZ diagrams visually inspected in a faithful standalone pdfLaTeX rendering on 2026-10-24. Independent scientific approval is still pending. The December amendment covers 11 additional Turbomáquinas diagrams.",
   "figures": [
     {
       "id": "estructuras-aeroespaciales-tikz-001",
@@ -8038,20 +8038,20 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
-      "line": 14315,
+      "line": 6609,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
-          "line": 14315
+          "line": 6609
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 17940
+          "line": 10603
         }
       ],
       "sha256": "09e34fa1e25f4f08a9c2788cd1ddeeb87fc25ac2962285d1931ab978e6d5f187",
       "atlas": "turbomaquinas-06.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8062,20 +8062,20 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
-      "line": 14438,
+      "line": 6655,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
-          "line": 14438
+          "line": 6655
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 18060
+          "line": 10646
         }
       ],
       "sha256": "af422c2ffe31ab8103ad093012f5c3c10067fb7b8b100ab25d7a7b86ed3c6bc9",
-      "atlas": "turbomaquinas-06.jpg",
-      "atlas_slot": 2,
+      "atlas": "turbomaquinas-07.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8086,20 +8086,20 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
-      "line": 14547,
+      "line": 6696,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
-          "line": 14547
+          "line": 6696
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 18166
+          "line": 10684
         }
       ],
       "sha256": "73419ccf177f7bc586996f1e3554ea351ff3f8a4f29093d3969718551cc48951",
-      "atlas": "turbomaquinas-06.jpg",
-      "atlas_slot": 3,
+      "atlas": "turbomaquinas-07.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8110,20 +8110,20 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
-      "line": 14670,
+      "line": 6740,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
-          "line": 14670
+          "line": 6740
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 18286
+          "line": 10725
         }
       ],
       "sha256": "82f0fa1105405c80908265c824d9ea6e34a9880917cfe36c452492982b0a1c87",
-      "atlas": "turbomaquinas-06.jpg",
-      "atlas_slot": 4,
+      "atlas": "turbomaquinas-07.jpg",
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8134,20 +8134,20 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
-      "line": 14779,
+      "line": 6783,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
-          "line": 14779
+          "line": 6783
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 18392
+          "line": 10765
         }
       ],
       "sha256": "22401cab24fe97e52d361ecc84ccdb23751fe4ecd969aeac1078ef124d1bb314",
-      "atlas": "turbomaquinas-06.jpg",
-      "atlas_slot": 5,
+      "atlas": "turbomaquinas-07.jpg",
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8158,20 +8158,20 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
-      "line": 14904,
+      "line": 6831,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
-          "line": 14904
+          "line": 6831
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 18514
+          "line": 10810
         }
       ],
       "sha256": "9ca6b803a8bbdea4505ac748b520a81007c35c9162e1d5599ef581bb3bcf6c2f",
-      "atlas": "turbomaquinas-06.jpg",
-      "atlas_slot": 6,
+      "atlas": "turbomaquinas-07.jpg",
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8182,16 +8182,16 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/simulacros-originales.tex",
-      "line": 32,
+      "line": 41,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/simulacros-originales.tex",
-          "line": 32
+          "line": 41
         }
       ],
       "sha256": "98f007d2f0d3634ef48c27188c62d2e7648dfeefa6c1540ec7b3cb0526026e73",
       "atlas": "turbomaquinas-07.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8202,16 +8202,16 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/simulacros-originales.tex",
-      "line": 47,
+      "line": 56,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/simulacros-originales.tex",
-          "line": 47
+          "line": 56
         }
       ],
       "sha256": "cce4ae0bacd2d94e8674a48d3caf7b918b6c97118901e275c44b01746ca1e3c3",
-      "atlas": "turbomaquinas-07.jpg",
-      "atlas_slot": 2,
+      "atlas": "turbomaquinas-08.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8222,16 +8222,16 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/simulacros-originales.tex",
-      "line": 61,
+      "line": 71,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/simulacros-originales.tex",
-          "line": 61
+          "line": 71
         }
       ],
       "sha256": "8c1080a709460d01c0a3261e888a47736a9c59365c9d16dae2e682a7b2c97a2b",
-      "atlas": "turbomaquinas-07.jpg",
-      "atlas_slot": 3,
+      "atlas": "turbomaquinas-08.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8242,16 +8242,16 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/simulacros-originales.tex",
-      "line": 76,
+      "line": 87,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/simulacros-originales.tex",
-          "line": 76
+          "line": 87
         }
       ],
       "sha256": "9324b7ddbf76499811215888320c82f94728b6f306084930f66ac35ee6c3413a",
-      "atlas": "turbomaquinas-07.jpg",
-      "atlas_slot": 4,
+      "atlas": "turbomaquinas-08.jpg",
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8262,16 +8262,16 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/simulacros-originales.tex",
-      "line": 90,
+      "line": 101,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/simulacros-originales.tex",
-          "line": 90
+          "line": 101
         }
       ],
       "sha256": "68d729275d62f6d3fd429c2a4a43d97284230b2b67c9661b7a0841c1714f1787",
-      "atlas": "turbomaquinas-07.jpg",
-      "atlas_slot": 5,
+      "atlas": "turbomaquinas-08.jpg",
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8282,16 +8282,16 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/simulacros-originales.tex",
-      "line": 107,
+      "line": 118,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/simulacros-originales.tex",
-          "line": 107
+          "line": 118
         }
       ],
       "sha256": "aac1ef485ed0cc6c6ac38b7b6480b5d51fc27b9e84c9fa5588bded9cda561643",
-      "atlas": "turbomaquinas-07.jpg",
-      "atlas_slot": 6,
+      "atlas": "turbomaquinas-08.jpg",
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8322,8 +8322,8 @@
         }
       ],
       "sha256": "991712c51bdf2750cb61eddd0f1400d005ac2c1cec90929ee3f71b5a26c7c784",
-      "atlas": "turbomaquinas-08.jpg",
-      "atlas_slot": 1,
+      "atlas": "turbomaquinas-09.jpg",
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8334,28 +8334,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 715,
+      "line": 490,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 715
+          "line": 490
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 750
+          "line": 525
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 755
+          "line": 530
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 759
+          "line": 534
         }
       ],
       "sha256": "34b28c593f8e14650e14eb60ac9a1273222b4cb232d384847ea8f7011937fcbb",
-      "atlas": "turbomaquinas-08.jpg",
-      "atlas_slot": 2,
+      "atlas": "turbomaquinas-09.jpg",
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8366,28 +8366,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 1342,
+      "line": 907,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1342
+          "line": 907
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1377
+          "line": 942
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1382
+          "line": 947
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1386
+          "line": 951
         }
       ],
       "sha256": "63613751676ee58f7fb359dfb27da0e5dee2f75d5d702b112361fd94eba85010",
-      "atlas": "turbomaquinas-08.jpg",
-      "atlas_slot": 3,
+      "atlas": "turbomaquinas-09.jpg",
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8398,28 +8398,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 1894,
+      "line": 1310,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1894
+          "line": 1310
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1929
+          "line": 1345
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1934
+          "line": 1350
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 1938
+          "line": 1354
         }
       ],
       "sha256": "8ef625874ff403f209fc44a80f4876e9512f2e4bd77b0ef4c6ee73032bd1d588",
-      "atlas": "turbomaquinas-08.jpg",
-      "atlas_slot": 4,
+      "atlas": "turbomaquinas-10.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8430,28 +8430,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 2537,
+      "line": 1729,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 2537
+          "line": 1729
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 2572
+          "line": 1764
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 2577
+          "line": 1769
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 2581
+          "line": 1773
         }
       ],
       "sha256": "caef03abb99afa42cc104606275fb02259eff8f724d882fd553fa45262c21722",
-      "atlas": "turbomaquinas-08.jpg",
-      "atlas_slot": 5,
+      "atlas": "turbomaquinas-10.jpg",
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8462,28 +8462,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 3182,
+      "line": 2233,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3182
+          "line": 2233
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3217
+          "line": 2268
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3222
+          "line": 2273
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3226
+          "line": 2277
         }
       ],
       "sha256": "1a932873a1734bd8c3525702c63040e54d1697e6c02af56c3f6e05c2a2450bd0",
-      "atlas": "turbomaquinas-08.jpg",
-      "atlas_slot": 6,
+      "atlas": "turbomaquinas-10.jpg",
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8494,28 +8494,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 3731,
+      "line": 2575,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3731
+          "line": 2575
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3766
+          "line": 2610
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3771
+          "line": 2615
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 3775
+          "line": 2619
         }
       ],
       "sha256": "95ab02277d4dca1d4cc8530b1f4828e1c91db3f01d10730ea73da909f8137904",
-      "atlas": "turbomaquinas-09.jpg",
-      "atlas_slot": 1,
+      "atlas": "turbomaquinas-10.jpg",
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8526,28 +8526,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 4384,
+      "line": 3025,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 4384
+          "line": 3025
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 4419
+          "line": 3060
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 4424
+          "line": 3065
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 4428
+          "line": 3069
         }
       ],
       "sha256": "a18c0849240f5122b9722ea6a8ef4450891f33d947d3f2b055d938851cd9bd63",
-      "atlas": "turbomaquinas-09.jpg",
-      "atlas_slot": 2,
+      "atlas": "turbomaquinas-11.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8558,28 +8558,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 4978,
+      "line": 3451,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 4978
+          "line": 3451
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5013
+          "line": 3486
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5018
+          "line": 3491
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5022
+          "line": 3495
         }
       ],
       "sha256": "b97e3869e9b38e7f86c0374f5eba4b8a27ad61b5d74ecc3ec40616065044ddca",
-      "atlas": "turbomaquinas-09.jpg",
-      "atlas_slot": 3,
+      "atlas": "turbomaquinas-11.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8590,28 +8590,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 5561,
+      "line": 3902,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5561
+          "line": 3902
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5596
+          "line": 3937
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5601
+          "line": 3942
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 5605
+          "line": 3946
         }
       ],
       "sha256": "11a651c8f1eb8c601d18fd3603bc6bd25d6c4114172d649f5c2f61cc1aca370c",
-      "atlas": "turbomaquinas-09.jpg",
-      "atlas_slot": 4,
+      "atlas": "turbomaquinas-11.jpg",
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8622,28 +8622,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 6116,
+      "line": 4247,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6116
+          "line": 4247
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6151
+          "line": 4282
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6156
+          "line": 4287
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6160
+          "line": 4291
         }
       ],
       "sha256": "0927bcfdb606760e47a4b8468a935c3e57891aeab19ae678bfff0aa68535b7a0",
-      "atlas": "turbomaquinas-09.jpg",
-      "atlas_slot": 5,
+      "atlas": "turbomaquinas-11.jpg",
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8654,28 +8654,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 6674,
+      "line": 4700,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6674
+          "line": 4700
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6709
+          "line": 4735
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6714
+          "line": 4740
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 6718
+          "line": 4744
         }
       ],
       "sha256": "6fdca33af82f060cc4e1f198fcac9ec3ffa0fff77727065f753b1ac3abfbe334",
-      "atlas": "turbomaquinas-09.jpg",
-      "atlas_slot": 6,
+      "atlas": "turbomaquinas-11.jpg",
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8686,28 +8686,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 7257,
+      "line": 5082,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7257
+          "line": 5082
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7292
+          "line": 5117
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7297
+          "line": 5122
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7301
+          "line": 5126
         }
       ],
       "sha256": "06d249dacb3d06344de9835a9c1fe8a214a97b2edb58032424c3c67a55a70919",
-      "atlas": "turbomaquinas-10.jpg",
-      "atlas_slot": 1,
+      "atlas": "turbomaquinas-11.jpg",
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8718,28 +8718,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 7830,
+      "line": 5461,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7830
+          "line": 5461
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7865
+          "line": 5496
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7870
+          "line": 5501
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 7874
+          "line": 5505
         }
       ],
       "sha256": "4017b37e1c00da9208781c806bd4660c5a87cde3a2f1ab3d5d7884cc227f36d8",
-      "atlas": "turbomaquinas-10.jpg",
-      "atlas_slot": 2,
+      "atlas": "turbomaquinas-12.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8750,28 +8750,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 8414,
+      "line": 5837,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 8414
+          "line": 5837
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 8449
+          "line": 5872
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 8454
+          "line": 5877
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 8458
+          "line": 5881
         }
       ],
       "sha256": "94be1019111d11b37f7f6ccd86b60a24ee2066f0c2d96a2fe8a7ff6ce210dc0b",
-      "atlas": "turbomaquinas-10.jpg",
-      "atlas_slot": 3,
+      "atlas": "turbomaquinas-12.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8782,28 +8782,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 9038,
+      "line": 6233,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9038
+          "line": 6233
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9073
+          "line": 6268
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9078
+          "line": 6273
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9082
+          "line": 6277
         }
       ],
       "sha256": "2a8586f6521c1e52ca94c534bcbeebde337c89f2e30ce5c61c3970ac547d0315",
-      "atlas": "turbomaquinas-10.jpg",
-      "atlas_slot": 4,
+      "atlas": "turbomaquinas-12.jpg",
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8814,28 +8814,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 9610,
+      "line": 6595,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9610
+          "line": 6595
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9645
+          "line": 6630
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9650
+          "line": 6635
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 9654
+          "line": 6639
         }
       ],
       "sha256": "92dd8c5d9450f2d1b89f473d206fd428f25a95be60b596c2547e2e9dd5971c5e",
-      "atlas": "turbomaquinas-10.jpg",
-      "atlas_slot": 5,
+      "atlas": "turbomaquinas-12.jpg",
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8846,28 +8846,28 @@
       "book": "turbomaquinas",
       "kind": "inline-tikz",
       "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-      "line": 10164,
+      "line": 6951,
       "occurrences": [
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 10164
+          "line": 6951
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 10199
+          "line": 6986
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 10204
+          "line": 6991
         },
         {
           "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
-          "line": 10208
+          "line": 6995
         }
       ],
       "sha256": "b26f0f55b6d62b6651dcaef183a5319d2439e49f22793bc313fa861855e838b6",
-      "atlas": "turbomaquinas-10.jpg",
-      "atlas_slot": 6,
+      "atlas": "turbomaquinas-12.jpg",
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -8935,6 +8935,246 @@
       "changed": true,
       "prior_sha256": null,
       "subject": "Maintenance inspection and evidence flow"
+    },
+    {
+      "id": "turbomaquinas-tikz-031",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "220cfc1b71fee4051f74beccb117dc025e589c91639d5fed15772f7d2122ed62",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
+      "line": 700,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
+          "line": 700
+        },
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 806
+        }
+      ],
+      "atlas": "turbomaquinas-06.jpg",
+      "atlas_slot": 1
+    },
+    {
+      "id": "turbomaquinas-tikz-032",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "7370abb07e219513df550df93296369c68b935e0682a8aed95427946a066f0d0",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
+      "line": 1794,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
+          "line": 1794
+        },
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 2089
+        }
+      ],
+      "atlas": "turbomaquinas-06.jpg",
+      "atlas_slot": 2
+    },
+    {
+      "id": "turbomaquinas-tikz-033",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "19cb6cdd4ee185a2c4f566789cba7eed02dfd1119a684b720c4136894768aa2e",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
+      "line": 1851,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
+          "line": 1851
+        },
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 2146
+        }
+      ],
+      "atlas": "turbomaquinas-06.jpg",
+      "atlas_slot": 3
+    },
+    {
+      "id": "turbomaquinas-tikz-034",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "0226940fdd02682c3354d89ee5c560432f1d58620d9e19f1d948a8f5545556d1",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
+      "line": 2580,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
+          "line": 2580
+        },
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 2964
+        }
+      ],
+      "atlas": "turbomaquinas-06.jpg",
+      "atlas_slot": 4
+    },
+    {
+      "id": "turbomaquinas-tikz-035",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "194d2254eb038b1c7c06d7d402b9d03dfa3e1a1166857283970523151f37b2a3",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
+      "line": 2939,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/problemas-resueltos.tex",
+          "line": 2939
+        },
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 3362
+        }
+      ],
+      "atlas": "turbomaquinas-06.jpg",
+      "atlas_slot": 5
+    },
+    {
+      "id": "turbomaquinas-tikz-036",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "69c39a49096cf662e95bd6e989cf9c35020a93d8a37c079b7cb70daea35391ad",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/simulacros-originales.tex",
+      "line": 945,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/simulacros-originales.tex",
+          "line": 945
+        }
+      ],
+      "atlas": "turbomaquinas-08.jpg",
+      "atlas_slot": 6
+    },
+    {
+      "id": "turbomaquinas-tikz-037",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "c45e7149e946bba68122a3b3bfbe4b5dc585ddd9c22282a415400a63c749ff7b",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/simulacros-originales.tex",
+      "line": 1024,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/simulacros-originales.tex",
+          "line": 1024
+        }
+      ],
+      "atlas": "turbomaquinas-09.jpg",
+      "atlas_slot": 1
+    },
+    {
+      "id": "turbomaquinas-tikz-038",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "f9e340543f817560f6fa8dd1c9f505d40d9aa60f7e29ff26d5e44609d6afa11c",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/simulacros-originales.tex",
+      "line": 1119,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/simulacros-originales.tex",
+          "line": 1119
+        }
+      ],
+      "atlas": "turbomaquinas-09.jpg",
+      "atlas_slot": 2
+    },
+    {
+      "id": "turbomaquinas-tikz-039",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "b0f7f3ebdab80a363aeffcc71d129563f763b02d5084edd4a9dd473687abfaba",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+      "line": 578,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 578
+        }
+      ],
+      "atlas": "turbomaquinas-09.jpg",
+      "atlas_slot": 5
+    },
+    {
+      "id": "turbomaquinas-tikz-040",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "3aa5ae8552478d328b109aeddfd227edf3d2060d96441bfbe2e5a6c495343dad",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+      "line": 1426,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 1426
+        }
+      ],
+      "atlas": "turbomaquinas-10.jpg",
+      "atlas_slot": 2
+    },
+    {
+      "id": "turbomaquinas-tikz-041",
+      "book": "turbomaquinas",
+      "kind": "inline-tikz",
+      "sha256": "229c369f2cc6a8e131289b9daf3af9e976de5ada87ac2f2d4bc11620fd19c7cd",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+      "line": 2709,
+      "occurrences": [
+        {
+          "file": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
+          "line": 2709
+        }
+      ],
+      "atlas": "turbomaquinas-10.jpg",
+      "atlas_slot": 6
     }
   ],
   "amendments": [
@@ -8944,6 +9184,26 @@
       "scope": "Three new MATMO diagrams; initial direction and label issues fixed before this receipt",
       "method": "Exact TikZ code rendered with pdfLaTeX to three PDF pages, rasterized at 1200 px, visually inspected individually; inspected source block SHA-256 values recorded",
       "reviewed": 3
+    },
+    {
+      "date": "2026-12-22",
+      "reviewer": "Codex, authoring pass. No independent scientific approval.",
+      "scope": "Eight velocity triangle diagrams and three teaching diagrams in the Turbomáquinas volumes. Preserved prior IDs and refreshed line and atlas locations.",
+      "method": "Rendered the 11 distinct new TikZ blocks in the shared pdfLaTeX template. Inspected arrows, stations and labels. Adjusted the offsets of the C and W labels and inspected the affected diagrams again.",
+      "reviewed": 11,
+      "ids": [
+        "turbomaquinas-tikz-031",
+        "turbomaquinas-tikz-032",
+        "turbomaquinas-tikz-033",
+        "turbomaquinas-tikz-034",
+        "turbomaquinas-tikz-035",
+        "turbomaquinas-tikz-036",
+        "turbomaquinas-tikz-037",
+        "turbomaquinas-tikz-038",
+        "turbomaquinas-tikz-039",
+        "turbomaquinas-tikz-040",
+        "turbomaquinas-tikz-041"
+      ]
     }
   ]
 }

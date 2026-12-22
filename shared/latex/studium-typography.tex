@@ -1,15 +1,29 @@
-% Shared chapter hierarchy, spacing and running heads. Packages loaded by caller.
-\titleformat{\chapter}[display]{\normalfont\filright}{\large\mdseries\scshape\chaptertitlename\ \thechapter}{1ex}{\normalfont\huge\bfseries}
-\titlespacing*{\chapter}{0pt}{2.5ex plus 1ex minus .2ex}{2.3ex}
-\titleformat{name=\chapter,numberless}[display]{\normalfont\filright}{}{0pt}{\normalfont\huge\bfseries}
-\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{.8em}{}
-\titleformat{\subsection}{\normalfont\large\bfseries}{\thesubsection}{.7em}{}
-\titleformat{\subsubsection}{\normalfont\normalsize\bfseries}{\thesubsubsection}{.7em}{}
+% Studium. Capítulos, partes, secciones y folios de la edición unificada.
+\newcommand{\studiumchapterline}{\vspace{27.324pt}\color{studiumInk!22}\titlerule[.55pt]}
+\titleformat{\chapter}[display]{\normalfont\filright}
+ {\sffamily\footnotesize\bfseries\textcolor{studiumCyan}{\rule[.32ex]{.68cm}{1.5pt}}\hspace{.21693cm}\textcolor{studiumBlue}{\MakeUppercase{\chaptertitlename}\ \thechapter}}
+ {0.8ex}{\normalfont\huge\bfseries\color{studiumInk}}[\vspace{.922pt}\studiumchapterline]
+\titlespacing*{\chapter}{0pt}{1.8ex}{17.994pt}
+\titleformat{name=\chapter,numberless}[display]{\normalfont\filright}{}{0pt}{\normalfont\huge\bfseries\color{studiumInk}}[\studiumchapterline]
+\titleformat{\section}{\normalfont\Large\bfseries\color{studiumInk}}{\textcolor{studiumBlue}{\thesection}}{.8em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\color{studiumInk!92}}{\textcolor{studiumBlue}{\thesubsection}}{.7em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\color{studiumInk}}{\thesubsubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{2.4ex plus .6ex minus .2ex}{1ex}
+\titlespacing*{\subsection}{0pt}{2.5ex plus .5ex minus .2ex}{1.05ex}
 \makeatletter
 \renewcommand*\l@section{\@dottedtocline{1}{1.5em}{3.5em}}
 \patchcmd{\l@chapter}{1.5em}{2.5em}{}{}
 \@openrightfalse
 \let\cleardoublepage\clearpage
+\renewcommand{\part}{\clearpage\thispagestyle{empty}\secdef\st@part\st@starpart}
+\def\st@part[#1]#2{\refstepcounter{part}\addcontentsline{toc}{part}{\thepart\hspace{1em}#1}\st@drawpart{\MakeUppercase{\partname}\ \thepart}{#2}}
+\def\st@starpart#1{\st@drawpart{}{#1}}
+\def\st@drawpart#1#2{\markboth{}{}\null\vspace*{177.95pt}\par
+ {\centering\setlength{\parskip}{0pt}
+ {\sffamily\fontsize{11}{13}\selectfont\bfseries\color{studiumCyan}#1\par}
+ \vspace{6pt}{\color{studiumCyan}\rule{1.91365cm}{1.8pt}\par}
+ \vspace{12pt}{\normalfont\Huge\bfseries\color{studiumInk}#2\par}
+ \vspace{40.91pt}{\color{studiumInk!25}\rule{.42\linewidth}{.6pt}\par}}\vfill\newpage}
 \makeatother
 \setcounter{secnumdepth}{2}\setcounter{tocdepth}{1}
 \setlength{\parindent}{1.5em}\setlength{\parskip}{3pt plus .5pt}
@@ -18,7 +32,14 @@
 \setlist[description]{style=nextline,leftmargin=0pt,labelwidth=0pt,labelindent=0pt}
 \allowdisplaybreaks[2]
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[LE]{\footnotesize\thepage\hspace{1.5em}\mdseries\scshape\nouppercase{\leftmark}}
-\fancyhead[RO]{\footnotesize\mdseries\scshape\nouppercase{\leftmark}\hspace{1.5em}\thepage}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
+\newcommand{\studiumheadfit}[1]{\begingroup\setbox0=\hbox{#1}\ifdim\wd0>.88\textwidth\resizebox{.88\textwidth}{!}{\box0}\else\box0\fi\endgroup}
+\fancyhead[LE]{\raisebox{2pt}[0pt][0pt]{\footnotesize\bfseries\textcolor{studiumInk}{\thepage}\hspace{1.5em}\mdseries\scshape\color{studiumInk!75}\studiumheadfit{\nouppercase{\leftmark}}}}
+\fancyhead[RO]{\raisebox{2pt}[0pt][0pt]{\footnotesize\mdseries\itshape\color{studiumInk!75}\studiumheadfit{\nouppercase{\rightmark}}\hspace{1.5em}\normalfont\footnotesize\bfseries\textcolor{studiumInk}{\thepage}}}
+\newcommand{\studiumfolio}{\sffamily\scriptsize\color{studiumInk!55}Colección Studium\ \textperiodcentered\  Grado en Ingeniería Aeroespacial (ULE)}
+\fancyfoot[LE,RO]{\studiumfolio}
 \renewcommand{\headrulewidth}{.4pt}\renewcommand{\footrulewidth}{0pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\let\studiumOldHeadRule\headrule
+\renewcommand{\headrule}{\vskip6pt{\color{studiumInk!28}\studiumOldHeadRule}\vskip-6pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\color{studiumInk!80}\thepage}\renewcommand{\headrulewidth}{0pt}}

@@ -1,0 +1,242 @@
+\section{M1 · De los datos del enunciado al estado termodinámico}
+\subsection{Estática, remanso y velocidad}
+Los datos de presión y temperatura que proporciona un problema no son intercambiables. Un termómetro ideal que acompaña al fluido mide temperatura estática; el estado total o de remanso absoluto es el que se alcanzaría al detener el flujo adiabática y reversiblemente. En el rotor interesa también el remanso relativo, definido deteniendo el flujo en el marco que gira. La temperatura y presión estáticas son compartidas por ambos marcos; sus velocidades y sus remansos no.
+
+De $h_0=h+C^2/2$, y de $dh=c_p\,dT$ para gas caloríficamente perfecto, sigue
+\[
+T_0=T+\frac{C^2}{2c_p},\qquad a=\sqrt{\gamma R_g T},\qquad M=C/a.
+\]
+Sustituye $C=Ma$ y $c_p=\gamma R_g/(\gamma-1)$ para obtener $T_0/T=1+(\gamma-1)M^2/2$. Así, cuando un enunciado da $T_0,M$, la primera incógnita no es $C$, sino $T$. Después $C$ y, con el ángulo, las componentes. Integrando $ds=c_p dT/T-R_g dp/p=0$ en la frenada ideal local se obtiene $p_0/p=(T_0/T)^{\gamma/(\gamma-1)}$. No implica que el flujo entre dos estaciones reales sea isentrópico.
+\[
+T=\frac{T_0}{1+(\gamma-1)M^2/2},
+\quad p=p_0\left(\frac{T}{T_0}\right)^{\gamma/(\gamma-1)},\quad\rho=\frac{p}{R_gT}.
+\]
+\subsection{Eficiencia isentrópica y politrópica: escoger bien}
+Para compresión, se toma el mismo estado inicial y la misma presión final para el proceso real y el ideal. El trabajo ideal es menor:
+\[
+\eta_c=\frac{T_{02s}-T_{01}}{T_{02}-T_{01}},\qquad
+T_{02s}=T_{01}(p_{02}/p_{01})^{(\gamma-1)/\gamma}.
+\]
+Para expansión, el trabajo ideal es mayor y la fracción se invierte:
+\[
+\eta_t=\frac{T_{01}-T_{02}}{T_{01}-T_{02s}}.
+\]
+El rendimiento politrópico se define para incrementos infinitesimales. En compresión $\eta_p\,dT_0/T_0=(\gamma-1)dp_0/(\gamma p_0)$; integrando con $\eta_p$ constante:
+\[
+T_{02}/T_{01}=\pi_c^{(\gamma-1)/(\gamma\eta_p)}.
+\]
+En turbina se usa $T_{02}/T_{01}=(p_{02}/p_{01})^{\eta_p(\gamma-1)/\gamma}$. No sustituir el rendimiento global por el politrópico sin conversión. Si hay escalones con mismo trabajo, cada aumento de temperatura es igual pero no cada relación de presión, porque cambia la temperatura de entrada.
+\begin{resultbox}Control rápido: en compresor real $T_{02}>T_{02s}$ para la misma presión; en turbina real $T_{02}>T_{02s}$ también, pero hay extracción y ambas temperaturas son menores que $T_{01}$.\end{resultbox}
+\subsection{Continuidad y Mach crítico}
+En anillo axial, $\dot m=\rho A C_x$, $A=\pi(r_t^2-r_h^2)=2\pi r_m h$ para radio medio aritmético. Para conducto normal a la velocidad sin remolino, al sustituir las ecuaciones anteriores:
+\[
+\frac{\dot m}{A}=\frac{p_0}{\sqrt{T_0}}\sqrt{\frac{\gamma}{R_g}}\frac{M}{(1+(\gamma-1)M^2/2)^{(\gamma+1)/(2(\gamma-1))}}.
+\]
+El máximo ocurre en $M=1$: dos soluciones pueden dar el mismo caudal inferior al máximo. Se escoge la rama subsónica o supersónica según el enunciado y la geometría, no según la raíz que devuelve la calculadora. En una garganta crítica, $p^*/p_0=(2/(\gamma+1))^{\gamma/(\gamma-1)}$.
+\subsection*{Qué practicar}
+F01, F02, F03, T04, D01. En el manual base, capítulos 1--3. Comprueba qué magnitud mantiene cada transformación y etiqueta siempre Pa frente a kPa.
+
+\section{M2 · Euler, triángulos, rotalpía y pérdidas}
+\subsection{Antes de despejar: estaciones y signos}
+Adoptamos $x$ aguas abajo y $\theta$ positivo en sentido de giro. El rotor se mueve con $U=\Omega r$, $\Omega=2\pi N/60$. En radial se sustituye $C_x$ por la componente meridiana normal al área; en salida centrífuga es $C_r$. La suma vectorial $\vec C=\vec U+\vec W$ da
+\[
+W_x=C_x,\quad W_\theta=C_\theta-U,\quad
+\alpha=\operatorname{atan2}(C_\theta,C_x),\quad
+\beta=\operatorname{atan2}(W_\theta,C_x).
+\]
+Si se dan ángulos medidos desde la tangente o como módulos, conviértelos primero. Un ángulo negativo no es una velocidad negativa en módulo.
+\begin{center}
+\begin{tikzpicture}[>=stealth,scale=1.2]
+\draw[gray,->](0,-.8)--(0,2.7) node[above]{$\theta$};
+\draw[gray,->](-.2,0)--(4.5,0) node[right]{$x$};
+\draw[very thick,blue!70!black,->](0,0)--(3.2,1.1) node[midway,below right]{$C$};
+\draw[very thick,orange!85!black,->](0,0)--(0,2.1) node[midway,left]{$U$};
+\draw[very thick,teal!70!black,->](0,2.1)--(3.2,1.1) node[midway,above right]{$W$};
+\draw[dashed](0,2.1)--(3.2,2.1);\draw[dashed](3.2,0)--(3.2,1.1);
+\node[below] at (3.2,0){$C_x$};
+\end{tikzpicture}
+\end{center}
+\subsection{Por qué Euler funciona}
+El momento angular del fluido cambia según $\tau=\dot m(r_s C_{\theta s}-r_e C_{\theta e})$. Multiplicando por $\Omega$ y dividiendo por $\dot m$ se obtiene el trabajo al fluido:
+\[
+w_c=U_s C_{\theta s}-U_e C_{\theta e}=h_{0s}-h_{0e}.
+\]
+En turbina el trabajo extraído se escribe $w_t=-w_c$; $T_0$ disminuye. Una fila fija no realiza trabajo de eje y conserva $h_0$ si es adiabática. Una fila móvil conserva la rotalpía si el modelo es estacionario y adiabático:
+\[
+I=h_0-U C_\theta=h+\frac{W^2}{2}-\frac{U^2}{2}=h_{0r}-\frac{U^2}{2}.
+\]
+La segunda igualdad sale de $W^2=C^2-2UC_\theta+U^2$. Así se ve que $T_{0r}$ se conserva solo si $U_e=U_s$. En radial, la diferencia de $U^2/2$ es imprescindible. Potencia al gas $P_g=\dot m w_c$, potencia al eje de compresor $P_g/\eta_m$; en turbina, potencia útil $\eta_m\dot m w_t$.
+\subsection{Cómo despejar una pérdida sin memorizar fórmulas}
+En estator usa estados totales absolutos. En rotor usa estados totales relativos. Si el coeficiente dado es
+\[
+Y=\frac{p_{0e}-p_{0s}}{p_{0s}-p_s},\quad q_s=p_s/p_{0s}=(T_s/T_{0s})^{\gamma/(\gamma-1)},
+\]
+entonces $p_{0s}=p_{0e}/[1+Y(1-q_s)]$. En cambio, si el denominador es $p_{0e}-p_e$, la pérdida equivale a $p_{0s}=p_{0e}[1-Y(1-p_e/p_{0e})]$. Y si emplea $\rho C^2/2$ a la entrada, se despeja directamente $p_{0s}=p_{0e}-Y\rho_e C_e^2/2$. En rotor reemplaza $C$ por $W$ y $p_0$ por $p_{0r}$. Estas tres definiciones no son numéricamente equivalentes ni siquiera con igual valor de $Y$.
+\begin{alertbox}No tomes la presión total absoluta como si fuera relativa. En el cambio de marco, primero conserva $T,p$ estáticos, luego recalcula $T_{0r}=T+W^2/(2c_p)$, $p_{0r}=p(T_{0r}/T)^{\gamma/(\gamma-1)}$.\end{alertbox}
+\subsection*{Qué practicar}
+F04, F02, T01, C01, D01. Manual base capítulos 2--3 y 15.
+
+\section{M3 · Turbina axial: problema completo de examen}
+\subsection{Qué estación es cada una}
+\begin{center}
+\begin{tikzpicture}[>=stealth]
+\draw[thick,->](0,0)--(12,0) node[right]{flujo};
+\foreach \x/\lab in {1/1,5.5/2,10.5/3}{\draw[dashed](\x,-.8)--(\x,1.5);\node[above] at (\x,1.5){\lab};}
+\draw[fill=blue!12,rounded corners](2,-.55) rectangle (4.4,1.1);\node at (3.2,.3){Estator};
+\draw[fill=orange!15,rounded corners](6.5,-.55) rectangle (9.5,1.1);\node at (8,.3){Rotor};
+\node[below] at (3.2,-.55){$T_{02}=T_{01}$};\node[below] at (8,-.55){$T_{03}<T_{02}$};
+\end{tikzpicture}
+\end{center}
+El procedimiento tiene una dependencia estricta: Mach y remansos permiten recuperar módulos; Euler relaciona componentes; los triángulos determinan energía cinética y trabajos; las pérdidas permiten calcular presiones; recién entonces la continuidad proporciona áreas. Si la entrada del problema es un módulo $C_2$ y no un ángulo, usa $C_{\theta2}=C_2\sin\alpha_2$. Si $C_{x3}=k C_{x2}$, entonces $C_{\theta3}=k C_2\cos\alpha_2\tan\alpha_3$. De Euler:
+\[
+\sin\alpha_2-k\tan\alpha_3\cos\alpha_2=\psi_t U/C_2.
+\]
+Puedes recorrer los ángulos admisibles o escribir $A\sin\alpha_2+B\cos\alpha_2=D$ y resolver con fase. Si se desconoce el signo de $\alpha_3$, ensaya ambos signos y comprueba la condición de reacción, incidencia o salida axial que realmente imponga el problema. No descartes una solución solo porque su ángulo es grande.
+\subsection{Reacción general frente a fórmula reducida}
+La fracción de salto estático en rotor es $R_t=(h_2-h_3)/(h_1-h_3)$. De $h_0=h+C^2/2$ se deduce
+\[
+R_t=\frac{w_t-(C_2^2-C_3^2)/2}{w_t-(C_1^2-C_3^2)/2}.
+\]
+Si $C_1=C_3$, $U$ fijo y $C_x$ constante, la diferencia de cuadrados se factoriza y queda $R_t=1-(C_{\theta2}+C_{\theta3})/(2U)$. No vale si varía la velocidad axial o no hay repetitividad. Con $\psi_t=w_t/U^2,\phi=C_x/U$ y las hipótesis reducidas:
+\[
+C_{\theta2}=U(1-R_t+\psi_t/2),\quad C_{\theta3}=U(1-R_t-\psi_t/2).
+\]
+Una turbina de acción ideal tiene salto estático de rotor nulo. Con pérdida, un rotor a presión estática aproximadamente constante no tiene necesariamente $W_2=W_3$; distingue la hipótesis cinemática de coeficiente de velocidad de la condición termodinámica. El rendimiento total-estático penaliza además la energía cinética de escape cuando no se recupera.
+\subsection{Plantilla de tabla}
+\begin{center}\small
+\begin{tabular}{lccccc}\toprule
+Magnitud & 1 & 2 abs. & 2 rel. & 3 rel. & 3 abs.\\\midrule
+$T,p$ estáticos & & & igual 2 & igual 3 & \\
+$T_0$ o $T_{0r}$ & & & & & \\
+$p_0$ o $p_{0r}$ & & & & & \\
+$C$ o $W$, Mach & & & & & \\
+$C_x$ & & & igual 2 & igual 3 & \\
+$C_\theta$ o $W_\theta$ & & & & & \\
+$\alpha$ o $\beta$ & & & & & \\
+$\rho,A,h$ & & & -- & -- & \\\bottomrule
+\end{tabular}
+\end{center}
+En un examen, completa primero la fila con más datos de partida. En los pasos relativos no inventes una segunda presión estática. Aplica la pérdida solo después de disponer de $T,T_0$ en el marco correspondiente. Comprueba $\dot m$ por las tres áreas, que la presión total del marco de cada fila no aumenta y que $0<\eta\le1$.
+\subsection*{Qué practicar}
+T01, T02, T03, T04, T05, G02. Manual base capítulos 4--6.
+
+\section{M4 · Compresor axial: diseño directo e inverso}
+\subsection{El estator difunde, el rotor añade energía}
+Numeramos 1 a la entrada del rotor; 2 a la salida del rotor; 3 tras el estator (no la misma secuencia que la turbina). El rotor incrementa $T_0$. El estator reduce el módulo absoluto si difunde y convierte parte de la energía cinética en presión estática, pero pierde presión total.
+\begin{center}
+\begin{tikzpicture}[>=stealth]
+\draw[thick,->](0,0)--(12,0) node[right]{flujo};
+\foreach \x/\lab in {1/1,5.5/2,10.5/3}{\draw[dashed](\x,-.8)--(\x,1.5);\node[above] at (\x,1.5){\lab};}
+\draw[fill=orange!15,rounded corners](2,-.55) rectangle (4.4,1.1);\node at (3.2,.3){Rotor};
+\draw[fill=blue!12,rounded corners](6.5,-.55) rectangle (9.5,1.1);\node at (8,.3){Estator};
+\node[below] at (3.2,-.55){$T_{02}>T_{01}$};\node[below] at (8,-.55){$T_{03}=T_{02}$};
+\end{tikzpicture}
+\end{center}
+En escalón repetitivo con $\vec C_3=\vec C_1$, $U,C_x$ constantes, $R_c=(h_2-h_1)/(h_3-h_1)=1-(C_{\theta1}+C_{\theta2})/(2U)$. Si se da $R_c$ y ambos remolinos, se puede despejar $U=(C_{\theta1}+C_{\theta2})/[2(1-R_c)]$; esta relación no se puede usar fuera de esas condiciones.
+\subsection{Cuántos grados de giro puede admitir la cascada}
+El criterio de Haller controla la difusión mediante $V_s/V_e$, donde $V=W$ en rotor y $V=C$ en estator. Si se fija ese cociente, resulta $V_{\theta s}=\pm\sqrt{V_s^2-C_{xs}^2}$. Revisa el radicando y ambos signos si no están prescritos. El factor de difusión incluye además giro y solidez $\sigma=c/s$:
+\[
+D=1-V_s/V_e+\frac{|V_{\theta s}-V_{\theta e}|}{2\sigma V_e}.
+\]
+Si el problema proporciona $D$ en vez de ángulo, sustituye los triángulos antes de despejar. Para un estator repetitivo con $C_3=C_1$ y $C_x$ constante, y rama $\alpha_2>\alpha_1$:
+\[
+D=1-\frac{\cos\alpha_2}{\cos\alpha_1}
++\frac{\sin\alpha_2-\tan\alpha_1\cos\alpha_2}{2\sigma}.
+\]
+Su solución numérica es una raíz angular, no una fórmula empírica nueva. Con la raíz se reconstruye $D$ para comprobar. Los límites de Haller y difusión dependen de la cascada y sus condiciones; respeta el valor indicado en cada enunciado.
+\subsection{Predimensionado de varios escalones y arranque}
+Cuando se conoce el Mach relativo límite de punta a la entrada axial sin remolino, $U_t=\sqrt{M_{r,t}^2a_1^2-C_x^2}$. Primero obtiene área por continuidad y, de la relación $r_h/r_t$, los radios. Sólo después calcula $\Omega=U_t/r_t$ y $U_m$. Si el trabajo del triángulo se reduce por un factor de trabajo $\lambda$, $w_{real}=\lambda U\Delta C_\theta$; no multipliques de nuevo por $\eta$ un salto que ya es real. De la relación total de presión y rendimiento politrópico se calcula la temperatura final, y $N_{esc}=\lceil c_p(T_{0f}-T_{01})/w_{real}\rceil$. El último escalón puede tener carga distinta.
+\subsection{Si dan el salto de temperatura en vez de reacción}
+No es necesario conocer $R_c$ para deducir el remolino después del rotor: de Euler $C_{\theta2}=C_{\theta1}+c_p\Delta T_0/U$. Si además $C_{x2}=kC_{x1}$, se construye el triángulo 2 inmediatamente. Si se da $M_3$ y el estator es adiabático, usa $T_{03}=T_{02}$ para recuperar $C_3$ y después su ángulo. La reacción general es
+\[
+R_c=\frac{w_c-(C_2^2-C_1^2)/2}{w_c-(C_3^2-C_1^2)/2}.
+\]
+Así se evita la fórmula del escalón repetitivo cuando se dan velocidades distintas. En un compresor de varias etapas de igual rendimiento politrópico, pero factores de trabajo variables, primero deduce $\eta_p$ si conoces $\pi_1$ y $\Delta T_{01}$; luego calcula recursivamente $T_{0,j+1}=T_{0,j}+\lambda_j w_{ideal}/c_p$ y $p_{0,j+1}=p_{0,j}(T_{0,j+1}/T_{0,j})^{\gamma\eta_p/(\gamma-1)}$. Cada etapa recibe la salida de la anterior, no las condiciones atmosféricas iniciales.
+
+En el arranque varían $U$ y $C_x$: calcula $\beta$ de nuevo para hallar incidencia $i=\beta-\kappa_e$. El estator variable adapta el ángulo y un sangrado puede aliviar el desacoplamiento de etapas. El bombeo es una inestabilidad del sistema completo; la pérdida rotativa afecta a zonas que se propagan circunferencialmente. Para comparar mapa, usa la definición de caudal y velocidad corregidos que se indique, por ejemplo $\dot m_c=\dot m\sqrt{T_0/T_{ref}}/(p_0/p_{ref})$, $N_c=N/\sqrt{T_0/T_{ref}}$.
+\subsection*{Qué practicar}
+C01--C06, G01 y R01. Manual base capítulos 7--10.
+
+\section{M5 · Del radio medio a raíz y punta; geometría de álabes}
+\subsection{Derivación del equilibrio radial}
+En una estación de flujo axial axisimétrico sin componente radial, $dp/dr=\rho C_\theta^2/r$. De Gibbs $dh=Tds+dp/\rho$ y $h_0=h+(C_x^2+C_\theta^2)/2$, se deduce
+\[
+\frac{dh_0}{dr}=T\frac{ds}{dr}+C_x\frac{dC_x}{dr}
++\frac{C_\theta}{r}\frac{d(r C_\theta)}{dr}.
+\]
+Con $h_0,s$ uniformes: $C_x dC_x/dr=-(C_\theta/r)d(rC_\theta)/dr$.
+\begin{itemize}
+\item Vórtice libre $C_\theta=K/r$: $C_x$ constante, un $K_j=r_m C_{\theta j,m}$ diferente en cada estación. Euler local $w_c=\Omega(K_2-K_1)$ no depende de $r$. La temperatura estática sí cambia si $T_0$ uniforme; la presión estática se obtiene de la relación isentrópica si $s$ uniforme.
+\item Vórtice forzado $C_\theta=kr$: $C_x^2=C_{xm}^2-2k^2(r^2-r_m^2)$. No se acepta raíz de velocidad imaginaria.
+\item Ángulo absoluto constante: $C_\theta=C_x\tan\alpha$ y $C_x=C_{xm}(r_m/r)^{\sin^2\alpha}$ con esas mismas hipótesis. No es lo mismo que vórtice libre.
+\end{itemize}
+Para ley combinada de remolino $C_\theta=ar^n+b/r$, determina los coeficientes con las condiciones del enunciado y usa la ecuación general antes de integrar; no asumas que los parámetros o la reacción son iguales entre estaciones. Para integrar una ley combinada de forma explícita, con $n\ne-1,0$, resulta
+\[
+C_x^2(r)=C_{xm}^2-\frac{n+1}{n}a^2(r^{2n}-r_m^{2n})
+-\frac{2(n+1)}{n-1}ab(r^{n-1}-r_m^{n-1})
+\]
+si $n\ne1$. En $n=1$, el segundo término cruzado se reemplaza por $-4ab\ln(r/r_m)$. En $n=0$, integra directamente $-2a(a+b/r)/r$ para obtener $-2a^2\ln(r/r_m)+2ab(1/r-1/r_m)$. En $n=-1$ la ecuación se reduce a torbellino libre. Comprueba signo del radicando y verifica el balance diferencial, no extrapoles fuera de los radios de diseño.
+
+Para escalón repetitivo de compresor libre, $R_c(r)=1-(K_1+K_2)/(2\Omega r^2)$, por lo que la raíz suele ser limitante si la suma de remolinos es positiva. En cada sección usa $U(r)=\Omega r$, nunca $U_m$ fijo.
+\subsection{Cascada: solidez, calado, desviación y Zweifel}
+El paso de una corona de $Z$ álabes en un radio de diseño $r$ es $s=2\pi r/Z$. La cuerda $c$ no es su proyección axial $c_x=c\cos\chi$ si el ángulo de calado es $\chi$ desde la axial. Calcula la geometría de la sección real: si cambia la altura entre entrada y salida, $r_{tj}=r_m+h_j/2$ es diferente. Si el enunciado fija un radio representativo para el paso, úsalo. 
+La incidencia mide la diferencia entre el ángulo de flujo de entrada y el metálico. La desviación se refiere al ángulo metálico y de flujo de salida; su signo varía según convenio. Una correlación simplificada tipo Carter puede darse como $\delta=m\theta\sqrt{s/c}$, para una definición concreta de curvatura $\theta$. Si el enunciado da $m=1/4$ y usa módulos de ángulos relativos en el mismo lado de la axial, resuelve $\delta=b_2-k_2=(k_1-k_2)/(4\sqrt\sigma)$ de manera algebraica, verifica el signo y recupera los ángulos algebraicos. La correlación concreta debe venir especificada; no existe un único $m$ universal.
+Zweifel relaciona la fuerza tangencial de cascada con una fuerza de referencia; se calcula a partir de la definición del problema, que puede incluir densidades y velocidad axial no constante. Si $c_x/s$ se conoce pero $\chi$ depende de la desviación, a su vez función de $c/s$, hay acoplamiento. Itera solidez $\sigma\to\delta\to\chi\to c_x\to\sigma$, comprueba convergencia, redondea $Z$ a entero y recalcula $s,\sigma,\chi$ y carga real. Nunca redondees el número de álabes sin comprobar el error.
+\subsection*{Qué practicar}
+R01, R02, R05, R06, G01, G02; manual base capítulos 11--12 y 18.
+
+\section{M6 · Resistencia, vibración y refrigeración}
+El álabe tiene fuerza centrífuga desde todo el material exterior a la sección $r$: $F_c(r)=\int_r^{r_t}\rho_m A(\xi)\Omega^2\xi\,d\xi$, $\sigma_c(r)=F_c(r)/A(r)$. Si la sección es uniforme, en raíz $\sigma_c=\rho_m\Omega^2(r_t^2-r_h^2)/2$. Para sección con ahusamiento lineal hay que integrar la sección variable, no usar el área de punta para dividir la fuerza de toda la pala. Para flexión, $\sigma_f=M/W$ (módulo resistente, no velocidad relativa). En una aproximación nominal lineal se superpone en el lado traccionado; una tensión admisible dependiente de temperatura, fluencia, fatiga o concentración exige información adicional.
+Una frecuencia natural de una viga uniforme en voladizo puede estimarse como $f_1=1{,}875^2/(2\pi L^2)\sqrt{EI/(\rho_m A)}$. La frecuencia excitadora de orden $k$ es $kN/60$ Hz; un cruce en el diagrama de Campbell indica posible resonancia, no amplitud garantizada. En turbomáquinas reales la rigidez centrífuga y temperatura cambian las frecuencias.
+Para una pared refrigerada estacionaria delgada, con convección exterior e interior y conducción unidimensional, se escribe
+\[
+q_s=\frac{T_{aw}-T_c}{1/h_g+t/k_m+1/h_c},\quad
+T_{w,g}=T_{aw}-q_s/h_g,\quad \dot m_c=\frac{q_s A}{c_{p,c}\Delta T_c}.
+\]
+Si existe película, la temperatura de recuperación efectiva puede ser suministrada mediante efectividad de película, no confundirla con temperatura total del gas. Si una pared se compara con el límite de material, comprueba la cara caliente y nunca la temperatura media por defecto.
+\subsection*{Qué practicar}
+R03, R04 y problemas de mecánica y térmica del banco original. Manual base capítulos 13--14.
+
+\section{M7 · Compresor radial: rodete, ojo y difusor}
+\subsection{Rodete: remolino y deslizamiento}
+El radio cambia entre la entrada y la salida, y se usa Euler completo. Sin prerrotación, $w_c=U_2C_{\theta2}$. En salida radial $C_{\theta2,ideal}=U_2+C_{r2}\tan\beta_{2b}$ con $\beta_{2b}$ algebraico desde el radio. Los álabes regresivos tienen $\beta_{2b}<0$ en esta convención. El deslizamiento hace que el flujo no siga exactamente el ángulo metálico; si se prescribe $C_{\theta2}=\sigma_s C_{\theta2,ideal}$, usa esa expresión. Correlaciones como $1-2/Z$ son aproximaciones para configuraciones concretas, no leyes. Para otras expresiones debe seguirse la definición dada.
+\[
+w_c=U_2 C_{\theta2}-U_1C_{\theta1},\quad
+T_{02}=T_{01}+w_c/c_p,\quad
+\pi_{tt}=(1+\eta_{tt}w_c/(c_pT_{01}))^{\gamma/(\gamma-1)}.
+\]
+En el ojo, $A=\pi(r_t^2-r_h^2)$ y $\dot m=\rho A C_1$ si la entrada es axial. Si $\rho$ no está dada, cierra con remansos y Mach (M1): deriva una ecuación escalar y resuelve en la rama subsónica. Calcula después los ángulos relativos con $U_h$ y $U_t$. En salida, $A_2=2\pi r_2 b_2$ y $\dot m=\rho_2 A_2 C_{r2}$. Para calcular anchura necesitas $p_2,T_2$; una eficiencia total del conjunto por sí sola puede no determinar $p_{02}$ del rodete si existe pérdida de difusor: se necesita reparto o modelo adicional.
+\subsection{Difusor sin álabes, aprovechamiento de la velocidad}
+Un difusor adiabático sin eje mantiene $T_0$, idealmente también $p_0$, pero con pérdidas reales $p_0$ baja. Si no hay par y el momento angular se conserva, $r C_\theta=K$. Para anchura constante $b$, $\rho r C\cos\alpha=\dot m/(2\pi b)$. Eliminando el radio:
+\[
+\tan\alpha_3=\frac{\rho_3}{\rho_2}\tan\alpha_2,\qquad
+\frac{r_3}{r_2}=\frac{C_2\sin\alpha_2}{C_3\sin\alpha_3}.
+\]
+Si se dan dos Mach, los dos estados se calculan primero con $T_0,p_0$ conservados solo en el modelo reversible. Para difusor real pueden aparecer choques, pérdidas o limitaciones de tamaño; comprueba el régimen y no impongas simultáneamente hipótesis contradictorias.
+Una potencia de eje dada y una densidad aproximadamente fija permiten resolver el caudal inversamente. Si $C_{r2}=\dot m/(\rho A_1)$ y se usan álabes regresivos, aparece una ecuación cuadrática en $\dot m$. Determina el dominio físico y cualquier condición de operación antes de escoger raíz.
+\subsection*{Qué practicar}
+D01, D02, D03, F04 (Euler básico), F01. Manual base capítulos 15--17.
+
+\section{M8 · Cómo resolver un examen sin depender de una fórmula memorizada}
+\begin{enumerate}
+\item Identifica máquina, filas fijas y móviles, marco, radios, unidades y dirección de los ángulos. Dibuja la cadena de estaciones.
+\item Escribe una lista de incógnitas por estación. Marca qué permanece constante: $T_0$ en fija adiabática, rotalpía en móvil, masa si no hay extracción.
+\item Construye el triángulo con componentes: Mach y $T$ antes de velocidad; velocidad axial para continuidad; signo de remolino para Euler.
+\item Emplea el modelo de cierre que impone el enunciado: reacción, carga, difusión, Haller, ángulo o caudal. Si una ecuación admite dos ramas, justifica la elegida.
+\item Calcula temperaturas y presiones en el marco correcto. La pérdida se despeja desde su definición, no desde una fórmula recordada de otro ejercicio.
+\item Completa tabla de geometría, densidad y ángulos. Comprueba energía, continuidad, pérdida, eficiencia y unidades. Si no cuadra, vuelve al primer paso que introduce un signo o marco.
+\end{enumerate}
+\subsection{Matriz de entrenamiento, por competencia observada}
+\begin{center}\small
+\begin{tabular}{p{.37\linewidth}p{.19\linewidth}p{.34\linewidth}}\toprule
+Competencia & Manual nuevo & Casos nuevos\\\midrule
+Euler, potencia, signos, rotalpía & M1--M2 & F01--F04, D01\\
+Turbina completa, rama, acción, reacción & M3 & T01--T05\\
+Compresor completo, D, Haller, predimensión, arranque & M4 & C01--C06\\
+Torbellino libre, forzado, ángulo constante & M5 & R01, R02, R05, R06\\
+Carter, Zweifel, diseño de cascada & M5 & G01, G02\\
+Esfuerzo y temperatura & M6 & R03, R04\\
+Compresor radial, ojo, deslizamiento y difusor & M7 & D01--D03\\
+\bottomrule\end{tabular}
+\end{center}
+La edición previa conserva teoría completa, práctica y ejercicios. Esta revisión añade el itinerario de resolución orientado al formato observado en los archivos Examenes, Tema 1--4 y Repaso aportados por Daniel. Se han tomado como indicios de competencias y de dificultad, no como exámenes autenticados, no como fuente normativa y sin redistribuir ni copiar los problemas manuscritos. Los problemas de esta revisión son originales y los modelos de cierre se declaran en cada enunciado. La verificación numérica comprueba identidades seleccionadas, no constituye revisión por el profesorado ni garantiza futuros exámenes.

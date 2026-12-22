@@ -29,14 +29,14 @@
 \definecolor{studiumRule}{HTML}{142C40}
 \definecolor{studiumBlue}{RGB}{24,74,130}
 \definecolor{studiumCyan}{RGB}{0,184,205}
-\definecolor{studiumLight}{RGB}{232,240,250}
-\definecolor{studiumTipBack}{RGB}{232,244,236}
+\definecolor{studiumLight}{RGB}{242,246,251}
+\definecolor{studiumTipBack}{RGB}{241,248,244}
 \definecolor{studiumTipFrame}{RGB}{27,107,58}
-\definecolor{studiumDefBack}{RGB}{232,240,250}
+\definecolor{studiumDefBack}{RGB}{242,246,251}
 \definecolor{studiumDefFrame}{RGB}{24,74,130}
-\definecolor{studiumWorkedBack}{RGB}{255,244,230}
-\definecolor{studiumWorkedFrame}{RGB}{138,78,12}
-\definecolor{studiumCheckBack}{RGB}{243,236,248}
+\definecolor{studiumWorkedBack}{RGB}{253,247,238}
+\definecolor{studiumWorkedFrame}{RGB}{150,82,14}
+\definecolor{studiumCheckBack}{RGB}{246,242,250}
 \definecolor{studiumCheckFrame}{RGB}{96,48,130}
 \definecolor{studiumCodeBack}{RGB}{245,245,242}
 \definecolor{studiumCodeRule}{RGB}{48,48,52}
@@ -44,16 +44,23 @@
 \newcounter{studiumfigure}
 \makeatletter\@addtoreset{studiumfigure}{chapter}\makeatother
 \renewcommand{\thestudiumfigure}{\thechapter.\arabic{studiumfigure}}
-\newcommand{\studiumcaption}[2]{\refstepcounter{studiumfigure}\label{#1}\addcontentsline{lof}{figure}{\protect\numberline{\thestudiumfigure}#2}{\small\textbf{Figura~\thestudiumfigure.} #2\par}}
+\newcommand{\studiumcaption}[2]{\refstepcounter{studiumfigure}\label{#1}\addcontentsline{lof}{figure}{\protect\numberline{\thestudiumfigure}#2}{\small\textcolor{studiumInk}{\textbf{Figura~\thestudiumfigure.}} #2\par}}
 \newcommand{\Raire}{287{,}05287}
 \newcommand{\gzero}{9{,}80665}
-\tcbset{studiumcommon/.style={breakable,boxrule=.65pt,arc=.7pt,left=1.7mm,right=1.7mm,top=1.3mm,bottom=1.3mm,before skip=10pt,after skip=10pt,fonttitle=\bfseries,coltitle=white,coltext=black},
- studiumtip/.style={studiumcommon,colback=studiumTipBack,colframe=studiumTipFrame,colbacktitle=studiumTipFrame},
- studiumdef/.style={studiumcommon,colback=studiumDefBack,colframe=studiumDefFrame,colbacktitle=studiumDefFrame},
- studiumworked/.style={studiumcommon,colback=studiumWorkedBack,colframe=studiumWorkedFrame,colbacktitle=studiumWorkedFrame},
- studiumcheck/.style={studiumcommon,colback=studiumCheckBack,colframe=studiumCheckFrame,colbacktitle=studiumCheckFrame}}
+\definecolor{studiumGuideBack}{RGB}{242,248,251}
+\definecolor{studiumErrorFrame}{RGB}{163,38,42}
+\definecolor{studiumErrorBack}{RGB}{253,242,242}
+\tcbset{studiumcommon/.style={enhanced,breakable,boxrule=.45pt,arc=1.4pt,boxsep=1mm,left=2.8mm,right=2.8mm,top=2mm,bottom=2mm,toptitle=1.3mm,bottomtitle=1.3mm,before skip=10pt,after skip=10pt,fonttitle=\sffamily\small\bfseries,coltitle=white,coltext=black},
+studiumfamily/.style 2 args={studiumcommon,colback=#1,colframe=#2!45,colbacktitle=#2,borderline west={2.6pt}{0pt}{#2}},
+studiumtip/.style={studiumfamily={studiumTipBack}{studiumTipFrame}},
+studiumdef/.style={studiumfamily={studiumDefBack}{studiumDefFrame}},
+studiumworked/.style={studiumfamily={studiumWorkedBack}{studiumWorkedFrame}},
+studiumerror/.style={studiumfamily={studiumErrorBack}{studiumErrorFrame}},
+studiumcheck/.style={studiumfamily={studiumCheckBack}{studiumCheckFrame}}}
 \newtcolorbox{studiumworked}[1]{studiumworked,title={#1}}
-\newcommand{\studiumchapterguide}[1]{\par\noindent\textcolor{studiumInk}{\textbf{Orientación del capítulo.}}\enspace\textit{#1}\par\medskip}
+\newcommand{\studiumchapterguide}[1]{\begin{tcolorbox}[enhanced,breakable,boxrule=.35pt,arc=1.2pt,boxsep=1mm,left=3mm,right=3mm,top=2.2mm,bottom=2.2mm,before skip=10pt,after skip=10pt,colback=studiumGuideBack,colframe=studiumInk!16,borderline west={2.8pt}{0pt}{studiumCyan}]
+{\sffamily\footnotesize\bfseries\color{studiumInk}ORIENTACIÓN DEL CAPÍTULO\par}\vspace{1.5pt}
+\noindent #1\end{tcolorbox}}
 \newcommand{\objetivos}[1]{\studiumchapterguide{#1}}
 \newcommand{\caja}[2]{\begin{tcolorbox}[studiumdef,title={#1}]#2\end{tcolorbox}}
 \newcommand{\resumen}[1]{\begin{tcolorbox}[studiumcheck,title={Síntesis del capítulo}]#1\end{tcolorbox}}
@@ -76,12 +83,12 @@
 \ifdefstring{\studiumvolumetype}{manual}{\noindent\textbf{Ruta de estudio.} Empieza por la orientación del capítulo y sus conceptos. Escribe las hipótesis antes de utilizar las ecuaciones y sigue los desarrollos con sus unidades. Después intenta los problemas y las preguntas de repaso sin consultar las soluciones. Cierra cada capítulo con la comprobación final.}{%
 \ifdefstring{\studiumvolumetype}{problemas}{\noindent\textbf{Ruta de trabajo.} Lee el enunciado y copia sus datos con unidades. Define las incógnitas, el modelo y las hipótesis. Intenta resolver el problema antes de consultar el desarrollo. Compara después el resultado, la interpretación física y las comprobaciones.}{\noindent\textbf{Ruta de entrenamiento.} Lee las instrucciones particulares de cada simulacro y reserva el tiempo propuesto. Trabaja primero con los enunciados. Después utiliza las soluciones indicadas en el volumen para revisar el planteamiento, los cálculos y las comprobaciones.}}
 
-\noindent\textbf{Recuadros.} El azul identifica definiciones y resultados; el verde, consejos; el naranja, problemas resueltos; y el violeta, síntesis y autoevaluación. Los apartados técnicos conservan los nombres propios de cada asignatura.
+\noindent\textbf{Recuadros.} El azul identifica definiciones, leyes y resultados clave; el verde, consejos y controles de validez; el naranja, problemas resueltos paso a paso; el rojo carmesí, errores frecuentes y trampas de examen; y el violeta, síntesis y autoevaluación. Los apartados técnicos conservan los nombres propios de cada asignatura.
 
 \noindent\textbf{Problemas y simulacros.} Separa enunciado, datos, hipótesis, modelo, desarrollo, resultado y comprobación. En los simulacros trabaja primero con los enunciados y consulta después las soluciones. Sus tiempos y puntuaciones son propuestas de entrenamiento cuando así se indican, sin sustituir las instrucciones oficiales del curso.
 
 \noindent\textbf{Consulta y notación.} El índice general y la orientación con la guía docente ULE 2026/2027 permiten localizar cada bloque y tema. Se adopta el Sistema Internacional (SI) y la coma decimal española tanto en prosa como en expresiones matemáticas, reservando el punto decimal únicamente para listados de código fuente. La notación, los formularios, las soluciones y la bibliografía mantienen sus apartados al final del manual cuando forman parte de él.
-\section*{Créditos y alcance editorial}\addcontentsline{toc}{section}{Créditos y alcance editorial}
+\section*{Créditos y alcance editorial}\phantomsection\addcontentsline{toc}{section}{Créditos y alcance editorial}
 \noindent Daniel Miguel Tejedor. Colección Studium — Edición unificada 2026/2027. Edición de estudio independiente para el Grado en Ingeniería Aeroespacial, Universidad de León.
 
 \noindent La compilación y la unificación editorial no añaden una aprobación institucional ni una nueva verificación científica. Cada libro conserva las hipótesis, límites y comprobaciones de sus modelos; los informes registran su alcance y sus pendientes.

@@ -11,16 +11,17 @@
 \mainmatter
 \chapter*{Presentación y alcance}
 \addcontentsline{toc}{chapter}{Presentación y alcance}
-Propuesta original de estudio alineada con los cinco bloques de la guía docente ULE 2026/2027 de \emph{Turbomáquinas} (0710340), sin carácter oficial. El volumen reúne seis simulacros completos (A a F; dieciocho ejercicios en total) separados en dos partes: la Parte~I contiene únicamente los enunciados y croquis; la Parte~II reúne las soluciones completas paso a paso, comprobaciones de balance y criterios de autocorrección.
+Propuesta original de estudio alineada con los cinco bloques de la guía docente ULE 2026/2027 de \emph{Turbomáquinas} (0710340), sin carácter oficial. La primera serie mantiene los seis simulacros A--F de la colección. La segunda añade seis entrenamientos G--L con otros diecinueve ejercicios. Para practicar sin pistas, la parte I contiene los doce exámenes y la parte II desarrolla sus soluciones en el mismo orden.
 
-Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Declare siempre convenios de signos (eje axial aguas abajo; dirección tangencial positiva en el sentido del giro $U>0$; $\alpha$ ángulo absoluto, $\beta$ ángulo relativo medido desde el eje axial), hipótesis, estaciones y unidades SI. Los identificadores \texttt{C19-01-P} a \texttt{C19-06-P} de los simulacros A y B coinciden con el cuaderno de problemas resueltos.
+Se proponen 120 minutos y 10 puntos por simulacro. Reserve unos diez minutos por punto y veinte para revisar. En los problemas que empleen pérdidas de presión total referidas a la salida, use $Y=(p_{0e}-p_{0s})/(p_{0s}-p_s)$ en el marco de la fila. Así, en un rotor las presiones totales son relativas y la estática es común. Declare siempre convenios de signos (eje axial aguas abajo; dirección tangencial positiva en el sentido del giro $U>0$; $\alpha$ ángulo absoluto, $\beta$ ángulo relativo medido desde el eje axial), hipótesis, estaciones y unidades SI. Los identificadores \texttt{C19-01-P} a \texttt{C19-06-P} de los simulacros A y B coinciden con el cuaderno de problemas resueltos.
 
 \noindent\textbf{Rúbrica orientativa común.} En cada ejercicio: planteamiento, estaciones y convenio de signos, $25\,\%$; desarrollo simbólico y triángulos de velocidad, $35\,\%$; sustitución con unidades SI y resultados, $25\,\%$; comprobación de balances, dominio físico e interpretación, $15\,\%$.
 
 \part{Enunciados y criterios de evaluación}
 \chapter{Simulacro A: integración general (Bloques I--IV)}
-\section{C19-01-P}
-\(C19-01-P \cdot A1 \cdot\) Cierre de compresor axial. Un rotor compresor al radio medio recibe Cx y remolinos dados. Obtenga trabajo, temperatura total final, presión total final y área geométrica de entrada. Resultado final: área de entrada.
+\caja{Condiciones editoriales}{Tiempo sugerido de 120 minutos. Puntuación orientativa de 4, 4 y 2 puntos para los tres ejercicios, respectivamente. Indique las hipótesis, las unidades y al menos una comprobación física independiente en cada problema.}
+\section{C19-01-P · Escalón compresor repetitivo (A1)}
+\textit{A1 · Cierre de compresor axial (4 puntos).} Cierre el balance de un escalón compresor de radio constante con un rotor seguido de un estator adiabático. Se conocen el estado total inicial, los remolinos del rotor y la fracción útil de área $B$. Obtenga trabajo, estado total final y área geométrica de entrada.
 \begin{center}\begin{tabular}{p{.15\linewidth}p{.42\linewidth}p{.31\linewidth}}\textbf{Símbolo} & \textbf{Significado} & \textbf{Valor}\\\hline
 \(T_{0e}\) & temperatura total entrada & \(302\,\mathrm{K}\)\\
 \(p_{0e}\) & presión total entrada & \(118000\,\mathrm{Pa}\)\\
@@ -29,7 +30,7 @@ Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Dec
 \(C_{\theta s}\) & remolino salida rotor & \(147\,\mathrm{m}\,\mathrm{s}^{-1}\)\\
 \(U\) & velocidad periférica & \(291\,\mathrm{m}\,\mathrm{s}^{-1}\)\\
 \(\dot m\) & caudal & \(21\,\mathrm{kg}\,\mathrm{s}^{-1}\)\\
-\(\eta_{t_n}\) & eficiencia total-total & \(0{,}87\)\\
+\(\eta_{tt}\) & eficiencia total-total & \(0{,}87\)\\
 \(B\) & fracción disponible & \(0{,}96\)\\
 \(c_p\) & calor específico & \(1004{,}5\,\mathrm{J}\,\mathrm{kg}^{-1}\,\mathrm{K}^{-1}\)\\
 \(\gamma\) & razón de calores & \(1{,}4\)\\
@@ -39,14 +40,14 @@ Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Dec
 \noindent\textbf{Comprobación exigida:} indique el dominio físico, reconstruya al menos un balance y explique qué datos faltarían para evaluar una máquina real.\par
 \begin{center}\begin{tikzpicture}\draw[thick] (0,0)--(7,0);\draw[thick] (0,2.5)--(7,2.5);\node[draw,fill=orange!20,minimum width=2cm,minimum height=1.5cm] at (3.5,1.25) {Rotor};\draw[->,blue,thick] (.2,1.2)--(2,1.2) node[midway,above] {$C_x,C_{\theta e}$};\draw[->,blue,thick] (5,1.2)--(6.8,1.2) node[midway,above] {$C_x,C_{\theta s}$};\draw[->,orange,thick] (3.5,2.8)--(3.5,3.6) node[above] {$U>0$};\end{tikzpicture}\end{center}
 \clearpage
-\section{C19-02-P}
-\(C19-02-P \cdot A2 \cdot\) Turbina con descarga axial. Diseñe un escalón repetitivo de turbina que descarga axialmente. Calcule carga, trabajo, temperatura total de salida y presión total de salida.
+\section{C19-02-P · Turbina axial con descarga axial (A2)}
+\textit{A2 · Turbina con descarga axial (4 puntos).} Una turbina repetitiva debe descargar axialmente con reacción prescrita. A radio fijo y velocidad axial uniforme calcule carga, trabajo específico y estado total de descarga considerando el rendimiento de expansión.
 \begin{center}\begin{tabular}{p{.15\linewidth}p{.42\linewidth}p{.31\linewidth}}\textbf{Símbolo} & \textbf{Significado} & \textbf{Valor}\\\hline
 \(T_{0e}\) & temperatura total entrada & \(1490\,\mathrm{K}\)\\
 \(p_{0e}\) & presión total entrada & \(940000\,\mathrm{Pa}\)\\
 \(\mathcal R\) & reacción & \(0{,}48\)\\
 \(U\) & velocidad periférica & \(314\,\mathrm{m}\,\mathrm{s}^{-1}\)\\
-\(\eta_{t_n}\) & eficiencia total-total & \(0{,}895\)\\
+\(\eta_{tt}\) & eficiencia total-total & \(0{,}895\)\\
 \(c_p\) & calor específico & \(1156{,}696969697\,\mathrm{J}\,\mathrm{kg}^{-1}\,\mathrm{K}^{-1}\)\\
 \(\gamma\) & razón de calores & \(1{,}33\)\\
 \end{tabular}\end{center}
@@ -54,8 +55,8 @@ Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Dec
 \noindent\textbf{Comprobación exigida:} indique el dominio físico, reconstruya al menos un balance y explique qué datos faltarían para evaluar una máquina real.\par
 \begin{center}\begin{tikzpicture}\node[draw,fill=blue!15,minimum height=1.5cm] (s) at (2,1) {Estator};\node[draw,fill=orange!20,minimum height=1.5cm] (r) at (5,1) {Rotor};\draw[->] (0,1)--(s);\draw[->] (s)--(r) node[midway,above] {2};\draw[->] (r)--(7,1) node[right] {$C_{\theta3}=0$};\node at (0,1.6) {1};\node at (7,.4) {3};\draw[->,orange,thick] (5,2)--(5,2.8) node[above] {$U$};\end{tikzpicture}\end{center}
 \clearpage
-\section{C19-03-P}
-\(C19-03-P \cdot A3 \cdot\) Distribución radial y tracción. Un escalón compresor tiene leyes libres en ambas estaciones. Calcule trabajo radialmente uniforme, reacción en raíz y tensión centrífuga nominal de pala uniforme. Resultado final: tensión.
+\section{C19-03-P · Distribución radial y esfuerzo de tracción (A3)}
+\textit{A3 · Distribución radial y tracción (2 puntos).} Un rotor axial repetitivo tiene vórtice libre a ambos lados y pala de sección constante. Calcule el trabajo a lo largo de la envergadura, la reacción de raíz y la tracción centrífuga nominal en el encastre. La densidad es la del metal.
 \begin{center}\begin{tabular}{p{.15\linewidth}p{.42\linewidth}p{.31\linewidth}}\textbf{Símbolo} & \textbf{Significado} & \textbf{Valor}\\\hline
 \(\Omega\) & velocidad angular & \(1090\,\mathrm{s}^{-1}\)\\
 \(K_e\) & constante entrada & \(14\,\mathrm{m}^{2}\,\mathrm{s}^{-1}\)\\
@@ -68,14 +69,15 @@ Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Dec
 \noindent\textbf{Comprobación exigida:} indique el dominio físico, reconstruya al menos un balance y explique qué datos faltarían para evaluar una máquina real.\par
 \noindent\emph{Convención del croquis:} $K_v$ designa la constante genérica de la ley de vórtice libre $r C_\theta=K_v$. En los cálculos de este caso se distinguen $K_e$ a la entrada y $K_s$ a la salida, que tienen valores diferentes.\par
 \begin{center}\begin{tikzpicture}\draw[fill=gray!15,thick] (1,0) rectangle (2,3.7);\draw[thick] (.5,0)--(2.5,0);\foreach \x in {.6,.9,...,2.4}{\draw (\x,0)--(\x-.25,-.25);}\draw[->,orange] (1.5,2)--(1.5,4.5) node[above] {Inercia centrífuga};\draw[<->] (3.2,0)--(3.2,3.7) node[midway,right] {$r_t-r_h$};\node[left] at (1,0) {$r_h$};\node[left] at (1,3.7) {$r_t$};\node at (5.5,2.8) {$rC_\theta=K_v$};\node at (5.5,1.7) {$U=\Omega r$};\end{tikzpicture}\end{center}
-\chapter{Simulacro B}
-\section{C19-04-P}
-\(C19-04-P \cdot B1 \cdot\) Rodete radial y prestación. Un rodete de salida radial sin prerrotación tiene radio y giro dados. Con slip y eficiencia prescritos, halle trabajo, temperatura total y relación de presión.
+\chapter{Simulacro B: rodete radial, cascada y balance térmico (Bloques IV y V)}
+\caja{Condiciones editoriales}{Tiempo sugerido de 120 minutos. Puntuación orientativa de 4, 3 y 3 puntos para los tres ejercicios, respectivamente. Indique las hipótesis, las unidades y al menos una comprobación física independiente en cada problema.}
+\section{C19-04-P · Rodete centrífugo y factor de deslizamiento (B1)}
+\textit{B1 · Rodete radial y prestación (4 puntos).} Un rodete centrífugo de álabes radiales y entrada sin prerrotación trabaja con deslizamiento conocido. Obtenga el trabajo, la temperatura total final y la compresión total alcanzada con el rendimiento indicado.
 \begin{center}\begin{tabular}{p{.15\linewidth}p{.42\linewidth}p{.31\linewidth}}\textbf{Símbolo} & \textbf{Significado} & \textbf{Valor}\\\hline
 \(\Omega\) & velocidad angular & \(2070\,\mathrm{s}^{-1}\)\\
 \(r\) & radio salida & \(0{,}206\,\mathrm{m}\)\\
 \(\sigma_s\) & factor $C_\theta/C_{\theta,\mathrm{ideal}}$ & \(0{,}875\)\\
-\(\eta_{t_n}\) & eficiencia total-total & \(0{,}825\)\\
+\(\eta_{tt}\) & eficiencia total-total & \(0{,}825\)\\
 \(T_{0e}\) & temperatura total entrada & \(296\,\mathrm{K}\)\\
 \(c_p\) & calor específico & \(1004{,}5\,\mathrm{J}\,\mathrm{kg}^{-1}\,\mathrm{K}^{-1}\)\\
 \(\gamma\) & razón de calores & \(1{,}4\)\\
@@ -84,8 +86,8 @@ Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Dec
 \noindent\textbf{Comprobación exigida:} indique el dominio físico, reconstruya al menos un balance y explique qué datos faltarían para evaluar una máquina real.\par
 \begin{center}\begin{tikzpicture}\draw[thick] (2.5,1.7) circle (1.5);\draw[thick] (2.5,1.7) circle (.45);\foreach \a in {0,45,...,315}{\draw[blue,rotate around={\a:(2.5,1.7)}] (2.95,1.7)--(4,1.7);}\draw[->,orange,thick] (3,3.6) arc (70:140:1.8);\node at (2.5,4) {$\Omega>0$};\draw[->] (4,1.7)--(6,1.7) node[right] {$C_{r2}$};\draw[->] (4,1.7)--(4,2.8) node[right] {$C_{\theta2}$};\node at (5.7,.5) {Prerrotación nula};\end{tikzpicture}\end{center}
 \clearpage
-\section{C19-05-P}
-\(C19-05-P \cdot B2 \cdot\) Cascada y elección entera. Una fila compresora tiene velocidades relativas y cambio tangencial dados. Se ha elegido un número entero de álabes; calcule paso, solidez real y difusión.
+\section{C19-05-P · Cascada compresora, solidez y difusión (B2)}
+\textit{B2 · Cascada y elección entera (3 puntos).} Se ha seleccionado un número entero de álabes para una corona de compresor. Compruebe el paso fabricable, la solidez resultante y el factor de difusión usando velocidades relativas.
 \begin{center}\begin{tabular}{p{.15\linewidth}p{.42\linewidth}p{.31\linewidth}}\textbf{Símbolo} & \textbf{Significado} & \textbf{Valor}\\\hline
 \(r\) & radio & \(0{,}279\,\mathrm{m}\)\\
 \(c\) & cuerda real & \(0{,}054\,\mathrm{m}\)\\
@@ -98,8 +100,8 @@ Cada simulacro dispone de 120 minutos orientativos y 10 puntos orientativos. Dec
 \noindent\textbf{Comprobación exigida:} indique el dominio físico, reconstruya al menos un balance y explique qué datos faltarían para evaluar una máquina real.\par
 \begin{center}\begin{tikzpicture}\foreach \y in {0,1.8,3.6}{\draw[blue,thick] (0,\y) .. controls (1,\y+.8) and (2.8,\y+.8) .. (4,\y+.3);\draw[blue,thick] (0,\y) .. controls (1,\y+.2) and (2.8,\y+.3) .. (4,\y+.3);}\draw[<->] (-.5,0)--(-.5,1.8) node[midway,left] {$s$};\draw[<->] (0,4.6)--(4,4.9) node[midway,above] {$c$};\node[align=center] at (6,2) {$Z_b$ entero\\$V_e,V_s,|\Delta V_\theta|$};\end{tikzpicture}\end{center}
 \clearpage
-\section{C19-06-P}
-\(C19-06-P \cdot B3 \cdot\) Balance térmico integrado. Una pared se refrigera por convección interior. Calcule flujo por área, temperatura caliente y caudal mínimo energético para el incremento permitido. Resultado final: caudal.
+\section{C19-06-P · Balance térmico integrado de pared refrigerada (B3)}
+\textit{B3 · Balance térmico integrado (3 puntos).} Un álabe refrigerado se representa por una pared plana estacionaria. Calcule flujo superficial, temperatura de la cara caliente, potencia térmica y caudal mínimo de aire capaz de evacuarla con el calentamiento máximo indicado.
 \begin{center}\begin{tabular}{p{.15\linewidth}p{.42\linewidth}p{.31\linewidth}}\textbf{Símbolo} & \textbf{Significado} & \textbf{Valor}\\\hline
 \(T_{aw}\) & temperatura recuperación exterior & \(1580\,\mathrm{K}\)\\
 \(T_c\) & temperatura refrigerante local media del modelo & \(720\,\mathrm{K}\)\\
@@ -122,7 +124,7 @@ Un escalón repetitivo de turbina axial de acción (grado de reacción $\mathcal
 \begin{enumerate}[label=\alph*)]
 \item Imponga la condición de reacción nula con descarga axial para determinar $C_{\theta 2}$, la velocidad periférica óptima $U$, los ángulos relativos $\beta_2$ y $\beta_3$, y el coeficiente de flujo $\phi=C_x/U$.
 \item Obtenga el trabajo específico extraído $w_t$, el coeficiente de carga $\psi=w_t/U^2$, la temperatura total de salida $T_{03}$ y la presión total de salida $p_{03}$.
-\item Compruebe la temperatura estática $T_2$ y el número de Mach absoluto $M_2$ a la salida del estator (suponiendo estator adiabático $T_{02}=T_{01}$), e indique si las toberas del estator están ahogadas.
+\item Compruebe la temperatura estática $T_2$ y el número de Mach absoluto $M_2$ a la salida del estator (suponiendo estator adiabático $T_{02}=T_{01}$), e indique si las toberas del estator están ahogadas. Modele cada paso como una tobera convergente cuya sección mínima coincide con la estación 2.
 \end{enumerate}
 
 \section{C2 · Turbina axial de reacción $50\,\%$ (4 puntos)}
@@ -130,7 +132,7 @@ Un escalón simétrico de turbina axial con grado de reacción $\mathcal R=0{,}5
 \begin{enumerate}[label=\alph*)]
 \item Calcule las componentes tangenciales $C_{\theta 2}$ y $C_{\theta 3}$ y todos los ángulos de los triángulos de velocidad ($\beta_2$, $\alpha_3$, $\beta_3$). Verifique la simetría y el grado de reacción.
 \item Determine el trabajo específico $w_t$, el coeficiente de carga $\psi$, la potencia entregada al eje $\dot W_t$ y el estado total de salida ($T_{03}$, $p_{03}$).
-\item Compare la carga específica y el rendimiento práctico de un escalón de reacción $50\,\%$ frente a un escalón de acción a igual velocidad periférica.
+\item Compare ambos grados de reacción a igual $U$ si se exige descarga axial en los dos diseños. ¿Cumple el escalón calculado esa condición? Discuta qué datos adicionales permitirían comparar sus rendimientos.
 \end{enumerate}
 
 \section{C3 · Semejanza y parámetros corregidos en altitud (2 puntos)}
@@ -146,8 +148,8 @@ En ensayo en banco a nivel del mar ISA ($T_{\mathrm{ref}}=288{,}15\,\mathrm K$, 
 Un escalón de compresor axial repetitivo con grado de reacción $\mathcal R=0{,}50$ al radio medio opera con $U=310\,\mathrm{m\,s^{-1}}$, coeficiente de flujo $\phi=C_x/U=0{,}56$, coeficiente de carga $\psi=w_c/U^2=0{,}34$, solidez del rotor $\sigma=c/s=1{,}15$, estado de entrada $T_{01}=295\,\mathrm K$, $p_{01}=105\,\mathrm{kPa}$ y rendimiento total-total $\eta_{tt}=0{,}88$.
 \begin{enumerate}[label=\alph*)]
 \item Calcule $C_x$, las componentes tangenciales $C_{\theta 1}$ y $C_{\theta 2}$, los ángulos absolutos ($\alpha_1$, $\alpha_2$) y relativos ($\beta_1$, $\beta_2$), y las velocidades relativas $W_1$ y $W_2$.
-\item Evalúe el criterio de de~Haller ($W_2/W_1$) y el factor de difusión de Lieblein $DF=(1-W_2/W_1)+|\Delta W_\theta|/(2\sigma W_1)$, e interprete si el escalón presenta riesgo inmediato de desprendimiento en diseño.
-\item Determine el trabajo específico $w_c$, la temperatura total de salida $T_{02}$ y la relación de presiones total-total $\pi_c=p_{02}/p_{01}$.
+\item Evalúe el criterio de de~Haller ($W_2/W_1$) y el factor de difusión de Lieblein $DF=(1-W_2/W_1)+|\Delta W_\theta|/(2\sigma W_1)$, y contraste los límites de predimensionado $W_2/W_1\geq0{,}72$ y $DF\leq0{,}45$. Justifique el alcance del diagnóstico.
+\item Determine el trabajo específico $w_c$, la temperatura total de salida $T_{02}$ y la relación de presiones total-total $\pi_c=p_{02}/p_{01}$. Suponga que el estator posterior conserva la presión total, de modo que $p_{03}=p_{02}$.
 \end{enumerate}
 
 \section{D2 · Compresor axial multietapa y rendimiento politrópico (3 puntos)}
@@ -169,7 +171,7 @@ El primer escalón de un compresor axial está diseñado para $U_{\mathrm{dis}}=
 \chapter{Simulacro E: flujo tridimensional, equilibrio radial y esfuerzos (Bloque IV)}
 \caja{Condiciones editoriales}{Tiempo sugerido: 120 minutos. Puntuación orientativa: E1 (4 puntos), E2 (2{,}5 puntos), E3 (3{,}5 puntos). Conserve el convenio de signos y justifique la variación raíz--punta.}
 \section{E1 · Equilibrio radial simple en vórtice libre (4 puntos)}
-Un escalón de compresor axial gira a $\Omega=1150\,\mathrm{rad\,s^{-1}}$ con radio de raíz $r_h=0{,}20\,\mathrm m$, radio medio $r_m=0{,}28\,\mathrm m$ y radio de punta $r_t=0{,}36\,\mathrm m$. Se diseña con ley de vórtice libre ($rC_\theta=\mathrm{cte}$) y velocidad axial uniforme $C_x=160\,\mathrm{m\,s^{-1}}$. En el radio medio se impone grado de reacción $\mathcal R_m=0{,}50$ y salto tangencial $\Delta C_{\theta m}=110\,\mathrm{m\,s^{-1}}$.
+Un escalón repetitivo de compresor axial gira a $\Omega=1150\,\mathrm{rad\,s^{-1}}$ con radio de raíz $r_h=0{,}20\,\mathrm m$, radio medio $r_m=0{,}28\,\mathrm m$ y radio de punta $r_t=0{,}36\,\mathrm m$. Se diseña con ley de vórtice libre ($rC_\theta=\mathrm{cte}$) y velocidad axial uniforme $C_x=160\,\mathrm{m\,s^{-1}}$. En el radio medio se impone grado de reacción $\mathcal R_m=0{,}50$ y salto tangencial $\Delta C_{\theta m}=110\,\mathrm{m\,s^{-1}}$.
 \begin{enumerate}[label=\alph*)]
 \item Halle las constantes de vórtice $K_1=rC_{\theta 1}$ y $K_2=rC_{\theta 2}$ y demuestre que el trabajo específico $w_c$ es constante en todo el radio.
 \item Calcule $U$, $C_{\theta 1}$, $C_{\theta 2}$, el grado de reacción $\mathcal R(r)$ y los ángulos relativos $\beta_1(r)$ y $\beta_2(r)$ en raíz, radio medio y punta.
@@ -216,116 +218,384 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \item Evalúe el cociente $p_{05}/p_a$ (con $p_a=101325\,\mathrm{Pa}$) e indique si queda salto de presión suficiente para acelerar el chorro en una tobera convergente ahogada.
 \end{enumerate}
 
+
+\chapter{Simulacro G · Turbina axial integrada y perfil}
+\caja{Condiciones editoriales}{120 minutos y 10 puntos. Justifique los modelos elegidos, dibuje los triángulos cuando proceda y compruebe al menos un balance por ejercicio.}
+
+\section{G1 · Turbina axial: problema completo por estaciones (5 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En el predimensionado de una turbina axial de un escalón se conoce el punto de operación al radio medio $r_m=0{,}304$ m. En la entrada del estator se han medido $T_{01}=1380$ K, $p_{01}=810$ kPa y el caudal es $\dot m=27{,}0$ kg/s. La velocidad periférica es $U=358$ m/s, la carga extraída $\psi_t=1{,}17$ y el Mach absoluto a la salida del estator $M_2=1{,}02$. Se prevén $C_{x1}/C_{x2}=1{,}03$, $C_{x3}/C_{x2}=0{,}90$, $\alpha_1=13^\circ$ y $\alpha_3=-12^\circ$.\par Considérese gas perfecto con $\gamma=1{,}33$, $R_g=287$ J/(kg K), filas adiabáticas y radio medio fijo. La pérdida de estator se define $Y_s=(p_{01}-p_{02})/(p_{02}-p_2)=0{,}075$; la de rotor $Y_r=(p_{0r2}-p_{0r3})/(p_{0r3}-p_3)=0{,}045$. No hay bloqueo geométrico.
+\begin{enumerate}[label=\alph*)]
+\item Determine los triángulos absolutos y relativos y dibújelos a escala.
+\item Complete una tabla de $T,T_0,p,p_0,M$ y magnitudes relativas en las tres estaciones.
+\item Obtenga las áreas, alturas, radios de raíz y punta, reacción y eficiencia total-total.
+\end{enumerate}
+
+\section{G2 · Estator de turbina: dimensionado iterativo con Zweifel (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Una sección de estator de turbina debe dimensionarse en punta. El radio medio de cada estación vale $r_m=0{,}310$ m, las alturas son $h_1=49$ mm y $h_2=63$ mm. En el radio medio, $(C_{x1},C_{\theta1})=(210,-35)$ m/s y $(C_{x2},C_{\theta2})=(201,325)$ m/s.\par Adopte vórtice libre por estación y velocidad axial uniforme radialmente en cada corte. La relación de densidad local $\rho_1/\rho_2=1{,}07$ es conocida y el diseño usa $c/[\tfrac12(h_1+h_2)]=0{,}82$. Se desea un coeficiente de carga de Zweifel $Z=0{,}91$, definido aquí, por unidad de altura efectiva, como fuerza tangencial por paso dividida por $\tfrac12\rho_2 C_2^2 c_x$. Modelo de cascada de arco simétrico, incidencia nula, y subgiro dado por $\alpha_2=\kappa_2-(\kappa_2-\kappa_1)/(4\sqrt{\sigma})$, $\chi=(\kappa_1+\kappa_2)/2$, $c_x=c\cos\chi$. El radio de referencia del paso es la media de los radios de punta. Este criterio es una aproximación docente local, no un cálculo 3D de pérdidas.
+\begin{enumerate}[label=\alph*)]
+\item Obtenga los triángulos absolutos de punta.
+\item Deduzca $c_x/s$ a partir del modelo de fuerza y determine la solidez real mediante iteración.
+\item Determine cuerda, paso, calado y número de álabes, y compruebe el coeficiente real.
+\end{enumerate}
+
+\section{G3 · Reconstrucción de medidas en un conducto anular (2 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En un banco de ensayo de compresor, una sonda de remanso indica $T_0=345$ K y $p_0=185$ kPa. Del instrumento óptico se obtiene $M=0{,}68$ y la dirección del flujo forma $\alpha=33^\circ$ con el eje. Circulan $16{,}0$ kg/s por un anillo de radio medio $0{,}240$ m. Use $\gamma=1{,}4$, $R_g=287$ J/(kg K), gas perfecto, propiedades constantes y sin bloqueo.
+\begin{enumerate}[label=\alph*)]
+\item Determine el estado estático, las componentes de velocidad y la densidad.
+\item Dimensione el anillo y explique por qué no se utiliza $C$ en continuidad.
+\end{enumerate}
+
+\chapter{Simulacro H · Compresor axial y geometría del rotor}
+\caja{Condiciones editoriales}{120 minutos y 10 puntos. Justifique los modelos elegidos, dibuje los triángulos cuando proceda y compruebe al menos un balance por ejercicio.}
+
+\section{H1 · Compresor axial no repetitivo: reconstrucción por salto de remanso (5 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En un ensayo de un escalón de compresor axial, a la entrada del rotor se registran $T_{01}=302$ K, $p_{01}=121$ kPa, $M_1=0{,}59$ y $\alpha_1=28^\circ$. A la salida del estator se mide $M_3=0{,}55$ y $\alpha_3=24^\circ$. El salto de temperatura total a través del rotor es $28$ K. El diseño no tiene velocidad axial uniforme: $C_{x2}=1{,}13C_{x1}$. La velocidad periférica al radio medio de $0{,}260$ m es $292$ m/s y el caudal es $20{,}0$ kg/s.\par Suponga aire perfecto, $\gamma=1{,}4$, $R_g=287$ J/(kg K); filas adiabáticas y radio fijo. El rotor tiene pérdida $Y_r=0{,}063$ y estator $Y_s=0{,}038$, ambas referidas a la cabeza total menos estática de salida en su marco correspondiente.
+\begin{enumerate}[label=\alph*)]
+\item Deduzca componentes de velocidad en las tres estaciones y represente los triángulos.
+\item Complete tabla absoluta y relativa, áreas y alturas.
+\item Calcule relación de presiones, reacción y eficiencia total-total. Compruebe que el modelo es no repetitivo.
+\end{enumerate}
+
+\section{H2 · Diseño de rotor en punta: torbellino libre y Carter (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En el rotor de un compresor axial, el radio medio es $r_m=0{,}270$ m y las alturas de pala a la entrada y salida son $62$ y $50$ mm. Gira a $\Omega=1360$ rad/s. Al radio medio, $C_x=164$ m/s y $C_{\theta1}=109$, $C_{\theta2}=222$ m/s.\par Suponga vórtice libre por estación y $C_x$ uniforme radialmente. La cuerda de punta es $c=45$ mm y la solidez objetivo en el radio medio de ambas puntas $\sigma=1{,}18$. Para este perfil de arco circular simétrico use incidencia nula y la correlación dada: en módulos positivos de ángulos relativos del mismo lado del eje, $\delta=(\kappa_e-\kappa_s)/(4\sqrt{\sigma})$ y $|\beta_s|=\kappa_s+\delta$. El calado en módulo del arco se aproxima por $(\kappa_e+\kappa_s)/2$.
+\begin{enumerate}[label=\alph*)]
+\item Determine los ángulos relativos de raíz y punta.
+\item Determine paso, número entero de álabes, ángulos metálicos, desviación y calado de punta.
+\item Compruebe el factor de difusión de punta.
+\end{enumerate}
+
+\section{H3 · Arranque y mapa: incidencia fuera de diseño (2 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace El compresor axial de un demostrador gira en diseño a $11900$ rpm, tiene $r_m=0{,}240$ m, $C_x=162$ m/s y remolino de entrada $C_\theta=44$ m/s. La línea media metálica de entrada del rotor coincide con el ángulo relativo en diseño. Durante arranque gira a $7100$ rpm con $C_x=98$ m/s y el mismo remolino. En una línea de velocidad corregida del mapa, el punto de operación tiene caudal corregido $15{,}80$ kg/s y $\pi=1{,}61$; el límite de bombeo de esa línea tiene $12{,}40$ kg/s y $\pi_s=1{,}78$. Se define aquí $SM=[(\pi_s/\pi)(\dot m/\dot m_s)-1]100$~\%.
+\begin{enumerate}[label=\alph*)]
+\item Determine la incidencia algebraica de entrada durante el arranque.
+\item Calcule el margen de bombeo y distinga bombeo de pérdida rotativa. Proponga dos mecanismos de adaptación y explique su función.
+\end{enumerate}
+
+\chapter{Simulacro I · Predimensionado y reacción}
+\caja{Condiciones editoriales}{120 minutos y 10 puntos. Justifique los modelos elegidos, dibuje los triángulos cuando proceda y compruebe al menos un balance por ejercicio.}
+
+\section{I1 · Predimensionado axial por Mach de punta, Haller y número de escalones (4 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Un compresor axial debe elevar la presión total en una relación $5{,}10$ desde $103$ kPa y $289$ K, con caudal $21{,}0$ kg/s. Entrada sin prerrotación, Mach axial $0{,}46$, radio de raíz/punta $0{,}56$ y límite de Mach relativo de punta $0{,}88$. Rendimiento politrópico $0{,}89$.\par Se adopta velocidad axial uniforme inicial, mismo trabajo real por escalón y criterio $W_2/W_1=0{,}72$ al radio medio, con $\beta_2<0$. Factor de trabajo real $0{,}94$, que multiplica el trabajo ideal del triángulo. Aire perfecto $\gamma=1{,}4$, $R_g=287$ J/(kg K).
+\begin{enumerate}[label=\alph*)]
+\item Calcule anillo de entrada, velocidad de giro y triángulo medio.
+\item Estime número mínimo de escalones con ese modelo. ¿Por qué se exige una rama de ángulo?
+\end{enumerate}
+
+\section{I2 · Turbina repetitiva: diseño a partir de carga, flujo y reacción (4 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En un escalón de turbina repetitivo, $\phi=0{,}74$, $\psi_t=1{,}68$, $R_t=0{,}41$, $U=322$ m/s al radio medio $0{,}290$ m. El caudal es $25{,}0$ kg/s, $T_{01}=1270$ K, $p_{01}=650$ kPa. Radio y velocidad axial constantes, $C_1=C_3$ como vectores; $\gamma=1{,}33$, $R_g=287$ J/(kg K). Pérdidas de presión total en estator y rotor según la definición con cabeza de salida, $Y_s=0{,}035$, $Y_r=0{,}040$ en marcos absoluto y relativo, respectivamente.
+\begin{enumerate}[label=\alph*)]
+\item Deduzca los triángulos resolviendo el sistema de carga y reacción.
+\item Obtenga tabla de estaciones, alturas y potencia extraída.
+\end{enumerate}
+
+\section{I3 · Compresión real: rendimiento politrópico y potencia (2 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Un compresor multietapa de aire aspira $\dot m=19{,}0$ kg/s a $T_{01}=299$ K y $p_{01}=98$ kPa. La relación global de presiones es $\pi_c=6{,}20$, con eficiencia politrópica constante $\eta_p=0{,}90$. Sin intercambio térmico; gas perfecto con $\gamma=1{,}4$, $R_g=287$ J/(kg K).
+\begin{enumerate}[label=\alph*)]
+\item Halle temperaturas de salida ideal y real, rendimiento isentrópico total-total y potencia comunicada al fluido.
+\item Explique la diferencia entre ambos rendimientos.
+\end{enumerate}
+
+\chapter{Simulacro J · Distribución radial y resistencia}
+\caja{Condiciones editoriales}{120 minutos y 10 puntos. Justifique los modelos elegidos, dibuje los triángulos cuando proceda y compruebe al menos un balance por ejercicio.}
+
+\section{J1 · Equilibrio radial: torbellino libre y raíz limitante (4 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En un compresor repetitivo al radio medio $0{,}300$ m, $C_x=170$ m/s, $C_{\theta1,m}=58$ m/s y $C_{\theta2,m}=160$ m/s. La velocidad angular es $1120$ rad/s y el álabe se extiende desde $0{,}230$ hasta $0{,}370$ m.\par Adopte vórtice libre por estación, $C_x$ constante por uniformidad radial de $h_0,s$ y extremos repetitivos. Para integrar presión en estación 2 use densidad aproximadamente constante $\rho=1{,}50$ kg/m$^3$.
+\begin{enumerate}[label=\alph*)]
+\item Obtenga las componentes de remolino y ángulos relativos en raíz, radio medio y punta.
+\item Determine trabajo, reacción radial y diferencia de presión estática de 2 respecto al radio medio.
+\end{enumerate}
+
+\section{J2 · Equilibrio radial de ángulo absoluto constante (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En una sección de compresor axial se desea mantener $\alpha=31^\circ$ en todo el álabe. Al radio medio $0{,}290$ m, $C_{x,m}=182$ m/s; raíz $0{,}230$ m y punta $0{,}350$ m. $\Omega=1050$ rad/s. Considere $h_0,s$ uniformes en radio, remansos $T_0=330$ K, $p_0=175$ kPa y aire perfecto con $\gamma=1{,}4$, $R_g=287$ J/(kg K).
+\begin{enumerate}[label=\alph*)]
+\item Deduzca $C_x(r)$ y $C_\theta(r)$ del equilibrio radial.
+\item Complete valores en raíz, media y punta, incluyendo Mach relativo. Explique por qué no es el vórtice libre.
+\end{enumerate}
+
+\section{J3 · Álabe ahusado: tracción centrífuga y flexión nominal (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Un álabe metálico de densidad $8150$ kg/m$^3$ gira a $1180$ rad/s entre radios $0{,}220$ y $0{,}350$ m. La sección de raíz vale $125$ mm$^2$ y decrece linealmente hasta $A_t/A_h=0{,}53$. En la raíz actúa además un momento aerodinámico de $5{,}80$ N m; módulo resistente $92$ mm$^3$. Se da tensión admisible nominal $440$ MPa. Ignore concentraciones, temperatura y fatiga, y superponga en el lado traccionado.
+\begin{enumerate}[label=\alph*)]
+\item Deduzca la tensión centrífuga nominal en raíz y compare con sección uniforme.
+\item Calcule fuerza centrífuga, tensión combinada y margen nominal.
+\end{enumerate}
+
+\chapter{Simulacro K · Compresores centrífugos}
+\caja{Condiciones editoriales}{120 minutos y 10 puntos. Justifique los modelos elegidos, dibuje los triángulos cuando proceda y compruebe al menos un balance por ejercicio.}
+
+\section{K1 · Compresor centrífugo: ojo de entrada, deslizamiento y anchura del rodete (5 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Un compresor centrífugo aspira aire sin prerrotación a $p_{01}=125$ kPa y $T_{01}=298$ K. Debe suministrar $7{,}1$ kg/s. El ojo tiene radios $0{,}085$ y $0{,}145$ m; el rodete tiene radio exterior $0{,}229$ m y gira a $19100$ rpm. Hay 21 álabes, con ángulo metálico de salida $-15$$^\circ$ desde la dirección radial (negativo hacia atrás).\par Se adopta el modelo didáctico $\sigma_s=1-2/Z$, $C_{\theta2}=\sigma_s(U_2+C_{r2}\tan\beta_{2b})$, $C_{r2}=132$ m/s. Eficiencia total-total del conjunto $0{,}83$. Del déficit total de presión respecto a la compresión isentrópica hasta $T_{02}$, el difusor consume $55$~\%. Aire con $\gamma=1{,}4$, $R_g=287$ J/(kg K), conductos adiabáticos y entrada axial subsónica.
+\begin{enumerate}[label=\alph*)]
+\item Calcule Mach y velocidad axial en el ojo, ángulo relativo en raíz y punta.
+\item Obtenga deslizamiento, potencia al gas y relación total de presión del conjunto.
+\item Determine presión total de salida del rodete, estado estático, anchura de canal y compruebe rotalpía.
+\end{enumerate}
+
+\section{K2 · Difusor radial liso: radio necesario para desacelerar (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace El rodete descarga a un difusor radial sin álabes de anchura uniforme $14{,}0$ mm y radio inicial $0{,}215$ m. En la entrada, $M_2=0{,}96$, $\alpha_2=59^\circ$ desde la dirección radial, estado total $477$ K y $535$ kPa. Se quiere alcanzar $M_3=0{,}42$. Idealice flujo adiabático, reversible, sin pares, con aire perfecto ($\gamma=1{,}4$, $R_g=287$ J/(kg K)); no hay choque en el modelo ideal.
+\begin{enumerate}[label=\alph*)]
+\item Deduzca el ángulo final y la relación de radios a partir de las dos conservaciones.
+\item Calcule radio final, caudal y recuperación de presión estática.
+\end{enumerate}
+
+\section{K3 · Caudal centrífugo a partir de potencia de accionamiento (2 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Un banco de ensayo consume $450$ kW de potencia de eje a $18400$ rpm. Rendimiento mecánico $0{,}97$, ojo de entrada sin prerrotación con radios $0{,}045$ y $0{,}103$ m, radio exterior $0{,}197$ m, densidad de entrada aproximada $1{,}22$ kg/m$^3$. Rodete de 22 álabes curvados hacia atrás un ángulo de $14$$^\circ$ desde el radio. En el modelo de cálculo $C_{r2}=C_1$, $\sigma_s=1-2/Z$ y $C_{\theta2}=\sigma_s(U_2-C_1\tan\beta_b)$. El punto de operación tiene caudal inferior al del máximo de potencia de esta parábola.
+\begin{enumerate}[label=\alph*)]
+\item Plantee la ecuación de caudal y determine la raíz admisible.
+\item Calcule velocidad de aspiración y trabajo específico; justifique por qué se descarta la otra raíz.
+\end{enumerate}
+
+\chapter{Simulacro L · Repaso transversal}
+\caja{Condiciones editoriales}{120 minutos y 10 puntos. Justifique los modelos elegidos, dibuje los triángulos cuando proceda y compruebe al menos un balance por ejercicio.}
+
+\section{L1 · Elegir la rama físicamente admisible de una turbina (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace El proyectista conoce el módulo absoluto $C_2=595$ m/s, $U=340$ m/s y $\psi_t=1{,}34$. Se prevé $C_{x3}/C_{x2}=0{,}94$, pero el documento de diseño solo indica $|\alpha_3|=13^\circ$. El módulo absoluto a la entrada coincide con el de la descarga ($C_1=C_3$). La especificación exige $R_t$ entre $0{,}510$ y $0{,}590$; $C_x>0$ en todos los cortes.
+\begin{enumerate}[label=\alph*)]
+\item Obtenga las posibles parejas de ángulos.
+\item Compruebe el grado de reacción de cada diseño y elija el compatible; obtenga las componentes de sus triángulos.
+\end{enumerate}
+
+\section{L2 · Compresor multietapa real: factor de trabajo decreciente (3 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace En un compresor axial de 8 escalones, la entrada total está a $292$ K y $105$ kPa. Al radio medio se adopta trabajo ideal por triángulos de $19{,}5$ kJ/kg para todos. Los factores de trabajo real por escalón son, en orden, $0{,}96$, $0{,}93$, $0{,}90$, $0{,}88$, $0{,}86$, $0{,}84$, $0{,}83$, $0{,}83$. El primer escalón comprime con relación total de presión $1{,}13$. Considere rendimiento politrópico igual en todos los escalones, aire con $\gamma=1{,}4$ y $R_g=287$ J/(kg K), caudal $21$ kg/s. No hay sangrado.
+\begin{enumerate}[label=\alph*)]
+\item Obtenga el rendimiento politrópico común usando datos del primer escalón.
+\item Calcule la tabla con temperaturas, relación por escalón, acumulada y rendimientos isentrópicos.
+\item Obtenga la relación global, eficiencia isentrópica total y potencia. Explique la evolución.
+\end{enumerate}
+
+\section{L3 · Dimensionado de garganta y bloqueo sónico (2 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Una fila de toberas convergentes descarga un caudal de $25{,}0$ kg/s desde una cámara con $p_0=690$ kPa y $T_0=1230$ K. La presión exterior es $325$ kPa.\par Suponga flujo 1D isentrópico, gas perfecto $\gamma=1{,}33$, $R_g=287$ J/(kg K). La sección solicitada es la garganta total normal a la velocidad.
+\begin{enumerate}[label=\alph*)]
+\item Decida si la garganta está bloqueada.
+\item Dimensione el área total y determine presión, temperatura y velocidad en la garganta.
+\end{enumerate}
+
+\section{L4 · Pared refrigerada: flujo, temperatura y caudal mínimo (2 puntos)}
+
+
+\noindent\textbf{Enunciado}\enspace Una superficie de álabe de área $0{,}034$ m$^2$ ve gas a temperatura de recuperación $1490$ K y refrigerante a $685$ K. Los coeficientes de convección exterior e interior son $1450$ y $3100$ W/(m$^2$ K). La pared de conductividad $22$ W/(m K) tiene espesor $1{,}40$ mm. El calor específico del refrigerante vale $1100$ J/(kg K), con calentamiento máximo $150$ K.\par Como idealización se mantienen temperaturas de referencia y coeficientes uniformes; límite nominal de pared caliente $1170$ K.
+\begin{enumerate}[label=\alph*)]
+\item Calcule flujo de calor y temperaturas de las dos caras.
+\item Determine el caudal mínimo energético de refrigerante y evalúe el límite de temperatura.
+\end{enumerate}
+
 \part{Soluciones completas y rúbricas de autocorrección}
 
 \chapter{Soluciones de los simulacros A y B}
 \section{Simulacro A (C19-01-P a C19-03-P)}
 \begin{studiumworked}{A1 · C19-01-P · Cierre de compresor axial}
-\textbf{Trabajo y estado total de salida.} Por la ecuación de Euler en radio medio constante:
-\[
-w_c = U(C_{\theta s}-C_{\theta e}) = 291\cdot(147-38) = 31719\,\mathrm{J\,kg^{-1}} = 31{,}72\,\mathrm{kJ\,kg^{-1}},
-\]
-\[
-T_{0s} = T_{0e} + \frac{w_c}{c_p} = 302 + \frac{31719}{1004{,}5} = 333{,}58\,\mathrm K,
-\]
-\[
-p_{0s} = p_{0e}\left(1 + \eta_{tt}\frac{w_c}{c_p T_{0e}}\right)^{\gamma/(\gamma-1)} = 118000\left(1 + 0{,}87\frac{31719}{1004{,}5\cdot 302}\right)^{3{,}5} = 160038\,\mathrm{Pa}.
-\]
-\textbf{Estado estático y área geométrica de entrada.}
-\[
-T_e = T_{0e} - \frac{C_x^2+C_{\theta e}^2}{2c_p} = 302 - \frac{156^2+38^2}{2\cdot 1004{,}5} = 289{,}17\,\mathrm K,
-\]
-\[
-p_e = p_{0e}\left(\frac{T_e}{T_{0e}}\right)^{3{,}5} = 101319\,\mathrm{Pa}, \qquad
-\rho_e = \frac{p_e}{R_g T_e} = 1{,}2208\,\mathrm{kg\,m^{-3}},
-\]
-\[
-A_{\mathrm{geom}} = \frac{\dot m}{\rho_e C_x B} = \frac{21}{1{,}2208\cdot 156\cdot 0{,}96} = 0{,}11481\,\mathrm{m^2}.
-\]
-\textbf{Comprobación:} $w_c>0$, $T_e<T_{0e}$, $p_{0s}/p_{0e}=1{,}356$ y $\rho_e C_x B A_{\mathrm{geom}} = 21{,}00\,\mathrm{kg\,s^{-1}}$.
+
+
+\noindent\textbf{Modelo físico}\enspace Euler proporciona el trabajo real. Para calcular la presión de descarga se convierte ese salto al equivalente ideal. La sección de admisión requiere volver al estado estático de entrada y proyectar la velocidad sobre el eje.
+
+\noindent\textbf{Hipótesis}\enspace Gas perfecto, radio medio y Cx constantes, escalón adiabático.
+
+\noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textit{Calcule el trabajo real.} 
+\[\fitmath{w_c=U\cdot \left(C_{\theta s}-C_{\theta e}\right)\quad\Longrightarrow\quad 291\cdot \left(147-38\right)\simeq 31719\,\mathrm{J/kg}\;(31{,}719\,\mathrm{kJ/kg})}\]
+\item \textit{Aplique el primer principio.} 
+\[\fitmath{T_{0s}=T_{0e}+\frac{w_c}{c_p}\quad\Longrightarrow\quad 302+\frac{31719}{1004{,}5}\simeq 333{,}5769039\,\mathrm{K}}\]
+\item \textit{Use el rendimiento del conjunto.} 
+\[\fitmath{p_{0s}=p_{0e}\cdot {\left(1+\frac{\eta\cdot w_c}{c_p\cdot T_{0e}}\right)}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad 118000\cdot {\left(1+\frac{0{,}87\cdot 31719}{1004{,}5\cdot 302}\right)}^{\frac{1{,}4}{1{,}4-1}}\simeq 160037{,}614\,\mathrm{Pa}}\]
+\item \textit{Reste la energía cinética inicial.} 
+\[\fitmath{T_e=T_{0e}-\frac{{C_x}^{2}+{C_{\theta e}}^{2}}{2\cdot c_p}\quad\Longrightarrow\quad 302-\frac{{156}^{2}+{38}^{2}}{2\cdot 1004{,}5}\simeq 289{,}1677451\,\mathrm{K}}\]
+\item \textit{Recupere la presión estática.} 
+\[\fitmath{p_e=p_{0e}\cdot {\frac{T_e}{T_{0e}}}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad 118000\cdot {\frac{289{,}1677451}{302}}^{\frac{1{,}4}{1{,}4-1}}\simeq 101363{,}6351\,\mathrm{Pa}}\]
+\item \textit{Calcule la densidad local.} 
+\[\fitmath{\rho_e=\frac{p_e}{R_g\cdot T_e}\quad\Longrightarrow\quad \frac{101363{,}6351}{287\cdot 289{,}1677451}\simeq 1{,}221378952\,\mathrm{kg/m^3}}\]
+\item \textit{Despeje la sección corrigiendo el bloqueo.} 
+\[\fitmath{A_{geom}=\frac{\dot m}{\rho_e\cdot C_x\cdot B}\quad\Longrightarrow\quad \frac{21}{1{,}221378952\cdot 156\cdot 0{,}96}\simeq 0{,}1148082328\,\mathrm{m^2}}\]
+\end{enumerate}
+
+\noindent\textbf{Resultado}\enspace $A_{geom}\simeq 0{,}1148082328\,\mathrm{m^2}$.
+
+\noindent\textbf{Interpretación y comprobación}\enspace Compruebe que $B A_{geom}\rho_e C_x$ devuelve el caudal y que ambas magnitudes de remanso aumentan. El módulo completo interviene en energía y la componente axial en continuidad.
+
+\noindent\textbf{Errores frecuentes}\enspace Usar densidad total para el anillo.
+
+\noindent\textbf{Para repasar}\enspace Manual, capítulo 19, apartado \emph{Desarrollos del modelo}, ficha 19.01.
 \end{studiumworked}
 
 \begin{studiumworked}{A2 · C19-02-P · Turbina con descarga axial}
-En un escalón repetitivo de turbina con descarga axial ($C_{\theta 3}=0$), la definición de grado de reacción $\mathcal R = 1 - C_{\theta 2}/(2U)$ implica $C_{\theta 2} = 2U(1-\mathcal R)$, luego el coeficiente de carga y el trabajo específico valen:
-\[
-\psi = \frac{w_t}{U^2} = 2(1-\mathcal R) = 2(1-0{,}48) = 1{,}04,
-\]
-\[
-w_t = \psi U^2 = 1{,}04\cdot 314^2 = 102540\,\mathrm{J\,kg^{-1}} = 102{,}54\,\mathrm{kJ\,kg^{-1}},
-\]
-\[
-T_{0s} = T_{0e} - \frac{w_t}{c_p} = 1490 - \frac{102540}{1156{,}70} = 1401{,}35\,\mathrm K,
-\]
-\[
-p_{0s} = p_{0e}\left(1 - \frac{w_t}{\eta_{tt} c_p T_{0e}}\right)^{\gamma/(\gamma-1)} = 940000\left(1 - \frac{102540}{0{,}895\cdot 1156{,}70\cdot 1490}\right)^{1{,}33/0{,}33} = 712402\,\mathrm{Pa}.
-\]
-\textbf{Comprobación:} $p_{0s}<p_{0e}$ (expansión) y $\Delta T_{0s} = w_t/(\eta_{tt} c_p) = 99{,}04\,\mathrm K > \Delta T_0 = 88{,}65\,\mathrm K$.
+
+
+\noindent\textbf{Modelo físico}\enspace La salida axial elimina el término tangencial final. La reacción fija el remolino a la entrada del rotor. El trabajo determina la temperatura real, pero la presión exige el salto ideal correspondiente.
+
+\noindent\textbf{Hipótesis}\enspace Repetitivo, mismo radio y Cx constantes, sin refrigeración.
+
+\noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textit{Combine Euler y reacción.} 
+\[\fitmath{\psi=2\cdot \left(1-\mathcal R\right)\quad\Longrightarrow\quad 2\cdot \left(1-0{,}48\right)\simeq 1{,}04}\]
+\item \textit{Desnormalice el trabajo.} 
+\[\fitmath{w_t=\psi\cdot {U}^{2}\quad\Longrightarrow\quad 1{,}04\cdot {314}^{2}\simeq 102539{,}84\,\mathrm{J/kg}\;(102{,}54\,\mathrm{kJ/kg})}\]
+\item \textit{Reste la caída real.} 
+\[\fitmath{T_{0s}=T_{0e}-\frac{w_t}{c_p}\quad\Longrightarrow\quad 1490-\frac{102539{,}84}{1156{,}69697}\simeq 1401{,}351164\,\mathrm{K}}\]
+\item \textit{Calcule la temperatura ideal inferior.} 
+\[\fitmath{T_{0s}^{is}=T_{0e}-\frac{w_t}{\eta\cdot c_p}\quad\Longrightarrow\quad 1490-\frac{102539{,}84}{0{,}895\cdot 1156{,}69697}\simeq 1390{,}951021\,\mathrm{K}}\]
+\item \textit{Recupere la presión de salida.} 
+\[\fitmath{p_{0s}=p_{0e}\cdot {\frac{T_{0s}^{is}}{T_{0e}}}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad 940000\cdot {\frac{1390{,}951021}{1490}}^{\frac{1{,}33}{1{,}33-1}}\simeq 712401{,}5323\,\mathrm{Pa}}\]
+\end{enumerate}
+
+\noindent\textbf{Resultado}\enspace $p_{0s}\simeq 712401{,}5323\,\mathrm{Pa}$.
+
+\noindent\textbf{Interpretación y comprobación}\enspace La temperatura real queda entre la ideal y la inicial. Al imponer descarga axial el módulo de salida sigue conteniendo la componente axial.
+
+\noindent\textbf{Errores frecuentes}\enspace Imponer una carga incompatible con reacción y descarga axial.
+
+\noindent\textbf{Para repasar}\enspace Manual, capítulo 19, apartado \emph{Desarrollos del modelo}, ficha 19.02.
 \end{studiumworked}
 
 \begin{studiumworked}{A3 · C19-03-P · Distribución radial y tracción}
-Con leyes de vórtice libre $rC_{\theta e}=K_e$ y $rC_{\theta s}=K_s$:
-\[
-w_c = U(C_{\theta s}-C_{\theta e}) = \Omega r\frac{K_s-K_e}{r} = \Omega(K_s-K_e) = 1090\cdot(44-14) = 32700\,\mathrm{J\,kg^{-1}},
-\]
-independiente del radio. En la raíz ($r_h=0{,}218\,\mathrm m$, $U_h=\Omega r_h=237{,}62\,\mathrm{m\,s^{-1}}$):
-\[
-\mathcal R(r_h) = 1 - \frac{K_e+K_s}{2\Omega r_h^2} = 1 - \frac{14+44}{2\cdot 1090\cdot 0{,}218^2} = 0{,}4402.
-\]
-Para una pala de sección uniforme, la tensión centrífuga en raíz es:
-\[
-\sigma_c = \frac{1}{2}\rho\Omega^2(r_t^2-r_h^2) = \frac{1}{2}\cdot 8050\cdot 1090^2\cdot(0{,}302^2-0{,}218^2) = 208{,}88\,\mathrm{MPa}.
-\]
-\textbf{Comprobación:} $0<\mathcal R(r_h)<0{,}5$ confirma compresión estable en raíz; $\sigma_c$ crece cuadráticamente con $\Omega$.
+
+
+\noindent\textbf{Modelo físico}\enspace La circulación constante por estación elimina el radio de Euler. La reacción conserva una dependencia en $1/r^2$. La fuerza mecánica de raíz integra el efecto de la masa de toda la pala exterior.
+
+\noindent\textbf{Hipótesis}\enspace Reacción reducida de escalón repetitivo; pala mecánica uniforme.
+
+\noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textit{Evalúe el salto de momento angular.} 
+\[\fitmath{w_c=\Omega\cdot \left(K_s-K_e\right)\quad\Longrightarrow\quad 1090\cdot \left(44-14\right)\simeq 32700\,\mathrm{J/kg}\;(32{,}7\,\mathrm{kJ/kg})}\]
+\item \textit{Calcule el reparto en raíz.} 
+\[\fitmath{\mathcal R_h=1-\frac{K_e+K_s}{2\cdot \Omega\cdot {r_h}^{2}}\quad\Longrightarrow\quad 1-\frac{14+44}{2\cdot 1090\cdot {0{,}218}^{2}}\simeq 0{,}440166977}\]
+\item \textit{Integre la tracción hasta punta.} 
+\[\fitmath{\sigma_h=\frac{\rho\cdot {\Omega}^{2}\cdot \left({r_t}^{2}-{r_h}^{2}\right)}{2}\quad\Longrightarrow\quad \frac{8050\cdot {1090}^{2}\cdot \left({0{,}302}^{2}-{0{,}218}^{2}\right)}{2}\simeq 208882237{,}2\,\mathrm{Pa}\;(208{,}882\,\mathrm{MPa})}\]
+\end{enumerate}
+
+\noindent\textbf{Resultado}\enspace $\sigma_h\simeq 208882237{,}2\,\mathrm{Pa}\;(208{,}882\,\mathrm{MPa})$.
+
+\noindent\textbf{Interpretación y comprobación}\enspace La uniformidad de trabajo no implica reacción uniforme. Al probar otro régimen con las mismas circulaciones, el trabajo escala linealmente y la tensión cuadráticamente.
+
+\noindent\textbf{Errores frecuentes}\enspace Usar la reacción media en toda la pala.
+
+\noindent\textbf{Para repasar}\enspace Manual, capítulo 19, apartado \emph{Desarrollos del modelo}, ficha 19.03.
 \end{studiumworked}
 
 \section{Simulacro B (C19-04-P a C19-06-P)}
 \begin{studiumworked}{B1 · C19-04-P · Rodete radial y prestación}
-Sin prerrotación ($C_{\theta 1}=0$) y con salida radial ideal corregida por el factor de deslizamiento $\sigma_s=0{,}875$:
-\[
-U_2 = \Omega r = 2070\cdot 0{,}206 = 426{,}42\,\mathrm{m\,s^{-1}}, \qquad
-w_c = \sigma_s U_2^2 = 0{,}875\cdot 426{,}42^2 = 159105\,\mathrm{J\,kg^{-1}},
-\]
-\[
-T_{0s} = T_{0e} + \frac{w_c}{c_p} = 296 + \frac{159105}{1004{,}5} = 454{,}39\,\mathrm K,
-\]
-\[
-\pi_c = \left(1 + \eta_{tt}\frac{w_c}{c_p T_{0e}}\right)^{\gamma/(\gamma-1)} = \left(1 + 0{,}825\frac{159105}{1004{,}5\cdot 296}\right)^{3{,}5} = 3{,}596.
-\]
-\textbf{Comprobación:} Sin deslizamiento ($\sigma_s=1$) el trabajo subiría un $14{,}3\,\%$; $\pi_c\approx 3{,}6$ es típico de un compresor centrífugo monoetapa de alta velocidad periférica.
+
+
+\noindent\textbf{Modelo físico}\enspace El deslizamiento corrige la velocidad tangencial antes de Euler. El rendimiento transforma después el trabajo comunicado en un salto isentrópico equivalente. Utilizar ambos factores en la misma operación física duplicaría la corrección.
+
+\noindent\textbf{Hipótesis}\enspace Gas perfecto, salida radial ideal antes de slip; sin prerrotación.
+
+\noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textit{Convierta el régimen en velocidad exterior.} 
+\[\fitmath{U=\Omega\cdot r\quad\Longrightarrow\quad 2070\cdot 0{,}206\simeq 426{,}42\,\mathrm{m/s}}\]
+\item \textit{Use el remolino corregido.} 
+\[\fitmath{w_c=\sigma_s\cdot {U}^{2}\quad\Longrightarrow\quad 0{,}875\cdot {426{,}42}^{2}\simeq 159104{,}7643\,\mathrm{J/kg}\;(159{,}105\,\mathrm{kJ/kg})}\]
+\item \textit{Halle la temperatura real.} 
+\[\fitmath{T_{0s}=T_{0e}+\frac{w_c}{c_p}\quad\Longrightarrow\quad 296+\frac{159104{,}7643}{1004{,}5}\simeq 454{,}3920003\,\mathrm{K}}\]
+\item \textit{Invierta la relación isentrópica.} 
+\[\fitmath{\pi_c={\left(1+\frac{\eta\cdot w_c}{c_p\cdot T_{0e}}\right)}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad {\left(1+\frac{0{,}825\cdot 159104{,}7643}{1004{,}5\cdot 296}\right)}^{\frac{1{,}4}{1{,}4-1}}\simeq 3{,}595948824}\]
+\end{enumerate}
+
+\noindent\textbf{Resultado}\enspace $\pi_c\simeq 3{,}595948824$.
+
+\noindent\textbf{Interpretación y comprobación}\enspace Por separado, disminuir el deslizamiento reduce el trabajo y disminuir el rendimiento reduce la presión a trabajo fijo.
+
+\noindent\textbf{Errores frecuentes}\enspace Confundir slip y rendimiento isentrópico.
+
+\noindent\textbf{Para repasar}\enspace Manual, capítulo 19, apartado \emph{Desarrollos del modelo}, ficha 19.04.
 \end{studiumworked}
 
 \begin{studiumworked}{B2 · C19-05-P · Cascada y elección entera}
-Con $Z_b=43$ álabes en $r=0{,}279\,\mathrm m$:
-\[
-s = \frac{2\pi r}{Z_b} = \frac{2\pi\cdot 0{,}279}{43} = 0{,}040768\,\mathrm m, \qquad
-\sigma = \frac{c}{s} = \frac{0{,}054}{0{,}040768} = 1{,}3246,
-\]
-\[
-DF = 1 - \frac{V_s}{V_e} + \frac{|\Delta V_\theta|}{2\sigma V_e} = 1 - \frac{224}{296} + \frac{103}{2\cdot 1{,}3246\cdot 296} = 0{,}2432 + 0{,}1314 = 0{,}3746.
-\]
-\textbf{Comprobación:} $V_s/V_e = 0{,}7568 > 0{,}72$ (de~Haller) y $DF = 0{,}375 < 0{,}45$ (Lieblein), indicando una carga aerodinámica holgada sin desprendimiento inminente en diseño.
+
+
+\noindent\textbf{Modelo físico}\enspace Cerrar la circunferencia fija el paso real. Al dividir la cuerda por ese paso se obtiene la solidez que interviene en la difusión. Cada álabe soporta una parte del giro total.
+
+\noindent\textbf{Hipótesis}\enspace Indicador de difusión definido en referencia relativa.
+
+\noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textit{Reparta la circunferencia.} 
+\[\fitmath{s=\frac{2\cdot \pi\cdot r}{Z}\quad\Longrightarrow\quad \frac{2\cdot \pi\cdot 0{,}279}{43}\simeq 0{,}0407676442\,\mathrm{m}\;(40{,}7676\,\mathrm{mm})}\]
+\item \textit{Forme la solidez real.} 
+\[\fitmath{\sigma=\frac{c}{s}\quad\Longrightarrow\quad \frac{0{,}054}{0{,}0407676442}\simeq 1{,}324579849}\]
+\item \textit{Calcule la difusión por frenado.} 
+\[\fitmath{D_v=1-\frac{W_s}{W_e}\quad\Longrightarrow\quad 1-\frac{224}{296}\simeq 0{,}2432432432}\]
+\item \textit{Añada el giro por álabe.} 
+\[\fitmath{D=D_v+\frac{|\Delta W_\theta|}{2\cdot \sigma\cdot W_e}\quad\Longrightarrow\quad 0{,}2432432432+\frac{103}{2\cdot 1{,}324579849\cdot 296}\simeq 0{,}3745954502}\]
+\end{enumerate}
+
+\noindent\textbf{Resultado}\enspace $D\simeq 0{,}3745954502$.
+
+\noindent\textbf{Interpretación y comprobación}\enspace A igualdad de triángulos, aumentar el número de álabes eleva la solidez y reduce el término de giro. La decisión final necesita un límite de difusión.
+
+\noindent\textbf{Errores frecuentes}\enspace Mantener solidez objetivo tras redondear Z.
+
+\noindent\textbf{Para repasar}\enspace Manual, capítulo 19, apartado \emph{Desarrollos del modelo}, ficha 19.05.
 \end{studiumworked}
 
 \begin{studiumworked}{B3 · C19-06-P · Balance térmico integrado}
-La resistencia térmica por unidad de área de la red en serie es:
-\[
-R_{\mathrm{th}}'' = \frac{1}{h_g} + \frac{t}{k_m} + \frac{1}{h_c} = \frac{1}{1540} + \frac{0{,}0012}{23} + \frac{1}{2320} = 1{,}13256\times10^{-3}\,\mathrm{m^2\,K\,W^{-1}},
-\]
-\[
-q'' = \frac{T_{aw}-T_c}{R_{\mathrm{th}}''} = \frac{1580-720}{1{,}13256\times10^{-3}} = 759342\,\mathrm{W\,m^{-2}} = 759{,}3\,\mathrm{kW\,m^{-2}},
-\]
-\[
-T_{w,g} = T_{aw} - \frac{q''}{h_g} = 1580 - \frac{759342}{1540} = 1086{,}92\,\mathrm K,
-\]
-\[
-\dot m_c = \frac{q'' A}{c_p \Delta T_c} = \frac{759342\cdot 0{,}028}{1080\cdot 165} = 0{,}11931\,\mathrm{kg\,s^{-1}}.
-\]
-\textbf{Comprobación:} La cara fría está a $T_{w,c} = T_c + q''/h_c = 1047{,}30\,\mathrm K$, y el flujo conductivo $k_m(T_{w,g}-T_{w,c})/t = 23\cdot(1086{,}92-1047{,}30)/0{,}0012 = 759{,}3\,\mathrm{kW\,m^{-2}}$ cierra el balance.
+
+
+\noindent\textbf{Modelo físico}\enspace El primer balance atraviesa dos películas convectivas y el metal. El segundo integra el flujo en la superficie y lo iguala al aumento de entalpía del aire. La unión entre ambos balances es la potencia térmica.
+
+\noindent\textbf{Hipótesis}\enspace Red estacionaria unidimensional, propiedades constantes, sin radiación.
+
+\noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textit{Sume resistencias por área.} 
+\[\fitmath{R_A=\frac{1}{h_g}+\frac{t}{k_m}+\frac{1}{h_c}\quad\Longrightarrow\quad \frac{1}{1540}+\frac{0{,}0012}{23}+\frac{1}{2320}\simeq 0{,}001132559045\,\mathrm{m^2\,K/W}}\]
+\item \textit{Calcule el flujo estacionario.} 
+\[\fitmath{q''=\frac{T_{aw}-T_c}{R_A}\quad\Longrightarrow\quad \frac{1580-720}{0{,}001132559045}\simeq 759342{,}3086\,\mathrm{W/m^2}}\]
+\item \textit{Reste la caída de la película exterior.} 
+\[\fitmath{T_{w,g}=T_{aw}-\frac{q''}{h_g}\quad\Longrightarrow\quad 1580-\frac{759342{,}3086}{1540}\simeq 1086{,}920579\,\mathrm{K}}\]
+\item \textit{Integre sobre la superficie.} 
+\[\fitmath{\dot Q=q''\cdot A\quad\Longrightarrow\quad 759342{,}3086\cdot 0{,}028\simeq 21261{,}58464\,\mathrm{W}\;(21{,}2616\,\mathrm{kW})}\]
+\item \textit{Despeje el caudal a calentamiento máximo.} 
+\[\fitmath{\dot m_c=\frac{\dot Q}{c_p\cdot \Delta T_c}\quad\Longrightarrow\quad \frac{21261{,}58464}{1080\cdot 165}\simeq 0{,}1193130451\,\mathrm{kg/s}}\]
+\end{enumerate}
+
+\noindent\textbf{Resultado}\enspace $\dot m_c\simeq 0{,}1193130451\,\mathrm{kg/s}$.
+
+\noindent\textbf{Interpretación y comprobación}\enspace El producto del caudal por el salto de entalpía debe devolver la potencia. Esta cota energética no incluye la distribución interna del refrigerante.
+
+\noindent\textbf{Errores frecuentes}\enspace Tratar el balance energético como diseño de refrigeración seguro.
+
+\noindent\textbf{Para repasar}\enspace Manual, capítulo 19, apartado \emph{Desarrollos del modelo}, ficha 19.06.
 \end{studiumworked}
 
 \chapter{Soluciones de los simulacros C y D}
 \section{Simulacro C}
 \begin{studiumworked}{C1 · Turbina axial de acción con descarga axial}
+
+
+\noindent\textbf{Planteamiento.}\enspace Empiece por la cinemática. En acción ideal con $C_x$ constante, la igualdad de módulos relativos exige $W_{\theta3}=-W_{\theta2}$ para que haya giro del flujo. Sustituya $W_\theta=C_\theta-U$ antes de imponer la salida axial.
+
 \textbf{a) Cinemática.} Con $\alpha_2=70^\circ$ y $C_x=190\,\mathrm{m\,s^{-1}}$, $C_{\theta 2}=C_x\tan 70^\circ=522{,}02\,\mathrm{m\,s^{-1}}$. En reacción nula ($\mathcal R=0$) repetitiva con $C_{\theta 3}=0$:
 \[
 \mathcal R = 1 - \frac{C_{\theta 2}+C_{\theta 3}}{2U} = 0 \implies U = \frac{C_{\theta 2}}{2} = 261{,}01\,\mathrm{m\,s^{-1}}, \qquad
@@ -352,6 +622,10 @@ El estator opera en régimen subsónico alto, no ahogado.
 \end{studiumworked}
 
 \begin{studiumworked}{C2 · Turbina axial de reacción $50\,\%$}
+
+
+\noindent\textbf{Planteamiento.}\enspace La reacción fija la suma $C_{\theta2}+C_{\theta3}=2U(1-\mathcal R)$. El ángulo dado fija el primer sumando. Conserve el signo del segundo al aplicar Euler. La potencia indicada supone transmisión mecánica ideal.
+
 \textbf{a) Triángulos de velocidad.} $C_{\theta 2}=210\tan 66^\circ=471{,}67\,\mathrm{m\,s^{-1}}$. En $\mathcal R=0{,}50$ se cumple $C_{\theta 2}+C_{\theta 3}=U$, luego $C_{\theta 3}=340-471{,}67=-131{,}67\,\mathrm{m\,s^{-1}}$ (contrarremolino en descarga). Así:
 \[
 W_{\theta 2} = C_{\theta 2}-U = +131{,}67\,\mathrm{m\,s^{-1}} \implies \beta_2 = +32{,}09^\circ,
@@ -374,10 +648,14 @@ w_t = U(C_{\theta 2}-C_{\theta 3}) = 340\cdot 603{,}34 = 205{,}13\,\mathrm{kJ\,k
 T_{03} = 1520 - \frac{205134}{1150} = 1341{,}62\,\mathrm K, \qquad
 p_{03} = 1100\left(1 - \frac{205134}{0{,}90\cdot 1150\cdot 1520}\right)^{1{,}33/0{,}33} = 626{,}39\,\mathrm{kPa}.
 \]
-\textbf{c) Contraste.} A igual $U$ y descarga axial, el escalón de acción entrega el doble de carga ($\psi=2$) que el de reacción $50\,\%$ ($\psi=1$), pero sufre mayores velocidades relativas y pérdidas por deflexión; el escalón de reacción $50\,\%$ reparte la aceleración entre estator y rotor y logra rendimientos máximos superiores.
+\textbf{c) Contraste.} Con $C_{\theta3}=0$ se obtiene $\psi=2(1-\mathcal R)$. A igual $U$ la acción daría $2U^2$ y la reacción del 50\,\% daría $U^2$. En este ejercicio $C_{\theta3}<0$, por lo que su carga supera la unidad. La comparación anterior corresponde a dos diseños hipotéticos. Para ordenar los rendimientos hacen falta las pérdidas de ambas filas y una misma definición del estado de descarga.
 \end{studiumworked}
 
 \begin{studiumworked}{C3 · Semejanza y parámetros corregidos}
+
+
+\noindent\textbf{Planteamiento.}\enspace El punto del mapa fija $\dot m\sqrt{\theta}/\delta$ y $N/\sqrt{\theta}$. Despeje las cantidades físicas antes de calcular. Una presión reducida hace que el caudal físico tienda a bajar aunque el punto corregido permanezca inmóvil.
+
 \textbf{a) Factores adimensionales.} $\theta = 252{,}0/288{,}15 = 0{,}874545$ y $\delta = 40500/101325 = 0{,}399704$.
 
 \textbf{b) Valores físicos en crucero.} Conservando $\dot m\sqrt{\theta}/\delta=\dot m_{\mathrm{ref}}$ y $N/\sqrt{\theta}=N_{\mathrm{ref}}$:
@@ -390,6 +668,10 @@ N = N_{\mathrm{ref}}\sqrt{\theta} = 12400\sqrt{0{,}874545} = 11596\,\mathrm{rpm}
 
 \section{Simulacro D}
 \begin{studiumworked}{D1 · Diseño bidimensional y difusión de un escalón compresor}
+
+
+\noindent\textbf{Planteamiento.}\enspace Use $\phi$ para la componente axial, $\psi$ para la diferencia tangencial y la reacción para la suma. En el rotor la difusión se mide con $W$. Los límites dados sirven para decidir si conviene revisar la geometría, sin garantizar la ausencia de separación.
+
 \textbf{a) Triángulos de velocidad.} $C_x=\phi U=0{,}56\cdot 310=173{,}60\,\mathrm{m\,s^{-1}}$ y $\Delta C_\theta = \psi U = 0{,}34\cdot 310 = 105{,}40\,\mathrm{m\,s^{-1}}$. Como $\mathcal R=0{,}50$, $C_{\theta 1}+C_{\theta 2}=U=310\,\mathrm{m\,s^{-1}}$, de donde:
 \[
 C_{\theta 1} = 102{,}30\,\mathrm{m\,s^{-1}},\quad C_{\theta 2} = 207{,}70\,\mathrm{m\,s^{-1}},\quad
@@ -421,6 +703,10 @@ T_{02} = 295 + \frac{32674}{1004{,}5} = 327{,}53\,\mathrm K,
 \end{studiumworked}
 
 \begin{studiumworked}{D2 · Compresor axial multietapa y rendimiento politrópico}
+
+
+\noindent\textbf{Planteamiento.}\enspace La relación de presiones es global. Integre la ley politrópica en todo el intervalo y reparta después el salto térmico. Redondear el número de etapas hacia abajo obligaría a superar el salto admisible si el cociente no fuese entero.
+
 \textbf{a) Temperatura de salida.} El exponente politrópico vale $\frac{\gamma-1}{\gamma\eta_p}=\frac{0{,}4}{1{,}4\cdot 0{,}90}=0{,}317460$:
 \[
 T_{0s} = T_{01}\,\pi_c^{(\gamma-1)/(\gamma\eta_p)} = 288{,}15\cdot 14{,}0^{0{,}317460} = 665{,}99\,\mathrm K \implies \Delta T_0 = 377{,}84\,\mathrm K.
@@ -435,6 +721,10 @@ La disipación irreversible de los primeros escalones eleva la temperatura de en
 \end{studiumworked}
 
 \begin{studiumworked}{D3 · Operación fuera de diseño y problema del arranque}
+
+
+\noindent\textbf{Planteamiento.}\enspace Para aislar el efecto del arranque divida $W_{\theta1}$ por $C_x$. Queda $\tan\beta_1=\tan\alpha_1-U/C_x$. Aunque baja el régimen, el cociente $U/C_x$ aumenta. Mantenga el signo de cada ángulo y aplique los valores absolutos únicamente al calcular la variación solicitada.
+
 \textbf{a) Variación de incidencia sin IGV variables.}
 En diseño: $C_{\theta 1,\mathrm{dis}} = 165\tan 15^\circ = 44{,}21\,\mathrm{m\,s^{-1}}$, por tanto:
 \[
@@ -444,7 +734,7 @@ Al $60\,\%$ de régimen ($U'=180\,\mathrm{m\,s^{-1}}$, $C_x'=74{,}25\,\mathrm{m\
 \[
 \beta_1' = \arctan\!\left(\frac{19{,}90-180}{74{,}25}\right) = -65{,}12^\circ \implies \Delta i = 65{,}12^\circ - 57{,}18^\circ = +7{,}94^\circ.
 \]
-Esta incidencia positiva elevada empuja al primer escalón hacia el desprendimiento rotativo y el bombeo (\emph{surge}).
+El aumento de incidencia favorece la separación local. Para diagnosticar bombeo se necesitan el mapa y la respuesta del sistema conectado.
 
 \textbf{b) Cierre de IGV a $\alpha_1'=35^\circ$.} $C_{\theta 1,\mathrm{IGV}} = 74{,}25\tan 35^\circ = 51{,}99\,\mathrm{m\,s^{-1}}$:
 \[
@@ -458,6 +748,10 @@ reduciendo en más de $5^\circ$ el exceso de incidencia y recuperando margen fre
 \chapter{Soluciones de los simulacros E y F}
 \section{Simulacro E}
 \begin{studiumworked}{E1 · Equilibrio radial simple en vórtice libre}
+
+
+\noindent\textbf{Planteamiento.}\enspace Calcule primero los dos remolinos medios. Transporte cada producto $rC_\theta$ por separado y recalcule $U$ a cada radio. Si se mantuviese $U$ fijo al cambiar de sección, el balance de trabajo dejaría de cerrar.
+
 \textbf{a) Constantes de vórtice y trabajo.} En radio medio $U_m=\Omega r_m=1150\cdot 0{,}28=322{,}0\,\mathrm{m\,s^{-1}}$. De $\mathcal R_m=0{,}50$ y $\Delta C_{\theta m}=110\,\mathrm{m\,s^{-1}}$ resulta $C_{\theta 1,m}=106{,}0\,\mathrm{m\,s^{-1}}$ y $C_{\theta 2,m}=216{,}0\,\mathrm{m\,s^{-1}}$, luego:
 \[
 K_1 = r_m C_{\theta 1,m} = 29{,}68\,\mathrm{m^2\,s^{-1}}, \qquad
@@ -482,6 +776,10 @@ Punta & $0{,}36$ & $414{,}0$ & $82{,}44$ & $168{,}00$ & $0{,}698$ & $-64{,}24$ &
 \end{studiumworked}
 
 \begin{studiumworked}{E2 · Equilibrio radial en vórtice forzado}
+
+
+\noindent\textbf{Planteamiento.}\enspace El producto que se deriva es $rC_\theta=ar^2$. Por tanto la pendiente de $C_x^2$ vale $-4a^2r$. Trabajar con los límites de raíz y de observación evita perder la constante de integración.
+
 \textbf{a) Integración analítica.} Con $C_\theta=ar$, $\frac{\mathrm d(rC_\theta)}{\mathrm dr}=2ar$, luego:
 \[
 \frac{\mathrm d(C_x^2)}{\mathrm dr} = -\frac{2ar}{r}(2ar) = -4a^2r \implies C_x^2(r) = C_x^2(r_h) - 2a^2(r^2-r_h^2).
@@ -497,6 +795,10 @@ Si $2a^2(r_t^2-r_h^2)\geq C_x^2(r_h)$, el radicando se anula o se hace negativo:
 \end{studiumworked}
 
 \begin{studiumworked}{E3 · Esfuerzo centrífugo en álabe ahusado y pared refrigerada}
+
+
+\noindent\textbf{Planteamiento.}\enspace Separe los balances. La raíz soporta la suma de las fuerzas centrífugas de todas las secciones. En la pared, en cambio, un mismo flujo térmico atraviesa tres resistencias en serie. Compruebe al final que las dos temperaturas del metal están entre las de ambos fluidos.
+
 \textbf{a) Álabe uniforme.} $\Omega = 2\pi\cdot 11000/60 = 1151{,}92\,\mathrm{rad\,s^{-1}}$:
 \[
 \sigma_{c,\mathrm{unif}} = \frac{1}{2}\rho\Omega^2(r_t^2-r_h^2) = \frac{1}{2}\cdot 8200\cdot 1151{,}92^2\cdot(0{,}34^2-0{,}24^2) = 315{,}54\,\mathrm{MPa}.
@@ -519,11 +821,15 @@ q'' = \frac{1620-760}{1{,}10985\times10^{-3}} = 774{,}88\,\mathrm{kW\,m^{-2}},
 T_{w,g} = 1620 - \frac{774880}{1600} = 1135{,}70\,\mathrm K, \qquad
 T_{w,c} = 760 + \frac{774880}{2400} = 1082{,}87\,\mathrm K.
 \]
-\textbf{Comprobación:} $k_m(T_{w,g}-T_{w,c})/t = 22\cdot 52{,}833/0{,}0015 = 774{,}88\,\mathrm{kW\,m^{-2}}$, exacto.
+\textbf{Comprobación:} $k_m(T_{w,g}-T_{w,c})/t = 22\cdot 52{,}833/0{,}0015 = 774{,}88\,\mathrm{kW\,m^{-2}}$, con el redondeo indicado.
 \end{studiumworked}
 
 \section{Simulacro F}
 \begin{studiumworked}{F1 · Compresor centrífugo con álabes inclinados hacia atrás}
+
+
+\noindent\textbf{Planteamiento.}\enspace El ángulo de retroceso está referido al radio. Aquí el deslizamiento corrige solo el término periférico. Distinga la presión total final del compresor de la presión estática en el rodete, que se estima mediante la correlación suministrada.
+
 \textbf{a) Trabajo y relación de presiones.} $\Omega=2\pi\cdot 26000/60=2722{,}71\,\mathrm{rad\,s^{-1}}$, $U_2=\Omega r_2=462{,}86\,\mathrm{m\,s^{-1}}$:
 \[
 C_{\theta 2} = \sigma_s U_2 - C_{r2}\tan 30^\circ = 0{,}89\cdot 462{,}86 - 115\cdot 0{,}57735 = 345{,}55\,\mathrm{m\,s^{-1}},
@@ -556,11 +862,20 @@ b_2 = \frac{\dot m}{2\pi r_2 \rho_2 C_{r2}} = \frac{4{,}2}{2\pi\cdot 0{,}17\cdot
 \end{studiumworked}
 
 \begin{studiumworked}{F2 · Número de Mach relativo en el ojo del inductor}
-\textbf{a) Sección y flujo compresible en el ojo.} $A_1=\pi(r_{1t}^2-r_{1h}^2)=\pi(0{,}095^2-0{,}040^2)=2{,}33263\times10^{-2}\,\mathrm{m^2}$. Iterando $\rho_1 = p_1/(R_g T_1)$ con $C_1=\dot m/(\rho_1 A_1)$ y $T_1=T_{01}-C_1^2/(2c_p)$ se converge a:
+
+
+\noindent\textbf{Planteamiento.}\enspace La densidad depende de la misma velocidad que se busca. Con un valor de prueba $v$, obtenga $T(v)=T_{01}-v^2/(2c_p)$ y $p(v)=p_{01}[T(v)/T_{01}]^{3{,}5}$. Busque el cero subsónico de $F(v)=A_1v p(v)/[R_g T(v)]-\dot m$. Si $F<0$, falta caudal y el nuevo extremo inferior es el punto medio ensayado.
+\begin{center}\small\begin{tabular}{r|rrrrrr}
+$v$ (m/s)&150&180&165&172,5&168,75&166,875\\
+$F$ (kg/s)&$-0{,}3175$&$0{,}2545$&$-0{,}0193$&$0{,}1207$&$0{,}0515$&$0{,}0163$
+\end{tabular}\end{center}
+El intervalo queda en $[165;\,166{,}875]$. Repita la bisección hasta una anchura menor que $0{,}001$ m/s. El caudal lo fija la velocidad axial, mientras que el Mach que ve el álabe usa la velocidad relativa.
+
+\textbf{a) Sección y flujo compresible en el ojo.} $A_1=\pi(r_{1t}^2-r_{1h}^2)=\pi(0{,}095^2-0{,}040^2)=2{,}33263\times10^{-2}\,\mathrm{m^2}$. Iterando $\rho_1 = p_1/(R_g T_1)$ con $C_1=\dot m/(\rho_1 A_1)$ y $T_1=T_{01}-C_1^2/(2c_p)$ se obtiene el siguiente estado.
 \[
 C_1 = 166{,}02\,\mathrm{m\,s^{-1}}, \qquad T_1 = 274{,}43\,\mathrm K, \qquad p_1 = 85{,}42\,\mathrm{kPa}, \qquad \rho_1 = 1{,}0846\,\mathrm{kg\,m^{-3}}.
 \]
-\textbf{Comprobación:} $\rho_1 A_1 C_1 = 1{,}0846\cdot 0{,}0233263\cdot 166{,}02 = 4{,}200\,\mathrm{kg\,s^{-1}}$, exacto.
+\textbf{Comprobación:} $\rho_1 A_1 C_1 = 1{,}0846\cdot 0{,}0233263\cdot 166{,}02 = 4{,}200\,\mathrm{kg\,s^{-1}}$, con el redondeo indicado.
 
 \textbf{b) Mach relativo en la punta.}
 \begin{align*}
@@ -575,6 +890,10 @@ El valor $0{,}926$ se encuentra ya en zona transónica alta (próximo al límite
 \end{studiumworked}
 
 \begin{studiumworked}{F3 · Acoplamiento compresor--turbina en eje único}
+
+
+\noindent\textbf{Planteamiento.}\enspace El compresor procesa aire y la turbina procesa también combustible. Escriba primero $\eta_m\dot m_g w_t=\dot m w_c$. Solo después use el rendimiento isentrópico para convertir trabajo de turbina en salto de presión. La pérdida de cámara afecta a la presión disponible.
+
 \textbf{a) Balance de potencia.} $\dot W_c = \dot m w_c = 4{,}2\cdot 159{,}942 = 671{,}76\,\mathrm{kW}$ y $\dot m_g = 4{,}2\cdot 1{,}020 = 4{,}284\,\mathrm{kg\,s^{-1}}$:
 \[
 w_t = \frac{\dot W_c}{\eta_m \dot m_g} = \frac{671758}{0{,}985\cdot 4{,}284} = 159{,}19\,\mathrm{kJ\,kg^{-1}}.
@@ -589,6 +908,437 @@ p_{05} = p_{04}\left(1 - \frac{w_t}{\eta_t c_{p,g} T_{04}}\right)^{\gamma_g/(\ga
 \[
 \pi_t = \frac{p_{04}}{p_{05}} = 1{,}693.
 \]
-\textbf{c) Salto residual en tobera.} $p_{05}/p_a = 209{,}76/101{,}325 = 2{,}070$, superior a la relación crítica de bloqueo $((\gamma_g+1)/2)^{\gamma_g/(\gamma_g-1)} \approx 1{,}851$: la tobera convergente quedará bloqueada a $M_e=1$ generando empuje neto en banco estático.
+\textbf{c) Salto residual en tobera.} $p_{05}/p_a = 209{,}76/101{,}325 = 2{,}070$, superior a la relación crítica de bloqueo $((\gamma_g+1)/2)^{\gamma_g/(\gamma_g-1)} \approx 1{,}851$: la tobera convergente quedará bloqueada a $M_e=1$ si se desprecian las pérdidas entre la turbina y la garganta.
 \end{studiumworked}
+
+\chapter{Soluciones de los simulacros G y H}
+
+\section{Simulacro G}
+
+\begin{studiumworked}{G1 · Turbina axial: problema completo por estaciones}
+
+
+\noindent\textbf{Paso 1. Identificar estaciones y energía.}\enspace En turbina: 1 antes del estator, 2 antes del rotor, 3 después del rotor. El estator no intercambia trabajo de eje, por lo que $T_{02}=T_{01}$. La carga positiva de extracción es $w_t=\psi_t U^2$, no el trabajo comunicado al gas.\[c_p=\frac{\gamma R_g}{\gamma-1}=1156{,}70\ \mathrm{J/(kg\,K)},\quad w_t=1{,}17(358)^2=149{,}952\ \mathrm{kJ/kg}.\]
+
+\noindent\textbf{Paso 2. Recuperar la velocidad a partir de Mach.}\enspace La relación de remanso es local. Se despeja la temperatura estática de 2 antes de calcular la velocidad; no se usa $T_0$ directamente en la velocidad del sonido.\[T_2=\frac{T_{01}}{1+(\gamma-1)M_2^2/2}=1177{,}81\ \mathrm K,\quad C_2=M_2\sqrt{\gamma R_g T_2}=683{,}92\ \mathrm{m/s}.\]
+
+\noindent\textbf{Paso 3. Cerrar los triángulos por Euler.}\enspace Euler exige $C_{\theta2}-C_{\theta3}=\psi_tU$. Por geometría, $C_{\theta2}=C_2\sin\alpha_2$ y $C_{\theta3}=k_3 C_2\cos\alpha_2\tan\alpha_3$. Al sustituir se obtiene una ecuación escalar en el ángulo aún desconocido.\[\sin\alpha_2-k_3\tan\alpha_3\cos\alpha_2=\frac{\psi_t U}{C_2}.\]Para resolver sin iterar, define $A=-k_3\tan\alpha_3$, $K=\psi_t U/C_2$. La identidad $\sin\alpha+A\cos\alpha=\sqrt{1+A^2}\sin(\alpha+\arctan A)$ conduce a la inversa del seno. \[A=0{,}19130,\quad K=0{,}61244,\quad\alpha_2=\arcsin\frac{K}{\sqrt{1+A^2}}-\arctan A.\]La otra rama de seno se comprueba por $C_x>0$ y el intervalo de ángulos. Buscando la raíz con componente axial positiva, $\alpha_2=26{,}15^\circ$. Así $C_{x2}=613{,}92$ m/s, $C_{\theta2}=301{,}42$ m/s, $C_{x3}=552{,}52$ m/s y $C_{\theta3}=-117{,}44$ m/s. La referencia relativa resta $U$: $W_\theta=C_\theta-U$. No se cambian signos por parecer extraños.
+
+\noindent\textbf{Paso 4. Calcular presión de estator y remanso relativo.}\enspace Sea $q=(T_2/T_{02})^{\gamma/(\gamma-1)}=p_2/p_{02}$. De $p_{01}-p_{02}=Y_s(p_{02}-p_2)$ se despeja $p_{02}=p_{01}/[1+Y_s(1-q)]$. Con ello se conoce $p_2=q p_{02}$. El rotor recibe el estado relativo $T_{0r2}=T_2+W_2^2/(2c_p)$, $p_{0r2}=p_2(T_{0r2}/T_2)^{\gamma/(\gamma-1)}$.\[p_{02}=782{,}311\ \mathrm{kPa},\quad T_{0r2}=1342{,}11\ \mathrm K,\quad p_{0r2}=699{,}280\ \mathrm{kPa}.\]
+
+\noindent\textbf{Paso 5. Cerrar el rotor y volver al sistema absoluto.}\enspace Con radio fijo, la rotalpía conserva $T_{0r3}=T_{0r2}$; Euler da $T_{03}=T_{02}-w_t/c_p$. Se conoce el módulo de salida y entonces $T_3=T_{03}-C_3^2/(2c_p)$. El coeficiente $Y_r$ se despeja con $q_r=(T_3/T_{0r3})^{\gamma/(\gamma-1)}$, pero usando exclusivamente remansos relativos. Se recupera $p_{03}=p_3(T_{03}/T_3)^{\gamma/(\gamma-1)}$.\[T_{03}=1250{,}36\ \mathrm K,\quad p_{0r3}=682{,}971\ \mathrm{kPa},\quad p_{03}=513{,}403\ \mathrm{kPa}.\]
+
+\noindent\textbf{Paso 6. Completar la tabla y dimensionar el anillo.}\enspace En cada estación se aplica $\rho=p/(R_gT)$, $A=\dot m/(\rho C_x)$ y $h=A/(2\pi r_m)$. La velocidad de continuidad es axial, no el módulo del vector. Los radios de raíz y punta son $r_m\mp h/2$.\[\rho_1=\frac{457993{,}4}{287\cdot 1197{,}95}=1{,}33211\ \mathrm{kg/m^3}.\]\[A_1=\frac{27{,}0}{1{,}33211\cdot 632{,}33}=0{,}03205\ \mathrm{m^2},\quad h_1=16{,}781\ \mathrm{mm}.\]\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrr}\toprule Magnitud & 1 abs. & 2 abs. & 2 rel. & 3 rel. & 3 abs.\\\midrule
+$T$ (K) & $1197{,}95$ & $1177{,}81$ & $1177{,}81$ & $1112{,}44$ & $1112{,}44$\\
+$p$ (kPa) & $457{,}993$ & $413{,}123$ & $413{,}123$ & $320{,}537$ & $320{,}537$\\
+$T_0$ (K) & $1380{,}00$ & $1380{,}00$ & $1342{,}11$ & $1342{,}11$ & $1250{,}36$\\
+$p_0$ (kPa) & $810{,}000$ & $782{,}311$ & $699{,}280$ & $682{,}971$ & $513{,}403$\\
+$C$ o $W$ (m/s) & $648{,}97$ & $683{,}92$ & $616{,}52$ & $728{,}92$ & $564{,}87$\\
+Mach & $0{,}960$ & $1{,}020$ & $0{,}919$ & $1{,}119$ & $0{,}867$\\
+$C_x$ (m/s) & $632{,}33$ & $613{,}92$ & $613{,}92$ & $552{,}52$ & $552{,}52$\\
+$C_\theta$ o $W_\theta$ (m/s) & $145{,}99$ & $301{,}42$ & $-56{,}58$ & $-475{,}44$ & $-117{,}44$\\
+$\alpha$ o $\beta$ ($^\circ$) & $13{,}00$ & $26{,}15$ & $-5{,}27$ & $-40{,}71$ & $-12{,}00$\\
+\bottomrule\end{tabular}\end{center}Las columnas absoluta y relativa de una misma estación tienen la misma temperatura y presión estáticas. En las columnas relativas, $T_0,p_0$ significan $T_{0r},p_{0r}$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrr}\toprule Est. & $\rho$ (kg/m$^3$) & $A$ (m$^2$) & $h$ (mm) & $r_h$ (m) & $r_t$ (m)\\\midrule
+1 & $1{,}3321$ & $0{,}03205$ & $16{,}78$ & $0{,}2956$ & $0{,}3124$\\
+2 & $1{,}2221$ & $0{,}03599$ & $18{,}84$ & $0{,}2946$ & $0{,}3134$\\
+3 & $1{,}0040$ & $0{,}04867$ & $25{,}48$ & $0{,}2913$ & $0{,}3167$\\
+\bottomrule\end{tabular}\end{center}\begin{center}\begin{tikzpicture}[>=stealth,font=\small]\begin{scope}[xshift=0.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(1.8000,0.4156) node[midway,below right]{$C_1$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.0191) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.0191)--(1.8000,0.4156) node[midway,above right]{$W_1$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 1};\end{scope}\begin{scope}[xshift=4.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(1.7476,0.8580) node[midway,below right]{$C_2$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.0191) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.0191)--(1.7476,0.8580) node[midway,above right]{$W_2$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 2};\end{scope}\begin{scope}[xshift=8.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(1.5728,-0.3343) node[midway,below right]{$C_3$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.0191) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.0191)--(1.5728,-0.3343) node[midway,above right]{$W_3$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 3};\end{scope}\end{tikzpicture}\end{center}\textit{Triángulos a la misma escala: $\vec C=\vec U+\vec W$; el eje tangencial positivo apunta en el sentido de giro.}
+
+\noindent\textbf{Paso 7. Interpretar el reparto y comprobar.}\enspace Como $C_1$ y $C_3$ no son necesariamente iguales, la reacción se calcula por su definición estática (no por la expresión reducida):\[R_t=\frac{T_2-T_3}{T_1-T_3}=0{,}7645,\qquad \eta_{tt}=\frac{T_{01}-T_{03}}{T_{01}[1-(p_{03}/p_{01})^{(\gamma-1)/\gamma}]}=0{,}8782.\]La extracción calculada por el triángulo es $149{,}952$ kJ/kg; la reconstrucción de $\dot m$ con cada anillo devuelve $27{,}00$ kg/s. El remanso relativo se conserva en el rotor mientras la presión total relativa disminuye.
+
+\noindent\textbf{Resultado}\enspace $w_t=149{,}952$ kJ/kg; $\alpha_2=26{,}15^\circ$; $R_t=0{,}7645$; $\eta_{tt}=0{,}8782$; $h_3=25{,}48$ mm.
+
+\noindent\textbf{Error frecuente}\enspace No imponer $p_{02}=p_{01}$ ni $p_{0r2}=p_{0r3}$ con pérdidas no nulas. No asumir $C_x$ constante si el enunciado da cocientes distintos.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}5$ puntos \quad b) $2$ puntos \quad c) $1{,}5$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{G2 · Estator de turbina: dimensionado iterativo con Zweifel}
+
+
+\noindent\textbf{Paso 1. Transportar las velocidades antes de usar la carga.}\enspace \[ r_{t1}=0{,}3345\ \mathrm m,\quad r_{t2}=0{,}3415\ \mathrm m;\quad C_{\theta1,t}=-32{,}44,\ C_{\theta2,t}=295{,}02\ \mathrm{m/s}.\]Los ángulos absolutos son $\alpha_{1,t}=-8{,}780^\circ$, $\alpha_{2,t}=55{,}733^\circ$. El módulo de salida es $C_{2,t}=356{,}99$ m/s.
+
+\noindent\textbf{Paso 2. Deducir la solidez axial desde cantidad de movimiento.}\enspace En el modelo de sección por unidad de altura, el flujo másico por paso se aproxima por $\rho_1 C_{x1}s$. La fuerza tangencial por unidad de altura es su producto por $|C_{\theta2}-C_{\theta1}|$. Al dividir por la referencia de salida se obtiene el modelo expresamente definido en el enunciado:\[Z=\frac{2s}{c_x}\frac{\rho_1}{\rho_2}\frac{C_{x1}|C_{\theta2}-C_{\theta1}|}{C_2^2}.\]\[\frac{c_x}{s}=\frac{2(\rho_1/\rho_2) C_{x1}|\Delta C_\theta|}{Z C_2^2}=1{,}26895.\]No se ha reemplazado $C_{x1}$ por $C_{x2}$ ni supuesto densidad constante.
+
+\noindent\textbf{Paso 3. Resolver el acoplamiento Carter--calado--solidez.}\enspace La cuerda real y la axial no coinciden. Con $q=(4\sqrt{\sigma})^{-1}$, $\kappa_1=\alpha_1$ y $\kappa_2=(\alpha_2-q\kappa_1)/(1-q)$. De $c_x=c\cos\chi$ resulta $\sigma=(c_x/s)/\cos\chi$. Se itera desde $\sigma=1,2$ hasta que se estabiliza.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrr}\toprule Iter. & $\sigma$ & $\kappa_2$ ($^\circ$) & $\chi$ ($^\circ$) & $\sigma_{nueva}$\\\midrule
+1 & $1{,}20000$ & $74{,}810$ & $33{,}015$ & $1{,}51331$\\
+2 & $1{,}51331$ & $72{,}188$ & $31{,}704$ & $1{,}49152$\\
+3 & $1{,}49152$ & $72{,}339$ & $31{,}779$ & $1{,}49274$\\
+4 & $1{,}49274$ & $72{,}330$ & $31{,}775$ & $1{,}49267$\\
+9 & $1{,}49267$ & $72{,}330$ & $31{,}775$ & $1{,}49267$\\
+\bottomrule\end{tabular}\end{center}
+
+\noindent\textbf{Paso 4. Determinar paso y álabes reales.}\enspace \[c=0{,}82\frac{49+63}{2}=45{,}920\ \mathrm{mm},\quad N_b=\mathrm{redondear}\left(\frac{2\pi r_{ref}\sigma}{c}\right)=69.\]\[s=30{,}779\ \mathrm{mm},\quad\sigma_{real}=1{,}4920,\quad\chi_{real}=31{,}778^\circ.\]Recalculando con el número entero, $Z_{real}=0{,}9105$, frente a $0{,}910$ objetivo. El error relativo es $0{,}05$~\%. Si se exige una tolerancia más estrecha, se ensayan los enteros vecinos.
+
+\noindent\textbf{Resultado}\enspace $c=45{,}92$ mm, $N_b=69$, $s=30{,}78$ mm, $Z_{real}=0{,}9105$.
+
+\noindent\textbf{Error frecuente}\enspace Es imprescindible declarar la definición de Zweifel: otras versiones adoptan velocidad axial/densidad constantes o distinta referencia de presión dinámica. La ley de desviación ha sido dada para este ejercicio; no es una propiedad universal de las turbinas.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $0{,}9$ puntos \quad b) $1{,}2$ puntos \quad c) $0{,}9$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{G3 · Reconstrucción de medidas en un conducto anular}
+
+
+\noindent\textbf{Paso 1. Convertir medidas de remanso en estado local.}\enspace \[T=\frac{T_0}{1+(\gamma-1)M^2/2}=315{,}795\ \mathrm K,\quad p=p_0\left(\frac{T}{T_0}\right)^{\gamma/(\gamma-1)}=135{,}745\ \mathrm{kPa}.\]La referencia isentrópica del frenado no presupone que todo el conducto sea isentrópico.
+
+\noindent\textbf{Paso 2. Reconstruir el vector y la densidad.}\enspace \[C=M\sqrt{\gamma R_g T}=242{,}22\ \mathrm{m/s},\quad C_x=C\cos\alpha=203{,}15\ \mathrm{m/s},\quad C_\theta=131{,}92\ \mathrm{m/s}.\]\[\rho=\frac{p}{R_gT}=1{,}4977\ \mathrm{kg/m^3}.\]
+
+\noindent\textbf{Paso 3. Usar la componente normal al anillo.}\enspace \[A=\frac{\dot m}{\rho C_x}=0{,}05259\ \mathrm{m^2},\quad h=\frac{A}{2\pi r_m}=34{,}87\ \mathrm{mm}.\]Al reconstruir $\rho C_x A$ se recupera $16{,}00$ kg/s. Los radios son $0{,}2226$ y $0{,}2574$ m.
+
+\noindent\textbf{Resultado}\enspace $T=315{,}80$ K; $p=135{,}745$ kPa; $A=0{,}05259$ m$^2$.
+
+\noindent\textbf{Error frecuente}\enspace El área frontal es normal al eje. Utilizar el módulo $C$ subestima el área si hay remolino.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}2$ puntos \quad b) $0{,}8$ puntos.
+\end{studiumworked}
+
+\section{Simulacro H}
+
+\begin{studiumworked}{H1 · Compresor axial no repetitivo: reconstrucción por salto de remanso}
+
+
+\noindent\textbf{Paso 1. Ordenar las estaciones y reconocer los datos.}\enspace El rotor está entre 1 y 2, por lo que aumenta la temperatura total exactamente el salto entregado. El estator 2--3 no añade trabajo: $T_{03}=T_{02}$. Los Mach suministrados son absolutos; por ello primero recuperamos $T_1$ y $T_3$ y sus respectivos módulos.\[T_1=282{,}34\ \mathrm K,\ C_1=198{,}72\ \mathrm{m/s},\ T_{02}=T_{03}=330{,}00\ \mathrm K.\]\[T_3=311{,}17\ \mathrm K,\ C_3=194{,}48\ \mathrm{m/s}.\]Al conocer los ángulos de 1 y 3 se calculan directamente $C_{x}=C\cos\alpha$ y $C_\theta=C\sin\alpha$.
+
+\noindent\textbf{Paso 2. Cerrar la salida del rotor sin imponer reacción.}\enspace Euler en radio constante exige $c_p\Delta T_0=U(C_{\theta2}-C_{\theta1})$. Es una ecuación lineal para el único remolino desconocido. La segunda componente viene del cociente de velocidades axiales dado.\[C_{\theta2}=C_{\theta1}+\frac{c_p\Delta T_0}{U}=189{,}62\ \mathrm{m/s},\quad C_{x2}=198{,}27\ \mathrm{m/s}.\]\[\alpha_2=\operatorname{atan2}(C_{\theta2},C_{x2})=43{,}72^\circ.\]Ahora se resta $U$ para obtener $W_\theta$. En cada fila el Mach relativo usa el módulo $W$ y la misma velocidad del sonido estática.
+
+\noindent\textbf{Paso 3. Pasar de temperatura a presión de manera consistente.}\enspace En la entrada calculamos $p_1$ desde su remanso absoluto; el cambio al relativo da $p_{0r1}$. Para 2 se tiene $T_2=T_{02}-C_2^2/(2c_p)$ y $T_{0r2}=T_{0r1}$ por rotalpía. Con $q=(T_2/T_{0r2})^{\gamma/(\gamma-1)}$ se despeja $p_{0r2}=p_{0r1}/[1+Y_r(1-q)]$. De $p_2=q p_{0r2}$ se recupera $p_{02}$. En estator se repite el despeje en absoluto con $q_s=(T_3/T_{03})^{\gamma/(\gamma-1)}$.\[p_{02}=162{,}493\ \mathrm{kPa},\quad p_{03}=161{,}353\ \mathrm{kPa}.\]
+
+\noindent\textbf{Paso 4. Completar geometría y tabla.}\enspace Usa $\rho_j=p_j/(R_gT_j)$ y $A_j=\dot m/(\rho_j C_{xj})$. Como cada velocidad axial es distinta, hay tres áreas independientes.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrr}\toprule Magnitud & 1 abs. & 1 rel. & 2 rel. & 2 abs. & 3 abs.\\\midrule
+$T$ (K) & $282{,}34$ & $282{,}34$ & $292{,}54$ & $292{,}54$ & $311{,}17$\\
+$p$ (kPa) & $95{,}605$ & $95{,}605$ & $106{,}577$ & $106{,}577$ & $131{,}368$\\
+$T_0$ (K) & $302{,}00$ & $317{,}32$ & $317{,}32$ & $330{,}00$ & $330{,}00$\\
+$p_0$ (kPa) & $121{,}000$ & $143{,}882$ & $141{,}671$ & $162{,}493$ & $161{,}353$\\
+$C$ o $W$ (m/s) & $198{,}72$ & $265{,}09$ & $223{,}15$ & $274{,}35$ & $194{,}48$\\
+Mach & $0{,}590$ & $0{,}787$ & $0{,}651$ & $0{,}800$ & $0{,}550$\\
+$C_x$ (m/s) & $175{,}46$ & $175{,}46$ & $198{,}27$ & $198{,}27$ & $177{,}66$\\
+$C_\theta$ o $W_\theta$ (m/s) & $93{,}29$ & $-198{,}71$ & $-102{,}38$ & $189{,}62$ & $79{,}10$\\
+$\alpha$ o $\beta$ ($^\circ$) & $28{,}00$ & $-48{,}55$ & $-27{,}31$ & $43{,}72$ & $24{,}00$\\
+\bottomrule\end{tabular}\end{center}Las columnas absoluta y relativa de una misma estación tienen la misma temperatura y presión estáticas. En las columnas relativas, $T_0,p_0$ significan $T_{0r},p_{0r}$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrr}\toprule Est. & $\rho$ (kg/m$^3$) & $A$ (m$^2$) & $h$ (mm) & $r_h$ (m) & $r_t$ (m)\\\midrule
+1 & $1{,}1798$ & $0{,}09661$ & $59{,}14$ & $0{,}2304$ & $0{,}2896$\\
+2 & $1{,}2694$ & $0{,}07946$ & $48{,}64$ & $0{,}2357$ & $0{,}2843$\\
+3 & $1{,}4710$ & $0{,}07653$ & $46{,}85$ & $0{,}2366$ & $0{,}2834$\\
+\bottomrule\end{tabular}\end{center}\begin{center}\begin{tikzpicture}[>=stealth,font=\small]\begin{scope}[xshift=0.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(1.0816,0.5751) node[midway,below right]{$C_1$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.8000) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.8000)--(1.0816,0.5751) node[midway,above right]{$W_1$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 1};\end{scope}\begin{scope}[xshift=4.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(1.2222,1.1689) node[midway,below right]{$C_2$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.8000) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.8000)--(1.2222,1.1689) node[midway,above right]{$W_2$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 2};\end{scope}\begin{scope}[xshift=8.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(1.0952,0.4876) node[midway,below right]{$C_3$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.8000) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.8000)--(1.0952,0.4876) node[midway,above right]{$W_3$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 3};\end{scope}\end{tikzpicture}\end{center}\textit{Triángulos a la misma escala: $\vec C=\vec U+\vec W$; el eje tangencial positivo apunta en el sentido de giro.}
+
+\noindent\textbf{Paso 5. No usar una reacción simplificada fuera de sus hipótesis.}\enspace \[R_c=\frac{T_2-T_1}{T_3-T_1}=0{,}3535,\qquad\pi_c=1{,}3335.\]\[\eta_{tt}=\frac{T_{01}[\pi_c^{(\gamma-1)/\gamma}-1]}{\Delta T_0}=0{,}9244.\]Los módulos de entrada y salida no son idénticos y tampoco lo son sus velocidades axiales. Por eso no utilizaríamos $R_c=1-(C_{\theta1}+C_{\theta2})/(2U)$.
+
+\noindent\textbf{Resultado}\enspace $\pi_c=1{,}3335$, $R_c=0{,}3535$, $\eta_{tt}=0{,}9244$.
+
+\noindent\textbf{Error frecuente}\enspace No confundir $\Delta T_0$ con salto estático; no utilizar $M_1$ en estación 3; no repetir la misma geometría cuando se dan distintas velocidades axiales.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}5$ puntos \quad b) $2{,}5$ puntos \quad c) $1$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{H2 · Diseño de rotor en punta: torbellino libre y Carter}
+
+
+\noindent\textbf{Paso 1. Obtener los radios locales de cada estación.}\enspace \[r_{t1}=r_m+h_1/2=0{,}3010\ \mathrm m,\quad r_{t2}=0{,}2950\ \mathrm m.\]En raíz se resta $h_j/2$: $0{,}2390$ y $0{,}2450$ m. No se usa un único radio de punta en las dos estaciones si las alturas difieren.
+
+\noindent\textbf{Paso 2. Trasladar los triángulos por vórtice libre.}\enspace Cada estación tiene su propia constante $K_j=r_m C_{\theta j,m}$. En el radio local, $C_{\theta j}=K_j/r_j$, $U_j=\Omega r_j$, $W_{\theta j}=C_{\theta j}-U_j$ y $\beta_j=\operatorname{atan2}(W_{\theta j},C_x)$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrrr}\toprule Sección & $C_{\theta1}$ & $C_{\theta2}$ & $W_{\theta1}$ & $W_{\theta2}$ & $\beta_1$ & $\beta_2$\\\midrule
+punta & $97{,}77$ & $203{,}19$ & $-311{,}59$ & $-198{,}01$ & $-62{,}24$ & $-50{,}37$\\
+raíz & $123{,}14$ & $244{,}65$ & $-201{,}90$ & $-88{,}55$ & $-50{,}91$ & $-28{,}37$\\
+\bottomrule\end{tabular}\end{center}Velocidades en m/s; ángulos en grados.
+
+\noindent\textbf{Paso 3. Fijar un número entero de álabes.}\enspace \[N_{\mathrm{ideal}}=\frac{2\pi r_{\mathrm{ref}}\sigma}{c}=49{,}098,\quad N_b=49.\]\[s=\frac{2\pi r_{\mathrm{ref}}}{N_b}=38{,}212\ \mathrm{mm},\quad\sigma_{real}=1{,}1776.\]Se vuelve a calcular la solidez después del redondeo: la correlación usa la geometría elegida.
+
+\noindent\textbf{Paso 4. Transformar ángulos de gas en ángulos metálicos.}\enspace Por incidencia cero, $\kappa_e=|\beta_1|$. Despejando la correlación con $q=1/(4\sqrt{\sigma_{real}})$: \[\kappa_s=\frac{|\beta_2|-q\kappa_e}{1-q}.\]\[\kappa_s=46{,}814^\circ,\quad \delta=3{,}554^\circ,\quad |\chi|=54{,}527^\circ.\]Los ángulos algebraicos de metal son negativos en el convenio de este rotor; se han utilizado módulos solo para la correlación.
+
+\noindent\textbf{Paso 5. Comprobar el diseño.}\enspace Con las velocidades relativas de punta y la solidez real, $D_t=1-W_2/W_1+|W_{\theta2}-W_{\theta1}|/(2\sigma W_1)=0{,}4068$. Este valor se compara con el límite que suministre el diseñador; no garantiza ausencia de separación. La diferencia entre ángulos de raíz y punta demuestra la torsión.
+
+\noindent\textbf{Resultado}\enspace $N_b=49$; $s=38{,}212$ mm; $|\chi_t|=54{,}527^\circ$; $D_t=0{,}4068$.
+
+\noindent\textbf{Error frecuente}\enspace La regla docente de Carter dada no es universal. Con otro perfil o ángulos de distintos signos, no se usa el promedio de tangentes ni la correlación por costumbre.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}2$ puntos \quad b) $1{,}2$ puntos \quad c) $0{,}6$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{H3 · Arranque y mapa: incidencia fuera de diseño}
+
+
+\noindent\textbf{Paso 1. Reconstruir el triángulo en ambos puntos.}\enspace \[U_d=299{,}08\ \mathrm{m/s},\quad U_o=178{,}44\ \mathrm{m/s}.\]\[\beta_d=\arctan\frac{C_\theta-U_d}{C_{x,d}}=-57{,}581^\circ,\quad\beta_o=-53{,}910^\circ.\]\[i=\beta_o-\kappa_e=\beta_o-\beta_d=3{,}670^\circ.\]El signo depende de la convención; el módulo informa del alejamiento del ángulo metálico.
+
+\noindent\textbf{Paso 2. Leer el mapa con una definición explícita.}\enspace \[SM=\left[\frac{1{,}78}{1{,}61}\frac{15{,}80}{12{,}40}-1\right]100=40{,}87\ \%.\]El margen es positivo según esa definición y línea de velocidad. No determina por sí solo el inicio de pérdida rotativa.
+
+\noindent\textbf{Paso 3. Relacionar el resultado con el funcionamiento.}\enspace La pérdida rotativa es una estructura de separación que recorre la periferia; el bombeo es una inestabilidad del sistema completo que puede invertir el caudal. Álabes guía variables cambian la prerrotación e incidencia; sangrados entre escalones modifican la distribución de caudal y el acoplamiento. La actuación real depende del mapa y de la lógica del motor.
+
+\noindent\textbf{Resultado}\enspace $i=3{,}670^\circ$, $SM=40{,}87$~\%.
+
+\noindent\textbf{Error frecuente}\enspace No equiparar margen de bombeo y margen de incidencia. No comparar dos puntos de líneas corregidas diferentes sin convención adicional.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1$ puntos \quad b) $1$ puntos.
+\end{studiumworked}
+
+\chapter{Soluciones de los simulacros I y J}
+
+\section{Simulacro I}
+
+\begin{studiumworked}{I1 · Predimensionado axial por Mach de punta, Haller y número de escalones}
+
+
+\noindent\textbf{Paso 1. Obtener el estado y la sección de entrada.}\enspace \[T_1=277{,}27\ \mathrm K,\quad p_1=89{,}091\ \mathrm{kPa},\quad C_x=M_1\sqrt{\gamma R_gT_1}=153{,}54\ \mathrm{m/s}.\]\[A_1=\frac{\dot m}{\rho_1 C_x}=0{,}12217\ \mathrm{m^2},\quad r_t=\sqrt{\frac{A_1}{\pi(1-(r_h/r_t)^2)}}=0{,}2380\ \mathrm m.\]$r_h=0{,}1333$ m, $r_m=0{,}1857$ m.
+
+\noindent\textbf{Paso 2. Aplicar Mach relativo en punta, no en media.}\enspace \[U_t=\sqrt{(M_{r,t}a_1)^2-C_x^2}=250{,}40\ \mathrm{m/s},\quad\Omega=U_t/r_t=1052{,}00\ \mathrm{rad/s}.\]El régimen es $10046$ rpm; $U_m=195{,}31$ m/s.
+
+\noindent\textbf{Paso 3. Obtener ambas ramas del triángulo.}\enspace \[W_1=248{,}43\ \mathrm{m/s},\quad W_2=178{,}87\ \mathrm{m/s},\quad W_{\theta2}=\pm\sqrt{W_2^2-C_x^2}=\pm91{,}77.\]La rama impuesta da $\beta_1=-51{,}83^\circ$, $\beta_2=-30{,}87^\circ$. Euler con factor de trabajo real: $w=\lambda U_m(U_m+W_{\theta2})=19{,}009$ kJ/kg. La otra rama tendría distinta carga y giro.
+
+\noindent\textbf{Paso 4. Extrapolar al compresor entero.}\enspace \[T_{0f}=T_{01}\pi_c^{(\gamma-1)/(\gamma\eta_p)}=487{,}58\ \mathrm K.\]\[N_{esc}=\left\lceil\frac{c_p(T_{0f}-T_{01})}{w}\right\rceil=11.\]El último escalón debe adaptarse; no se supone que cada fila trabaje exactamente en el límite. A medida que sube la densidad, el anillo suele reducirse.
+
+\noindent\textbf{Resultado}\enspace $r_t=0{,}2380$ m, giro $10046$ rpm, estimación 11 escalones.
+
+\noindent\textbf{Error frecuente}\enspace No confundir $lambda$ de trabajo con eficiencia o Mach absoluto. El criterio Haller por sí solo no distingue signo de la componente tangencial.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $2{,}4$ puntos \quad b) $1{,}6$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{I2 · Turbina repetitiva: diseño a partir de carga, flujo y reacción}
+
+
+\noindent\textbf{Paso 1. Plantear suma y diferencia de remolinos.}\enspace Con $C_1=C_3$ y $C_x$ constante, $w_t=U(C_{\theta2}-C_{\theta3})$, y $R_t=(h_2-h_3)/w_t=1-(C_{\theta2}+C_{\theta3})/(2U)$. Por tanto:\[C_{\theta2}/U=1-R_t+\psi_t/2,\quad C_{\theta3}/U=1-R_t-\psi_t/2.\]\[C_x=238{,}28,\ C_{\theta2}=460{,}46,\ C_{\theta3}=-80{,}50\ \mathrm{m/s}.\]En particular $\alpha_j=\arctan(C_{\theta j}/C_x)$ y $\beta_j=\arctan((C_{\theta j}-U)/C_x)$; todos conservan sus signos.
+
+\noindent\textbf{Paso 2. Aplicar la cadena energética y las pérdidas.}\enspace \[w_t=174{,}189\ \mathrm{kJ/kg},\quad T_{03}=T_{01}-w_t/c_p=1119{,}41\ \mathrm K.\]Para cada fila fija se calcula $q=(T/T_0)^{\gamma/(\gamma-1)}$ y $p_{0s}=p_{0e}/(1+Y_s(1-q))$. En el rotor se repite con $q_r=(T/T_{0r})^{\gamma/(\gamma-1)}$ y $Y_r$, conservando $T_{0r}$ al ser $U$ constante. Después se vuelve al estado absoluto.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrr}\toprule Magnitud & 1 abs. & 2 abs. & 2 rel. & 3 rel. & 3 abs.\\\midrule
+$T$ (K) & $1242{,}66$ & $1153{,}81$ & $1153{,}81$ & $1092{,}06$ & $1092{,}06$\\
+$p$ (kPa) & $595{,}409$ & $436{,}637$ & $436{,}637$ & $345{,}894$ & $345{,}894$\\
+$T_0$ (K) & $1270{,}00$ & $1270{,}00$ & $1186{,}64$ & $1186{,}64$ & $1119{,}41$\\
+$p_0$ (kPa) & $650{,}000$ & $642{,}785$ & $488{,}909$ & $483{,}409$ & $382{,}146$\\
+$C$ o $W$ (m/s) & $251{,}51$ & $518{,}46$ & $275{,}59$ & $467{,}74$ & $251{,}51$\\
+Mach & $0{,}365$ & $0{,}781$ & $0{,}415$ & $0{,}724$ & $0{,}390$\\
+$C_x$ (m/s) & $238{,}28$ & $238{,}28$ & $238{,}28$ & $238{,}28$ & $238{,}28$\\
+$C_\theta$ o $W_\theta$ (m/s) & $-80{,}50$ & $460{,}46$ & $138{,}46$ & $-402{,}50$ & $-80{,}50$\\
+$\alpha$ o $\beta$ ($^\circ$) & $-18{,}67$ & $62{,}64$ & $30{,}16$ & $-59{,}37$ & $-18{,}67$\\
+\bottomrule\end{tabular}\end{center}Las columnas absoluta y relativa de una misma estación tienen la misma temperatura y presión estáticas. En las columnas relativas, $T_0,p_0$ significan $T_{0r},p_{0r}$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrr}\toprule Est. & $\rho$ (kg/m$^3$) & $A$ (m$^2$) & $h$ (mm) & $r_h$ (m) & $r_t$ (m)\\\midrule
+1 & $1{,}6695$ & $0{,}06284$ & $34{,}49$ & $0{,}2728$ & $0{,}3072$\\
+2 & $1{,}3186$ & $0{,}07957$ & $43{,}67$ & $0{,}2682$ & $0{,}3118$\\
+3 & $1{,}1036$ & $0{,}09507$ & $52{,}17$ & $0{,}2639$ & $0{,}3161$\\
+\bottomrule\end{tabular}\end{center}\begin{center}\begin{tikzpicture}[>=stealth,font=\small]\begin{scope}[xshift=0.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(0.9315,-0.3147) node[midway,below right]{$C_1$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.2587) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.2587)--(0.9315,-0.3147) node[midway,above right]{$W_1$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 1};\end{scope}\begin{scope}[xshift=4.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(0.9315,1.8000) node[midway,below right]{$C_2$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.2587) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.2587)--(0.9315,1.8000) node[midway,above right]{$W_2$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 2};\end{scope}\begin{scope}[xshift=8.00cm]\draw[gray!45,->] (-.15,0)--(2.6,0) node[right]{$x$};\draw[gray!45,->](0,-1.95)--(0,2.15) node[above]{$\theta$};\draw[->,very thick,blue!65!black] (0,0)--(0.9315,-0.3147) node[midway,below right]{$C_3$};\draw[->,very thick,orange!80!black] (0,0)--(0,1.2587) node[midway,left]{$U$};\draw[->,very thick,teal!70!black] (0,1.2587)--(0.9315,-0.3147) node[midway,above right]{$W_3$};\node[font=\footnotesize] at (1.1,-2.2) {Estación 3};\end{scope}\end{tikzpicture}\end{center}\textit{Triángulos a la misma escala: $\vec C=\vec U+\vec W$; el eje tangencial positivo apunta en el sentido de giro.}
+
+\noindent\textbf{Paso 3. Comprobar el reparto y trabajo.}\enspace \[R_t=(T_2-T_3)/(T_1-T_3)=0{,}4100,\quad P_t=\dot m w_t=4354{,}728\ \mathrm{kW}.\]
+
+\noindent\textbf{Resultado}\enspace $P_t=4354{,}728$ kW; verificar las alturas de la tabla.
+
+\noindent\textbf{Error frecuente}\enspace El sistema de suma y diferencia necesita escalón repetitivo con $C_x$ y radio constantes. Si las condiciones de cierre cambian, utilice las definiciones generales.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}6$ puntos \quad b) $2{,}4$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{I3 · Compresión real: rendimiento politrópico y potencia}
+
+
+\noindent\textbf{Paso 1. Definir los estados de comparación.}\enspace El estado isentrópico alcanza la misma presión final que el real. Se usa $T_{02s}/T_{01}=\pi_c^{(\gamma-1)/\gamma}$. La integración de la eficiencia diferencial politrópica da $T_{02}/T_{01}=\pi_c^{(\gamma-1)/(\gamma\eta_p)}$.\[T_{02s}=503{,}58\ \mathrm K,\quad T_{02}=533{,}61\ \mathrm K,\quad p_{02}=607{,}60\ \mathrm{kPa}.\]
+
+\noindent\textbf{Paso 2. Evaluar trabajo real y eficiencia global.}\enspace \[\eta_{tt}=\frac{T_{02s}-T_{01}}{T_{02}-T_{01}}=0{,}8720,\quad w_c=c_p(T_{02}-T_{01})=235{,}666\ \mathrm{kJ/kg}.\]\[P=\dot m w_c=4{,}4777\ \mathrm{MW}.\]
+
+\noindent\textbf{Paso 3. Interpretación y comprobación.}\enspace En compresión a presión final fijada, el proceso irreversible requiere más trabajo: $T_{02}>T_{02s}$. El rendimiento politrópico evalúa incrementos infinitesimales, mientras que el isentrópico compara los estados extremos. Por ello no son intercambiables ni se multiplican entre escalones.
+
+\noindent\textbf{Resultado}\enspace $\eta_{tt}=0{,}8720$, $P=4{,}4777$ MW.
+
+\noindent\textbf{Error frecuente}\enspace No usar $\eta_p$ en la fórmula de eficiencia total-total directamente. No interpretar mayor temperatura real como una ganancia de rendimiento.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}6$ puntos \quad b) $0{,}4$ puntos.
+\end{studiumworked}
+
+\section{Simulacro J}
+
+\begin{studiumworked}{J1 · Equilibrio radial: torbellino libre y raíz limitante}
+
+
+\noindent\textbf{Paso 1. Derivar y aplicar la ley libre.}\enspace En equilibrio radial simple $dp/dr=\rho C_\theta^2/r$. Si $rC_\theta=K$, $C_\theta=K/r$. Se calcula una constante por estación.\[K_1=17{,}4000\ \mathrm{m^2/s},\quad K_2=48{,}0000\ \mathrm{m^2/s}.\]
+
+\noindent\textbf{Paso 2. Usar la velocidad periférica local.}\enspace Con $U=\Omega r$, $W_{\theta j}=K_j/r-\Omega r$. El trabajo resulta $w_c=U(C_{\theta2}-C_{\theta1})=\Omega(K_2-K_1)$, independiente del radio.\[w_c=34{,}272\ \mathrm{kJ/kg}.\]
+
+\noindent\textbf{Paso 3. Integrar la presión y calcular la reacción.}\enspace Dentro de la aproximación de densidad constante, $\Delta p=\tfrac12\rho K_2^2(1/r_m^2-1/r^2)$. En el escalón repetitivo a radio local $R_c=1-(K_1+K_2)/(2\Omega r^2)$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrrr}\toprule $r$ (m) & $C_{\theta1}$ & $C_{\theta2}$ & $\beta_1$ & $\beta_2$ & $R_c$ & $\Delta p_2$ (kPa)\\\midrule
+$0{,}230$ & $75{,}65$ & $208{,}70$ & $-46{,}94$ & $-16{,}05$ & $0{,}4481$ & $-13{,}465$\\
+$0{,}300$ & $58{,}00$ & $160{,}00$ & $-58{,}55$ & $-45{,}99$ & $0{,}6756$ & $0{,}000$\\
+$0{,}370$ & $47{,}03$ & $129{,}73$ & $-65{,}17$ & $-59{,}16$ & $0{,}7867$ & $6{,}578$\\
+\bottomrule\end{tabular}\end{center}Los ángulos están en grados y las velocidades en m/s. La presión sube hacia punta; el incremento de trabajo es uniforme, pero el reparto de reacción no.
+
+\noindent\textbf{Resultado}\enspace $w_c=34{,}272$ kJ/kg y reacción mínima en raíz.
+
+\noindent\textbf{Error frecuente}\enspace La velocidad axial constante requiere hipótesis adicionales. No se asigna el mismo $K$ a entrada y salida de un rotor que realiza trabajo.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $2$ puntos \quad b) $2$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{J2 · Equilibrio radial de ángulo absoluto constante}
+
+
+\noindent\textbf{Paso 1. Combinar hipótesis y ecuaciones.}\enspace Como $C_\theta=C_x\tan\alpha$, al sustituir en $C_x \mathrm dC_x/\mathrm dr=-C_\theta/r\,\mathrm d(r C_\theta)/\mathrm dr$ resulta $(1+\tan^2\alpha)C_x\,\mathrm dC_x/\mathrm dr=-C_x^2\tan^2\alpha/r$.\[\frac{d C_x}{C_x}=-\sin^2\alpha\frac{dr}{r},\quad C_x=C_{xm}(r_m/r)^{\sin^2\alpha}.\]
+
+\noindent\textbf{Paso 2. Transportar estados y triángulos.}\enspace Para cada radio, $C_\theta=C_x\tan\alpha$, $W_\theta=C_\theta-\Omega r$, $T=T_0-C^2/(2c_p)$, $p=p_0(T/T_0)^{\gamma/(\gamma-1)}$; $M_r=\sqrt{C_x^2+W_\theta^2}/\sqrt{\gamma R_gT}$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrrr}\toprule $r$ (m) & $C_x$ & $C_\theta$ & $\beta$ ($^\circ$) & $T$ (K) & $p$ (kPa) & $M_r$\\\midrule
+$0{,}230$ & $193{,}54$ & $116{,}29$ & $-32{,}90$ & $304{,}62$ & $132{,}254$ & $0{,}659$\\
+$0{,}290$ & $182{,}00$ & $109{,}36$ & $-47{,}00$ & $307{,}56$ & $136{,}770$ & $0{,}759$\\
+$0{,}350$ & $173{,}14$ & $104{,}04$ & $-56{,}69$ & $309{,}69$ & $140{,}115$ & $0{,}894$\\
+\bottomrule\end{tabular}\end{center}Las velocidades se expresan en m/s. La derivada de $p(r)$ calculada desde la relación isentrópica satisface $dp/dr=\rho C_\theta^2/r$.
+
+\noindent\textbf{Resultado}\enspace El exponente radial es $\sin^2\alpha$; véanse estados y triángulos en la tabla.
+
+\noindent\textbf{Error frecuente}\enspace No imponer simultáneamente $C_x$ constante y $\alpha$ constante en presencia de giro, salvo que cambien las hipótesis de $h_0,s$.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}5$ puntos \quad b) $1{,}5$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{J3 · Álabe ahusado: tracción centrífuga y flexión nominal}
+
+
+\noindent\textbf{Paso 1. Plantear una distribución de sección.}\enspace Con $L=r_t-r_h$, $z=r-r_h$ y $A(z)=A_h[1-(1-\tau)z/L]$. El elemento de masa es $dm=\rho_m A(z)dz$ y su fuerza $dF=\Omega^2(r_h+z)dm$.
+
+\noindent\textbf{Paso 2. Integrar la fuerza de todo el material exterior.}\enspace \[\sigma_c=\rho_m\Omega^2\left[r_hL+\frac{L^2}{2}-(1-\tau)\left(\frac{r_hL}{2}+\frac{L^2}{3}\right)\right].\]\[\sigma_c=314{,}129\ \mathrm{MPa},\quad F_c=\sigma_c A_h=39{,}266\ \mathrm{kN}.\]Para pala uniforme, $\sigma_{uniforme}=\rho_m\Omega^2(r_t^2-r_h^2)/2=420{,}446$ MPa, mayor al conservar más masa hacia punta.
+
+\noindent\textbf{Paso 3. Agregar flexión con unidades SI.}\enspace \[\sigma_f=\frac{M}{W}=63{,}043\ \mathrm{MPa},\quad\sigma_{max}=\sigma_c+\sigma_f=377{,}173\ \mathrm{MPa}.\]\[\mathrm{margen}=\sigma_{adm}/\sigma_{max}=1{,}167.\]Este cociente solo compara tensiones nominales con el límite suministrado. No es un certificado de resistencia a fatiga, fluencia ni vibración.
+
+\noindent\textbf{Resultado}\enspace $\sigma_c=314{,}129$ MPa, $\sigma_{max}=377{,}173$ MPa, margen $1{,}167$.
+
+\noindent\textbf{Error frecuente}\enspace No utilizar $U_m^2$ como tensión por sí sola. El esfuerzo depende de toda la distribución de masa exterior a la sección; convertir mm$^3$ a m$^3$.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}8$ puntos \quad b) $1{,}2$ puntos.
+\end{studiumworked}
+
+\chapter{Soluciones de los simulacros K y L}
+
+\section{Simulacro K}
+
+\begin{studiumworked}{K1 · Compresor centrífugo: ojo de entrada, deslizamiento y anchura del rodete}
+
+
+\noindent\textbf{Paso 1. Resolver continuidad compresible a la entrada.}\enspace No se conoce aún la densidad. Se usa $A_1=\pi(r_t^2-r_h^2)$ y se expresa todo en función de Mach:\[\dot m(M)=A_1\frac{p_{01}}{R_gT_{01}}\sqrt{\gamma R_gT_{01}}\,M(1+(\gamma-1)M^2/2)^{-(\gamma+1)/(2(\gamma-1))}.\]Con $A_1=0{,}04335$ m$^2$, se busca la raíz menor que 1 en $\dot m(M)-\dot m=0$: $M_1=0{,}34791$, $C_1=118{,}96$ m/s, $\rho_1=1{,}3767$ kg/m$^3$.\[\beta_h=\arctan(-\Omega r_h/C_1)=-55{,}02^\circ,\quad\beta_t=-67{,}70^\circ.\]
+
+\noindent\textbf{Paso 2. Aplicar el deslizamiento al remolino, no al módulo.}\enspace \[U_2=458{,}03\ \mathrm{m/s},\quad\sigma_s=0{,}9048,\quad C_{\theta2}=382{,}41\ \mathrm{m/s}.\]\[w=U_2C_{\theta2}=175{,}157\ \mathrm{kJ/kg},\quad P_g=\dot m w=1243{,}61\ \mathrm{kW}.\]\[T_{02}=472{,}37\ \mathrm K,\quad\frac{p_{03}}{p_{01}}=\left(1+\eta_{tt}\frac{w}{c_pT_{01}}\right)^{\gamma/(\gamma-1)}=3{,}9969.\]
+
+\noindent\textbf{Paso 3. Separar rodete y difusor según el reparto dado.}\enspace \[p_{02}=p_{03}+0{,}55[p_{01}(T_{02}/T_{01})^{\gamma/(\gamma-1)}-p_{03}]=569{,}583\ \mathrm{kPa}.\]El difusor no cambia $T_0$ y pierde presión total. En 2, $C_2^2=C_{r2}^2+C_{\theta2}^2$, $T_2=T_{02}-C_2^2/(2c_p)$, $p_2=p_{02}(T_2/T_{02})^{\gamma/(\gamma-1)}$.\[T_2=390{,}91\ \mathrm K,\quad p_2=293{,}645\ \mathrm{kPa},\quad\rho_2=2{,}617\ \mathrm{kg/m^3}.\]\[b_2=\frac{\dot m}{2\pi r_2\rho_2 C_{r2}}=14{,}282\ \mathrm{mm}.\]En las dos estaciones, $c_p T_{0r}-U^2/2=299{,}341$ kJ/kg. Se conserva la rotalpía aunque cambie $T_{0r}$.
+
+\noindent\textbf{Resultado}\enspace $P_g=1243{,}61$ kW, $p_{03}/p_{01}=3{,}9969$, $b_2=14{,}282$ mm.
+
+\noindent\textbf{Error frecuente}\enspace El modelo de deslizamiento y reparto de déficit son específicos de este ejercicio; no equivalen a usar el mismo rendimiento en cada fila. No se conserva $T_{0r}$ si cambia $U$.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}5$ puntos \quad b) $1{,}5$ puntos \quad c) $2$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{K2 · Difusor radial liso: radio necesario para desacelerar}
+
+
+\noindent\textbf{Paso 1. Recuperar propiedades para los dos Mach.}\enspace \[T_2=402{,}76\ \mathrm K,\quad T_3=460{,}74\ \mathrm K,\quad C_2=386{,}19\ \mathrm{m/s},\quad C_3=180{,}71\ \mathrm{m/s}.\]\[\rho_2=2{,}5602\ \mathrm{kg/m^3},\quad\rho_3=3{,}5835\ \mathrm{kg/m^3}.\]
+
+\noindent\textbf{Paso 2. Eliminar el radio entre continuidad y momento angular.}\enspace \[\rho_2 r_2 C_2\cos\alpha_2=\rho_3 r_3 C_3\cos\alpha_3,\quad r_2 C_2\sin\alpha_2=r_3 C_3\sin\alpha_3.\]\[\frac{\tan\alpha_3}{\tan\alpha_2}=\frac{\rho_3}{\rho_2},\quad\alpha_3=66{,}767^\circ.\]\[\frac{r_3}{r_2}=\frac{C_2\sin\alpha_2}{C_3\sin\alpha_3}=1{,}9935,\quad r_3=0{,}4286\ \mathrm m.\]
+
+\noindent\textbf{Paso 3. Comprobar el resultado y sus límites.}\enspace \[\dot m=2\pi r_2 b\rho_2 C_2\cos\alpha_2=9{,}6309\ \mathrm{kg/s}.\]\[p_2=295{,}946\ \mathrm{kPa},\quad p_3=473{,}861\ \mathrm{kPa}.\]El aumento de presión estática procede de reducir energía cinética. Esta solución es un balance ideal entre estaciones; la transición transónica real puede requerir choque o geometría adicional y entonces no conserva $p_0$.
+
+\noindent\textbf{Resultado}\enspace $\alpha_3=66{,}767^\circ$, $r_3=0{,}4286$ m, $\dot m=9{,}6309$ kg/s.
+
+\noindent\textbf{Error frecuente}\enspace No usar $C$ en continuidad ni exigir $alpha_3=alpha_2$. La anchura constante es esencial en la deducción.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $2{,}1$ puntos \quad b) $0{,}9$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{K3 · Caudal centrífugo a partir de potencia de accionamiento}
+
+
+\noindent\textbf{Paso 1. Relacionar continuidad con el triángulo.}\enspace \[A_1=0{,}02697\ \mathrm{m^2},\quad U_2=379{,}59\ \mathrm{m/s},\quad C_1=\dot m/(\rho_1 A_1).\]
+
+\noindent\textbf{Paso 2. Usar potencia de eje, no potencia del gas.}\enspace \[P_e=\frac{\dot m}{\eta_m}U_2\sigma_s\left(U_2-\frac{\dot m\tan\beta_b}{\rho_1 A_1}\right).\]Se obtiene una cuadrática en caudal; las dos raíces reflejan dos puntos del modelo con igual potencia.\[\dot m_a=3{,}5896\ \mathrm{kg/s},\quad\dot m_b=46{,}4992\ \mathrm{kg/s}.\]El máximo de la parábola se alcanza para $25{,}044$ kg/s. Se elige la raíz menor por la condición explícita de operación.
+
+\noindent\textbf{Paso 3. Cerrar la solución.}\enspace \[C_1=109{,}11\ \mathrm{m/s},\quad w=121{,}601\ \mathrm{kJ/kg}.\]Al sustituir en $\dot m w/\eta_m$ se recuperan $450$ kW. La otra raíz no se elimina arbitrariamente: queda fuera del supuesto de operación.
+
+\noindent\textbf{Resultado}\enspace $\dot m=3{,}5896$ kg/s, $C_1=109{,}11$ m/s.
+
+\noindent\textbf{Error frecuente}\enspace La densidad constante y $C_{r2}=C_1$ son suposiciones del problema; no son identidades generales.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}4$ puntos \quad b) $0{,}6$ puntos.
+\end{studiumworked}
+
+\section{Simulacro L}
+
+\begin{studiumworked}{L1 · Elegir la rama físicamente admisible de una turbina}
+
+
+\noindent\textbf{Paso 1. Desplazar Euler a una ecuación trigonométrica.}\enspace \[\sin\alpha_2-k\tan\alpha_3\cos\alpha_2=\psi_tU/C_2.\]Es una ecuación del tipo $\sin x-A\cos x=B$. Puede escribirse como $\sqrt{1+A^2}\sin(x-\arctan A)=B$. Se comprueban todas las raíces en el intervalo axial $(-90^\circ,90^\circ)$ para cada signo.
+
+\noindent\textbf{Paso 2. Evaluar la reacción sin una hipótesis axial falsa.}\enspace Por $C_1=C_3$, $h_1-h_3=w_t$. Por el balance de energía en el rotor, $h_2-h_3=w_t-(C_2^2-C_3^2)/2$, luego $R_t=1-(C_2^2-C_3^2)/(2w_t)$. No hemos impuesto $C_{x2}=C_{x3}$.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrr}\toprule $\alpha_3$ ($^\circ$) & $\alpha_2$ ($^\circ$) & $R_t$ & $C_{x2}$ (m/s)\\\midrule
+$-13$ & $36{,}199$ & $0{,}5499$ & $480{,}15$\\
+$13$ & $60{,}687$ & $0{,}1122$ & $291{,}30$\\
+\bottomrule\end{tabular}\end{center}
+
+\noindent\textbf{Paso 3. Escoger usando la especificación, no una preferencia.}\enspace Solo $\alpha_3=-13^\circ$ satisface el intervalo. En esa rama $C_{\theta2}=351{,}40$, $C_{\theta3}=-104{,}20$, $W_{\theta2}=11{,}40$ y $W_{\theta3}=-444{,}20$ m/s. La diferencia de remolinos reconstruye $\psi_tU=455{,}60$ m/s.
+
+\noindent\textbf{Resultado}\enspace $\alpha_2=36{,}199^\circ$, $\alpha_3=-13^\circ$, $R_t=0{,}5499$.
+
+\noindent\textbf{Error frecuente}\enspace Un ángulo de descarga positivo o negativo no es universalmente mejor. Si las dos ramas cumplen todos los datos, el problema tiene dos soluciones; no se inventa una restricción.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}5$ puntos \quad b) $1{,}5$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{L2 · Compresor multietapa real: factor de trabajo decreciente}
+
+
+\noindent\textbf{Paso 1. Determinar el salto real inicial.}\enspace \[T_{02}=T_{01}+\lambda_1 w_{ideal}/c_p=310{,}636\ \mathrm K.\]Dado que se sabe tanto la relación de temperatura real como la relación de presión, la expresión politrópica puede invertirse: \[\eta_p=\frac{\gamma-1}{\gamma}\frac{\ln\pi_1}{\ln(T_{02}/T_{01})}=0{,}56441.\]
+
+\noindent\textbf{Paso 2. Propagar etapa a etapa.}\enspace Para cada escalón $j$, $T_{0,s}=T_{0,e}+\lambda_j w_{ideal}/c_p$. La relación de presión se obtiene con $\pi_j=(T_{0,s}/T_{0,e})^{\gamma\eta_p/(\gamma-1)}$, y $p_{0,s}=\pi_j p_{0,e}$. El rendimiento isentrópico de cada escalón se calcula como $T_{0,e}(\pi_j^{(\gamma-1)/\gamma}-1)/(T_{0,s}-T_{0,e})$. Usa la salida de uno como entrada del siguiente.\begin{center}\small\setlength{\tabcolsep}{4.5pt}\begin{tabular}{lrrrrrr}\toprule Esc. & $\lambda_j$ & $T_{0e}$ (K) & $T_{0s}$ (K) & $\pi_j$ & $\pi_{acum}$ & $\eta_j$\\\midrule
+1 & $0{,}96$ & $292{,}00$ & $310{,}64$ & $1{,}13000$ & $1{,}1300$ & $0{,}5568$\\
+2 & $0{,}93$ & $310{,}64$ & $328{,}69$ & $1{,}11806$ & $1{,}2634$ & $0{,}5575$\\
+3 & $0{,}90$ & $328{,}69$ & $346{,}16$ & $1{,}10772$ & $1{,}3995$ & $0{,}5580$\\
+4 & $0{,}88$ & $346{,}16$ & $363{,}24$ & $1{,}09983$ & $1{,}5392$ & $0{,}5585$\\
+5 & $0{,}86$ & $363{,}24$ & $379{,}94$ & $1{,}09283$ & $1{,}6821$ & $0{,}5589$\\
+6 & $0{,}84$ & $379{,}94$ & $396{,}25$ & $1{,}08656$ & $1{,}8277$ & $0{,}5592$\\
+7 & $0{,}83$ & $396{,}25$ & $412{,}36$ & $1{,}08192$ & $1{,}9774$ & $0{,}5595$\\
+8 & $0{,}83$ & $412{,}36$ & $428{,}47$ & $1{,}07866$ & $2{,}1330$ & $0{,}5597$\\
+\bottomrule\end{tabular}\end{center}
+
+\noindent\textbf{Paso 3. Cerrar el compresor completo.}\enspace \[\pi_{total}=2{,}1330,\quad T_{0f}=428{,}47\ \mathrm K,\quad\eta_{tt}=0{,}5170.\]\[P=\dot m c_p(T_{0f}-T_{01})=2878{,}785\ \mathrm{kW}.\]La relación por escalón tiende a disminuir al aumentar $T_{0e}$ y reducirse $\lambda_j$. La relación acumulada aumenta; el rendimiento isentrópico global no es el promedio de los rendimientos de escalón.
+
+\noindent\textbf{Resultado}\enspace $\pi_{total}=2{,}1330$, $\eta_{tt}=0{,}5170$, $P=2878{,}785$ kW.
+
+\noindent\textbf{Error frecuente}\enspace No usar $\pi_1^N$ si las relaciones de presión no son iguales; no aplicar el factor de trabajo dos veces.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $0{,}9$ puntos \quad b) $1{,}5$ puntos \quad c) $0{,}6$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{L3 · Dimensionado de garganta y bloqueo sónico}
+
+
+\noindent\textbf{Paso 1. Comparar presión exterior con la condición crítica.}\enspace \[\frac{p^*}{p_0}=\left(\frac{2}{\gamma+1}\right)^{\gamma/(\gamma-1)}=0{,}5404,\quad\frac{p_b}{p_0}=0{,}4710.\]Como la contrapresión es menor que la crítica, el flujo de la tobera convergente se bloquea, $M^*=1$. La expansión restante tiene lugar fuera de ella.
+
+\noindent\textbf{Paso 2. Calcular estado sónico local.}\enspace \[T^*=\frac{2T_0}{\gamma+1}=1055{,}79\ \mathrm K,\quad p^*=372{,}85\ \mathrm{kPa},\quad C^*=\sqrt{\gamma R_gT^*}=634{,}83\ \mathrm{m/s}.\]
+
+\noindent\textbf{Paso 3. Usar continuidad en la garganta.}\enspace \[A^*=\frac{\dot m R_gT^*}{p^* C^*}=0{,}03200\ \mathrm{m^2}.\]Equivalentemente, $\dot m/A^*=p_0\sqrt{\gamma/(R_gT_0)}(2/(\gamma+1))^{(\gamma+1)/(2(\gamma-1))}$. Ambas evaluaciones coinciden.
+
+\noindent\textbf{Resultado}\enspace $A^*=0{,}03200$ m$^2$; $M^*=1$.
+
+\noindent\textbf{Error frecuente}\enspace No igualar $p^*$ a $p_b$ cuando la tobera convergente está bloqueada; una garganta no es necesariamente un área frontal anular.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $0{,}8$ puntos \quad b) $1{,}2$ puntos.
+\end{studiumworked}
+
+\begin{studiumworked}{L4 · Pared refrigerada: flujo, temperatura y caudal mínimo}
+
+
+\noindent\textbf{Paso 1. Construir la resistencia por unidad de área.}\enspace \[R_A=1/h_g+t/k_m+1/h_c.\]\[R_A=0{,}0010759\ \mathrm{m^2K/W},\quad q_s=\frac{T_{aw}-T_c}{R_A}=748{,}230\ \mathrm{kW/m^2}.\]
+
+\noindent\textbf{Paso 2. Repartir las caídas de temperatura.}\enspace \[T_{pared,g}=T_{aw}-q_s/h_g=973{,}98\ \mathrm K,\quad T_{pared,c}=T_c+q_s/h_c=926{,}36\ \mathrm K.\]El gradiente conductivo verifica $k_m(T_{pared,g}-T_{pared,c})/t=q_s$. La cara caliente cumple el límite de $1170$ K.
+
+\noindent\textbf{Paso 3. Cerrar la capacidad térmica del refrigerante.}\enspace \[\dot Q=q_s A=25{,}440\ \mathrm{kW},\qquad \dot m_{min}=\frac{\dot Q}{c_{p,c}\Delta T_c}=0{,}1542\ \mathrm{kg/s}.\]Es un mínimo energético del modelo de temperatura uniforme; un diseño real comprueba distribución, transferencia interna, pérdidas de presión y temperatura variable.
+
+\noindent\textbf{Resultado}\enspace $T_{pared,g}=973{,}98$ K, $\dot m_{min}=0{,}1542$ kg/s.
+
+\noindent\textbf{Error frecuente}\enspace No utilizar la temperatura total del gas en vez de recuperación si ambas se distinguen. No confundir flujo superficial W/m$^2$ y potencia W.
+
+
+\noindent\textbf{Puntuación por apartado.}\enspace a) $1{,}2$ puntos \quad b) $0{,}8$ puntos.
+\end{studiumworked}
+
 \end{document}

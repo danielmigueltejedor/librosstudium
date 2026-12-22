@@ -4,7 +4,6 @@
 \input{../../shared/latex/studium-editorial.tex}
 \graphicspath{{figures/}}
 \numberwithin{equation}{chapter}
-\fancyfoot[R]{\scriptsize\sffamily\color{studiumInk}Mecánica de Vuelo}
 \newcommand{\estado}{Edición íntegra de estudio. Pendiente de revisión experta independiente.}
 % The imported books use category, title, subtitle in this order.
 \renewcommand{\portada}[3]{\studiumcover{#2}{#3}{#1}}
@@ -20,4 +19,4 @@
 \newcommand{\SIu}[1]{\,\mathrm{#1}}
 \newcommand{\hipotesis}[1]{\caja{Hipótesis y dominio}{#1}}
 \newcommand{\verifica}[1]{\consejo{Comprobación y límites}{#1}}
-\newcommand{\errorcomun}[1]{\caja{Error que cambia el resultado}{#1}}
+\newcommand{\errorcomun}[1]{\begin{tcolorbox}[studiumerror,title={Error que cambia el resultado}]#1\end{tcolorbox}}

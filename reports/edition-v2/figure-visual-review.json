@@ -2,7 +2,7 @@
   "date": "2026-10-19",
   "baseline_commit": "1beabb98e96320e25fec131e96eba350f9227a83",
   "reviewer": "Same authoring model, visual inspection in this conversation; no independent reviewer",
-  "scope": "358 pre-existing representations previously reviewed and preserved; 3 additional MATMO TikZ diagrams visually inspected in a faithful standalone pdfLaTeX rendering on 2026-10-24. Independent scientific approval is still pending. The December amendment covers 11 additional Turbomáquinas diagrams.",
+  "scope": "358 pre-existing representations previously reviewed and preserved; 3 additional MATMO TikZ diagrams visually inspected in a faithful standalone pdfLaTeX rendering on 2026-10-24. Independent scientific approval is still pending. The December amendment covers 11 additional Turbomáquinas diagrams. Two new structures diagrams were inspected in the compiled student volume. See amendments.",
   "figures": [
     {
       "id": "estructuras-aeroespaciales-tikz-001",
@@ -17,16 +17,16 @@
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 695
+          "line": 913
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 8985
+          "line": 9071
         }
       ],
       "sha256": "157d7872165d95ee651040486d45aa719755aa8b4ca09d1ac9049c1259c1d220",
       "atlas": "estructuras-aeroespaciales-01.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -45,16 +45,16 @@
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 3146
+          "line": 3363
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9450
+          "line": 9475
         }
       ],
       "sha256": "0011e4eaabc64b9d6aa684a6074d663e77320515e1e41f192a40028512114cd5",
       "atlas": "estructuras-aeroespaciales-01.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -73,16 +73,16 @@
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 3253
+          "line": 3457
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10294
+          "line": 10265
         }
       ],
       "sha256": "53bb71f5c35d448316a6f44454cd99c96a8b4f0092d31ee15690731bedaf9bb7",
       "atlas": "estructuras-aeroespaciales-01.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -93,60 +93,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 877,
+      "line": 1078,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 877
+          "line": 1078
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 935
+          "line": 1136
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 963
+          "line": 1164
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 990
+          "line": 1191
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 14782
+          "line": 14829
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 14840
+          "line": 14887
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 14868
+          "line": 14915
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 14895
+          "line": 14942
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24675
+          "line": 24205
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24733
+          "line": 24263
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24761
+          "line": 24291
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24788
+          "line": 24318
         }
       ],
       "sha256": "3ec94a32572b4eba880636e3a95c0c28998ee6cc61fbe61939a2afbd86f4bb46",
       "atlas": "estructuras-aeroespaciales-01.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -157,60 +157,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 1026,
+      "line": 1227,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1026
+          "line": 1227
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1086
+          "line": 1287
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1116
+          "line": 1317
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1145
+          "line": 1346
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 14931
+          "line": 14978
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 14991
+          "line": 15038
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15021
+          "line": 15068
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15050
+          "line": 15097
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24834
+          "line": 24364
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24894
+          "line": 24424
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24924
+          "line": 24454
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 24953
+          "line": 24483
         }
       ],
       "sha256": "7fd036420da2e66e21a816485b1be77794789d03f8606bbbc0661366e58b4ad5",
-      "atlas": "estructuras-aeroespaciales-01.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-02.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -221,60 +221,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 1264,
+      "line": 1467,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1264
+          "line": 1467
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1311
+          "line": 1514
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1328
+          "line": 1531
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1344
+          "line": 1547
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7619
+          "line": 7693
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7666
+          "line": 7740
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7683
+          "line": 7757
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7699
+          "line": 7773
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11490
+          "line": 11425
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11537
+          "line": 11472
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11554
+          "line": 11489
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11570
+          "line": 11505
         }
       ],
       "sha256": "086d58d43c43aaa06d9bc25ebc07c64fb6a4c9d0b312f5bc9981db2e5f1063e6",
-      "atlas": "estructuras-aeroespaciales-01.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-02.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -285,60 +285,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 1408,
+      "line": 1611,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1408
+          "line": 1611
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1461
+          "line": 1664
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1484
+          "line": 1687
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1506
+          "line": 1709
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7763
+          "line": 7837
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7816
+          "line": 7890
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7839
+          "line": 7913
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7861
+          "line": 7935
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11665
+          "line": 11594
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11718
+          "line": 11647
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11741
+          "line": 11670
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11763
+          "line": 11692
         }
       ],
       "sha256": "8277b1af6bcf405014eadd55cc07de9a019e86c4fd6f2a49efcf127eba715862",
       "atlas": "estructuras-aeroespaciales-02.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -349,60 +349,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 1624,
+      "line": 1827,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1624
+          "line": 1827
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1678
+          "line": 1881
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1702
+          "line": 1905
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1725
+          "line": 1928
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12120
+          "line": 12135
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12174
+          "line": 12189
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12198
+          "line": 12213
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12221
+          "line": 12236
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20632
+          "line": 20214
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20686
+          "line": 20268
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20710
+          "line": 20292
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20733
+          "line": 20315
         }
       ],
       "sha256": "53b8c740859d65fc39bab674cd211e786ab5ca8f00cf3f6ffe6c0cee9b6f72ec",
       "atlas": "estructuras-aeroespaciales-02.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -413,60 +413,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 1792,
+      "line": 1997,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1792
+          "line": 1997
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1876
+          "line": 2081
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1930
+          "line": 2135
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 1983
+          "line": 2188
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12288
+          "line": 12305
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12372
+          "line": 12389
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12426
+          "line": 12443
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12479
+          "line": 12496
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20847
+          "line": 20421
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20931
+          "line": 20505
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20985
+          "line": 20559
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21038
+          "line": 20612
         }
       ],
       "sha256": "f056d34b685f1ce6e792f01e94179146b893d5c5556207005542cbcc4161c0fa",
       "atlas": "estructuras-aeroespaciales-02.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -477,60 +477,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 2320,
+      "line": 2535,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2320
+          "line": 2535
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2387
+          "line": 2602
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2424
+          "line": 2639
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2460
+          "line": 2675
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11524
+          "line": 11537
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11591
+          "line": 11604
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11628
+          "line": 11641
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11664
+          "line": 11677
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 19990
+          "line": 19576
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20057
+          "line": 19643
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20094
+          "line": 19680
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20130
+          "line": 19716
         }
       ],
       "sha256": "006a511f298ea76557f1d8299d918c52013efcff36ef0083f4928cabbf82ddc5",
       "atlas": "estructuras-aeroespaciales-02.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -541,60 +541,60 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-      "line": 2537,
+      "line": 2754,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2537
+          "line": 2754
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2645
+          "line": 2862
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2723
+          "line": 2940
         },
         {
           "file": "books/estructuras-aeroespaciales/content/exam-papers-and-solutions.tex",
-          "line": 2800
+          "line": 3017
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11741
+          "line": 11756
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11849
+          "line": 11864
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11927
+          "line": 11942
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12004
+          "line": 12019
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20247
+          "line": 19829
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20355
+          "line": 19937
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20433
+          "line": 20015
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 20510
+          "line": 20092
         }
       ],
       "sha256": "54a0d4ee8d44af3a80c29885e2aa30fa35de5a35321d016d03ed5d7708424d77",
-      "atlas": "estructuras-aeroespaciales-02.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-03.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -605,76 +605,76 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 461,
+      "line": 485,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 461
+          "line": 485
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 510
+          "line": 534
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 529
+          "line": 553
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 547
+          "line": 571
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6855
+          "line": 6933
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6904
+          "line": 6982
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6923
+          "line": 7001
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6941
+          "line": 7019
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2402
+          "line": 2389
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2451
+          "line": 2438
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2470
+          "line": 2457
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2488
+          "line": 2475
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10644
+          "line": 10591
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10693
+          "line": 10640
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10712
+          "line": 10659
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10730
+          "line": 10677
         }
       ],
       "sha256": "0e20898de5737c3d950e1e0d7482273af697f887ffd9f55234a061467ca44d2c",
-      "atlas": "estructuras-aeroespaciales-02.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-03.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -685,44 +685,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 604,
+      "line": 628,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 604
+          "line": 628
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 702
+          "line": 726
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 770
+          "line": 794
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 837
+          "line": 861
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2555
+          "line": 2542
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2653
+          "line": 2640
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2721
+          "line": 2708
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2788
+          "line": 2775
         }
       ],
       "sha256": "93bab948246b47c0a22403bc0e50dcddf251f5cd8d7d097c9a29e1c57e6b73b6",
       "atlas": "estructuras-aeroespaciales-03.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -733,44 +733,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 945,
+      "line": 971,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 945
+          "line": 971
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1032
+          "line": 1058
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1089
+          "line": 1115
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1145
+          "line": 1171
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2893
+          "line": 2880
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 2980
+          "line": 2967
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3037
+          "line": 3024
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3093
+          "line": 3080
         }
       ],
       "sha256": "4183be245b90aea86b4109a7607d42e786f971e999d019d96fb475124af3e803",
       "atlas": "estructuras-aeroespaciales-03.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -781,44 +781,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 1210,
+      "line": 1236,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1210
+          "line": 1236
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1342
+          "line": 1368
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1444
+          "line": 1470
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1545
+          "line": 1571
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3202
+          "line": 3183
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3334
+          "line": 3315
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3436
+          "line": 3417
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3537
+          "line": 3518
         }
       ],
       "sha256": "0d99c7cad4479a81fdc9a33c3e9c7d271b8dce1b6b7469037938c682d4ff3fd7",
       "atlas": "estructuras-aeroespaciales-03.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -829,44 +829,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 1684,
+      "line": 1710,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1684
+          "line": 1710
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1788
+          "line": 1814
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1862
+          "line": 1888
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 1935
+          "line": 1961
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3682
+          "line": 3663
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3786
+          "line": 3767
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3860
+          "line": 3841
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 3933
+          "line": 3914
         }
       ],
       "sha256": "cb0cf240c0ec012f42426b18ecf0856d37722a9f88e5b3821771a6e276bdb5ae",
       "atlas": "estructuras-aeroespaciales-03.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -877,44 +877,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 2053,
+      "line": 2079,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2053
+          "line": 2079
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2149
+          "line": 2175
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2215
+          "line": 2241
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2280
+          "line": 2306
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4045
+          "line": 4026
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4141
+          "line": 4122
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4207
+          "line": 4188
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4272
+          "line": 4253
         }
       ],
       "sha256": "ed724b00da5a0d9131dfa47c7a78f3d60825645cd1c49b671c1dae8bb697cfa2",
-      "atlas": "estructuras-aeroespaciales-03.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-04.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -925,44 +925,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 2354,
+      "line": 2380,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2354
+          "line": 2380
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2454
+          "line": 2480
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2524
+          "line": 2550
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2593
+          "line": 2619
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4374
+          "line": 4349
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4474
+          "line": 4449
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4544
+          "line": 4519
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4613
+          "line": 4588
         }
       ],
       "sha256": "ffad05ae19f1c6dea7790160671b3f758133f7d73c6462626b795a72bbc7a968",
-      "atlas": "estructuras-aeroespaciales-03.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-04.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -973,44 +973,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 2671,
+      "line": 2697,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2671
+          "line": 2697
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2832
+          "line": 2858
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 2963
+          "line": 2989
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3093
+          "line": 3119
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4717
+          "line": 4692
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 4878
+          "line": 4853
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5009
+          "line": 4984
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5139
+          "line": 5114
         }
       ],
       "sha256": "f31ef99662e03583ead01fdd81a7771e5feff3d6d3ae7c1c68ce1de267461f2d",
       "atlas": "estructuras-aeroespaciales-04.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -1021,44 +1021,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 3260,
+      "line": 3286,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3260
+          "line": 3286
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3358
+          "line": 3384
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3426
+          "line": 3452
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3493
+          "line": 3519
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5314
+          "line": 5289
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5412
+          "line": 5387
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5480
+          "line": 5455
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5547
+          "line": 5522
         }
       ],
       "sha256": "8bf17a83ca79c40f96d497214618c311f501239049e0b3e8ca944aad6314538b",
       "atlas": "estructuras-aeroespaciales-04.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1069,44 +1069,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 3601,
+      "line": 3629,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3601
+          "line": 3629
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3743
+          "line": 3771
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3855
+          "line": 3883
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 3966
+          "line": 3994
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5694
+          "line": 5663
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5836
+          "line": 5805
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 5948
+          "line": 5917
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6059
+          "line": 6028
         }
       ],
       "sha256": "6d441e487d0c04b7ea056fafebe6b7f7b63f7e4f9f8f74d0d7587de1e24c0508",
       "atlas": "estructuras-aeroespaciales-04.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1117,44 +1117,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 4596,
+      "line": 4648,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 4596
+          "line": 4648
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 4680
+          "line": 4732
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 4734
+          "line": 4786
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 4787
+          "line": 4839
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6214
+          "line": 6183
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6298
+          "line": 6267
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6352
+          "line": 6321
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6405
+          "line": 6374
         }
       ],
       "sha256": "f2ac34bdb94ad63d37499d8159a9c5735600c6530dee038012f29e2ee975ab9c",
       "atlas": "estructuras-aeroespaciales-04.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1165,44 +1165,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 4881,
+      "line": 4935,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 4881
+          "line": 4935
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 4990
+          "line": 5044
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5069
+          "line": 5123
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5147
+          "line": 5201
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6541
+          "line": 6504
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6650
+          "line": 6613
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6729
+          "line": 6692
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6807
+          "line": 6770
         }
       ],
       "sha256": "f4f49165cc50d039a1eabd348e2088652ed0949294197e94240df4e426e9dd18",
-      "atlas": "estructuras-aeroespaciales-04.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-05.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -1213,44 +1213,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 5263,
+      "line": 5317,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5263
+          "line": 5317
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5360
+          "line": 5414
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5427
+          "line": 5481
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5493
+          "line": 5547
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 6930
+          "line": 6893
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7027
+          "line": 6990
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7094
+          "line": 7057
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7160
+          "line": 7123
         }
       ],
       "sha256": "c30e88f1dc70f132f341a3630c3aac59184db807845eee48e9917d76c8e5b54e",
-      "atlas": "estructuras-aeroespaciales-04.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-05.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1261,15 +1261,11 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 5601,
+      "line": 5657,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5601
-        },
-        {
-          "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5687
+          "line": 5657
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
@@ -1277,28 +1273,32 @@
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5798
+          "line": 5799
+        },
+        {
+          "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
+          "line": 5854
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7263
+          "line": 7226
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7349
+          "line": 7312
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7405
+          "line": 7368
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7460
+          "line": 7423
         }
       ],
       "sha256": "02f74b6e10a1d6ed7ea49dfa1aea38891f171a6d5060854d41d3974ef545f34c",
       "atlas": "estructuras-aeroespaciales-05.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1309,44 +1309,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 5862,
+      "line": 5918,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 5862
+          "line": 5918
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6010
+          "line": 6066
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6128
+          "line": 6184
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 6245
+          "line": 6301
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7570
+          "line": 7527
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7718
+          "line": 7675
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7836
+          "line": 7793
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 7953
+          "line": 7910
         }
       ],
       "sha256": "6bb7a230509b7ba2a43e9260de0468712783e145f062ef12fc0c4c15a41972af",
       "atlas": "estructuras-aeroespaciales-05.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1357,44 +1357,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 7010,
+      "line": 7086,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7010
+          "line": 7086
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7079
+          "line": 7155
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7118
+          "line": 7194
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7156
+          "line": 7232
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10835
+          "line": 10776
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10904
+          "line": 10845
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10943
+          "line": 10884
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 10981
+          "line": 10922
         }
       ],
       "sha256": "1cc5e09554deef354ba183a649c36c59500760ff9cbc0323693f0a36808738ab",
       "atlas": "estructuras-aeroespaciales-05.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -1405,44 +1405,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 7235,
+      "line": 7311,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7235
+          "line": 7311
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7290
+          "line": 7366
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7315
+          "line": 7391
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7339
+          "line": 7415
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11063
+          "line": 11004
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11118
+          "line": 11059
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11143
+          "line": 11084
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11167
+          "line": 11108
         }
       ],
       "sha256": "f8e262824888c00f7f6434a674e322e0cd6dd0b8db07e2d8b814cb14f15f835e",
       "atlas": "estructuras-aeroespaciales-05.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -1453,23 +1453,27 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 7413,
+      "line": 7487,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7413
+          "line": 7487
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7478
+          "line": 7552
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7513
+          "line": 7587
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7547
+          "line": 7621
+        },
+        {
+          "file": "books/estructuras-aeroespaciales/latex/manual.tex",
+          "line": 11213
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
@@ -1477,20 +1481,16 @@
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11343
+          "line": 11313
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11378
-        },
-        {
-          "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11412
+          "line": 11347
         }
       ],
       "sha256": "8a34fae346dd3bd8b3700033bcbc39cb24f867f58a5e1f57819991f91c874ca2",
-      "atlas": "estructuras-aeroespaciales-05.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-06.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1501,44 +1501,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 7922,
+      "line": 7996,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7922
+          "line": 7996
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7971
+          "line": 8045
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 7990
+          "line": 8064
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 8008
+          "line": 8082
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11829
+          "line": 11758
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11878
+          "line": 11807
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11897
+          "line": 11826
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 11915
+          "line": 11844
         }
       ],
       "sha256": "239be3d2195d4c6cf7b1a8cfcec62b7f2ea9b52b89598b4593392ff53e4fcc4d",
-      "atlas": "estructuras-aeroespaciales-05.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-06.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -1549,44 +1549,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 8076,
+      "line": 8148,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 8076
+          "line": 8148
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 8143
+          "line": 8215
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 8180
+          "line": 8252
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 8216
+          "line": 8288
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12013
+          "line": 11936
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12080
+          "line": 12003
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12117
+          "line": 12040
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12153
+          "line": 12076
         }
       ],
       "sha256": "3cba4d8f4bc2628ec429ff4a644d3f4de99ec7c454fd807fe2cc715bec5fcf4e",
       "atlas": "estructuras-aeroespaciales-06.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -1597,16 +1597,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 9094,
+      "line": 9167,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9094
+          "line": 9167
         }
       ],
       "sha256": "219c03f8e221b1f2aa1da2951d8f92498baf1ff91bf1db83dc99637289bd0f46",
       "atlas": "estructuras-aeroespaciales-06.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1617,16 +1617,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 9206,
+      "line": 9266,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9206
+          "line": 9266
         }
       ],
       "sha256": "7db5c0ede2d82c1166184e97c0bcc77e15bc88bfc4b10a99e8cb4a707178d0a8",
       "atlas": "estructuras-aeroespaciales-06.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1637,16 +1637,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 9357,
+      "line": 9389,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9357
+          "line": 9389
         }
       ],
       "sha256": "c3885af4f6d80de5d0b32e4092d8ca99949d34a8eee334a5ecec7c79a3b253f4",
       "atlas": "estructuras-aeroespaciales-06.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1657,16 +1657,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 9562,
+      "line": 9574,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9562
+          "line": 9574
         }
       ],
       "sha256": "0d1406823a3f328aa418082e59ff61c97a01423d03dc63cb50c4cf412abf64b0",
-      "atlas": "estructuras-aeroespaciales-06.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-07.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1677,16 +1677,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 9712,
+      "line": 9696,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9712
+          "line": 9696
         }
       ],
       "sha256": "165d590fe81312c301e808502804065948d061389dd2848b293eb526982ea352",
-      "atlas": "estructuras-aeroespaciales-06.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-07.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1697,16 +1697,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 9805,
+      "line": 9782,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 9805
+          "line": 9782
         }
       ],
       "sha256": "98743703f75c8d1ab30849b6d77b2c35c8177bcfc79869cdbac974c3f284da54",
       "atlas": "estructuras-aeroespaciales-07.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1717,16 +1717,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 10404,
+      "line": 10377,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10404
+          "line": 10377
         }
       ],
       "sha256": "1490cd0cc3541b1a28349e4772b58f8d04ba219583ea977d3c1d254863ceea28",
       "atlas": "estructuras-aeroespaciales-07.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1737,16 +1737,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 10506,
+      "line": 10481,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10506
+          "line": 10481
         }
       ],
       "sha256": "3c36a6fa69a5d14ccd6a3f6abc0a89fa200c1230569be267c2c90a4f8f15d267",
       "atlas": "estructuras-aeroespaciales-07.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1757,16 +1757,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 10615,
+      "line": 10592,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10615
+          "line": 10592
         }
       ],
       "sha256": "b486e9f9a036eef0390dabe4167dcdb9efc92d963f0964339e678d3ffbd49657",
       "atlas": "estructuras-aeroespaciales-07.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1777,16 +1777,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 10720,
+      "line": 10699,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10720
+          "line": 10699
         }
       ],
       "sha256": "560b57e0b0755ba75c614e735cb5840ee9b7b9745a465aaf0222a0e8e8584748",
-      "atlas": "estructuras-aeroespaciales-07.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-08.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1797,16 +1797,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 10820,
+      "line": 10801,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10820
+          "line": 10801
         }
       ],
       "sha256": "98b087ce57d98de7c9068d0c8e7f6edd63a9068fc479466d8b44f06ca63fb07d",
-      "atlas": "estructuras-aeroespaciales-07.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-08.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1817,16 +1817,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 10921,
+      "line": 10904,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 10921
+          "line": 10904
         }
       ],
       "sha256": "dabad59025338c0bb8afa2c3d2e24bb49b7481f1e141383b21044b7c8acedf3b",
       "atlas": "estructuras-aeroespaciales-08.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1837,16 +1837,16 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 11039,
+      "line": 11024,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 11039
+          "line": 11024
         }
       ],
       "sha256": "5e672a0a05edda4ea07958ac2fab4791fdb99c881e04582a7c519ace5ab57adf",
       "atlas": "estructuras-aeroespaciales-08.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1857,44 +1857,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 12571,
+      "line": 12588,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12571
+          "line": 12588
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12667
+          "line": 12684
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12733
+          "line": 12750
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12798
+          "line": 12815
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21136
+          "line": 20710
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21232
+          "line": 20806
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21298
+          "line": 20872
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21363
+          "line": 20937
         }
       ],
       "sha256": "af4ee4543ccc883f321e0a82e6b1448edfaf4b64cc3a1b9073aa54b8c5dcbbf3",
       "atlas": "estructuras-aeroespaciales-08.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1905,44 +1905,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 12904,
+      "line": 12923,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 12904
+          "line": 12923
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13046
+          "line": 13065
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13158
+          "line": 13177
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13269
+          "line": 13288
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21509
+          "line": 21079
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21651
+          "line": 21221
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21763
+          "line": 21333
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 21874
+          "line": 21444
         }
       ],
       "sha256": "f3d61730afef749259e45623625e6aac1fb59b50582712cde654e09b49306539",
       "atlas": "estructuras-aeroespaciales-08.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -1953,44 +1953,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 13419,
+      "line": 13438,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13419
+          "line": 13438
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13486
+          "line": 13505
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13523
+          "line": 13542
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13559
+          "line": 13578
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22030
+          "line": 21600
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22097
+          "line": 21667
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22134
+          "line": 21704
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22170
+          "line": 21740
         }
       ],
       "sha256": "765ddbff4013214faef558e03cd25148bb87baf9782caf86a7cfcde740b00721",
-      "atlas": "estructuras-aeroespaciales-08.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-09.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2001,44 +2001,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 13636,
+      "line": 13657,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13636
+          "line": 13657
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13754
+          "line": 13775
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13842
+          "line": 13863
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 13929
+          "line": 13950
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22287
+          "line": 21853
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22405
+          "line": 21971
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22493
+          "line": 22059
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22580
+          "line": 22146
         }
       ],
       "sha256": "f65ed08432caffd92a20379de8d2dcd8694804547a84f983b2dfcd446ac5db97",
-      "atlas": "estructuras-aeroespaciales-08.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-09.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2049,44 +2049,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 15175,
+      "line": 15224,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15175
+          "line": 15224
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15233
+          "line": 15282
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15261
+          "line": 15310
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15288
+          "line": 15337
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25100
+          "line": 24614
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25158
+          "line": 24672
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25186
+          "line": 24700
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25213
+          "line": 24727
         }
       ],
       "sha256": "d3ca2b1f27e255a92eea4171eb470e66af68b0648af1de63c62495ec10c8aa48",
       "atlas": "estructuras-aeroespaciales-09.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2097,44 +2097,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 15324,
+      "line": 15373,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15324
+          "line": 15373
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15384
+          "line": 15433
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15414
+          "line": 15463
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15443
+          "line": 15492
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25259
+          "line": 24773
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25319
+          "line": 24833
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25349
+          "line": 24863
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25378
+          "line": 24892
         }
       ],
       "sha256": "a3178caaa0b92de495a781d67f208755d515e4bba8d20bdb0940a5e81a64bc26",
       "atlas": "estructuras-aeroespaciales-09.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2145,44 +2145,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 15594,
+      "line": 15641,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15594
+          "line": 15641
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15652
+          "line": 15699
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15680
+          "line": 15727
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15707
+          "line": 15754
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25534
+          "line": 25022
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25592
+          "line": 25080
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25620
+          "line": 25108
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25647
+          "line": 25135
         }
       ],
       "sha256": "670957995944aee1458b35ce1aaaba85016a1820d522395fc3eab2d0492b4c1a",
       "atlas": "estructuras-aeroespaciales-09.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2193,44 +2193,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 15743,
+      "line": 15790,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15743
+          "line": 15790
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15803
+          "line": 15850
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15833
+          "line": 15880
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15862
+          "line": 15909
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25693
+          "line": 25181
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25753
+          "line": 25241
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25783
+          "line": 25271
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25812
+          "line": 25300
         }
       ],
       "sha256": "4e8abf73b43195aff7fab7ee314226ac1a6926e5f82cfa7ac72bd216c0d339d0",
       "atlas": "estructuras-aeroespaciales-09.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2241,44 +2241,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 15987,
+      "line": 16036,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 15987
+          "line": 16036
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16045
+          "line": 16094
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16073
+          "line": 16122
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16100
+          "line": 16149
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 25961
+          "line": 25433
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26019
+          "line": 25491
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26047
+          "line": 25519
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26074
+          "line": 25546
         }
       ],
       "sha256": "2a373e547caed6d70115d5b6a5460e37d19468007304543b25660bc9c91d1131",
-      "atlas": "estructuras-aeroespaciales-09.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-10.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2289,44 +2289,44 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-      "line": 16136,
+      "line": 16185,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16136
+          "line": 16185
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16196
+          "line": 16245
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16226
+          "line": 16275
         },
         {
           "file": "books/estructuras-aeroespaciales/content/problem-solutions.tex",
-          "line": 16255
+          "line": 16304
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26120
+          "line": 25592
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26180
+          "line": 25652
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26210
+          "line": 25682
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 26239
+          "line": 25711
         }
       ],
       "sha256": "bb908bd6437785af5ee95a753fb9aaf90158fdb2b5df42d5255b2b5e34fe6125",
-      "atlas": "estructuras-aeroespaciales-09.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-10.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2337,28 +2337,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 35,
+      "line": 36,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35
+          "line": 36
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 82
+          "line": 83
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 99
+          "line": 100
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 115
+          "line": 116
         }
       ],
       "sha256": "0f9477e486d8104a0f8c3a729aca827d54fc41a69f1e04cb98044cca24f1374c",
       "atlas": "estructuras-aeroespaciales-10.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2369,28 +2369,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 146,
+      "line": 147,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 146
+          "line": 147
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 190
+          "line": 191
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 204
+          "line": 205
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 217
+          "line": 218
         }
       ],
       "sha256": "62bbdc25df6bdf523c82e323cbce1db4745c8d9b62e517fef03ea4b399d154fd",
       "atlas": "estructuras-aeroespaciales-10.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2401,28 +2401,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 508,
+      "line": 505,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 508
+          "line": 505
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 556
+          "line": 553
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 574
+          "line": 571
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 591
+          "line": 588
         }
       ],
       "sha256": "50032a75f3b5ca419c96e00eee5649aaf06aa95ba5a8d0fe2de60fed53f6d74e",
       "atlas": "estructuras-aeroespaciales-10.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2433,28 +2433,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 668,
+      "line": 665,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 668
+          "line": 665
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 716
+          "line": 713
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 734
+          "line": 731
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 751
+          "line": 748
         }
       ],
       "sha256": "bc086230a80a1c805b5850d36115491697d33876a3a6efb438aa5655d6f5d875",
       "atlas": "estructuras-aeroespaciales-10.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2465,28 +2465,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 1266,
+      "line": 1255,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1266
+          "line": 1255
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1318
+          "line": 1307
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1340
+          "line": 1329
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1361
+          "line": 1350
         }
       ],
       "sha256": "a224e72786323521ae8e767667398b8f9fb481bff81dffdad1591f00961746c8",
-      "atlas": "estructuras-aeroespaciales-10.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-11.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2497,28 +2497,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 1395,
+      "line": 1384,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1395
+          "line": 1384
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1453
+          "line": 1442
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1481
+          "line": 1470
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1508
+          "line": 1497
         }
       ],
       "sha256": "43c336a8cd53deabe542dbf0f92727751c9a00e296f920a7aae304db19fd32a8",
-      "atlas": "estructuras-aeroespaciales-10.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-11.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2529,28 +2529,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 1569,
+      "line": 1558,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1569
+          "line": 1558
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1615
+          "line": 1604
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1631
+          "line": 1620
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1646
+          "line": 1635
         }
       ],
       "sha256": "600c4139452601ccda962d441d84b8273b9e3b08e194e2cf116cd03b8e7bc988",
       "atlas": "estructuras-aeroespaciales-11.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2561,28 +2561,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 1684,
+      "line": 1673,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1684
+          "line": 1673
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1741
+          "line": 1730
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1768
+          "line": 1757
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1794
+          "line": 1783
         }
       ],
       "sha256": "1ebd4047d40a1ec37158a386b4831b494dcc5a42cfa624bc3373a2c8835f33fb",
       "atlas": "estructuras-aeroespaciales-11.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2593,28 +2593,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 1856,
+      "line": 1845,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1856
+          "line": 1845
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1900
+          "line": 1889
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1914
+          "line": 1903
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 1927
+          "line": 1916
         }
       ],
       "sha256": "b844b07c99fe1f34d0b185b2868083884589a39802c5808c3c0f1d5233a0e43e",
       "atlas": "estructuras-aeroespaciales-11.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2625,11 +2625,15 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 8130,
+      "line": 8087,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8130
+          "line": 8087
+        },
+        {
+          "file": "books/estructuras-aeroespaciales/latex/manual.tex",
+          "line": 8160
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
@@ -2637,16 +2641,12 @@
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8246
-        },
-        {
-          "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8288
+          "line": 8245
         }
       ],
       "sha256": "ce3a7e55c1ce5eb71f3e9c547c3ae2f6be2c401a073b9cadfe0ccb2a3ec34a19",
       "atlas": "estructuras-aeroespaciales-11.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2657,28 +2657,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 8344,
+      "line": 8301,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8344
+          "line": 8301
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8419
+          "line": 8376
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8464
+          "line": 8421
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8508
+          "line": 8465
         }
       ],
       "sha256": "b433256fc911227e3f8ea2eafa9fea503b5b8180aab69b046386ee6a2c9d1945",
-      "atlas": "estructuras-aeroespaciales-11.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-12.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2689,28 +2689,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 8566,
+      "line": 8523,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8566
+          "line": 8523
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8643
+          "line": 8600
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8690
+          "line": 8647
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8736
+          "line": 8693
         }
       ],
       "sha256": "0f2aac104141e9894dbbe16f6dcb0a1555e54a2d883467e5f76a7459ecb9e45f",
-      "atlas": "estructuras-aeroespaciales-11.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-12.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2721,28 +2721,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 8796,
+      "line": 8753,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8796
+          "line": 8753
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8912
+          "line": 8869
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 8998
+          "line": 8955
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9083
+          "line": 9040
         }
       ],
       "sha256": "5f148476f08f5193bf38374a078d57b61757895a26510826fa2d09147786fbeb",
       "atlas": "estructuras-aeroespaciales-12.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2753,28 +2753,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 9182,
+      "line": 9139,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9182
+          "line": 9139
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9266
+          "line": 9223
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9320
+          "line": 9277
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9373
+          "line": 9330
         }
       ],
       "sha256": "4a5f59171f79008fd67ecf8364df51795254b1269b88234068fac29711bfae8f",
       "atlas": "estructuras-aeroespaciales-12.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2785,28 +2785,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 9440,
+      "line": 9397,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9440
+          "line": 9397
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9510
+          "line": 9467
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9550
+          "line": 9507
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9589
+          "line": 9546
         }
       ],
       "sha256": "38547557401a04b104dce7cfd51c451901d5013870890f2e07491963f62ed84c",
       "atlas": "estructuras-aeroespaciales-12.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2817,28 +2817,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 9683,
+      "line": 9640,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9683
+          "line": 9640
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9730
+          "line": 9687
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9747
+          "line": 9704
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9763
+          "line": 9720
         }
       ],
       "sha256": "ad124db833c736734996ceb5b8829c747b73d0afbc573ceccd54206a2c4b4f1a",
       "atlas": "estructuras-aeroespaciales-12.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2849,28 +2849,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 9820,
+      "line": 9777,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9820
+          "line": 9777
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9864
+          "line": 9821
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9878
+          "line": 9835
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 9891
+          "line": 9848
         }
       ],
       "sha256": "d68b81e69c982251d49cd9ab488c949daeaf617427ad49599a6846b329c33455",
-      "atlas": "estructuras-aeroespaciales-12.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-13.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -2881,28 +2881,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 12248,
+      "line": 12171,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12248
+          "line": 12171
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12297
+          "line": 12220
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12316
+          "line": 12239
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12334
+          "line": 12257
         }
       ],
       "sha256": "a0a1bb10267502e9d63ac5745d16efbc9c349907941d01e00603aacdab4d57da",
-      "atlas": "estructuras-aeroespaciales-12.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-13.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2913,28 +2913,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 12366,
+      "line": 12289,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12366
+          "line": 12289
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12417
+          "line": 12340
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12438
+          "line": 12361
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12458
+          "line": 12381
         }
       ],
       "sha256": "e9eaa6c5b45fbfd051e5d3262a866fda6f583814fe7ed0e4baafa05f36c84bf4",
       "atlas": "estructuras-aeroespaciales-13.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2945,28 +2945,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 12492,
+      "line": 12415,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12492
+          "line": 12415
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12545
+          "line": 12468
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12568
+          "line": 12491
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12590
+          "line": 12513
         }
       ],
       "sha256": "c3676bfc289f7119f1c1af0ec6a64e1910ae7b99c5a4f68cccd8fca7d954acbc",
       "atlas": "estructuras-aeroespaciales-13.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -2977,28 +2977,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 12626,
+      "line": 12549,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12626
+          "line": 12549
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12673
+          "line": 12596
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12690
+          "line": 12613
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12706
+          "line": 12629
         }
       ],
       "sha256": "ae42736a80c3484ab098f00e589983cca405715d1dded2326b28211ee16fd5df",
       "atlas": "estructuras-aeroespaciales-13.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3009,28 +3009,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 12760,
+      "line": 12683,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12760
+          "line": 12683
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12812
+          "line": 12735
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12834
+          "line": 12757
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12855
+          "line": 12778
         }
       ],
       "sha256": "3470d96e16955f64815ab91e2c67db5c6c74a4b966a7de504a453d4e82c7f2db",
       "atlas": "estructuras-aeroespaciales-13.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3041,28 +3041,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 12914,
+      "line": 12837,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12914
+          "line": 12837
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12956
+          "line": 12879
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12968
+          "line": 12891
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 12979
+          "line": 12902
         }
       ],
       "sha256": "1c9d72eede934a4cceb17778a164b2ee127767525052fddd79549615d4f9d4c0",
-      "atlas": "estructuras-aeroespaciales-13.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-14.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3073,28 +3073,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 13020,
+      "line": 12943,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13020
+          "line": 12943
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13063
+          "line": 12986
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13076
+          "line": 12999
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13088
+          "line": 13011
         }
       ],
       "sha256": "af760e91e36c9b9d29001c81fdc7c5067701d9cc092130a88704c5425d407981",
-      "atlas": "estructuras-aeroespaciales-13.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-14.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3105,28 +3105,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 13742,
+      "line": 13647,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13742
+          "line": 13647
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13793
+          "line": 13698
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13814
+          "line": 13719
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13834
+          "line": 13739
         }
       ],
       "sha256": "089943e16182d73ab4e3d6c4c685275938af6c9f0b576ce6e5f58e61039fc3ee",
       "atlas": "estructuras-aeroespaciales-14.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3137,28 +3137,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 13965,
+      "line": 13827,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 13965
+          "line": 13827
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14050
+          "line": 13912
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14105
+          "line": 13967
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14159
+          "line": 14021
         }
       ],
       "sha256": "b2cc1cd5fa5d86f1dfa19ec7db00d6aad6cd55bde513c84b80e38982a4e28da3",
       "atlas": "estructuras-aeroespaciales-14.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3169,28 +3169,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 14260,
+      "line": 14122,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14260
+          "line": 14122
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14311
+          "line": 14173
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14332
+          "line": 14194
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14352
+          "line": 14214
         }
       ],
       "sha256": "4d9943e1f4817b95ccf87c9be9b503c1ff2f478446745dfc7969ffc859ffabcc",
       "atlas": "estructuras-aeroespaciales-14.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3201,28 +3201,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 14483,
+      "line": 14302,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14483
+          "line": 14302
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14568
+          "line": 14387
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14623
+          "line": 14442
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14677
+          "line": 14496
         }
       ],
       "sha256": "0527b294c00f8ab62d08b76c01129dae95a52a70df2930c91406ff133f37bc63",
       "atlas": "estructuras-aeroespaciales-14.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3233,28 +3233,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 14778,
+      "line": 14597,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14778
+          "line": 14597
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14838
+          "line": 14657
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14868
+          "line": 14687
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 14897
+          "line": 14716
         }
       ],
       "sha256": "852bafd2216b73b804b9a2b93c68fa36ed39a967d7c09c9c13ed11be4c91984e",
-      "atlas": "estructuras-aeroespaciales-14.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-15.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3265,28 +3265,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 15094,
+      "line": 14825,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15094
+          "line": 14825
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15211
+          "line": 14942
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15298
+          "line": 15029
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15384
+          "line": 15115
         }
       ],
       "sha256": "4c6c0bea0234c91121821a6649361faecf677ec70949161b1fc7337546605ebe",
-      "atlas": "estructuras-aeroespaciales-14.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-15.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3297,28 +3297,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 15522,
+      "line": 15253,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15522
+          "line": 15253
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15570
+          "line": 15301
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15588
+          "line": 15319
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15605
+          "line": 15336
         }
       ],
       "sha256": "20049dde082ea18700bfa8fccc97254c00c1e34da0cfa5e8e14f6410f0dc3357",
       "atlas": "estructuras-aeroespaciales-15.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3329,28 +3329,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 15761,
+      "line": 15467,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15761
+          "line": 15467
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15812
+          "line": 15518
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15833
+          "line": 15539
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15853
+          "line": 15559
         }
       ],
       "sha256": "b8bef35d86b7d7b9fbc42886c474d0535c751d050ee2cf20922361dbae2aaf10",
       "atlas": "estructuras-aeroespaciales-15.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3361,28 +3361,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 15887,
+      "line": 15593,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15887
+          "line": 15593
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15947
+          "line": 15653
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 15977
+          "line": 15683
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16006
+          "line": 15712
         }
       ],
       "sha256": "7f6087c944ee55d0d3cf233008e366334c8cf289c60b2bdb11620d0a4e4d997c",
       "atlas": "estructuras-aeroespaciales-15.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3393,28 +3393,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 16049,
+      "line": 15755,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16049
+          "line": 15755
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16094
+          "line": 15800
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16109
+          "line": 15815
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16123
+          "line": 15829
         }
       ],
       "sha256": "1a618c092518525395581993d3c6c0cafff0545b87d8d8ab4643eeaf13fc3322",
       "atlas": "estructuras-aeroespaciales-15.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3425,28 +3425,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 16151,
+      "line": 15857,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16151
+          "line": 15857
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16211
+          "line": 15917
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16241
+          "line": 15947
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16270
+          "line": 15976
         }
       ],
       "sha256": "9e18baf8249dc8eddd265335c9992515c26232cafc5a1a31561c8aab742747a2",
-      "atlas": "estructuras-aeroespaciales-15.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-16.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3457,28 +3457,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 16349,
+      "line": 16055,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16349
+          "line": 16055
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16398
+          "line": 16104
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16417
+          "line": 16123
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16435
+          "line": 16141
         }
       ],
       "sha256": "5f485c9de403fd6737630815db1c758834d0a5123a32190640cf47ecf3965a4b",
-      "atlas": "estructuras-aeroespaciales-15.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-16.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3489,28 +3489,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 16513,
+      "line": 16219,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16513
+          "line": 16219
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16557
+          "line": 16263
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16571
+          "line": 16277
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 16584
+          "line": 16290
         }
       ],
       "sha256": "0217e0045520c5b4b61b99d1105b29ee9da4163448cf8b0b33cc9a96b01134e5",
       "atlas": "estructuras-aeroespaciales-16.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3521,28 +3521,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 17103,
+      "line": 16801,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17103
+          "line": 16801
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17153
+          "line": 16851
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17173
+          "line": 16871
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17192
+          "line": 16890
         }
       ],
       "sha256": "c74faa79eba14f27f19aa45293450435623194f435aa09c66acb9dae1ef9d504",
       "atlas": "estructuras-aeroespaciales-16.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3553,28 +3553,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 17299,
+      "line": 16967,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17299
+          "line": 16967
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17375
+          "line": 17043
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17421
+          "line": 17089
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17466
+          "line": 17134
         }
       ],
       "sha256": "4febfde60b16b06939776d167909da42440afa3a8b8068eccedcf948350686dd",
       "atlas": "estructuras-aeroespaciales-16.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3585,28 +3585,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 17583,
+      "line": 17251,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17583
+          "line": 17251
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17633
+          "line": 17301
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17653
+          "line": 17321
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17672
+          "line": 17340
         }
       ],
       "sha256": "590eaf97d6fc603a7f08c43e22b70f7d862774ff29c2eb9a23196d20d677dd01",
       "atlas": "estructuras-aeroespaciales-16.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3617,28 +3617,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 17768,
+      "line": 17412,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17768
+          "line": 17412
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17844
+          "line": 17488
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17890
+          "line": 17534
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 17935
+          "line": 17579
         }
       ],
       "sha256": "db82b0727a8c6b66d0a3ecd3e870885e1d162ff650de5d6e216daff93e118df1",
-      "atlas": "estructuras-aeroespaciales-16.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-17.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3649,28 +3649,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 18053,
+      "line": 17697,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18053
+          "line": 17697
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18106
+          "line": 17750
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18129
+          "line": 17773
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18151
+          "line": 17795
         }
       ],
       "sha256": "43637a4902afc5661ed10682de06ef7f6e41dd452e0f766fc1066b5dd4fffb39",
-      "atlas": "estructuras-aeroespaciales-16.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-17.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3681,28 +3681,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 18252,
+      "line": 17872,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18252
+          "line": 17872
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18341
+          "line": 17961
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18400
+          "line": 18020
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18458
+          "line": 18078
         }
       ],
       "sha256": "c33d32b4eff7b9040d8f4254e70e224085d685def482b4c14912eccb364f7450",
       "atlas": "estructuras-aeroespaciales-17.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3713,28 +3713,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 18593,
+      "line": 18213,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18593
+          "line": 18213
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18650
+          "line": 18270
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18677
+          "line": 18297
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18703
+          "line": 18323
         }
       ],
       "sha256": "343cd1a1b932b1d4f4ae6a3850fba3262e973b4e034a05b656f461e75d446cfe",
       "atlas": "estructuras-aeroespaciales-17.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3745,28 +3745,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 18808,
+      "line": 18404,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18808
+          "line": 18404
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18899
+          "line": 18495
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 18960
+          "line": 18556
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 19020
+          "line": 18616
         }
       ],
       "sha256": "bcb100293383d4f39b5c51379c1bf870199da5ea28686757147a66d6c8bad75f",
       "atlas": "estructuras-aeroespaciales-17.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -3777,28 +3777,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 19254,
+      "line": 18850,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 19254
+          "line": 18850
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 19307
+          "line": 18903
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 19330
+          "line": 18926
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 19352
+          "line": 18948
         }
       ],
       "sha256": "bdacbe7c5cac5ffabb64dc912178fe8fb16d858c4786b6d475e0796548d90aac",
       "atlas": "estructuras-aeroespaciales-17.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3809,28 +3809,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 22727,
+      "line": 22293,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22727
+          "line": 22293
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22808
+          "line": 22374
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22859
+          "line": 22425
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22909
+          "line": 22475
         }
       ],
       "sha256": "9f536356bf143df3637d7e1bbde1d03111558c51f5914a4d0913b252da5a44e2",
-      "atlas": "estructuras-aeroespaciales-17.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-18.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3841,28 +3841,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 22973,
+      "line": 22539,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 22973
+          "line": 22539
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23049
+          "line": 22615
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23095
+          "line": 22661
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23140
+          "line": 22706
         }
       ],
       "sha256": "cf1b26434ae36def4de50f00fae4f214028fe5e50c44c9bf31e8c70fae2e699b",
-      "atlas": "estructuras-aeroespaciales-17.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-18.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3873,28 +3873,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 23199,
+      "line": 22765,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23199
+          "line": 22765
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23266
+          "line": 22832
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23303
+          "line": 22869
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23339
+          "line": 22905
         }
       ],
       "sha256": "9a3db36f3c3197d51a826172e4a389923666c9de8db15ba165c319cf30b55d14",
       "atlas": "estructuras-aeroespaciales-18.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3905,28 +3905,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 23389,
+      "line": 22955,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23389
+          "line": 22955
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23462
+          "line": 23028
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23505
+          "line": 23071
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23547
+          "line": 23113
         }
       ],
       "sha256": "ca7a57881bf9a272e92e9d12d223935346f68fbd569f329e9ba3b169681d70eb",
       "atlas": "estructuras-aeroespaciales-18.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3937,28 +3937,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 23653,
+      "line": 23219,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23653
+          "line": 23219
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23698
+          "line": 23264
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23713
+          "line": 23279
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 23727
+          "line": 23293
         }
       ],
       "sha256": "7cbc963fea41a9c2e2e0dc11d78825ccd4d388b3854e2d009391d66f85c4787c",
       "atlas": "estructuras-aeroespaciales-18.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -3969,28 +3969,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 29429,
+      "line": 28887,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 29429
+          "line": 28887
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 29544
+          "line": 29002
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 29629
+          "line": 29087
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 29713
+          "line": 29171
         }
       ],
       "sha256": "7b749af2b8b243ce2a12f05b2a9ad999318ac5a5633800f7f834f858e606c6db",
       "atlas": "estructuras-aeroespaciales-18.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4001,28 +4001,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 29885,
+      "line": 29341,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 29885
+          "line": 29341
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 29997
+          "line": 29453
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30079
+          "line": 29535
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30160
+          "line": 29616
         }
       ],
       "sha256": "b94a87d52b062a5fdf610f7dad2157b075c408cb2714eaeda1ae4f5bf21aeb07",
-      "atlas": "estructuras-aeroespaciales-18.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-19.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4033,28 +4033,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 30328,
+      "line": 29782,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30328
+          "line": 29782
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30429
+          "line": 29883
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30500
+          "line": 29954
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30570
+          "line": 30024
         }
       ],
       "sha256": "2c2d0c30459d196ce008fcac86814960d8b8d0dab4be9e5390482b3b7356c260",
-      "atlas": "estructuras-aeroespaciales-18.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-19.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4065,28 +4065,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 30727,
+      "line": 30179,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30727
+          "line": 30179
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 30896
+          "line": 30348
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31035
+          "line": 30487
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31173
+          "line": 30625
         }
       ],
       "sha256": "6ba2cf85348dda3e5c25ae4c990f614c78c95729d759374716c5749d39a31fad",
       "atlas": "estructuras-aeroespaciales-19.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4097,28 +4097,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 31399,
+      "line": 30849,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31399
+          "line": 30849
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31510
+          "line": 30960
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31591
+          "line": 31041
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31671
+          "line": 31121
         }
       ],
       "sha256": "ac7ffe5dec007470091ec4b45d55e4a5895e3ee1b816984449924249ccdd9a75",
       "atlas": "estructuras-aeroespaciales-19.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4129,28 +4129,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 31842,
+      "line": 31290,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31842
+          "line": 31290
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 31963
+          "line": 31411
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32054
+          "line": 31502
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32144
+          "line": 31592
         }
       ],
       "sha256": "369d87736be7b94aa31ee0e9f0cf4d25a1fce7b07544ad2b8e323a9b9889fe6b",
       "atlas": "estructuras-aeroespaciales-19.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4161,28 +4161,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 32403,
+      "line": 31845,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32403
+          "line": 31845
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32472
+          "line": 31914
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32511
+          "line": 31953
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32549
+          "line": 31991
         }
       ],
       "sha256": "1841626fcbf70f4cd3b4f589ba44b86f8e6a4c2762548b7026414c1330813250",
       "atlas": "estructuras-aeroespaciales-19.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4193,28 +4193,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 32863,
+      "line": 32289,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32863
+          "line": 32289
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32924
+          "line": 32350
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32955
+          "line": 32381
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 32985
+          "line": 32411
         }
       ],
       "sha256": "8c8ad2566554d62834514837d9db2d9aa1b9553329ef7dc5f43a3f894bc32176",
-      "atlas": "estructuras-aeroespaciales-19.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-20.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4225,28 +4225,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 33205,
+      "line": 32588,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33205
+          "line": 32588
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33290
+          "line": 32673
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33345
+          "line": 32728
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33399
+          "line": 32782
         }
       ],
       "sha256": "979531f3c6477d21a6fda0c2c8cc6d9784df9827adb93b66ee43121a42c92cb8",
-      "atlas": "estructuras-aeroespaciales-19.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-20.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4257,28 +4257,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 33655,
+      "line": 32950,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33655
+          "line": 32950
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33768
+          "line": 33063
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33851
+          "line": 33146
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 33933
+          "line": 33228
         }
       ],
       "sha256": "9fb586e60600bebabab0eadd1f1ad352deb21777d77fc7458a9a12a48f75471c",
       "atlas": "estructuras-aeroespaciales-20.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4289,28 +4289,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 34320,
+      "line": 33502,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34320
+          "line": 33502
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34437
+          "line": 33619
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34524
+          "line": 33706
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34610
+          "line": 33792
         }
       ],
       "sha256": "bbe49fbadb0eb90d0bd7a89acf2f98502764edb10a53c98ff665ae81d5f9d6f3",
       "atlas": "estructuras-aeroespaciales-20.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4321,28 +4321,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 34844,
+      "line": 34026,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34844
+          "line": 34026
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34894
+          "line": 34076
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34914
+          "line": 34096
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 34933
+          "line": 34115
         }
       ],
       "sha256": "7acf683b67f35a5b87926ad0268d5281580076d674a75082439e421953d1da46",
       "atlas": "estructuras-aeroespaciales-20.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4353,28 +4353,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 35029,
+      "line": 34187,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35029
+          "line": 34187
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35104
+          "line": 34262
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35149
+          "line": 34307
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35193
+          "line": 34351
         }
       ],
       "sha256": "4b4304a3d68d042bb9c46761e95af3765370846aa05bf9809125528b34021fe6",
       "atlas": "estructuras-aeroespaciales-20.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4385,28 +4385,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 35307,
+      "line": 34465,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35307
+          "line": 34465
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35354
+          "line": 34512
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35371
+          "line": 34529
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35387
+          "line": 34545
         }
       ],
       "sha256": "054696af33a62ce706209f1092758bec894495dc392696a845f6f922c1d21d01",
-      "atlas": "estructuras-aeroespaciales-20.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-21.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4417,28 +4417,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 35478,
+      "line": 34612,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35478
+          "line": 34612
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35544
+          "line": 34678
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35580
+          "line": 34714
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35615
+          "line": 34749
         }
       ],
       "sha256": "31907dfbc24ad0c787fbbad8de88bb724a62d0bcbcb69a4cf4f2723ba7b9c2d8",
-      "atlas": "estructuras-aeroespaciales-20.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-21.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4449,28 +4449,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 35725,
+      "line": 34859,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35725
+          "line": 34859
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35787
+          "line": 34921
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35819
+          "line": 34953
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35850
+          "line": 34984
         }
       ],
       "sha256": "a9dff0832b393327bc87c734dc93acb548f3117e7d74c7b660d5af3317b327ba",
       "atlas": "estructuras-aeroespaciales-21.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4481,28 +4481,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 35966,
+      "line": 35076,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 35966
+          "line": 35076
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36088
+          "line": 35198
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36180
+          "line": 35290
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36271
+          "line": 35381
         }
       ],
       "sha256": "05e935a11379451ac8a909f3522b2b41e8b5ef6a97d86530ed2eced685568f07",
       "atlas": "estructuras-aeroespaciales-21.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4513,28 +4513,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 36437,
+      "line": 35547,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36437
+          "line": 35547
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36491
+          "line": 35601
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36515
+          "line": 35625
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36538
+          "line": 35648
         }
       ],
       "sha256": "8939c7d0931533799f60854f31cb4a62f2d7cb3913d5e3b146de0ed7d66c3b67",
       "atlas": "estructuras-aeroespaciales-21.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4545,28 +4545,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 36638,
+      "line": 35724,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36638
+          "line": 35724
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36719
+          "line": 35805
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36770
+          "line": 35856
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 36820
+          "line": 35906
         }
       ],
       "sha256": "b2b4593b58ede7e7f87e2dfedbf93e3c52dd1e6586922dbca896325b3c508e10",
       "atlas": "estructuras-aeroespaciales-21.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4577,28 +4577,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 37021,
+      "line": 36105,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37021
+          "line": 36105
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37129
+          "line": 36213
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37207
+          "line": 36291
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37284
+          "line": 36368
         }
       ],
       "sha256": "078d0b032891b016b0694f8f601d36e89b29dada8335248016e03e9a4599216d",
-      "atlas": "estructuras-aeroespaciales-21.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-22.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4609,28 +4609,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 37478,
+      "line": 36554,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37478
+          "line": 36554
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37615
+          "line": 36691
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37722
+          "line": 36798
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 37828
+          "line": 36904
         }
       ],
       "sha256": "a6054ff064e2cc24ddbe6274afcf767d62ede6eb30107e1d6ae9fb556b1e999f",
-      "atlas": "estructuras-aeroespaciales-21.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-22.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4641,28 +4641,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 38050,
+      "line": 37122,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38050
+          "line": 37122
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38168
+          "line": 37240
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38256
+          "line": 37328
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38343
+          "line": 37415
         }
       ],
       "sha256": "4fe42f2441b7344b607b2a003fe0463ceb5ec148911f26b309238cfa22440ab3",
       "atlas": "estructuras-aeroespaciales-22.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4673,28 +4673,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 38547,
+      "line": 37611,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38547
+          "line": 37611
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38681
+          "line": 37745
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38785
+          "line": 37849
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 38888
+          "line": 37952
         }
       ],
       "sha256": "5b3fbe85ff9c0a81f2812c91c8372e559ed6ee8f14f6d523f412ea48146c25a7",
       "atlas": "estructuras-aeroespaciales-22.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4705,28 +4705,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 39147,
+      "line": 38189,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39147
+          "line": 38189
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39205
+          "line": 38247
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39233
+          "line": 38275
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39260
+          "line": 38302
         }
       ],
       "sha256": "ab52b216ca3a53580a8999c3316fa4216c0f5140045d83f41d17eee134e1e98d",
       "atlas": "estructuras-aeroespaciales-22.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4737,28 +4737,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 39306,
+      "line": 38348,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39306
+          "line": 38348
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39366
+          "line": 38408
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39396
+          "line": 38438
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39425
+          "line": 38467
         }
       ],
       "sha256": "88554ef81a73386226435d3ef96cf4350b2cecf4e3f177bf8288163bf83e4547",
       "atlas": "estructuras-aeroespaciales-22.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4769,28 +4769,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 39578,
+      "line": 38598,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39578
+          "line": 38598
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39636
+          "line": 38656
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39664
+          "line": 38684
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39691
+          "line": 38711
         }
       ],
       "sha256": "0a4d9a50122169c07f1bfcb5a3fab06880fe6ed407019c94455896bac8ea4baf",
-      "atlas": "estructuras-aeroespaciales-22.jpg",
-      "atlas_slot": 5,
+      "atlas": "estructuras-aeroespaciales-23.jpg",
+      "atlas_slot": 1,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4801,28 +4801,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 39737,
+      "line": 38757,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39737
+          "line": 38757
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39797
+          "line": 38817
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39827
+          "line": 38847
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 39856
+          "line": 38876
         }
       ],
       "sha256": "f979dfa07ce4cf3b224cb575f981087efba7b89928aef6d1c20645ee5f210056",
-      "atlas": "estructuras-aeroespaciales-22.jpg",
-      "atlas_slot": 6,
+      "atlas": "estructuras-aeroespaciales-23.jpg",
+      "atlas_slot": 2,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4833,28 +4833,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 40002,
+      "line": 39006,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40002
+          "line": 39006
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40060
+          "line": 39064
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40088
+          "line": 39092
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40115
+          "line": 39119
         }
       ],
       "sha256": "7e7a8fe064cb060fa069b7dfa55a0a901194e5149ea93db98900555a334ebcc8",
       "atlas": "estructuras-aeroespaciales-23.jpg",
-      "atlas_slot": 1,
+      "atlas_slot": 3,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4865,28 +4865,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 40161,
+      "line": 39165,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40161
+          "line": 39165
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40221
+          "line": 39225
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40251
+          "line": 39255
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40280
+          "line": 39284
         }
       ],
       "sha256": "c474f2eaea314586f1e8256499a63067c95d034eaab0dac0eb2ef438a875a246",
       "atlas": "estructuras-aeroespaciales-23.jpg",
-      "atlas_slot": 2,
+      "atlas_slot": 4,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -4897,28 +4897,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 40425,
+      "line": 39411,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40425
+          "line": 39411
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40483
+          "line": 39469
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40511
+          "line": 39497
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40538
+          "line": 39524
         }
       ],
       "sha256": "0ee317a2b53ae8e1729594a9c23600ff02ac94e3c56fa977dfbf474ccb7aa502",
       "atlas": "estructuras-aeroespaciales-23.jpg",
-      "atlas_slot": 3,
+      "atlas_slot": 5,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": false,
@@ -4929,28 +4929,28 @@
       "book": "estructuras-aeroespaciales",
       "kind": "inline-tikz",
       "source": "books/estructuras-aeroespaciales/latex/manual.tex",
-      "line": 40584,
+      "line": 39570,
       "occurrences": [
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40584
+          "line": 39570
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40644
+          "line": 39630
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40674
+          "line": 39660
         },
         {
           "file": "books/estructuras-aeroespaciales/latex/manual.tex",
-          "line": 40703
+          "line": 39689
         }
       ],
       "sha256": "88d409de916f31963e847888ff51185503cae3aa719e5f235756b156b54fbad4",
       "atlas": "estructuras-aeroespaciales-23.jpg",
-      "atlas_slot": 4,
+      "atlas_slot": 6,
       "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
       "semantic_status": "REPRESENTATION_REVIEWED; SELECTED_INVARIANTS_CHECKED; EXPERT_APPROVAL_PENDING",
       "changed": true,
@@ -9175,6 +9175,46 @@
       ],
       "atlas": "turbomaquinas-10.jpg",
       "atlas_slot": 6
+    },
+    {
+      "id": "estructuras-aeroespaciales-tikz-137",
+      "book": "estructuras-aeroespaciales",
+      "kind": "inline-tikz",
+      "sha256": "499b7ed5756c90adb0c8440d6a8c53e1d73ad371c2d415018c269d00f41d7329",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/estructuras-aeroespaciales/content/aplicaciones-problemas.tex",
+      "line": 5,
+      "occurrences": [
+        {
+          "file": "books/estructuras-aeroespaciales/content/aplicaciones-problemas.tex",
+          "line": 5
+        }
+      ],
+      "atlas": "estructuras-aeroespaciales-01.jpg",
+      "atlas_slot": 1
+    },
+    {
+      "id": "estructuras-aeroespaciales-tikz-138",
+      "book": "estructuras-aeroespaciales",
+      "kind": "inline-tikz",
+      "sha256": "657e9200fc7012b5e2a6a762672c65090d1f2f59a64d0fad1776dadaf99317ca",
+      "review_status": "VISUALLY_REVIEWED_BY_AUTHOR",
+      "semantic_status": "REPRESENTATION_REVIEWED; EXPERT_APPROVAL_PENDING",
+      "changed": true,
+      "prior_sha256": null,
+      "source": "books/estructuras-aeroespaciales/content/aplicaciones-problemas.tex",
+      "line": 26,
+      "occurrences": [
+        {
+          "file": "books/estructuras-aeroespaciales/content/aplicaciones-problemas.tex",
+          "line": 26
+        }
+      ],
+      "atlas": "estructuras-aeroespaciales-01.jpg",
+      "atlas_slot": 2
     }
   ],
   "amendments": [
@@ -9203,6 +9243,17 @@
         "turbomaquinas-tikz-039",
         "turbomaquinas-tikz-040",
         "turbomaquinas-tikz-041"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "reviewer": "Codex, authoring pass. No independent scientific approval.",
+      "scope": "Two additional diagrams in the structures workbook. Existing review IDs preserved, occurrence and atlas positions refreshed for this subject.",
+      "method": "Inspected final workbook PDF pages 161 and 162 (printed pages 155 and 156). Checked the symmetric linkage, force direction, spans, clamp and unilateral support gap. Moved label B clear of the gap dimension and rechecked the final rendering.",
+      "reviewed": 2,
+      "ids": [
+        "estructuras-aeroespaciales-tikz-137",
+        "estructuras-aeroespaciales-tikz-138"
       ]
     }
   ]

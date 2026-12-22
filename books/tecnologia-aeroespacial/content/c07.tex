@@ -113,17 +113,17 @@ Finalmente, la constante de Bernoulli no es universal en un remolino. Dos línea
 \section{Problema resuelto: velocidad, presión y carga de un convergente}
 \begin{enumerate}
 \item \textbf{Enunciado.} Un conducto horizontal convergente transporta aire. Hallar velocidad y presión de salida y fuerza axial del fluido sobre la pared, empleando un modelo ideal de baja velocidad.
-\item \textbf{Datos.} $A_1=0.12\,\mathrm{m^2}$, $A_2=0.06\,\mathrm{m^2}$, $U_1=22\,\mathrm{m\,s^{-1}}$, $\rho=1.19\,\mathrm{kg\,m^{-3}}$, $p_{1,g}=3200\,\mathrm{Pa}$. La presión exterior uniforme es la referencia manométrica.
+\item \textbf{Datos.} $A_1=0{,}12\,\mathrm{m^2}$, $A_2=0{,}06\,\mathrm{m^2}$, $U_1=22\,\mathrm{m\,s^{-1}}$, $\rho=1{,}19\,\mathrm{kg\,m^{-3}}$, $p_{1,g}=3200\,\mathrm{Pa}$. La presión exterior uniforme es la referencia manométrica.
 \item \textbf{Incógnitas.} $U_2$, $p_{2,g}$ y fuerza axial neta asociada al conducto, positiva hacia la salida.
 \item \textbf{Esquema verbal.} Volumen de control con caras de entrada y salida y pared lateral; las presiones de las caras actúan en sentidos opuestos.
 \item \textbf{Hipótesis.} Flujo estacionario, secciones uniformes, densidad constante, pérdidas despreciables, misma cota y presión exterior uniforme incluida mediante presiones manométricas. Se ignoran pesos para el balance axial.
 \item \textbf{Modelo.} Continuidad, Bernoulli y balance de cantidad de movimiento. La fuerza de pared se obtiene como resultante, aunque no se modele su distribución de presión.
 \item \textbf{Ecuaciones.} $A_1U_1=A_2U_2$; $p_{1,g}+\rho U_1^2/2=p_{2,g}+\rho U_2^2/2$; $p_{1,g}A_1-p_{2,g}A_2+F_{w\to f}=\dot m(U_2-U_1)$.
 \item \textbf{Despeje.} $U_2=U_1A_1/A_2$; $p_{2,g}=p_{1,g}+\rho(U_1^2-U_2^2)/2$; $F_{f\to w}=-F_{w\to f}$.
-\item \textbf{Sustitución.} $\dot m=1.19\cdot22\cdot0.12=3.1416\,\mathrm{kg\,s^{-1}}$; la caída de presión es $863.94\,\mathrm{Pa}$ y la fuerza neta de caras es $243.84\,\mathrm{N}$.
-\item \textbf{Resultado.} $U_2=44.0\,\mathrm{m\,s^{-1}}$, $p_{2,g}=2336.1\,\mathrm{Pa}$ y $F_{f\to w}=+174.7\,\mathrm{N}$. El soporte debe compensar esta carga axial en la idealización descrita.
+\item \textbf{Sustitución.} $\dot m=1{,}19\cdot22\cdot0.12=3{,}1416\,\mathrm{kg\,s^{-1}}$; la caída de presión es $863{,}94\,\mathrm{Pa}$ y la fuerza neta de caras es $243{,}84\,\mathrm{N}$.
+\item \textbf{Resultado.} $U_2=44{,}0\,\mathrm{m\,s^{-1}}$, $p_{2,g}=2336{,}1\,\mathrm{Pa}$ y $F_{f\to w}=+174{,}7\,\mathrm{N}$. El soporte debe compensar esta carga axial en la idealización descrita.
 \item \textbf{Interpretación.} La presión de caras impulsa más que lo necesario para el cambio de momento y la pared ejerce una fuerza hacia la entrada sobre el fluido; la reacción del fluido apunta hacia la salida.
-\item \textbf{Comprobación independiente.} $q_1=287.98\,\mathrm{Pa}$ y $q_2=1151.92\,\mathrm{Pa}$: $p_{1,g}+q_1=p_{2,g}+q_2=3487.98\,\mathrm{Pa}$. Si $T\simeq290\,\mathrm{K}$, $M_2\simeq0.129$, compatible con una primera aproximación de densidad constante.
+\item \textbf{Comprobación independiente.} $q_1=287{,}98\,\mathrm{Pa}$ y $q_2=1151{,}92\,\mathrm{Pa}$: $p_{1,g}+q_1=p_{2,g}+q_2=3487{,}98\,\mathrm{Pa}$. Si $T\simeq290\,\mathrm{K}$, $M_2\simeq0.129$, compatible con una primera aproximación de densidad constante.
 \item \textbf{Limitaciones.} Un conducto real tiene pérdidas y perfiles no uniformes. La carga sobre una instalación requiere incluir geometría exterior, uniones y condiciones reales; aquí se ha definido una referencia exterior uniforme.
 \end{enumerate}
 
@@ -134,13 +134,13 @@ Un cierre numérico puede comprobarse por residuos: masa entrante menos saliente
 
 \section{Ejercicios propuestos}
 \begin{enumerate}
-\item \textbf{Básico.} Un caudal másico de $2.4\,\mathrm{kg\,s^{-1}}$ atraviesa un área de $0.08\,\mathrm{m^2}$ con densidad $1.2\,\mathrm{kg\,m^{-3}}$. Hallar velocidad media.
-\item \textbf{Intermedio.} Un Pitot mide $p_t-p_s=720\,\mathrm{Pa}$ con $\rho=1.20\,\mathrm{kg\,m^{-3}}$. Hallar velocidad y decir qué hipótesis se necesita.
+\item \textbf{Básico.} Un caudal másico de $2{,}4\,\mathrm{kg\,s^{-1}}$ atraviesa un área de $0{,}08\,\mathrm{m^2}$ con densidad $1{,}2\,\mathrm{kg\,m^{-3}}$. Hallar velocidad media.
+\item \textbf{Intermedio.} Un Pitot mide $p_t-p_s=720\,\mathrm{Pa}$ con $\rho=1{,}20\,\mathrm{kg\,m^{-3}}$. Hallar velocidad y decir qué hipótesis se necesita.
 \item \textbf{Examen.} Repetir el balance de momento del problema con salida a $90^\circ$ respecto a entrada, usando los mismos caudales y presiones. Escribir las dos componentes de la fuerza de pared, sin modelar el tramo curvo.
 \item \textbf{Conceptual.} Explicar por qué la conservación de energía no implica conservación de presión total en un flujo real adiabático.
 \end{enumerate}
 \section{Respuestas y orientación}
-1. $25\,\mathrm{m\,s^{-1}}$. 2. $34.64\,\mathrm{m\,s^{-1}}$ con frenado ideal e incompresible. 3. Si la salida es $+y$, $F_{w\to f,x}=-\dot mU_1-p_{1,g}A_1=-453.1\,\mathrm{N}$ y $F_{w\to f,y}=\dot mU_2+p_{2,g}A_2=278.4\,\mathrm{N}$; la fuerza del fluido es la opuesta. 4. La irreversibilidad puede aumentar entropía y reducir presión total aunque la energía total se conserve.
+1. $25\,\mathrm{m\,s^{-1}}$. 2. $34{,}64\,\mathrm{m\,s^{-1}}$ con frenado ideal e incompresible. 3. Si la salida es $+y$, $F_{w\to f,x}=-\dot mU_1-p_{1,g}A_1=-453{,}1\,\mathrm{N}$ y $F_{w\to f,y}=\dot mU_2+p_{2,g}A_2=278{,}4\,\mathrm{N}$; la fuerza del fluido es la opuesta. 4. La irreversibilidad puede aumentar entropía y reducir presión total aunque la energía total se conserve.
 
 \resumen{Los balances integrales relacionan acumulación, transporte y acciones exteriores. Su forma diferencial conduce a continuidad, cantidad de movimiento y energía, que necesitan relaciones constitutivas y contornos. Bernoulli es una consecuencia restringida de Euler; Pitot requiere un modelo de frenado. Las fuerzas deben calcularse vectorialmente y con una referencia de presión coherente.}
 \section{Autoevaluación}

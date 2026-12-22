@@ -52,7 +52,7 @@ La deformación estructural también modifica las cargas aerodinámicas. Una tor
 
 \textbf{1. Enunciado.} Una semiala se idealiza como viga en voladizo de longitud $4\,\mathrm{m}$ con carga transversal uniforme hacia arriba de $3\,\mathrm{kN/m}$. Se pide estimar la tensión máxima y la flecha del extremo para una sección de rigidez constante.
 
-\textbf{2. Datos.} $L=4\,\mathrm{m}$, $w=3000\,\mathrm{N/m}$, $E=70\,\mathrm{GPa}$, $I=2.0\times10^{-4}\,\mathrm{m^4}$ y distancia extrema $c=0.15\,\mathrm{m}$. Son magnitudes educativas, sin correspondencia con un diseño aprobado.
+\textbf{2. Datos.} $L=4\,\mathrm{m}$, $w=3000\,\mathrm{N/m}$, $E=70\,\mathrm{GPa}$, $I=2{,}0\times10^{-4}\,\mathrm{m^4}$ y distancia extrema $c=0{,}15\,\mathrm{m}$. Son magnitudes educativas, sin correspondencia con un diseño aprobado.
 
 \textbf{3. Incógnitas.} Módulo del momento de raíz $M_0$, tensión extrema $|\sigma|_{\max}$ y desplazamiento vertical $v_L$.
 
@@ -69,10 +69,10 @@ La deformación estructural también modifica las cargas aerodinámicas. Una tor
 \textbf{9. Sustitución.}
 \begin{align}
  M_0&=3000(4)^2/2=24000\,\mathrm{N\,m},\\
- |\sigma|_{\max}&=24000(0.15)/(2.0\times10^{-4}),\\
- |v_L|&=3000(4)^4/[8(70\times10^9)(2.0\times10^{-4})].
+ |\sigma|_{\max}&=24000(0{,}15)/(2{,}0\times10^{-4}),\\
+ |v_L|&=3000(4)^4/[8(70\times10^9)(2{,}0\times10^{-4})].
 \end{align}
-\textbf{10. Resultado.} $|\sigma|_{\max}=18.0\,\mathrm{MPa}$ y $|v_L|=6.86\,\mathrm{mm}$ hacia arriba.
+\textbf{10. Resultado.} $|\sigma|_{\max}=18{,}0\,\mathrm{MPa}$ y $|v_L|=6{,}86\,\mathrm{mm}$ hacia arriba.
 
 \textbf{11. Interpretación.} La raíz combina el mayor brazo y toda la carga exterior. La flecha relativa, $0.00171L$, hace razonable la aproximación geométrica pequeña, aunque no comprueba por sí sola el resto de hipótesis.
 
@@ -87,10 +87,10 @@ La deformación estructural también modifica las cargas aerodinámicas. Una tor
 \begin{enumerate}
 \item Nivel básico. Una barra de $1\,\mathrm{m}$, área $200\,\mathrm{mm^2}$ y $E=70\,\mathrm{GPa}$ recibe $10\,\mathrm{kN}$ de tracción. Determine tensión y alargamiento.
 \item Nivel intermedio. Repita el problema resuelto duplicando la longitud y manteniendo las demás magnitudes. Explique qué escala con $L^2$ y qué escala con $L^4$.
-\item Nivel intermedio. Un tubo de una celda encierra $0.08\,\mathrm{m^2}$, tiene $t=2\,\mathrm{mm}$ y transmite $1600\,\mathrm{N\,m}$. Determine $q$ y $\tau$.
+\item Nivel intermedio. Un tubo de una celda encierra $0{,}08\,\mathrm{m^2}$, tiene $t=2\,\mathrm{mm}$ y transmite $1600\,\mathrm{N\,m}$. Determine $q$ y $\tau$.
 \item Nivel de análisis. Se duplica el límite resistente de un material sin cambiar $E$, geometría ni densidad. Discuta qué conclusiones pueden obtenerse sobre flecha, pandeo y fatiga.
 \end{enumerate}
-\textbf{Guía de respuestas.} 1: $50\,\mathrm{MPa}$ y $0.714\,\mathrm{mm}$. 2: $96\,\mathrm{kN\,m}$, $72\,\mathrm{MPa}$ y $109.7\,\mathrm{mm}$; revisar pequeñas deformaciones. 3: $10\,\mathrm{kN/m}$ y $5\,\mathrm{MPa}$. 4: la flecha y Euler ideal permanecen iguales; la fatiga no se deduce del límite estático.
+\textbf{Guía de respuestas.} 1: $50\,\mathrm{MPa}$ y $0{,}714\,\mathrm{mm}$. 2: $96\,\mathrm{kN\,m}$, $72\,\mathrm{MPa}$ y $109{,}7\,\mathrm{mm}$; revisar pequeñas deformaciones. 3: $10\,\mathrm{kN/m}$ y $5\,\mathrm{MPa}$. 4: la flecha y Euler ideal permanecen iguales; la fatiga no se deduce del límite estático.
 
 \resumen{Las cargas necesitan caminos continuos y equilibrio local. La resistencia evita estados límite de material; la rigidez controla deformaciones; la estabilidad impide pérdida de equilibrio. La durabilidad y la interacción aeroelástica exigen información adicional. Las fórmulas elementales son herramientas para razonar, condicionadas por geometría, material y contorno.}
 \textbf{Autoevaluación.} ¿Por qué un registro puede afectar mucho a la torsión? ¿Qué cambia al pasar de una sección abierta a una cerrada? ¿Cómo distinguiría un fallo de resistencia de uno de estabilidad?

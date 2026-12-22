@@ -1,6 +1,6 @@
 {
   "status": "PASSED",
-  "checks": 269,
+  "checks": 300,
   "scope": "Controles de modelos y aritmética declarados. No validación experimental ni revisión académica integral.",
   "records": [
     {
@@ -421,42 +421,49 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "2.495909297044519e-16"
+      "detail": "0.0"
+    },
+    {
+      "name": "P04.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
     },
     {
       "name": "P05.1",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "1.1539148465400474e-16"
     },
     {
       "name": "P05.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.287847114480927e-16"
+      "detail": "1.4000921634181974e-16"
     },
     {
       "name": "P05.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "1.7838192434282976e-16"
     },
     {
       "name": "P06.1",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.178232880957611e-16"
+      "detail": "0.0"
     },
     {
       "name": "P06.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.734723475976807e-18"
+      "detail": "0.0"
     },
     {
       "name": "P07.1",
@@ -505,17 +512,10 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "4.940890418707911e-16"
     },
     {
       "name": "P10.2",
-      "passed": true,
-      "level": "NUMERICALLY_CROSS_CHECKED",
-      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
-    },
-    {
-      "name": "P10.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
@@ -530,6 +530,13 @@
     },
     {
       "name": "P11.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "P11.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
@@ -554,7 +561,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "2.119233928490297e-16"
+      "detail": "4.304936158227816e-16"
     },
     {
       "name": "P13.1",
@@ -596,7 +603,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.5334317094843008e-16"
+      "detail": "1.5680435095888825e-16"
     },
     {
       "name": "P15.1",
@@ -624,14 +631,14 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "1.4130111222501995e-16"
     },
     {
       "name": "P16.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.4937010504193358e-16"
+      "detail": "0.0"
     },
     {
       "name": "P16.3",
@@ -649,13 +656,6 @@
     },
     {
       "name": "P17.2",
-      "passed": true,
-      "level": "NUMERICALLY_CROSS_CHECKED",
-      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
-    },
-    {
-      "name": "P17.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
@@ -736,7 +736,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.1102230246251565e-16"
+      "detail": "0.0"
     },
     {
       "name": "P23.1",
@@ -764,7 +764,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.3518802163889647e-16"
+      "detail": "0.0"
     },
     {
       "name": "P25.1",
@@ -799,14 +799,14 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "8.470329472543003e-22"
+      "detail": "0.0"
     },
     {
       "name": "P26.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "8.109521166919154e-14"
+      "detail": "0.0"
     },
     {
       "name": "P27.1",
@@ -827,7 +827,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "2.474255746393129e-13"
+      "detail": "0.0"
     },
     {
       "name": "P28.1",
@@ -841,35 +841,28 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "8.470329472543003e-22"
+      "detail": "1.3877787807814457e-17"
     },
     {
       "name": "P28.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "4.9006742815743843e-14"
+      "detail": "0.0"
     },
     {
       "name": "P29.1",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "1.7493005430672767e-16"
     },
     {
       "name": "P29.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "8.470329472543003e-22"
-    },
-    {
-      "name": "P29.3",
-      "passed": true,
-      "level": "NUMERICALLY_CROSS_CHECKED",
-      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "8.498241113503291e-14"
+      "detail": "0.0"
     },
     {
       "name": "P30.1",
@@ -883,14 +876,14 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "5.357385370689866e-16"
     },
     {
       "name": "P30.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.9532444286885624e-13"
+      "detail": "0.0"
     },
     {
       "name": "P31.1",
@@ -956,13 +949,6 @@
       "detail": "0.0"
     },
     {
-      "name": "P34.3",
-      "passed": true,
-      "level": "NUMERICALLY_CROSS_CHECKED",
-      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
-    },
-    {
       "name": "P35.1",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
@@ -981,14 +967,14 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "2.4870974280972626e-15"
+      "detail": "0.0"
     },
     {
       "name": "P36.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "2.131783279369756e-16"
     },
     {
       "name": "S1.1.1",
@@ -1093,17 +1079,10 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "1.8531809110132806e-16"
     },
     {
       "name": "S2.1.2",
-      "passed": true,
-      "level": "NUMERICALLY_CROSS_CHECKED",
-      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
-    },
-    {
-      "name": "S2.1.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
@@ -1114,14 +1093,14 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "7.621703262046638e-16"
     },
     {
       "name": "S2.2.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "3.469446951953614e-18"
     },
     {
       "name": "S2.2.3",
@@ -1142,7 +1121,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "1.1102230246251565e-16"
+      "detail": "0.0"
     },
     {
       "name": "S2.4.1",
@@ -1156,14 +1135,14 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "8.470329472543003e-22"
+      "detail": "1.3877787807814457e-17"
     },
     {
       "name": "S2.4.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "9.829345407044351e-14"
+      "detail": "1.1757164431589744e-16"
     },
     {
       "name": "S2.5.1",
@@ -1174,13 +1153,6 @@
     },
     {
       "name": "S2.5.2",
-      "passed": true,
-      "level": "NUMERICALLY_CROSS_CHECKED",
-      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
-    },
-    {
-      "name": "S2.5.3",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
@@ -1198,7 +1170,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "0.0"
+      "detail": "1.1102230246251565e-16"
     },
     {
       "name": "S3.1.3",
@@ -1219,7 +1191,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "2.0411034222604122e-16"
+      "detail": "0.0"
     },
     {
       "name": "S3.2.3",
@@ -1261,7 +1233,7 @@
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
-      "detail": "4.212229605931439e-14"
+      "detail": "1.1918643658648198e-16"
     },
     {
       "name": "S3.5.1",
@@ -1278,11 +1250,256 @@
       "detail": "0.0"
     },
     {
-      "name": "S3.5.3",
+      "name": "S4.1.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "8.200706707258418e-16"
+    },
+    {
+      "name": "S4.1.2",
       "passed": true,
       "level": "NUMERICALLY_CROSS_CHECKED",
       "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
       "detail": "0.0"
+    },
+    {
+      "name": "S4.2.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.2.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "S4.2.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.3.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.3.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.4.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.4.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.4.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.5.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S4.5.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.1.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.1.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.1.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "4.304936158227816e-16"
+    },
+    {
+      "name": "S5.2.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.2.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "1.3723050397477368e-16"
+    },
+    {
+      "name": "S5.3.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.3.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.4.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "2.7488037797693394e-16"
+    },
+    {
+      "name": "S5.4.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "1.829390894981809e-16"
+    },
+    {
+      "name": "S5.5.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S5.5.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.1.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.1.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.1.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.2.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.2.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.2.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.3.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.3.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.4.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.4.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "1.8434009574743842e-16"
+    },
+    {
+      "name": "S6.4.3",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.5.1",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "0.0"
+    },
+    {
+      "name": "S6.5.2",
+      "passed": true,
+      "level": "NUMERICALLY_CROSS_CHECKED",
+      "scope": "Sustitución de la expresión declarada mediante SymPy a 35 cifras",
+      "detail": "2.131783279369756e-16"
     },
     {
       "name": "Integral de entalpía variable",

@@ -212,7 +212,7 @@ A un peso y altitud dados, el alcance específico instantáneo de un reactor es 
 La autonomía instantánea, en cambio, mejora minimizando empuje y consumo, lo que conduce al máximo $E$ y a $C_L=\sqrt{C_{D0}/K}$. Estos óptimos son locales y condicionados: variaciones de consumo con Mach y altitud, límites de motor, reservas y envolvente pueden desplazarlos. No se deduce una recomendación de vuelo de una polar aislada.
 
 \subsection{Hélice y consumo por potencia}
-Para un motor que entrega potencia de eje se usa $c_P=\dot m_f/P_{\mathrm{eje}}$, en $\mathrm{kg/J}$ o, de manera equivalente, $\mathrm{kg/(W\,s)}$. Un dato en $\mathrm{kg/kWh}$ debe dividirse por $3.6\times10^6$ para expresarlo en kg/J. Si la hélice tiene rendimiento propulsivo $\eta_p$, entonces $P_{\mathrm{eje}}=DV/\eta_p$ en crucero y
+Para un motor que entrega potencia de eje se usa $c_P=\dot m_f/P_{\mathrm{eje}}$, en $\mathrm{kg/J}$ o, de manera equivalente, $\mathrm{kg/(W\,s)}$. Un dato en $\mathrm{kg/kWh}$ debe dividirse por $3{,}6\times10^6$ para expresarlo en kg/J. Si la hélice tiene rendimiento propulsivo $\eta_p$, entonces $P_{\mathrm{eje}}=DV/\eta_p$ en crucero y
 \begin{equation}
  \frac{dW}{dt}=-\frac{gc_PWV}{\eta_p E},\qquad
  \frac{dW}{dx}=-\frac{gc_PW}{\eta_p E}.
@@ -229,7 +229,7 @@ A peso y densidad dados, el máximo alcance específico de hélice se relaciona 
 
 \section{Problema resuelto 3: alcance y significado de consumo}
 \paragraph{1. Enunciado.} Estime el alcance ideal de crucero de un reactor con un programa compatible con TAS y eficiencia constantes. Determine también su autonomía y el combustible utilizado.
-\paragraph{2. Datos.} $W_i=36000\,\mathrm N$, $W_f=33000\,\mathrm N$, $V=100\,\mathrm{m/s}$, $E=15$ y $c_m=1.6\times10^{-5}\,\mathrm{kg/(N\,s)}$; $g=g_0$.
+\paragraph{2. Datos.} $W_i=36000\,\mathrm N$, $W_f=33000\,\mathrm N$, $V=100\,\mathrm{m/s}$, $E=15$ y $c_m=1{,}6\times10^{-5}\,\mathrm{kg/(N\,s)}$; $g=g_0$.
 \paragraph{3. Incógnitas.} Alcance respecto al aire en calma, tiempo y masa de combustible consumida.
 \paragraph{4. Esquema verbal.} Un conjunto de estados de crucero pierde peso lentamente; la densidad se ajusta de forma compatible con velocidad y coeficiente constantes.
 \paragraph{5. Hipótesis.} Viento nulo, consumo y polar constantes, ascenso de crucero suficientemente pequeño para despreciar su componente de peso en el balance de empuje; sin segmentos de despegue, ascenso inicial o reserva.
@@ -238,9 +238,9 @@ A peso y densidad dados, el máximo alcance específico de hélice se relaciona 
 \paragraph{8. Despeje.} Integrar entre ambos pesos produce $t=E\ln(W_i/W_f)/(gc_m)$ y después $R=Vt$.
 \paragraph{9. Sustitución.}
 \[
- t=\frac{15}{9.80665(1.6\times10^{-5})}\ln\frac{36000}{33000}.
+ t=\frac{15}{9{,}80665(1{,}6\times10^{-5})}\ln\frac{36000}{33000}.
 \]
-\paragraph{10. Resultado.} $t\approx8318.15\,\mathrm s=2.311\,\mathrm h$, $R\approx831.815\,\mathrm{km}$ y $m_f^{\mathrm{cons}}\approx305.915\,\mathrm{kg}$.
+\paragraph{10. Resultado.} $t\approx8318.15\,\mathrm s=2{,}311\,\mathrm h$, $R\approx831.815\,\mathrm{km}$ y $m_f^{\mathrm{cons}}\approx305.915\,\mathrm{kg}$.
 \paragraph{11. Interpretación.} Es alcance ideal del segmento modelado, no alcance operacional total. El consumo por empuje no debe introducirse como si estuviera expresado en inversos de segundo: primero aparece el factor $g$.
 \paragraph{12. Comprobación independiente.} Resolver la ecuación diferencial de peso da $W(t)=W_i\exp[-gc_mt/E]$; al sustituir el tiempo hallado se recupera $33000\,\mathrm N$. Una integración numérica del balance diferencial reproduce tiempo y alcance; sus resultados y residuo están en el informe científico.
 \paragraph{13. Limitaciones.} La eficiencia y consumo reales cambian, la subida de crucero no es estrictamente horizontal y otras fases consumen combustible. El balance energético completo de esa trayectoria queda fuera de esta estimación. Un cálculo de misión exige incluirlo junto a reservas y restricciones.
@@ -267,7 +267,7 @@ La racionalización da las expresiones equivalentes
  V_+^2&=\frac{T+\sqrt{T^2-4AB}}{2A}.
 \end{align}
 \textbf{Ejemplo de cálculo y comprobación.} Con
-\(A=0.5\,\mathrm{kg\,m^{-1}}\),
+\(A=0{,}5\,\mathrm{kg\,m^{-1}}\),
 \(B=8\times10^6\,\mathrm{N\,m^2\,s^{-2}}\) y
 \(T=10^{12}\,\mathrm N\), el límite de empuje es \(4000\,\mathrm N\).
 La forma racionalizada conserva \(V_-\simeq2.8284\times10^{-3}\,\mathrm{m\,s^{-1}}\)

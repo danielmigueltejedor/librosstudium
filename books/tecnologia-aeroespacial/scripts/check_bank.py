@@ -41,9 +41,23 @@ for p in bank():
  elif k=='P28':y=brentq(lambda z:z*z/d['r']-d['mu']/d['r']**2,1,20000)
  elif k=='P29':y=quad(lambda m:-d['Isp']*G0/m,d['ratio'],1)[0]
  elif k=='P30':y=d['dp']*d['Q']+(1/d['eta']-1)*d['dp']*d['Q']
+ elif k=='P31':
+  f_cor=2*d['omega']*math.sin(d['lat']);y=brentq(lambda vg:d['rho']*f_cor*vg-d['dpdn'],0,200)
+ elif k=='P32':
+  Wz=d['Iz']/d['ymax'];y=d['Mf']/Wz
+ elif k=='P33':
+  I_c=d['Vs']/(d['RL']+d['Rc']);y=d['Vs']-I_c*d['Rc']
+ elif k=='P34':
+  T1=300.0;T2=T1*d['rc']**(d['gamma']-1);T3=1800.0;T4=T3/d['rc']**(d['gamma']-1);y=1-(T4-T1)/(T3-T2)
+ elif k=='P35':
+  T1=288.15;T2=T1*d['rp']**((d['gamma']-1)/d['gamma']);y=1-T1/T2
+ elif k=='P36':
+  vlong=d['Vw']*math.cos(d['delta']);y=math.sqrt(d['Vw']**2-vlong**2)
+ elif k=='P37':
+  at=0.5*(d['r1']+d['r2']);vp=math.sqrt(d['mu']*(2/d['r1']-1/at));va=d['r1']*vp/d['r2'];y=(vp-math.sqrt(d['mu']/d['r1']))+(math.sqrt(d['mu']/d['r2'])-va)
  err=abs(x-y)/max(abs(x),1);assert err<1e-7,(k,x,y,err)
  env={g['symbol']:g['value']*u(g['unit']) for g in p['given']}
- env.update(pi=math.pi,sqrt=lambda q:q**.5,exp=lambda q:math.exp(q.to('').magnitude)*u(''),log=lambda q:math.log(q.to('').magnitude)*u(''),asin=lambda q:math.asin(q.to('').magnitude)*u(''),tan=lambda q:math.tan(q.to('').magnitude)*u(''))
+ env.update(pi=math.pi,sqrt=lambda q:q**.5,exp=lambda q:math.exp(q.to('').magnitude)*u(''),log=lambda q:math.log(q.to('').magnitude)*u(''),asin=lambda q:math.asin(q.to('').magnitude)*u(''),sin=lambda q:math.sin(q.to('').magnitude)*u(''),cos=lambda q:math.cos(q.to('').magnitude)*u(''),tan=lambda q:math.tan(q.to('').magnitude)*u(''))
  z=eval(p['expression'],{'__builtins__':{}},env)
  if not hasattr(z,'dimensionality'):z=z*u('')
  dimok=z.dimensionality==u(p['unit']).dimensionality;assert dimok,k

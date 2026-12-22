@@ -13,8 +13,8 @@
     "c08": 16
   },
   "problems": 105,
-  "papers": 4,
-  "selected_existing_cases": 20,
+  "papers": 6,
+  "selected_existing_cases": 30,
   "new_numerical_variants": 0,
   "diagrams_from_manual": 39,
   "records": [
@@ -27,7 +27,7 @@
       "passed": true
     },
     {
-      "name": "four papers of five different cases",
+      "name": "six papers of five different cases",
       "passed": true
     },
     {
@@ -55,7 +55,7 @@
       "passed": true
     },
     {
-      "name": "all twenty problem IDs present in statement part",
+      "name": "all thirty problem IDs present in statement part",
       "passed": true
     },
     {
@@ -71,12 +71,12 @@
     {
       "file": "dist/studium/estructuras-aeroespaciales/estructuras-aeroespaciales-problemas.pdf",
       "pages": 157,
-      "sha256": "2f658e2cbb9b647e4f41b6743707c7dd54f0cf6c9743d9124f7305f691d30d97"
+      "sha256": "d3c03a9edc13d06c0eb36b515704154a5986acbca9489a44a86534106d588054"
     },
     {
       "file": "dist/studium/estructuras-aeroespaciales/estructuras-aeroespaciales-simulacros.pdf",
-      "pages": 50,
-      "sha256": "595dfb47f3b8c6700f395ff7264d4011201d75049adadac829495a8a99e7db24"
+      "pages": 67,
+      "sha256": "84d79c61c080ac9c299ac4a501526988f9ae4744f33a5b44d5b68aa6f70f8bc0"
     }
   ]
 }

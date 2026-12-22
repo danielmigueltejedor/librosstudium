@@ -1,8 +1,8 @@
 {
   "status": "PASSED",
   "problems": 48,
-  "exam_variants": 20,
-  "checks": 329,
+  "exam_variants": 30,
+  "checks": 374,
   "reviewer": "same authoring agent; two numerical routes and selected residuals, not independent scientific approval",
   "records": [
     {
@@ -1532,6 +1532,231 @@
     },
     {
       "name": "MF-S4-5:variation",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-1:ac",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-1:acf",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-1:sy",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-1:eps1",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-1:eps2",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-2:dp",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-2:Hw",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-3:omega",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-3:period",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-3:Qmax",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-3:energy",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-4:Um",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-4:Re",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-4:force",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-5:q",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-5:umax",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-5:tau",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-5:Re",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S5-5:pb",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-1:vel",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-1:xf",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-1:psi",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-1:wz",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-1:spin",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-2:q",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-2:Q",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-2:tau0",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-2:tauh",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:A",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:ud",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:uw",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:T",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:power",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:Cp",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-3:maxcp",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-4:V1",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-4:V2",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-4:p2",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-4:pabs",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-4:margin",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-5:N",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-5:period",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-5:wmax",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-5:contrast",
+      "passed": true,
+      "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
+    },
+    {
+      "name": "MF-S6-5:dp",
       "passed": true,
       "route": "Pint dimensional evaluation / Python math versus SymPy 32-digit arithmetic"
     },

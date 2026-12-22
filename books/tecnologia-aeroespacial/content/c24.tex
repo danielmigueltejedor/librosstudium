@@ -55,7 +55,7 @@ El sistema integra detección, avisos, medios de aislamiento y extinción. Desde
 \section{Problema resuelto: potencia térmica antihielo}
 \textbf{1. Enunciado.} Se desea estimar la potencia eléctrica mínima de un modelo que calienta agua capturada y compensa convección en una superficie. No hay evaporación ni cambio de fase en el modelo principal.
 
-\textbf{2. Datos.} $\mathrm{LWC}=0.40\,\mathrm{g/m^3}$, $V=80\,\mathrm{m/s}$, $A_f=0.12\,\mathrm{m^2}$, $\beta=0.70$, $A_s=0.50\,\mathrm{m^2}$, $h=80\,\mathrm{W/(m^2K)}$, $T_w=T_a=-10\,{}^\circ\mathrm{C}$, $T_s=5\,{}^\circ\mathrm{C}$, $c_w=4180\,\mathrm{J/(kgK)}$ y eficacia térmica $\eta=0.85$.
+\textbf{2. Datos.} $\mathrm{LWC}=0{,}40\,\mathrm{g/m^3}$, $V=80\,\mathrm{m/s}$, $A_f=0{,}12\,\mathrm{m^2}$, $\beta=0{,}70$, $A_s=0{,}50\,\mathrm{m^2}$, $h=80\,\mathrm{W/(m^2K)}$, $T_w=T_a=-10\,{}^\circ\mathrm{C}$, $T_s=5\,{}^\circ\mathrm{C}$, $c_w=4180\,\mathrm{J/(kgK)}$ y eficacia térmica $\eta=0{,}85$.
 
 \textbf{3. Incógnitas.} Caudal capturado, potencia absorbida por agua y convección, potencia eléctrica y sensibilidad a una hipótesis de hielo previo.
 
@@ -69,13 +69,13 @@ El sistema integra detección, avisos, medios de aislamiento y extinción. Desde
 
 \textbf{8. Despeje.} $\Delta T=15\,\mathrm{K}$. La eficacia divide la demanda térmica porque parte de la potencia eléctrica no alcanza el balance útil definido.
 
-\textbf{9. Sustitución.} $\dot m_w=0.70(0.00040)(80)(0.12)=0.002688\,\mathrm{kg/s}$; $P_w=0.002688(4180)(15)$ y $P_c=80(0.50)(15)$.
+\textbf{9. Sustitución.} $\dot m_w=0{,}70(0{,}00040)(80)(0{,}12)=0{,}002688\,\mathrm{kg/s}$; $P_w=0{,}002688(4180)(15)$ y $P_c=80(0{,}50)(15)$.
 
-\textbf{10. Resultado.} $P_w=168.54\,\mathrm{W}$, $P_c=600\,\mathrm{W}$ y $P_e=904.16\,\mathrm{W}$.
+\textbf{10. Resultado.} $P_w=168{,}54\,\mathrm{W}$, $P_c=600\,\mathrm{W}$ y $P_e=904{,}16\,\mathrm{W}$.
 
-\textbf{11. Interpretación.} En este ejemplo domina la convección. La cifra no contempla evaporación. Si se exigiera además fundir esa misma masa como hielo ya a $0\,{}^\circ\mathrm{C}$, la contribución latente aislada con $L_f=334\,\mathrm{kJ/kg}$ sería $897.79\,\mathrm{W}$ térmicos; habría que replantear también los calores sensibles del proceso completo.
+\textbf{11. Interpretación.} En este ejemplo domina la convección. La cifra no contempla evaporación. Si se exigiera además fundir esa misma masa como hielo ya a $0\,{}^\circ\mathrm{C}$, la contribución latente aislada con $L_f=334\,\mathrm{kJ/kg}$ sería $897{,}79\,\mathrm{W}$ térmicos; habría que replantear también los calores sensibles del proceso completo.
 
-\textbf{12. Comprobación independiente.} En un minuto se capturan $0.16128\,\mathrm{kg}$. Calentarlos $15\,\mathrm{K}$ necesita $10112.3\,\mathrm{J}$, equivalentes a $168.54\,\mathrm{W}$. Los $600\,\mathrm{W}$ convectivos representan $36000\,\mathrm{J}$ adicionales, y la energía eléctrica del minuto es la suma dividida por $0.85$.
+\textbf{12. Comprobación independiente.} En un minuto se capturan $0{,}16128\,\mathrm{kg}$. Calentarlos $15\,\mathrm{K}$ necesita $10112{,}3\,\mathrm{J}$, equivalentes a $168{,}54\,\mathrm{W}$. Los $600\,\mathrm{W}$ convectivos representan $36000\,\mathrm{J}$ adicionales, y la energía eléctrica del minuto es la suma dividida por $0{,}85$.
 
 \textbf{13. Limitaciones.} Faltan distribución de gotas, recuperación aerodinámica, transitorios, conducción interna y agua de escurrimiento. El cálculo sirve para entender términos, no para dimensionar una protección certificada.
 
@@ -83,10 +83,10 @@ El sistema integra detección, avisos, medios de aislamiento y extinción. Desde
 \begin{enumerate}
 \item Básico. Una resistencia de $4\,\Omega$ recibe $28\,\mathrm{V}$ continuos. Determine potencia eléctrica.
 \item Intermedio. Duplique LWC en el problema resuelto manteniendo las demás condiciones. Determine la nueva potencia y explique por qué no se duplica.
-\item Intermedio. Fundir $0.50\,\mathrm{kg}$ de hielo inicialmente a $0\,{}^\circ\mathrm{C}$ requiere solo calor latente en un modelo ideal. Calcule energía con $L_f=334\,\mathrm{kJ/kg}$.
+\item Intermedio. Fundir $0{,}50\,\mathrm{kg}$ de hielo inicialmente a $0\,{}^\circ\mathrm{C}$ requiere solo calor latente en un modelo ideal. Calcule energía con $L_f=334\,\mathrm{kJ/kg}$.
 \item Análisis. Un detector térmico y otro de humo presentan señales distintas. Explique por qué esto no demuestra que uno haya fallado y qué características del escenario debe representar un análisis.
 \end{enumerate}
-\textbf{Guía de respuestas.} 1: $196\,\mathrm{W}$. 2: $1102.44\,\mathrm{W}$; solo se duplica el término de agua. 3: $167\,\mathrm{kJ}$. 4: responden a variables diferentes; ubicación, ventilación, tipo de combustión y tiempos de respuesta pueden producir discrepancia válida.
+\textbf{Guía de respuestas.} 1: $196\,\mathrm{W}$. 2: $1102{,}44\,\mathrm{W}$; solo se duplica el término de agua. 3: $167\,\mathrm{kJ}$. 4: responden a variables diferentes; ubicación, ventilación, tipo de combustión y tiempos de respuesta pueden producir discrepancia válida.
 
 \resumen{El hielo altera geometría, flujo y medida antes de que su masa sea dominante. La protección debe seguir el destino del agua y todas las transferencias térmicas. Contra incendios, prevención, detección, aislamiento, contención y extinción forman capas complementarias. Ambas familias consumen recursos y requieren demostrar su eficacia en condiciones definidas.}
 \textbf{Autoevaluación.} ¿Qué diferencia funcional existe entre antihielo y deshielo? ¿Por qué hay que distinguir área frontal y área calentada? ¿Qué puede causar reignición después de extinguir una llama?

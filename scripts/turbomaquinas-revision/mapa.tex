@@ -1,0 +1,69 @@
+\chapter{Mapa de selección de modelos y control de errores de examen}
+\studiumchapterguide{Esta guía relaciona las familias de problemas de Turbomáquinas (0710340) con la elección del sistema de referencia, el signo del trabajo de Euler, las hipótesis de diseño y las comprobaciones que permiten detectar errores en el examen.}
+\section{Mapa de decisión: del enunciado al modelo de turbomáquina}
+Antes de operar identifique qué máquina atraviesa el gas, qué fila está estudiando y desde dónde se mide cada velocidad. Use $w_f>0$ si el fluido recibe trabajo. En una turbina, el trabajo que se extrae es $w_t=-w_f$. En la tabla $k=(\gamma-1)/\gamma$.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.215\linewidth}>{\raggedright\arraybackslash}p{.275\linewidth}>{\raggedright\arraybackslash}p{.227\linewidth}>{\raggedright\arraybackslash}p{.207\linewidth}}
+\toprule
+\textbf{Situación del problema}&\textbf{Modelo y ecuación rectora}&\textbf{Hipótesis críticas}&\textbf{Control rápido}\\
+\midrule
+Estados estáticos y totales de un gas &
+$T_0=T+C^2/(2c_p)$, \newline $p_0/p=(T_0/T)^{1/k}$, \newline $M=C/\sqrt{\gamma R_gT}$. &
+Gas perfecto con $c_p$ y $\gamma$ constantes. Frenado isentrópico local. &
+$T_0\geq T$ y $p_0\geq p$. En una fila fija adiabática sin eje, $T_0$ se conserva.\\[6pt]
+Triángulos de velocidad y ecuación de Euler &
+$\vec C=\vec U+\vec W$, \newline $w_f=U_s C_{\theta s}-U_e C_{\theta e}$, \newline $\Delta h_0=w_f$. &
+Flujo estacionario adiabático sin sangrados. Use $U=\Omega r$ en cada sección. &
+En un rotor adiabático idealizado se conserva $h_0-U C_\theta$.\\[6pt]
+Escalón axial de turbina o compresor &
+$\phi=C_x/U$, $\psi=|w_f|/U^2$, \newline $\mathcal R=\Delta h_{\rm rotor}/\Delta h_{\text{escalón}}$. &
+Para la expresión reducida, escalón repetitivo con radio y $C_x$ constantes. &
+Con reacción del 50\,\% la suma de remolinos del rotor vale $U$.\\[6pt]
+Rendimiento isentrópico y politrópico multietapa &
+Para compresión $\Theta_c=\pi_c^{k/\eta_{pc}}$. Para expansión $\Theta_t=\pi_t^{-k\eta_{pt}}$, con $\pi_t=p_{0e}/p_{0s}$. &
+$\Theta=T_{0s}/T_{0e}$. Gas perfecto y eficiencia politrópica constante. &
+Compare saltos reales e ideales. En compresión adiabática $T_{0s}\geq T_{0s,is}$.\\[6pt]
+Semejanza, parámetros corregidos y arranque &
+$\dot m_c=\dot m\sqrt{\theta}/\delta$, \newline $N_c=N/\sqrt{\theta}$. &
+Temperatura y presión totales de entrada referidas al mismo estado patrón del mapa. &
+Al reducir el régimen compruebe incidencia delante y margen de bloqueo detrás.\\[6pt]
+Equilibrio radial y flujo tridimensional &
+$\frac{1}{\rho}\frac{\mathrm dp}{\mathrm dr}=C_\theta^2/r$. En vórtice libre $rC_\theta=K$. &
+Simetría axial y velocidad radial despreciable. Compruebe $h_0$ y entropía antes de fijar $C_x$. &
+Con remolino, la presión estática aumenta hacia la punta. Evalúe la reacción en la raíz.\\[6pt]
+Compresor centrífugo y deslizamiento &
+$C_{\theta2}=\sigma_s U_2-C_{r2}\tan\beta_b$ en F1. \newline $w_c=U_2 C_{\theta2}-U_1 C_{\theta1}$. &
+Ángulo de retroceso desde la radial. La definición de $\sigma_s$ cambia según el enunciado. &
+Sin prerrotación, $C_{\theta1}=0$. Calcule el Mach relativo en la punta del inductor.\\[6pt]
+Tracción centrífuga y refrigeración de álabes &
+$\sigma_c=\rho_m\Omega^2(r_t^2-r_h^2)/2$ para sección uniforme. \newline $q''=(T_{aw}-T_c)/R''$. &
+Use el área local si hay ahusamiento. En pared plana $R''=1/h_g+t/k_m+1/h_c$. &
+La tracción varía con $\Omega^2$. Debe cumplirse $T_c<T_{w,c}<T_{w,g}<T_{aw}$ si el calor fluye hacia el refrigerante.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\clearpage
+\section{Errores frecuentes que invalidan un ejercicio de examen}
+\begin{tcolorbox}[studiumerror,title={Trampa 1 · Confundir ángulos absolutos ($\alpha$) y relativos ($\beta$) o el signo de $C_\theta$}]
+Dibuje $\vec U$ en el sentido de giro y compruebe $W_\theta=C_\theta-U$ antes de proyectar. Una descarga axial significa $C_\theta=0$. En el marco móvil sigue habiendo una componente $W_\theta=-U$. En Euler interviene el remolino absoluto.
+\end{tcolorbox}
+\begin{tcolorbox}[studiumerror,title={Trampa 2 · Mezclar estados estáticos y totales al calcular la presión o el caudal}]
+La relación $p_{02}/p_{01}=(T_{02,is}/T_{01})^{\gamma/(\gamma-1)}$ compara estados totales a través de la referencia ideal. Para continuidad reconstruya la densidad local $\rho=p/(R_gT)$ con magnitudes estáticas y use la velocidad normal al área de paso.
+\end{tcolorbox}
+\begin{tcolorbox}[studiumerror,title={Trampa 3 · Invertir el rendimiento politrópico de compresor y turbina}]
+Si usa siempre $p_{0s}/p_{0e}$, el exponente real es $k/\eta_{pc}$ en compresión y $k\eta_{pt}$ en expansión. A igual presión final, las pérdidas elevan la temperatura de salida respecto de la ideal en ambos casos. En la turbina se extrae menos trabajo.
+\end{tcolorbox}
+\begin{tcolorbox}[studiumerror,title={Trampa 4 · Dar por válida una cascada con difusión excesiva}]
+En un rotor compresor revise la relación $W_2/W_1$ y el factor de difusión. Valores por debajo de $0{,}72$ en la primera o por encima de $0{,}60$ en el segundo suelen advertir de separación. Son criterios orientativos. Si el enunciado fija un límite más restrictivo, como en D1, aplíquelo.
+\end{tcolorbox}
+\begin{tcolorbox}[studiumerror,title={Trampa 5 · Olvidar el balance de potencia del eje compresor–turbina}]
+Con saltos positivos en módulo y sin consumos auxiliares, $\dot m_c c_{p,c}\Delta T_{0c}=\eta_m\dot m_t c_{p,t}\Delta T_{0t}$. Contabilice el combustible y los sangrados antes de igualar potencias. Dos componentes del mismo eje pueden tener gastos y variaciones de temperatura diferentes.
+\end{tcolorbox}
+\begin{tcolorbox}[studiumtip,title={Protocolo de comprobación rápida antes de entregar}]
+\begin{enumerate}
+\item \textbf{Segunda ley.} En una fila adiabática de un solo flujo con propiedades constantes compruebe $\Delta s=c_p\ln(T_{0s}/T_{0e})-R_g\ln(p_{0s}/p_{0e})\geq0$.
+\item \textbf{Propiedades del gas.} Verifique $R_g=c_p(\gamma-1)/\gamma$. Con $c_p=1004{,}5$ J/(kg K) y $\gamma=1{,}4$ resulta $287$ J/(kg K). Revise las propiedades tras la combustión.
+\item \textbf{Orden de magnitud.} Reconstruya $|w_f|=\psi U^2$ y $\left|\Delta T_0\right|=|w_f|/c_p$. En un compresor axial con $\psi=0{,}35$ y $U=300$ m/s se esperan unos $31$ K por escalón. Una discrepancia de tres órdenes suele indicar una mezcla de J y kJ.
+\end{enumerate}
+\end{tcolorbox}

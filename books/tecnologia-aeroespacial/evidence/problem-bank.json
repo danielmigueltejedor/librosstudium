@@ -1,0 +1,1492 @@
+[
+  {
+    "key": "P01",
+    "ch": 4,
+    "title": "Presión a seis kilómetros",
+    "prompt": "Calcule la presión estándar a 6000 m y explique por qué no es proporcional a la altura.",
+    "given": [
+      {
+        "symbol": "pb",
+        "value": 101325,
+        "unit": "Pa",
+        "meaning": "Presión base"
+      },
+      {
+        "symbol": "Tb",
+        "value": 288.15,
+        "unit": "K",
+        "meaning": "Temperatura base"
+      },
+      {
+        "symbol": "beta",
+        "value": 0.0065,
+        "unit": "K/m",
+        "meaning": "Descenso térmico positivo"
+      },
+      {
+        "symbol": "H",
+        "value": 6000,
+        "unit": "m",
+        "meaning": "Altitud geopotencial"
+      },
+      {
+        "symbol": "g",
+        "value": 9.80665,
+        "unit": "m/s^2",
+        "meaning": "Gravedad convencional"
+      },
+      {
+        "symbol": "R",
+        "value": 287.05287,
+        "unit": "J/(kg*K)",
+        "meaning": "Constante aire"
+      }
+    ],
+    "expression": "pb*(1-beta*H/Tb)**(g/(R*beta))",
+    "numeric": "(101325)*(1-(0.0065)*(6000)/(288.15))**((9.80665)/((287.05287)*(0.0065)))",
+    "latex": "pb \\left(- \\frac{H \\beta}{Tb} + 1\\right)^{\\frac{g}{R \\beta}}",
+    "unit": "Pa",
+    "value": 47181.002185229176,
+    "assumptions": [
+      "Aire seco ideal; altitud geopotencial.",
+      "Equilibrio hidrostático con g0; gradiente constante en la capa."
+    ],
+    "model": "Integrar dp/p=-g dH/[R(Tb-beta H)].",
+    "interpretation": "La presión disminuye; su curvatura evita extrapolar una recta hasta gran altitud.",
+    "independent": "Integre la ecuación diferencial hidrostática con un método adaptativo y compare; script check_science.py usa una integración independiente en alturas de control.",
+    "limitations": "Sólo troposfera 0–11 km; no atmósfera real."
+  },
+  {
+    "key": "P02",
+    "ch": 4,
+    "title": "Densidad troposférica",
+    "prompt": "Obtenga la densidad estándar a 6000 m sin redondear primero la temperatura.",
+    "given": [
+      {
+        "symbol": "pb",
+        "value": 101325,
+        "unit": "Pa",
+        "meaning": "Presión base"
+      },
+      {
+        "symbol": "Tb",
+        "value": 288.15,
+        "unit": "K",
+        "meaning": "Temperatura base"
+      },
+      {
+        "symbol": "beta",
+        "value": 0.0065,
+        "unit": "K/m",
+        "meaning": "Descenso térmico"
+      },
+      {
+        "symbol": "H",
+        "value": 6000,
+        "unit": "m",
+        "meaning": "Altitud"
+      },
+      {
+        "symbol": "g",
+        "value": 9.80665,
+        "unit": "m/s^2",
+        "meaning": "Gravedad"
+      },
+      {
+        "symbol": "R",
+        "value": 287.05287,
+        "unit": "J/(kg*K)",
+        "meaning": "Constante aire"
+      }
+    ],
+    "expression": "pb/(R*Tb)*(1-beta*H/Tb)**(g/(R*beta)-1)",
+    "numeric": "(101325)/((287.05287)*(288.15))*(1-(0.0065)*(6000)/(288.15))**((9.80665)/((287.05287)*(0.0065))-1)",
+    "latex": "\\frac{pb \\left(- \\frac{H \\beta}{Tb} + 1\\right)^{-1 + \\frac{g}{R \\beta}}}{R Tb}",
+    "unit": "kg/m^3",
+    "value": 0.6596967989314695,
+    "assumptions": [
+      "Aire seco ideal; altitud geopotencial.",
+      "Equilibrio hidrostático con g0; gradiente constante en la capa."
+    ],
+    "model": "Combinar p(H) y rho=p/(RT).",
+    "interpretation": "Densidad menor exige mayor TAS para igual sustentación y CL.",
+    "independent": "Compruebe rho R T=p usando P01 y T=Tb-beta H; es un cierre de estado, no evidencia independiente de la atmósfera real.",
+    "limitations": "No incorporar humedad sin modificar la ecuación de estado."
+  },
+  {
+    "key": "P03",
+    "ch": 4,
+    "title": "Capa isoterma",
+    "prompt": "Determine la presión a 16 km utilizando la base de 11 km.",
+    "given": [
+      {
+        "symbol": "pb",
+        "value": 22632.040095007793,
+        "unit": "Pa",
+        "meaning": "Presión base"
+      },
+      {
+        "symbol": "Tb",
+        "value": 216.65,
+        "unit": "K",
+        "meaning": "Temperatura capa"
+      },
+      {
+        "symbol": "dH",
+        "value": 5000,
+        "unit": "m",
+        "meaning": "Salto de altitud"
+      },
+      {
+        "symbol": "g",
+        "value": 9.80665,
+        "unit": "m/s^2",
+        "meaning": "Gravedad"
+      },
+      {
+        "symbol": "R",
+        "value": 287.05287,
+        "unit": "J/(kg*K)",
+        "meaning": "Constante aire"
+      }
+    ],
+    "expression": "pb*exp(-g*dH/(R*Tb))",
+    "numeric": "(22632.0400950078)*exp(-(9.80665)*(5000)/((287.05287)*(216.65)))",
+    "latex": "pb e^{- \\frac{dH g}{R Tb}}",
+    "unit": "Pa",
+    "value": 10287.442578025597,
+    "assumptions": [
+      "Capa 11–20 km isoterma; gas ideal seco."
+    ],
+    "model": "Integración de la hidrostática con temperatura constante.",
+    "interpretation": "Se continúa desde la base de capa; no se reinicia con presión de nivel del mar.",
+    "independent": "El límite del modelo de gradiente cuando éste tiende a cero coincide simbólicamente con la exponencial.",
+    "limitations": "La altitud dada es geopotencial."
+  },
+  {
+    "key": "P04",
+    "ch": 3,
+    "title": "Altitud geométrica y geopotencial",
+    "prompt": "Convierta 14 km geométricos al argumento de la atmósfera estándar.",
+    "given": [
+      {
+        "symbol": "Rearth",
+        "value": 6356766,
+        "unit": "m",
+        "meaning": "Radio geopotencial convencional"
+      },
+      {
+        "symbol": "z",
+        "value": 14000,
+        "unit": "m",
+        "meaning": "Altitud geométrica"
+      }
+    ],
+    "expression": "Rearth*z/(Rearth+z)",
+    "numeric": "(6356766)*(14000)/((6356766)+(14000))",
+    "latex": "\\frac{Rearth z}{Rearth + z}",
+    "unit": "m",
+    "value": 13969.234468822116,
+    "assumptions": [
+      "Gravedad inversa al cuadrado en el modelo esférico."
+    ],
+    "model": "Igualar potencial específico con g0 H.",
+    "interpretation": "H es ligeramente menor que z, no otra medida barométrica.",
+    "independent": "Sustituya H en z=Rearth H/(Rearth-H) y recupere el dato.",
+    "limitations": "No es conversión de altura elipsoidal GNSS a altitud ortométrica."
+  },
+  {
+    "key": "P05",
+    "ch": 4,
+    "title": "Altitud de densidad",
+    "prompt": "Una masa de aire tiene densidad 0.90 kg/m3. Halle su altitud de densidad troposférica.",
+    "given": [
+      {
+        "symbol": "rho",
+        "value": 0.9,
+        "unit": "kg/m^3",
+        "meaning": "Densidad observada"
+      },
+      {
+        "symbol": "rho0",
+        "value": 1.225000018124288,
+        "unit": "kg/m^3",
+        "meaning": "Densidad estándar base"
+      },
+      {
+        "symbol": "Tb",
+        "value": 288.15,
+        "unit": "K",
+        "meaning": "Temperatura base"
+      },
+      {
+        "symbol": "beta",
+        "value": 0.0065,
+        "unit": "K/m",
+        "meaning": "Descenso térmico"
+      },
+      {
+        "symbol": "g",
+        "value": 9.80665,
+        "unit": "m/s^2",
+        "meaning": "Gravedad"
+      },
+      {
+        "symbol": "R",
+        "value": 287.05287,
+        "unit": "J/(kg*K)",
+        "meaning": "Constante aire"
+      }
+    ],
+    "expression": "Tb/beta*(1-(rho/rho0)**(1/(g/(R*beta)-1)))",
+    "numeric": "(288.15)/(0.0065)*(1-((0.9)/(1.22500001812429))**(1/((9.80665)/((287.05287)*(0.0065))-1)))",
+    "latex": "\\frac{Tb \\left(1 - \\left(\\frac{\\rho}{\\rho_{0}}\\right)^{\\frac{1}{-1 + \\frac{g}{R \\beta}}}\\right)}{\\beta}",
+    "unit": "m",
+    "value": 3097.8180533202362,
+    "assumptions": [
+      "Aire seco ideal; altitud geopotencial.",
+      "Equilibrio hidrostático con g0; gradiente constante en la capa."
+    ],
+    "model": "Invertir la relación estándar rho(H), no integrar la atmósfera real.",
+    "interpretation": "La altitud de densidad es una equivalencia de prestaciones.",
+    "independent": "Sustituya el H hallado en rhoISA(H); la inversión debe devolver 0.90 kg/m3.",
+    "limitations": "La raíz debe permanecer en 0–11 km."
+  },
+  {
+    "key": "P06",
+    "ch": 8,
+    "title": "Mach de crucero",
+    "prompt": "Calcule Mach con TAS=175 m/s y T=249 K.",
+    "given": [
+      {
+        "symbol": "V",
+        "value": 175,
+        "unit": "m/s",
+        "meaning": "TAS"
+      },
+      {
+        "symbol": "gamma",
+        "value": 1.4,
+        "unit": "dimensionless",
+        "meaning": "Razón calores"
+      },
+      {
+        "symbol": "R",
+        "value": 287.05287,
+        "unit": "J/(kg*K)",
+        "meaning": "Constante aire"
+      },
+      {
+        "symbol": "T",
+        "value": 249,
+        "unit": "K",
+        "meaning": "Temperatura estática"
+      }
+    ],
+    "expression": "V/sqrt(gamma*R*T)",
+    "numeric": "(175)/sqrt((1.4)*(287.05287)*(249))",
+    "latex": "\\frac{V}{\\sqrt{R T \\gamma}}",
+    "unit": "dimensionless",
+    "value": 0.5532143165372164,
+    "assumptions": [
+      "Gas caloríficamente perfecto."
+    ],
+    "model": "Sonido adiabático a²=gamma RT; M=V/a.",
+    "interpretation": "El régimen es subsónico, pero la compresibilidad no es despreciable por defecto.",
+    "independent": "Verifique V=M a; compare la presión de impacto isentrópica con q para estimar el error incompresible.",
+    "limitations": "La temperatura es estática y absoluta."
+  },
+  {
+    "key": "P07",
+    "ch": 8,
+    "title": "Semiángulo de Mach",
+    "prompt": "Una fuente se mueve a Mach 1.65. Calcule el semiángulo de su cono acústico.",
+    "given": [
+      {
+        "symbol": "Ma",
+        "value": 1.65,
+        "unit": "dimensionless",
+        "meaning": "Número de Mach"
+      }
+    ],
+    "expression": "asin(1/Ma)*180/pi",
+    "numeric": "asin(1/(1.65))*180/pi",
+    "latex": "\\frac{180 \\operatorname{asin}{\\left(\\frac{1}{Ma} \\right)}}{\\pi}",
+    "unit": "degree",
+    "value": 37.305200965785076,
+    "assumptions": [
+      "Velocidad supersónica uniforme; medio homogéneo."
+    ],
+    "model": "Geometría de la envolvente: sin(mu)=1/M.",
+    "interpretation": "Mayor Mach estrecha el cono; el ángulo de un choque finito puede ser distinto.",
+    "independent": "Calcule seno del ángulo en radianes y recupere 1/M.",
+    "limitations": "No confundir Mach con ángulo de choque oblicuo."
+  },
+  {
+    "key": "P08",
+    "ch": 6,
+    "title": "Cuerda a partir de Reynolds",
+    "prompt": "Dimensione la cuerda del modelo de túnel a partir del Reynolds exigido.",
+    "given": [
+      {
+        "symbol": "Re",
+        "value": 2700000.0,
+        "unit": "dimensionless",
+        "meaning": "Reynolds"
+      },
+      {
+        "symbol": "mu",
+        "value": 1.76e-05,
+        "unit": "Pa*s",
+        "meaning": "Viscosidad"
+      },
+      {
+        "symbol": "rho",
+        "value": 1.12,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      },
+      {
+        "symbol": "V",
+        "value": 28,
+        "unit": "m/s",
+        "meaning": "Velocidad"
+      }
+    ],
+    "expression": "Re*mu/(rho*V)",
+    "numeric": "(2700000)*(1.76e-05)/((1.12)*(28))",
+    "latex": "\\frac{Re \\mu}{V \\rho}",
+    "unit": "m",
+    "value": 1.5153061224489794,
+    "assumptions": [
+      "Flujo exterior caracterizado con cuerda y propiedades uniformes."
+    ],
+    "model": "Re=rho V c/mu.",
+    "interpretation": "Una cuerda mayor permite mantener Re con menor velocidad.",
+    "independent": "Reconstruya Re con la cuerda obtenida y pruebe que duplicar V divide c por dos.",
+    "limitations": "Igualar Re no iguala Mach, rugosidad o turbulencia de entrada."
+  },
+  {
+    "key": "P09",
+    "ch": 7,
+    "title": "Continuidad compresible",
+    "prompt": "En un conducto entran aire de 1.15 kg/m3 a 130 m/s por 0.42 m2 y salen a 210 m/s por 0.31 m2. Halle rho de salida.",
+    "given": [
+      {
+        "symbol": "rho1",
+        "value": 1.15,
+        "unit": "kg/m^3",
+        "meaning": "Densidad entrada"
+      },
+      {
+        "symbol": "A1",
+        "value": 0.42,
+        "unit": "m^2",
+        "meaning": "Área entrada"
+      },
+      {
+        "symbol": "V1",
+        "value": 130,
+        "unit": "m/s",
+        "meaning": "Velocidad entrada"
+      },
+      {
+        "symbol": "A2",
+        "value": 0.31,
+        "unit": "m^2",
+        "meaning": "Área salida"
+      },
+      {
+        "symbol": "V2",
+        "value": 210,
+        "unit": "m/s",
+        "meaning": "Velocidad salida"
+      }
+    ],
+    "expression": "rho1*A1*V1/(A2*V2)",
+    "numeric": "(1.15)*(0.42)*(130)/((0.31)*(210))",
+    "latex": "\\frac{A_{1} V_{1} \\rho_{1}}{A_{2} V_{2}}",
+    "unit": "kg/m^3",
+    "value": 0.9645161290322579,
+    "assumptions": [
+      "Estacionario, sin fugas; valores uniformes de sección."
+    ],
+    "model": "Balance integral de masa.",
+    "interpretation": "La densidad cambia: A V no se conserva por sí solo.",
+    "independent": "Compare los dos caudales másicos rho A V; este cierre no fija presión ni temperatura.",
+    "limitations": "Continuidad no determina si el conducto es adiabático o isentrópico."
+  },
+  {
+    "key": "P10",
+    "ch": 7,
+    "title": "Aceleración por caída de presión",
+    "prompt": "En una corriente de baja velocidad, p1-p2=420 Pa y V1=24 m/s. Halle V2 a rho=1.18 kg/m3.",
+    "given": [
+      {
+        "symbol": "V1",
+        "value": 24,
+        "unit": "m/s",
+        "meaning": "Velocidad inicial"
+      },
+      {
+        "symbol": "dp",
+        "value": 420,
+        "unit": "Pa",
+        "meaning": "Caída presión"
+      },
+      {
+        "symbol": "rho",
+        "value": 1.18,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      }
+    ],
+    "expression": "sqrt(V1**2+2*dp/rho)",
+    "numeric": "sqrt((24)**2+2*(420)/(1.18))",
+    "latex": "\\sqrt{V_{1}^{2} + \\frac{2 dp}{\\rho}}",
+    "unit": "m/s",
+    "value": 35.88682776144558,
+    "assumptions": [
+      "Estacionario, incompresible, sin viscosidad relevante en la línea seguida.",
+      "Misma cota; sin máquinas ni pérdidas."
+    ],
+    "model": "Integrar Euler a lo largo de la corriente.",
+    "interpretation": "Menor presión estática acompaña mayor energía cinética específica.",
+    "independent": "Compruebe la diferencia de energías cinéticas rho(V2²−V1²)/2=dp y evalúe Mach.",
+    "limitations": "No trasladar la igualdad a un conducto real con pérdidas sin añadirlas."
+  },
+  {
+    "key": "P11",
+    "ch": 7,
+    "title": "Pitot de baja velocidad",
+    "prompt": "Un Pitot mide presión de impacto de 760 Pa en aire de densidad 1.19 kg/m3. Estime TAS y juzgue la aproximación.",
+    "given": [
+      {
+        "symbol": "qc",
+        "value": 760,
+        "unit": "Pa",
+        "meaning": "Presión de impacto"
+      },
+      {
+        "symbol": "rho",
+        "value": 1.19,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      }
+    ],
+    "expression": "sqrt(2*qc/rho)",
+    "numeric": "sqrt(2*(760)/(1.19))",
+    "latex": "\\sqrt{2} \\sqrt{\\frac{qc}{\\rho}}",
+    "unit": "m/s",
+    "value": 35.73948690691779,
+    "assumptions": [
+      "Flujo subsónico de Mach pequeño; tomas alineadas y calibradas."
+    ],
+    "model": "pt-p=q bajo aproximación incompresible.",
+    "interpretation": "La raíz cuadrada impide que doble presión implique doble velocidad.",
+    "independent": "Calcule q del resultado y compare con una inversión compresible si se conoce p y T.",
+    "limitations": "No se puede verificar Mach sólo con rho y qc sin datos térmicos adicionales."
+  },
+  {
+    "key": "P12",
+    "ch": 8,
+    "title": "Pitot subsónico compresible",
+    "prompt": "Con p=47 kPa y pt=65 kPa, determine el Mach utilizando la relación isentrópica.",
+    "given": [
+      {
+        "symbol": "pt",
+        "value": 65000,
+        "unit": "Pa",
+        "meaning": "Presión total"
+      },
+      {
+        "symbol": "p",
+        "value": 47000,
+        "unit": "Pa",
+        "meaning": "Presión estática"
+      },
+      {
+        "symbol": "gamma",
+        "value": 1.4,
+        "unit": "dimensionless",
+        "meaning": "Razón calores"
+      }
+    ],
+    "expression": "sqrt(2/(gamma-1)*((pt/p)**((gamma-1)/gamma)-1))",
+    "numeric": "sqrt(2/((1.4)-1)*(((65000)/(47000))**(((1.4)-1)/(1.4))-1))",
+    "latex": "\\sqrt{2} \\sqrt{\\frac{\\left(\\frac{pt}{p}\\right)^{\\frac{\\gamma - 1}{\\gamma}} - 1}{\\gamma - 1}}",
+    "unit": "dimensionless",
+    "value": 0.6966585108355898,
+    "assumptions": [
+      "Subsónico, desaceleración isentrópica ideal hasta la toma."
+    ],
+    "model": "Relación entre presión total y estática del gas perfecto.",
+    "interpretation": "Se obtiene Mach sin conocer T; TAS sí exige temperatura.",
+    "independent": "Recalcule pt/p con el Mach encontrado y compruebe M<1.",
+    "limitations": "Supersónico exige pérdida de presión total a través del choque."
+  },
+  {
+    "key": "P13",
+    "ch": 3,
+    "title": "Carga útil de un globo",
+    "prompt": "Calcule la masa útil que deja un margen ascensional nulo para un globo de 380 m3, aire de 1.05 kg/m3, helio de 0.15 kg/m3 y estructura de 115 kg.",
+    "given": [
+      {
+        "symbol": "rhoair",
+        "value": 1.05,
+        "unit": "kg/m^3",
+        "meaning": "Densidad aire"
+      },
+      {
+        "symbol": "rhogas",
+        "value": 0.15,
+        "unit": "kg/m^3",
+        "meaning": "Densidad helio"
+      },
+      {
+        "symbol": "Vol",
+        "value": 380,
+        "unit": "m^3",
+        "meaning": "Volumen"
+      },
+      {
+        "symbol": "ms",
+        "value": 115,
+        "unit": "kg",
+        "meaning": "Masa estructura"
+      }
+    ],
+    "expression": "(rhoair-rhogas)*Vol-ms",
+    "numeric": "((1.05)-(0.15))*(380)-(115)",
+    "latex": "Vol \\left(rhoair - rhogas\\right) - ms",
+    "unit": "kg",
+    "value": 227.00000000000003,
+    "assumptions": [
+      "Volumen y densidades dados en condiciones de equilibrio.",
+      "Masa del gas contabilizada por separado."
+    ],
+    "model": "Arquímedes y equilibrio de fuerzas.",
+    "interpretation": "El margen es masa transportable, no una fuerza.",
+    "independent": "Sume estructura, carga y helio y compare con la masa de aire desplazada.",
+    "limitations": "No incluye aceleración, venteo, expansión límite o masa de equipos omitidos."
+  },
+  {
+    "key": "P14",
+    "ch": 10,
+    "title": "Superficie de un ala trapezoidal",
+    "prompt": "Calcule la superficie alar para b=13.5 m, cr=2.4 m y ct/cr=0.48.",
+    "given": [
+      {
+        "symbol": "b",
+        "value": 13.5,
+        "unit": "m",
+        "meaning": "Envergadura"
+      },
+      {
+        "symbol": "cr",
+        "value": 2.4,
+        "unit": "m",
+        "meaning": "Cuerda raíz"
+      },
+      {
+        "symbol": "lam",
+        "value": 0.48,
+        "unit": "dimensionless",
+        "meaning": "Estrechamiento"
+      }
+    ],
+    "expression": "b*cr*(1+lam)/2",
+    "numeric": "(13.5)*(2.4)*(1+(0.48))/2",
+    "latex": "\\frac{b cr \\left(lam + 1\\right)}{2}",
+    "unit": "m^2",
+    "value": 23.976,
+    "assumptions": [
+      "Planta trapezoidal simétrica; superficie de referencia completa."
+    ],
+    "model": "Área de dos trapecios semialares.",
+    "interpretation": "La superficie no es b multiplicado por cuerda de raíz.",
+    "independent": "Integre una cuerda que varía linealmente con la coordenada transversal; el área debe coincidir.",
+    "limitations": "No representa superficie mojada ni planta elíptica."
+  },
+  {
+    "key": "P15",
+    "ch": 10,
+    "title": "Cuerda aerodinámica media",
+    "prompt": "Halle la CAM del ala anterior.",
+    "given": [
+      {
+        "symbol": "cr",
+        "value": 2.4,
+        "unit": "m",
+        "meaning": "Cuerda raíz"
+      },
+      {
+        "symbol": "lam",
+        "value": 0.48,
+        "unit": "dimensionless",
+        "meaning": "Estrechamiento"
+      }
+    ],
+    "expression": "2*cr/3*(1+lam+lam**2)/(1+lam)",
+    "numeric": "2*(2.4)/3*(1+(0.48)+(0.48)**2)/(1+(0.48))",
+    "latex": "\\frac{2 cr \\left(lam^{2} + lam + 1\\right)}{3 \\left(lam + 1\\right)}",
+    "unit": "m",
+    "value": 1.849081081081081,
+    "assumptions": [
+      "Planta trapezoidal, definición CAM=(1/S) integral c² dy."
+    ],
+    "model": "Integración geométrica de c² sobre envergadura.",
+    "interpretation": "La CAM difiere de S/b cuando la cuerda cambia.",
+    "independent": "En el límite lambda=1 se recupera cr; con lambda=0 se obtiene 2cr/3.",
+    "limitations": "La posición longitudinal de CAM exige geometría de flecha."
+  },
+  {
+    "key": "P16",
+    "ch": 10,
+    "title": "Pendiente del ala finita",
+    "prompt": "Un perfil tiene a0=5.9 rad-1. Calcule la pendiente del ala de AR=8.2 y ei=0.91.",
+    "given": [
+      {
+        "symbol": "a0",
+        "value": 5.9,
+        "unit": "dimensionless",
+        "meaning": "Pendiente perfil por radián"
+      },
+      {
+        "symbol": "ei",
+        "value": 0.91,
+        "unit": "dimensionless",
+        "meaning": "Eficiencia envergadura"
+      },
+      {
+        "symbol": "AR",
+        "value": 8.2,
+        "unit": "dimensionless",
+        "meaning": "Alargamiento"
+      }
+    ],
+    "expression": "a0/(1+a0/(pi*ei*AR))",
+    "numeric": "(5.9)/(1+(5.9)/(pi*(0.91)*(8.2)))",
+    "latex": "\\frac{a_{0}}{1 + \\frac{a_{0}}{\\pi AR ei}}",
+    "unit": "dimensionless",
+    "value": 4.713668786820929,
+    "assumptions": [
+      "Teoría lineal de ala finita; sin pérdida, ala poco barrida."
+    ],
+    "model": "Incluir ángulo inducido CL/(pi ei AR).",
+    "interpretation": "La pendiente tridimensional es menor que a0.",
+    "independent": "Sustituya CL=a(alpha-alpha0) en alpha efectiva; al AR infinito se recupera a0.",
+    "limitations": "La pendiente se interpreta por radián, no por grado; no corrección transónica."
+  },
+  {
+    "key": "P17",
+    "ch": 10,
+    "title": "Oswald con resistencia de perfil cuadrática",
+    "prompt": "Calcule eO si ei=0.92, AR=9 y kperfil=0.008.",
+    "given": [
+      {
+        "symbol": "ei",
+        "value": 0.92,
+        "unit": "dimensionless",
+        "meaning": "Eficiencia envergadura"
+      },
+      {
+        "symbol": "AR",
+        "value": 9,
+        "unit": "dimensionless",
+        "meaning": "Alargamiento"
+      },
+      {
+        "symbol": "kp",
+        "value": 0.008,
+        "unit": "dimensionless",
+        "meaning": "Cuadrático de perfil"
+      }
+    ],
+    "expression": "1/(1/ei+pi*AR*kp)",
+    "numeric": "1/(1/(0.92)+pi*(9)*(0.008))",
+    "latex": "\\frac{1}{\\pi AR kp + \\frac{1}{ei}}",
+    "unit": "dimensionless",
+    "value": 0.7615269326828662,
+    "assumptions": [
+      "CD=CD0+[1/(pi ei AR)+kp] CL²."
+    ],
+    "model": "Igualar coeficiente K total con 1/(pi eO AR).",
+    "interpretation": "eO es menor que ei en este modelo con kp positivo.",
+    "independent": "Reconstruya K por ambos métodos y pruebe el límite kp→0.",
+    "limitations": "eO es parámetro de ajuste, no distribución de carga pura."
+  },
+  {
+    "key": "P18",
+    "ch": 11,
+    "title": "Sustentación de equilibrio",
+    "prompt": "Calcule CL para W=48 kN, S=24 m2, rho=0.85 kg/m3 y TAS=85 m/s.",
+    "given": [
+      {
+        "symbol": "W",
+        "value": 48000,
+        "unit": "N",
+        "meaning": "Peso"
+      },
+      {
+        "symbol": "rho",
+        "value": 0.85,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      },
+      {
+        "symbol": "V",
+        "value": 85,
+        "unit": "m/s",
+        "meaning": "TAS"
+      },
+      {
+        "symbol": "S",
+        "value": 24,
+        "unit": "m^2",
+        "meaning": "Superficie"
+      }
+    ],
+    "expression": "2*W/(rho*V**2*S)",
+    "numeric": "2*(48000)/((0.85)*(85)**2*(24))",
+    "latex": "\\frac{2 W}{S V^{2} \\rho}",
+    "unit": "dimensionless",
+    "value": 0.6513331976389172,
+    "assumptions": [
+      "Vuelo horizontal rectilíneo, empuje horizontal y sin aceleración."
+    ],
+    "model": "Equilibrio L=W y definición de CL de aeronave.",
+    "interpretation": "CL aumenta al disminuir velocidad; necesita margen frente a CLmax.",
+    "independent": "Reconstruya L=qSCL y compruebe que las fuerzas verticales se equilibran.",
+    "limitations": "No introducir pendiente de perfil como si fuera del avión completo."
+  },
+  {
+    "key": "P19",
+    "ch": 11,
+    "title": "Empuje necesario en crucero",
+    "prompt": "Halle T necesario con los datos de P18, CD0=0.027 y K=0.049.",
+    "given": [
+      {
+        "symbol": "W",
+        "value": 48000,
+        "unit": "N",
+        "meaning": "Peso"
+      },
+      {
+        "symbol": "rho",
+        "value": 0.85,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      },
+      {
+        "symbol": "V",
+        "value": 85,
+        "unit": "m/s",
+        "meaning": "TAS"
+      },
+      {
+        "symbol": "S",
+        "value": 24,
+        "unit": "m^2",
+        "meaning": "Superficie"
+      },
+      {
+        "symbol": "CD0",
+        "value": 0.027,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente parásito"
+      },
+      {
+        "symbol": "K",
+        "value": 0.049,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente cuadrático"
+      }
+    ],
+    "expression": "rho*V**2*S*CD0/2+2*K*W**2/(rho*V**2*S)",
+    "numeric": "(0.85)*(85)**2*(24)*(0.027)/2+2*(0.049)*(48000)**2/((0.85)*(85)**2*(24))",
+    "latex": "\\frac{CD_{0} S V^{2} \\rho}{2} + \\frac{2 K W^{2}}{S V^{2} \\rho}",
+    "unit": "N",
+    "value": 3521.700680846733,
+    "assumptions": [
+      "Vuelo horizontal uniforme; polar válida en el estado considerado."
+    ],
+    "model": "T=D=qSCD y CL=W/(qS).",
+    "interpretation": "El motor debe proporcionar ese empuje disponible si el crucero se mantiene.",
+    "independent": "Calcule por otra ruta CL, CD y qSCD y compare con la forma A V²+B/V².",
+    "limitations": "No es potencia del eje ni empuje máximo del motor."
+  },
+  {
+    "key": "P20",
+    "ch": 11,
+    "title": "Velocidad de mínima resistencia",
+    "prompt": "Halle la TAS de mínima resistencia para el modelo de P19.",
+    "given": [
+      {
+        "symbol": "W",
+        "value": 48000,
+        "unit": "N",
+        "meaning": "Peso"
+      },
+      {
+        "symbol": "rho",
+        "value": 0.85,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      },
+      {
+        "symbol": "S",
+        "value": 24,
+        "unit": "m^2",
+        "meaning": "Superficie"
+      },
+      {
+        "symbol": "CD0",
+        "value": 0.027,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente parásito"
+      },
+      {
+        "symbol": "K",
+        "value": 0.049,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente cuadrático"
+      }
+    ],
+    "expression": "sqrt(2*W/(rho*S))*(K/CD0)**(1/4)",
+    "numeric": "sqrt(2*(48000)/((0.85)*(24)))*((0.049)/(0.027))**(1/4)",
+    "latex": "\\sqrt{2} \\sqrt[4]{\\frac{K}{CD_{0}}} \\sqrt{\\frac{W}{S \\rho}}",
+    "unit": "m/s",
+    "value": 79.62118039549753,
+    "assumptions": [
+      "Modelo parabólico; parámetros constantes, vuelo nivelado."
+    ],
+    "model": "Derivar D=A V²+B/V² y anular dD/dV.",
+    "interpretation": "Equilibra resistencia parásita y término cuadrático total.",
+    "independent": "Minimice D numéricamente y contraste con la expresión cerrada.",
+    "limitations": "La velocidad óptima sólo es accesible si no viola pérdida, Mach o límites estructurales."
+  },
+  {
+    "key": "P21",
+    "ch": 11,
+    "title": "Velocidad de mínima potencia necesaria",
+    "prompt": "Calcule la TAS de mínima potencia aerodinámica para el mismo modelo.",
+    "given": [
+      {
+        "symbol": "W",
+        "value": 48000,
+        "unit": "N",
+        "meaning": "Peso"
+      },
+      {
+        "symbol": "rho",
+        "value": 0.85,
+        "unit": "kg/m^3",
+        "meaning": "Densidad"
+      },
+      {
+        "symbol": "S",
+        "value": 24,
+        "unit": "m^2",
+        "meaning": "Superficie"
+      },
+      {
+        "symbol": "CD0",
+        "value": 0.027,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente parásito"
+      },
+      {
+        "symbol": "K",
+        "value": 0.049,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente cuadrático"
+      }
+    ],
+    "expression": "sqrt(2*W/(rho*S))*(K/(3*CD0))**(1/4)",
+    "numeric": "sqrt(2*(48000)/((0.85)*(24)))*((0.049)/(3*(0.027)))**(1/4)",
+    "latex": "\\frac{\\sqrt{2} \\cdot 3^{\\frac{3}{4}} \\sqrt[4]{\\frac{K}{CD_{0}}} \\sqrt{\\frac{W}{S \\rho}}}{3}",
+    "unit": "m/s",
+    "value": 60.49901419820201,
+    "assumptions": [
+      "Vuelo nivelado; CD0 y K constantes."
+    ],
+    "model": "Derivar Pn=A V³+B/V.",
+    "interpretation": "Es menor que la velocidad de mínima resistencia por un factor 3^(-1/4).",
+    "independent": "Evalúe el signo de dPn/dV a ambos lados; compare su relación con P20.",
+    "limitations": "Autonomía de hélice exige además modelo de consumo y rendimiento propulsivo."
+  },
+  {
+    "key": "P22",
+    "ch": 11,
+    "title": "Máxima eficiencia",
+    "prompt": "Calcule la eficiencia aerodinámica máxima para CD0=0.027 y K=0.049.",
+    "given": [
+      {
+        "symbol": "CD0",
+        "value": 0.027,
+        "unit": "dimensionless",
+        "meaning": "Coeficiente parásito"
+      },
+      {
+        "symbol": "K",
+        "value": 0.049,
+        "unit": "dimensionless",
+        "meaning": "Cuadrático total"
+      }
+    ],
+    "expression": "1/(2*sqrt(CD0*K))",
+    "numeric": "1/(2*sqrt((0.027)*(0.049)))",
+    "latex": "\\frac{1}{2 \\sqrt{CD_{0} K}}",
+    "unit": "dimensionless",
+    "value": 13.746434980705375,
+    "assumptions": [
+      "Polar parabólica; CL positivo."
+    ],
+    "model": "Derivar CL/(CD0+K CL²).",
+    "interpretation": "La eficiencia no depende directamente del peso si la polar no cambia.",
+    "independent": "Verifique que CD0=KCL² en CL=sqrt(CD0/K), y que la pendiente de L/D cambia de signo.",
+    "limitations": "No implica igualdad de resistencia inducida aislada y parásita con kp no nulo."
+  },
+  {
+    "key": "P23",
+    "ch": 11,
+    "title": "Ascenso estacionario",
+    "prompt": "Una aeronave de 42 kN vuela a 72 m/s, con T=5.2 kN y D=3.0 kN. Halle régimen de ascenso.",
+    "given": [
+      {
+        "symbol": "T",
+        "value": 5200,
+        "unit": "N",
+        "meaning": "Empuje disponible"
+      },
+      {
+        "symbol": "D",
+        "value": 3000,
+        "unit": "N",
+        "meaning": "Resistencia en el estado"
+      },
+      {
+        "symbol": "V",
+        "value": 72,
+        "unit": "m/s",
+        "meaning": "TAS"
+      },
+      {
+        "symbol": "W",
+        "value": 42000,
+        "unit": "N",
+        "meaning": "Peso"
+      }
+    ],
+    "expression": "(T-D)*V/W",
+    "numeric": "((5200)-(3000))*(72)/(42000)",
+    "latex": "\\frac{V \\left(- D + T\\right)}{W}",
+    "unit": "m/s",
+    "value": 3.7714285714285714,
+    "assumptions": [
+      "Ascenso rectilíneo uniforme, empuje alineado con trayectoria.",
+      "D es la resistencia del estado de ascenso, no una imposición de L=W."
+    ],
+    "model": "Balance tangencial T-D=W sin(gamma); ROC=V sin(gamma).",
+    "interpretation": "La potencia excedente se transforma en energía potencial por unidad de tiempo.",
+    "independent": "Compruebe W ROC=(T-D)V y que |T-D|/W<=1.",
+    "limitations": "Si cambia velocidad, parte de potencia modifica energía cinética."
+  },
+  {
+    "key": "P24",
+    "ch": 11,
+    "title": "Planeo sin viento",
+    "prompt": "Desde 2100 m sobre el destino, estime alcance horizontal con L/D=15.5.",
+    "given": [
+      {
+        "symbol": "height",
+        "value": 2100,
+        "unit": "m",
+        "meaning": "Altura disponible"
+      },
+      {
+        "symbol": "LD",
+        "value": 15.5,
+        "unit": "dimensionless",
+        "meaning": "Eficiencia"
+      }
+    ],
+    "expression": "height*LD",
+    "numeric": "(2100)*(15.5)",
+    "latex": "LD height",
+    "unit": "m",
+    "value": 32550.0,
+    "assumptions": [
+      "Planeo estabilizado en aire quieto; eficiencia constante; terreno plano."
+    ],
+    "model": "tan(gamma_desc)=D/L; distancia horizontal=h L/D.",
+    "interpretation": "El resultado es geométrico ideal, sin reserva ni maniobra de aproximación.",
+    "independent": "Dibuje triángulo trayectoria y recupere altura a partir de tan(gamma).",
+    "limitations": "Viento, virajes, hélice en molinete y configuración alteran el alcance."
+  },
+  {
+    "key": "P25",
+    "ch": 11,
+    "title": "Radio de giro coordinado",
+    "prompt": "Halle el radio de giro horizontal coordinado a 80 m/s e inclinación 30 grados.",
+    "given": [
+      {
+        "symbol": "V",
+        "value": 80,
+        "unit": "m/s",
+        "meaning": "TAS"
+      },
+      {
+        "symbol": "phi",
+        "value": 0.5235987755982988,
+        "unit": "dimensionless",
+        "meaning": "Inclinación en radianes"
+      },
+      {
+        "symbol": "g",
+        "value": 9.80665,
+        "unit": "m/s^2",
+        "meaning": "Gravedad"
+      }
+    ],
+    "expression": "V**2/(g*tan(phi))",
+    "numeric": "(80)**2/((9.80665)*tan((0.523598775598299)))",
+    "latex": "\\frac{V^{2}}{g \\tan{\\left(\\phi \\right)}}",
+    "unit": "m",
+    "value": 1130.3681857148788,
+    "assumptions": [
+      "Giro horizontal estacionario, sin resbalamiento; viento no altera radio relativo al aire."
+    ],
+    "model": "Lcos(phi)=W; Lsin(phi)=mV²/r.",
+    "interpretation": "La inclinación aumenta carga y velocidad de pérdida.",
+    "independent": "Compruebe aceleración V²/r=g tan(phi) y n=1/cos(phi).",
+    "limitations": "Trayectoria sobre suelo con viento puede no ser circular."
+  },
+  {
+    "key": "P26",
+    "ch": 12,
+    "title": "Margen estático",
+    "prompt": "Con punto neutro en 0.41 CAM y CG en 0.29 CAM, determine margen estático.",
+    "given": [
+      {
+        "symbol": "hn",
+        "value": 0.41,
+        "unit": "dimensionless",
+        "meaning": "Punto neutro relativo a CAM"
+      },
+      {
+        "symbol": "hcg",
+        "value": 0.29,
+        "unit": "dimensionless",
+        "meaning": "CG relativo a CAM"
+      }
+    ],
+    "expression": "hn-hcg",
+    "numeric": "(0.41)-(0.29)",
+    "latex": "- hcg + hn",
+    "unit": "dimensionless",
+    "value": 0.12,
+    "assumptions": [
+      "Configuración fija, mandos bloqueados; modelo longitudinal lineal."
+    ],
+    "model": "SM=(xNP-xCG)/CAM.",
+    "interpretation": "Margen positivo favorece estabilidad estática longitudinal.",
+    "independent": "Con CLa positivo, Cmα=-CLa SM es negativo.",
+    "limitations": "No establece amortiguamiento dinámico ni autoridad suficiente del timón."
+  },
+  {
+    "key": "P27",
+    "ch": 14,
+    "title": "Corrección de viento cruzado",
+    "prompt": "Con TAS 70 m/s y viento transversal de 12 m/s, halle la corrección angular para mantener derrota.",
+    "given": [
+      {
+        "symbol": "cross",
+        "value": 12,
+        "unit": "m/s",
+        "meaning": "Viento transversal"
+      },
+      {
+        "symbol": "V",
+        "value": 70,
+        "unit": "m/s",
+        "meaning": "TAS"
+      }
+    ],
+    "expression": "asin(cross/V)*180/pi",
+    "numeric": "asin((12)/(70))*180/pi",
+    "latex": "\\frac{180 \\operatorname{asin}{\\left(\\frac{cross}{V} \\right)}}{\\pi}",
+    "unit": "degree",
+    "value": 9.870889606139547,
+    "assumptions": [
+      "Viento estacionario, horizontal; deriva compensada exactamente."
+    ],
+    "model": "Anular componente transversal de Va+Vw.",
+    "interpretation": "El morro debe orientarse hacia el viento, con signo según el lado de procedencia.",
+    "independent": "Proyecte V sin(corrección) y recupere 12 m/s.",
+    "limitations": "Requiere |cross|<=V; sin viento longitudinal todavía no se conoce velocidad sobre suelo completa."
+  },
+  {
+    "key": "P28",
+    "ch": 15,
+    "title": "Velocidad orbital circular",
+    "prompt": "Calcule velocidad circular terrestre a radio 6971 km.",
+    "given": [
+      {
+        "symbol": "mu",
+        "value": 398600441800000.0,
+        "unit": "m^3/s^2",
+        "meaning": "Parámetro gravitatorio educativo"
+      },
+      {
+        "symbol": "r",
+        "value": 6971000,
+        "unit": "m",
+        "meaning": "Radio desde centro"
+      }
+    ],
+    "expression": "sqrt(mu/r)",
+    "numeric": "sqrt((398600441800000)/(6971000))",
+    "latex": "\\sqrt{\\frac{\\mu}{r}}",
+    "unit": "m/s",
+    "value": 7561.733136872838,
+    "assumptions": [
+      "Dos cuerpos; órbita circular; no atmósfera ni oblaticidad."
+    ],
+    "model": "Aceleración gravitatoria igual a centrípeta.",
+    "interpretation": "La velocidad depende del radio al centro, no sólo de la altura.",
+    "independent": "Verifique energía específica -mu/(2r) y periodo 2pi r/V.",
+    "limitations": "No confundir velocidad orbital con velocidad de escape."
+  },
+  {
+    "key": "P29",
+    "ch": 20,
+    "title": "Delta v ideal de una etapa",
+    "prompt": "Calcule el incremento ideal de velocidad con Isp=305 s y relación de masas 3.2.",
+    "given": [
+      {
+        "symbol": "Isp",
+        "value": 305,
+        "unit": "s",
+        "meaning": "Impulso específico"
+      },
+      {
+        "symbol": "g",
+        "value": 9.80665,
+        "unit": "m/s^2",
+        "meaning": "Gravedad convencional"
+      },
+      {
+        "symbol": "ratio",
+        "value": 3.2,
+        "unit": "dimensionless",
+        "meaning": "Masa inicial/final"
+      }
+    ],
+    "expression": " Isp*g*log(ratio)",
+    "numeric": " (305)*(9.80665)*log((3.2))",
+    "latex": "Isp g \\log{\\left(ratio \\right)}",
+    "unit": "m/s",
+    "value": 3479.0169311391683,
+    "assumptions": [
+      "Isp constante; etapa aislada; sin gravedad, resistencia o maniobras."
+    ],
+    "model": "Conservación del momento e integración de dm/m.",
+    "interpretation": "La relación de masas entra logarítmicamente; la masa final incluye estructura y carga.",
+    "independent": "Integre -c dm/m numéricamente y compare con el logaritmo.",
+    "limitations": "No es velocidad orbital alcanzada desde la superficie con pérdidas."
+  },
+  {
+    "key": "P30",
+    "ch": 21,
+    "title": "Potencia hidráulica",
+    "prompt": "Una bomba entrega 0.00075 m3/s con salto de 18 MPa y rendimiento 0.84. Halle potencia de entrada.",
+    "given": [
+      {
+        "symbol": "dp",
+        "value": 18000000.0,
+        "unit": "Pa",
+        "meaning": "Incremento presión"
+      },
+      {
+        "symbol": "Q",
+        "value": 0.00075,
+        "unit": "m^3/s",
+        "meaning": "Caudal"
+      },
+      {
+        "symbol": "eta",
+        "value": 0.84,
+        "unit": "dimensionless",
+        "meaning": "Rendimiento"
+      }
+    ],
+    "expression": "dp*Q/eta",
+    "numeric": "(18000000)*(0.00075)/(0.84)",
+    "latex": "\\frac{Q dp}{\\eta}",
+    "unit": "W",
+    "value": 16071.428571428572,
+    "assumptions": [
+      "Régimen estacionario; rendimiento global dado, 0<eta<=1."
+    ],
+    "model": "Potencia útil dp Q y definición eta=Pu/Pentrada.",
+    "interpretation": "Las pérdidas elevan la demanda sobre dpQ.",
+    "independent": "Calcule pérdida Pentrada-dpQ y compruebe que es positiva.",
+    "limitations": "No predice calentamiento sin balance térmico ni caudal de fugas."
+  },
+  {
+    "key": "P31",
+    "ch": 5,
+    "title": "Viento geostrófico y fuerza de Coriolis",
+    "prompt": "A latitud 42,6 grados, el gradiente horizontal de presión es 1,8 hPa cada 100 km y la densidad del aire 1,15 kg/m3. Halle la velocidad del viento geostrófico.",
+    "given": [
+      {
+        "symbol": "dpdn",
+        "value": 0.0018,
+        "unit": "Pa/m",
+        "meaning": "Gradiente horizontal de presión"
+      },
+      {
+        "symbol": "rho",
+        "value": 1.15,
+        "unit": "kg/m^3",
+        "meaning": "Densidad del aire"
+      },
+      {
+        "symbol": "omega",
+        "value": 7.2921159e-05,
+        "unit": "1/s",
+        "meaning": "Velocidad angular terrestre"
+      },
+      {
+        "symbol": "lat",
+        "value": 0.7435102613495844,
+        "unit": "dimensionless",
+        "meaning": "Latitud en radianes"
+      }
+    ],
+    "expression": "dpdn/(2*rho*omega*sin(lat))",
+    "numeric": "(0.0018)/(2*(1.15)*(7.2921159e-05)*sin((0.743510261349584)))",
+    "latex": "\\frac{dpdn}{2 \\omega \\rho \\sin{\\left(lat \\right)}}",
+    "unit": "m/s",
+    "value": 15.855575511818856,
+    "assumptions": [
+      "Flujo estacionario, horizontal, sin rozamiento y con isobaras rectas en latitudes medias."
+    ],
+    "model": "Equilibrio geostrófico entre gradiente de presión y aceleración de Coriolis: (1/rho) dp/dn = 2 omega Vg sin(phi).",
+    "interpretation": "A igual gradiente bárico, el viento geostrófico crece al disminuir la latitud o la densidad.",
+    "independent": "Calcule el parámetro de Coriolis f=2 omega sin(phi) y verifique que rho f Vg recupera el gradiente de presión.",
+    "limitations": "No válido en el ecuador ni en la capa límite superficial con rozamiento intenso."
+  },
+  {
+    "key": "P32",
+    "ch": 16,
+    "title": "Tensión normal máxima por flexión en un larguero",
+    "prompt": "Un larguero soporta un momento flector de 185 kN m con inercia de sección 2,60e-4 m4 y fibra más alejada a 0,14 m del eje neutro. Calcule la tensión normal máxima.",
+    "given": [
+      {
+        "symbol": "Mf",
+        "value": 185000,
+        "unit": "N*m",
+        "meaning": "Momento flector"
+      },
+      {
+        "symbol": "ymax",
+        "value": 0.14,
+        "unit": "m",
+        "meaning": "Distancia al eje neutro"
+      },
+      {
+        "symbol": "Iz",
+        "value": 0.00026,
+        "unit": "m^4",
+        "meaning": "Momento de inercia de la sección"
+      }
+    ],
+    "expression": "Mf*ymax/Iz",
+    "numeric": "(185000)*(0.14)/(0.00026)",
+    "latex": "\\frac{Mf ymax}{Iz}",
+    "unit": "Pa",
+    "value": 99615384.61538464,
+    "assumptions": [
+      "Viga esbelta elástica lineal, flexión pura respecto a eje principal de inercia y pequeñas deformaciones."
+    ],
+    "model": "Fórmula de Navier sigma = Mf y / Iz.",
+    "interpretation": "Aumentar el canto del larguero reduce la tensión cuadráticamente al crecer Iz.",
+    "independent": "Calcule el módulo resistente Wz=Iz/ymax y verifique que Mf/Wz reproduce sigma.",
+    "limitations": "No incluye concentración de tensiones en taladros ni pandeo local de alas del perfil."
+  },
+  {
+    "key": "P33",
+    "ch": 23,
+    "title": "Caída de tensión y pérdidas en barra eléctrica de 28 V",
+    "prompt": "Una fuente continua ideal de 28 V alimenta una carga resistiva de 0,65 ohm a través de un cableado de ida y retorno de 0,045 ohm. Halle la tensión real en bornes de la carga.",
+    "given": [
+      {
+        "symbol": "Vs",
+        "value": 28.0,
+        "unit": "V",
+        "meaning": "Tensión de fuente"
+      },
+      {
+        "symbol": "RL",
+        "value": 0.65,
+        "unit": "ohm",
+        "meaning": "Resistencia equivalente de carga"
+      },
+      {
+        "symbol": "Rc",
+        "value": 0.045,
+        "unit": "ohm",
+        "meaning": "Resistencia total de cableado"
+      }
+    ],
+    "expression": "Vs*RL/(RL+Rc)",
+    "numeric": "(28)*(0.65)/((0.65)+(0.045))",
+    "latex": "\\frac{RL Vs}{RL + Rc}",
+    "unit": "V",
+    "value": 26.18705035971223,
+    "assumptions": [
+      "Régimen estacionario de corriente continua; resistencias constantes con la temperatura."
+    ],
+    "model": "Divisor resistivo V_L = V_s R_L/(R_L+R_c) deducido de la ley de Ohm y Kirchhoff.",
+    "interpretation": "La resistencia del cable reduce la tensión efectiva en bornes y disipa potencia en calor.",
+    "independent": "Obtenga la corriente I=Vs/(RL+Rc) y compruebe el balance energético Vs I = I^2 RL + I^2 Rc.",
+    "limitations": "No modela cargas de potencia constante ni transitorios de conexión."
+  },
+  {
+    "key": "P34",
+    "ch": 18,
+    "title": "Rendimiento térmico ideal de un ciclo Otto",
+    "prompt": "Un motor alternativo aeronáutico de encendido provocado opera con relación de compresión volumétrica 8,5 y aire estándar con gamma igual a 1,4. Calcule su rendimiento térmico ideal.",
+    "given": [
+      {
+        "symbol": "rc",
+        "value": 8.5,
+        "unit": "dimensionless",
+        "meaning": "Relación de compresión volumétrica"
+      },
+      {
+        "symbol": "gamma",
+        "value": 1.4,
+        "unit": "dimensionless",
+        "meaning": "Razón de calores específicos"
+      }
+    ],
+    "expression": "1-rc**(1-gamma)",
+    "numeric": "1-(8.5)**(1-(1.4))",
+    "latex": "1 - rc^{1 - \\gamma}",
+    "unit": "dimensionless",
+    "value": 0.5751531234287551,
+    "assumptions": [
+      "Ciclo Otto aire-estándar: gas perfecto, compresión y expansión isentrópicas, aportes a volumen constante."
+    ],
+    "model": "Balance energético de ciclo cerrado: eta_Otto = 1 - r_c^(1-gamma).",
+    "interpretation": "Aumentar la relación de compresión mejora el rendimiento térmico, aunque el límite práctico lo impone la detonación.",
+    "independent": "Calcule las relaciones de temperatura en compresión y expansión y compruebe eta = 1 - (T4-T1)/(T3-T2).",
+    "limitations": "Sobrestima el rendimiento real al omitir pérdidas térmicas, bombeo y combustión finita."
+  },
+  {
+    "key": "P35",
+    "ch": 19,
+    "title": "Rendimiento térmico ideal de un ciclo Brayton",
+    "prompt": "Un turborreactor se modela mediante un ciclo Brayton aire-estándar con relación de compresión total de presiones igual a 18 y gamma igual a 1,4. Determine su rendimiento térmico ideal.",
+    "given": [
+      {
+        "symbol": "rp",
+        "value": 18.0,
+        "unit": "dimensionless",
+        "meaning": "Relación de presiones del compresor"
+      },
+      {
+        "symbol": "gamma",
+        "value": 1.4,
+        "unit": "dimensionless",
+        "meaning": "Razón de calores específicos"
+      }
+    ],
+    "expression": "1-rp**(-(gamma-1)/gamma)",
+    "numeric": "1-(18)**(-((1.4)-1)/(1.4))",
+    "latex": "1 - rp^{\\frac{1 - \\gamma}{\\gamma}}",
+    "unit": "dimensionless",
+    "value": 0.5621244328602374,
+    "assumptions": [
+      "Ciclo Brayton ideal cerrado equivalente: compresor y turbina isentrópicos, calentamiento isobárico, gas perfecto."
+    ],
+    "model": "eta_Brayton = 1 - r_p^(-(gamma-1)/gamma).",
+    "interpretation": "El rendimiento ideal crece con la relación de presiones, mientras que el trabajo específico óptimo depende también de la temperatura máxima de turbina.",
+    "independent": "Evalúe el cociente isentrópico T2/T1 = r_p^((gamma-1)/gamma) y verifique eta = 1 - T1/T2.",
+    "limitations": "No incluye irreversibilidades de compresor y turbina ni pérdidas de presión en cámara."
+  },
+  {
+    "key": "P36",
+    "ch": 13,
+    "title": "Componente de viento cruzado en pista OACI",
+    "prompt": "Una pista orientada al rumbo magnético 050 recibe un viento de 11,0 m/s con un ángulo de 40 grados respecto a su eje. Calcule la componente transversal de viento cruzado.",
+    "given": [
+      {
+        "symbol": "Vw",
+        "value": 11.0,
+        "unit": "m/s",
+        "meaning": "Intensidad del viento"
+      },
+      {
+        "symbol": "delta",
+        "value": 0.6981317007977318,
+        "unit": "dimensionless",
+        "meaning": "Ángulo entre viento y eje de pista en radianes"
+      }
+    ],
+    "expression": "Vw*sin(delta)",
+    "numeric": "(11)*sin((0.698131700797732))",
+    "latex": "Vw \\sin{\\left(\\delta \\right)}",
+    "unit": "m/s",
+    "value": 7.070663706551932,
+    "assumptions": [
+      "Viento estacionario uniforme en superficie; pista rectilínea."
+    ],
+    "model": "Descomposición ortogonal respecto al eje de pista: V_cruz = V_w sin(delta).",
+    "interpretation": "La componente transversal fija el criterio de orientación de pistas en el Anexo 14 de la OACI.",
+    "independent": "Calcule la componente longitudinal V_w cos(delta) y verifique V_cruz^2 + V_long^2 = V_w^2.",
+    "limitations": "No incorpora rachas ni cizalladura vertical en aproximación final."
+  },
+  {
+    "key": "P37",
+    "ch": 15,
+    "title": "Transferencia orbital de Hohmann",
+    "prompt": "Una nave en órbita circular terrestre de radio 6771 km realiza una transferencia de Hohmann a otra órbita circular coplanar de radio 13542 km. Calcule el incremento total de velocidad ideal.",
+    "given": [
+      {
+        "symbol": "mu",
+        "value": 398600441800000.0,
+        "unit": "m^3/s^2",
+        "meaning": "Parámetro gravitatorio terrestre"
+      },
+      {
+        "symbol": "r1",
+        "value": 6771000.0,
+        "unit": "m",
+        "meaning": "Radio orbital inicial"
+      },
+      {
+        "symbol": "r2",
+        "value": 13542000.0,
+        "unit": "m",
+        "meaning": "Radio orbital final"
+      }
+    ],
+    "expression": "(sqrt(mu*(2/r1-2/(r1+r2)))-sqrt(mu/r1))+(sqrt(mu/r2)-sqrt(mu*(2/r2-2/(r1+r2))))",
+    "numeric": "(sqrt((398600441800000)*(2/(6771000)-2/((6771000)+(13542000))))-sqrt((398600441800000)/(6771000)))+(sqrt((398600441800000)/(13542000))-sqrt((398600441800000)*(2/(13542000)-2/((6771000)+(13542000)))))",
+    "latex": "- \\sqrt{\\frac{\\mu}{r_{1}}} + \\sqrt{\\frac{\\mu}{r_{2}}} + \\sqrt{\\mu \\left(- \\frac{2}{r_{1} + r_{2}} + \\frac{2}{r_{1}}\\right)} - \\sqrt{\\mu \\left(- \\frac{2}{r_{1} + r_{2}} + \\frac{2}{r_{2}}\\right)}",
+    "unit": "m/s",
+    "value": 2182.524780239815,
+    "assumptions": [
+      "Problema de dos cuerpos, órbitas coplanares y dos impulsos instantáneos tangenciales."
+    ],
+    "model": "Ecuación vis-viva en perigeo y apogeo de la elipse de transferencia de semieje a=(r1+r2)/2.",
+    "interpretation": "Para órbitas circulares moderadamente separadas, la transferencia bitangencial de Hohmann minimiza el delta-v en dos impulsos.",
+    "independent": "Verifique la conservación del momento angular específico r1 vp = r2 va y sume ambos impulsos por separado.",
+    "limitations": "Ignora duración finita de encendido, perturbaciones J2 y cambios de inclinación."
+  }
+]

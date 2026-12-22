@@ -1176,7 +1176,7 @@
     "document": "manual.tex",
     "source": "books/estructuras-aeroespaciales/latex/manual.tex",
     "id": "src76",
-    "citation": "Review of Basic Torsion Theory \\(-\\) Handout 3, Structural Mechanics 16.20 (MIT). \\url{https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/a58ea050460c29f7389ff55e084521ed_ho3.pdf}",
+    "citation": "Review of Basic Torsion Theory \\(-\\) Handout 3, Structural Mechanics 16,20 (MIT). \\url{https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/a58ea050460c29f7389ff55e084521ed_ho3.pdf}",
     "urls": [
       "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/a58ea050460c29f7389ff55e084521ed_ho3.pdf"
     ],
@@ -1232,7 +1232,7 @@
     "document": "manual.tex",
     "source": "books/estructuras-aeroespaciales/latex/manual.tex",
     "id": "src80",
-    "citation": "MIT 16.21 \\(-\\) Concepts of Work and Energy. \\url{https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/266019e28442d3a53ee03227eef5d72e_unit7_notes.pdf}",
+    "citation": "MIT 16,21 \\(-\\) Concepts of Work and Energy. \\url{https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/266019e28442d3a53ee03227eef5d72e_unit7_notes.pdf}",
     "urls": [
       "https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/266019e28442d3a53ee03227eef5d72e_unit7_notes.pdf"
     ],
@@ -1246,7 +1246,7 @@
     "document": "manual.tex",
     "source": "books/estructuras-aeroespaciales/latex/manual.tex",
     "id": "src81",
-    "citation": "MIT 16.21 \\(-\\) Principle of Virtual Forces. \\url{https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/b0b7cf7007222223c5ef14b2d965798c_unit8_notes2.pdf}",
+    "citation": "MIT 16,21 \\(-\\) Principle of Virtual Forces. \\url{https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/b0b7cf7007222223c5ef14b2d965798c_unit8_notes2.pdf}",
     "urls": [
       "https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/b0b7cf7007222223c5ef14b2d965798c_unit8_notes2.pdf"
     ],
@@ -4090,7 +4090,7 @@
     "document": "manual.tex",
     "source": "books/mecanica-fluidos/latex/manual.tex",
     "id": "ref26-white",
-    "citation": "F. M. White, \\emph{Fluid Mechanics}, 7.\\ ed., McGraw--Hill, 2011. Secciones de contraste: 2, 3.5, 4.3, 4.10 y 6.4.",
+    "citation": "F. M. White, \\emph{Fluid Mechanics}, 7.\\ ed., McGraw--Hill, 2011. Secciones de contraste: 2, 3,5, 4,3, 4,10 y 6.4.",
     "urls": [],
     "risks": [
       "NO_PUBLIC_URL_LOCATED"
@@ -4944,7 +4944,7 @@
     "document": "turbomaquinas-ule-2026.tex",
     "source": "books/turbomaquinas/publication/turbomaquinas-ule-2026.tex",
     "id": "mit24",
-    "citation": "Martinez-Sanchez, M. \\emph{16.50 Introduction to Propulsion Systems}, Spring 2012, lecciones 24, 26, 27, 28, 29, 30 y 32. MIT OpenCourseWare. Notas del curso basadas en el trabajo docente de Jack L. Kerrebrock. Consultadas para contraste de principios y modelos; imágenes de terceros excluidas. \\url{https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/}. Licencia y condiciones: \\url{https://ocw.mit.edu/terms/}.",
+    "citation": "Martinez-Sanchez, M. \\emph{16,50 Introduction to Propulsion Systems}, Spring 2012, lecciones 24, 26, 27, 28, 29, 30 y 32. MIT OpenCourseWare. Notas del curso basadas en el trabajo docente de Jack L. Kerrebrock. Consultadas para contraste de principios y modelos; imágenes de terceros excluidas. \\url{https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/}. Licencia y condiciones: \\url{https://ocw.mit.edu/terms/}.",
     "urls": [
       "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/",
       "https://ocw.mit.edu/terms/"
@@ -5099,7 +5099,7 @@
     "document": "problemas-resueltos.tex",
     "source": "books/turbomaquinas/publication/problemas-resueltos.tex",
     "id": "mit24",
-    "citation": "Martinez-Sanchez, M. \\emph{16.50 Introduction to Propulsion Systems}, Spring 2012, lecciones 24, 26, 27, 28, 29, 30 y 32. MIT OpenCourseWare. Notas del curso basadas en el trabajo docente de Jack L. Kerrebrock. Consultadas para contraste de principios y modelos; imágenes de terceros excluidas. \\url{https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/}. Licencia y condiciones: \\url{https://ocw.mit.edu/terms/}.",
+    "citation": "Martinez-Sanchez, M. \\emph{16,50 Introduction to Propulsion Systems}, Spring 2012, lecciones 24, 26, 27, 28, 29, 30 y 32. MIT OpenCourseWare. Notas del curso basadas en el trabajo docente de Jack L. Kerrebrock. Consultadas para contraste de principios y modelos; imágenes de terceros excluidas. \\url{https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/}. Licencia y condiciones: \\url{https://ocw.mit.edu/terms/}.",
     "urls": [
       "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/",
       "https://ocw.mit.edu/terms/"

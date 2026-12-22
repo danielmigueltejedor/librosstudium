@@ -17,7 +17,7 @@ El diferencial proporciona una aproximación de primer orden. Para una velocidad
 \begin{equation}
 \frac{dV}{V}=\frac12\left(\frac{dW}{W}-\frac{d\rho}{\rho}-\frac{dS}{S}-\frac{dC_L}{C_L}\right).
 \end{equation}
-Si sólo cambia la densidad un pequeño porcentaje, la velocidad cambia aproximadamente la mitad de ese porcentaje con signo opuesto. Para cambios grandes debe usarse la relación exacta. Una reducción de densidad del 20\,\% produce un aumento exacto de velocidad $1/\sqrt{0.8}-1\approx11.8\,\%$, que no coincide exactamente con el 10\,\% lineal.
+Si sólo cambia la densidad un pequeño porcentaje, la velocidad cambia aproximadamente la mitad de ese porcentaje con signo opuesto. Para cambios grandes debe usarse la relación exacta. Una reducción de densidad del 20\,\% produce un aumento exacto de velocidad $1/\sqrt{0{,}8}-1\approx11.8\,\%$, que no coincide exactamente con el 10\,\% lineal.
 
 \section{Integración y constantes de referencia}
 Al integrar una ecuación diferencial se necesita una condición de contorno. La hidrostática $dp/dH=-gp/(RT)$ no determina una presión absoluta sin especificar $p_b$ en una base $H_b$. Una integración que omite esa constante puede conservar dimensiones y tener una forma matemática elegante, pero no resolver el problema.
@@ -50,7 +50,7 @@ u_f^2\approx\sum_i\left(\frac{\partial f}{\partial x_i}\right)^2u_{x_i}^2.
 \end{equation}
 Con correlaciones aparecen términos cruzados; no se deben descartar sin motivo. Esta relación propaga incertidumbres de entrada, pero no cuantifica automáticamente el error de modelo. Una polar simplificada puede dominar la incertidumbre aunque se conozcan la masa y velocidad con muchos decimales.
 
-En un Pitot incompresible, $V=\sqrt{2q_c/\rho}$ da $u_V/V\approx\frac12\sqrt{(u_{q_c}/q_c)^2+(u_\rho/\rho)^2}$ bajo independencia. Si $u_{q_c}/q_c=0.02$ y $u_\rho/\rho=0.01$, la incertidumbre relativa estimada es aproximadamente 1.12\,\%. Es una estimación metrológica condicionada a un modelo válido, no una garantía de exactitud de la instalación.
+En un Pitot incompresible, $V=\sqrt{2q_c/\rho}$ da $u_V/V\approx\frac12\sqrt{(u_{q_c}/q_c)^2+(u_\rho/\rho)^2}$ bajo independencia. Si $u_{q_c}/q_c=0{,}02$ y $u_\rho/\rho=0{,}01$, la incertidumbre relativa estimada es aproximadamente 1,12\,\%. Es una estimación metrológica condicionada a un modelo válido, no una garantía de exactitud de la instalación.
 
 \chapter{Notación y unidades}\label{ap:notacion}
 \begin{longtable}{p{.20\textwidth}p{.43\textwidth}p{.25\textwidth}}
@@ -77,9 +77,9 @@ $E,\sigma,\tau$ & Módulo de Young, tensión normal y cortante & Pa\\
 \end{longtable}
 La repetición de símbolos entre especialidades es inevitable. El contexto y las unidades deben resolverla. En particular, $a_o$ evita confundir semieje orbital con velocidad del sonido; $\mu_g$ evita confundir el parámetro gravitatorio con la viscosidad. Cada problema define sus propias letras antes de calcular.
 
-Para el aire seco estándar en las capas bajas se adoptan $g_0=\gzero\,\mathrm{m/s^2}$, $R_a=\Raire\,\mathrm{J/(kg\,K)}$, $\gamma=1.4$, $T_0=288.15\,\mathrm K$ y $p_0=101325\,\mathrm{Pa}$ \cite{ISA1976}. El valor de densidad base se calcula como $p_0/(R_aT_0)$; no se introduce una segunda constante redondeada en una cadena sensible. La constante $g_0$ es una aceleración convencional; la constante gravitatoria universal tiene otras dimensiones y otro significado.
+Para el aire seco estándar en las capas bajas se adoptan $g_0=\gzero\,\mathrm{m/s^2}$, $R_a=\Raire\,\mathrm{J/(kg\,K)}$, $\gamma=1{,}4$, $T_0=288{,}15\,\mathrm K$ y $p_0=101325\,\mathrm{Pa}$ \cite{ISA1976}. El valor de densidad base se calcula como $p_0/(R_aT_0)$; no se introduce una segunda constante redondeada en una cadena sensible. La constante $g_0$ es una aceleración convencional; la constante gravitatoria universal tiene otras dimensiones y otro significado.
 
-Conversiones útiles: $1\,\mathrm{ft}=0.3048\,\mathrm m$, $1\,\mathrm{NM}=1852\,\mathrm m$, $1\,\mathrm{kt}=1852/3600\,\mathrm{m/s}$, $1\,\mathrm{hPa}=100\,\mathrm{Pa}$. Un incremento de temperatura tiene el mismo valor numérico en kelvin y en grados Celsius; una temperatura absoluta de $15\,{}^\circ\mathrm C$ equivale a $288.15\,\mathrm K$. Los cocientes y potencias termodinámicos siempre emplean temperatura absoluta.
+Conversiones útiles: $1\,\mathrm{ft}=0{,}3048\,\mathrm m$, $1\,\mathrm{NM}=1852\,\mathrm m$, $1\,\mathrm{kt}=1852/3600\,\mathrm{m/s}$, $1\,\mathrm{hPa}=100\,\mathrm{Pa}$. Un incremento de temperatura tiene el mismo valor numérico en kelvin y en grados Celsius; una temperatura absoluta de $15\,{}^\circ\mathrm C$ equivale a $288{,}15\,\mathrm K$. Los cocientes y potencias termodinámicos siempre emplean temperatura absoluta.
 
 \chapter{Tabla de atmósfera estándar y procedimiento de uso}\label{ap:tablaISA}
 La tabla siguiente se calcula con las ecuaciones del capítulo~\ref{ch:04}. Su argumento es $H$ geopotencial. Las cifras mostradas son de consulta; los programas incluidos conservan más precisión interna. La viscosidad usa la correlación de Sutherland indicada en ese capítulo. No debe interpretarse como observación meteorológica ni como predicción para un día concreto.
@@ -146,9 +146,9 @@ Genere un conjunto de presiones de impacto a partir de varios Mach subsónicos y
 Una tabla de medidas debe contener número de ensayo, presión estática, presión total, temperatura, unidades, incertidumbres y método de obtención. La velocidad calculada no debe aparecer en la tabla de datos de entrada. Si se emplean valores sintéticos, indíquelo expresamente; no los presente como mediciones de laboratorio.
 
 \section{Práctica 3: polar, ajuste e identificabilidad}
-Trabaje con la polar sintética $C_D=0.024+0.047C_L^2$ y añada perturbaciones pequeñas cuya amplitud y semilla aleatoria se registren. Ajuste $C_D$ frente a $C_L^2$, examine residuos y calcule la eficiencia máxima. Repita limitando el intervalo de $C_L$ y compare la sensibilidad de los parámetros. Una recta bien ajustada no prueba que el modelo sea válido cerca de la pérdida o en transónico.
+Trabaje con la polar sintética $C_D=0{,}024+0.047C_L^2$ y añada perturbaciones pequeñas cuya amplitud y semilla aleatoria se registren. Ajuste $C_D$ frente a $C_L^2$, examine residuos y calcule la eficiencia máxima. Repita limitando el intervalo de $C_L$ y compare la sensibilidad de los parámetros. Una recta bien ajustada no prueba que el modelo sea válido cerca de la pérdida o en transónico.
 
-Después suponga $AR=8.5$. El ajuste permite estimar $e_O=1/(\pi ARK)$ si se acepta la representación parabólica. No identifica por separado $e_i$ y $k_p$: hay infinitas parejas compatibles con el mismo $K$. Muestre dos parejas y compruebe que generan la misma polar total. Para separarlas haría falta información adicional de distribución de sustentación, resistencia de perfil o un modelo más detallado. Este es un problema de identificabilidad, distinto de la precisión de la regresión.
+Después suponga $AR=8{,}5$. El ajuste permite estimar $e_O=1/(\pi ARK)$ si se acepta la representación parabólica. No identifica por separado $e_i$ y $k_p$: hay infinitas parejas compatibles con el mismo $K$. Muestre dos parejas y compruebe que generan la misma polar total. Para separarlas haría falta información adicional de distribución de sustentación, resistencia de perfil o un modelo más detallado. Este es un problema de identificabilidad, distinto de la precisión de la regresión.
 
 \section{Práctica 4: integración y fallo de una función}
 Dibuje una arquitectura funcional de suministro de combustible, alimentación eléctrica y actuación de un mando. Para cada interfaz especifique magnitud transmitida, unidad, condición normal y efecto de pérdida. Seleccione una función que pueda perderse por dos fallos de componentes y otra que se pierda por una causa común. Explique por qué duplicar componentes conectados a la misma fuente no garantiza independencia.

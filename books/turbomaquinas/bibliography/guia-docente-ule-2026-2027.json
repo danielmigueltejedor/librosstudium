@@ -1,0 +1,91 @@
+{
+  "schema": "studium-ule-guia-docente/v1",
+  "course": {
+    "code": "0710340",
+    "name": "Turbomáquinas",
+    "degree": "Graduado en Ingeniería Aeroespacial",
+    "institution": "Universidad de León",
+    "academic_year": "2026-2027",
+    "year": 4,
+    "semester": 1,
+    "credits_ects": 6,
+    "language": "CASTELLANO",
+    "modality": "Presencial"
+  },
+  "official_source": {
+    "api_url": "https://guiadocenteapi.unileon.es/syllabuses/downloadPdf/2026-2027/0710340",
+    "cvd": "6A37-4342-7454*6466-6E73",
+    "signed_utc": "2026-08-18T15:53:19Z",
+    "pages": 5,
+    "verified_from_downloaded_pdf": true
+  },
+  "methodologies": {
+    "lectures": {"contact": 28, "noncontact": 45, "total": 73},
+    "problem_sessions": {"contact": 20, "noncontact": 30, "total": 50},
+    "laboratory_practices": {"contact": 8, "noncontact": 15, "total": 23},
+    "presentations": {"contact": 0.5, "noncontact": 0, "total": 0.5},
+    "mixed_exams": {"contact": 2.5, "noncontact": 0, "total": 2.5},
+    "tutoring": {"contact": 1, "noncontact": 0, "total": 1},
+    "contact_total": 60,
+    "noncontact_total": 90,
+    "total_hours": 150
+  },
+  "assessment": {
+    "mixed_written_exams_weight": 0.70,
+    "projects_and_labs_weight": 0.30,
+    "projects_mandatory": true,
+    "projects_retained_in_second_call": true,
+    "minimum_grade_per_part_note": "La elaboración de la calificación final, ponderada entre los trabajos y las pruebas mixtas, podrá estar sujeta a la obtención de una calificación mínima en cada una de las partes."
+  },
+  "blocks": [
+    {
+      "id": "B1",
+      "title": "Bloque I: Principios básicos y análisis de turbomáquinas",
+      "topics": [
+        {"id": "T1.1", "title": "Generalidades"},
+        {"id": "T1.2", "title": "Teorema fundamental de las turbomáquinas"}
+      ],
+      "manual_chapters": [1, 2, 3],
+      "exam_ids": ["Simulacro A", "Simulacro C"]
+    },
+    {
+      "id": "B2",
+      "title": "Bloque II: Estudio bidimensional de turbinas axiales",
+      "topics": [
+        {"id": "T2.1", "title": "Turbinas de acción"},
+        {"id": "T2.2", "title": "Turbinas de reacción"}
+      ],
+      "manual_chapters": [4, 5, 6],
+      "exam_ids": ["Simulacro A", "Simulacro C", "Simulacro F"]
+    },
+    {
+      "id": "B3",
+      "title": "Bloque III: Estudio bidimensional de compresores axiales",
+      "topics": [
+        {"id": "T3.1", "title": "Triángulos de velocidad"},
+        {"id": "T3.2", "title": "El problema del arranque"}
+      ],
+      "manual_chapters": [7, 8, 9, 10],
+      "exam_ids": ["Simulacro A", "Simulacro B", "Simulacro D"]
+    },
+    {
+      "id": "B4",
+      "title": "Bloque IV: Estudio tridimensional de turbomáquinas axiales",
+      "topics": [
+        {"id": "T4.1", "title": "Equilibrio radial"},
+        {"id": "T4.2", "title": "Esfuerzos"}
+      ],
+      "manual_chapters": [11, 12, 13, 14],
+      "exam_ids": ["Simulacro A", "Simulacro B", "Simulacro E"]
+    },
+    {
+      "id": "B5",
+      "title": "Bloque V: Turbomáquinas radiales",
+      "topics": [
+        {"id": "T5.1", "title": "Compresores radiales"}
+      ],
+      "manual_chapters": [15, 16, 17],
+      "exam_ids": ["Simulacro B", "Simulacro F"]
+    }
+  ]
+}

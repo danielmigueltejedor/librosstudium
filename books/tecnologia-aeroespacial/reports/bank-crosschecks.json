@@ -358,5 +358,89 @@
     "dimensional_check": "VERIFICADO",
     "dimensions": "[mass] * [length] ** 2 / [time] ** 3",
     "units": "W"
+  },
+  {
+    "key": "P31",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 15.855575511818856,
+    "alternative_value": 15.855575511818854,
+    "relative_difference": 1.1203357696326707e-16,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "[length] / [time]",
+    "units": "m/s"
+  },
+  {
+    "key": "P32",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 99615384.61538464,
+    "alternative_value": 99615384.61538462,
+    "relative_difference": 1.495869463475054e-16,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "[mass] / [length] / [time] ** 2",
+    "units": "Pa"
+  },
+  {
+    "key": "P33",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 26.18705035971223,
+    "alternative_value": 26.18705035971223,
+    "relative_difference": 0.0,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "[mass] * [length] ** 2 / [time] ** 3 / [current]",
+    "units": "V"
+  },
+  {
+    "key": "P34",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 0.5751531234287551,
+    "alternative_value": 0.5751531234287552,
+    "relative_difference": 1.1102230246251565e-16,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "dimensionless",
+    "units": "dimensionless"
+  },
+  {
+    "key": "P35",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 0.5621244328602374,
+    "alternative_value": 0.5621244328602374,
+    "relative_difference": 0.0,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "dimensionless",
+    "units": "dimensionless"
+  },
+  {
+    "key": "P36",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 7.070663706551932,
+    "alternative_value": 7.070663706551934,
+    "relative_difference": 2.5122915091467495e-16,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "[length] / [time]",
+    "units": "m/s"
+  },
+  {
+    "key": "P37",
+    "calculation": "REPRODUCIDO",
+    "second_route": "VERIFICADO",
+    "scope": "Ruta matemática o balance alternativo bajo el mismo modelo; no certificación del modelo físico",
+    "value": 2182.524780239815,
+    "alternative_value": 2182.5247802398153,
+    "relative_difference": 2.0835839070587628e-16,
+    "dimensional_check": "VERIFICADO",
+    "dimensions": "[length] / [time]",
+    "units": "m/s"
   }
 ]

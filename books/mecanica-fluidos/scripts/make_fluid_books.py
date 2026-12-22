@@ -8,13 +8,15 @@ import sys
 sys.path.insert(0,str(ROOT.parents[1]/"scripts"))
 from solution_steps import numeric_steps
 
-# Twenty new parameter sets. Families are reused explicitly, never counted as
-# twenty additional independent physical models.
+# Thirty new parameter sets across six mock exams. Families are reused explicitly,
+# never counted as thirty additional independent physical models.
 SETS=[
  [(2,{'m':30,'k':.6,'v0':10,'t':4}),(10,{'a':.8,'x':.25,'y':.15}),(13,{'b':1,'L':1.8,'h0':.3,'theta':math.pi/4}),(17,{'R':.0012,'L':1,'Q':1.5e-6}),(46,{'px':.0012,'py':-.00048,'L':1.8e6})],
  [(3,{'m':.06,'b':.15,'t':.9}),(15,{'b':.45,'h':.22,'L':1,'rs':650}),(23,{'U':.15,'f':3,'y':.0008}),(25,{'Q':.015,'D':.035,'p':100000,'theta':math.pi/2}),(30,{'V':.8,'L':3,'D':.012})],
  [(7,{'F':4.2,'A':.14,'U':.5,'h':.0015}),(19,{'W':5000,'S':14,'cd0':.028,'K':.052}),(33,{'C':.004,'K':.008,'r1':.12,'r2':.24}),(34,{'At':1,'Ao':.0005,'h0':2.5,'h1':.8}),(37,{'a':1.5,'b':4,'p':1500})],
- [(5,{'m':3,'k':120,'b':6,'x0':.04,'t':1}),(45,{'T':.0002,'U':.0002,'L':.0012}),(27,{'V':24,'U':6,'A':.0008}),(42,{'U':.3,'t':.8,'y':.0012}),(48,{'dT':4,'L':.012})]
+ [(5,{'m':3,'k':120,'b':6,'x0':.04,'t':1}),(45,{'T':.0002,'U':.0002,'L':.0012}),(27,{'V':24,'U':6,'A':.0008}),(42,{'U':.3,'t':.8,'y':.0012}),(48,{'dT':4,'L':.012})],
+ [(4,{'Om':1.2,'vr':.20,'r0':.5,'t':.10}),(14,{'rw':1000,'rm':13600,'dh':.22}),(22,{'L':2.0,'A':.0008,'rho':1000,'eta0':.04}),(28,{'Lp':4.0,'Lm':.20,'Up':35,'nup':1.5e-5}),(40,{'h':.0012,'nu':8e-5,'rho':920,'theta':math.pi/4})],
+ [(11,{'Gm':4.0,'x0':.15,'y0':.03,'t':1.5}),(16,{'h':.005,'U':.4,'mu':.10,'G':120}),(26,{'a':.30,'rho':1.225,'U':12,'R':2.5}),(35,{'A1':.012,'A2':.0045,'Q':.024,'p1':75000}),(47,{'rho0':1000,'alpha':2.5e-5,'H':40,'xi':2.5})]
 ]
 def exams():
     bank=cases();out=[]
@@ -139,7 +141,7 @@ def shell(kind,subtitle,body):
 \renewcommand{\studiumvolumetype}{'''+kind+r'''}
 \hypersetup{pdftitle={Mecánica de Fluidos — '''+subtitle+r'''}}
 \begin{document}
-\studiumcover{MECÁNICA DE FLUIDOS}{'''+subtitle+'}{'+('PROBLEMAS RESUELTOS' if kind=='problemas' else 'SIMULACROS')+r'''}
+\studiumcover{MECÁNICA DE FLUIDOS}{'''+subtitle+'}{'+('PROBLEMAS RESUELTOS' if kind=='problemas' else 'SIMULACROS DE EXAMEN')+r'''}
 \frontmatter
 \studiumreadingguide
 '''+FRONT+body+r'''
@@ -184,13 +186,13 @@ def write():
 \input{../content/computational-workshops.tex}
 '''
     (ROOT/'latex/problemas.tex').write_text(shell('problemas','Problemas resueltos y talleres de cálculo',problem_intro))
-    enunciados=[r'''\noindent Cuatro simulacros originales de \textbf{150 minutos}, con cinco problemas de dos puntos cada uno. Tiempo y puntuación son propuestas de entrenamiento. Las veinte variantes reutilizan familias del banco con datos distintos. Las soluciones están reunidas en la segunda parte, para permitir trabajar sin verlas.
+    enunciados=[r'''\noindent Seis simulacros originales de \textbf{150 minutos}, con cinco problemas de dos puntos cada uno. Tiempo y puntuación son propuestas de entrenamiento. Las treinta variantes reutilizan familias del banco con datos distintos. Las soluciones están reunidas en la segunda parte, para permitir trabajar sin verlas.
 \tableofcontents
 \mainmatter
 \part{Enunciados}
 ''']
     for i,group in enumerate(exams(),1):
-        enunciados += [r'\chapter{Simulacro '+str(i)+'}',r'\objetivos{Resolver cinco situaciones de temas diferentes en 150 minutos. Reserva unos 25 minutos por problema y 25 minutos para comprobar.}',r'''Calculadora científica y una hoja de fórmulas propia permitidas. No se necesita ordenador. Cada problema vale 2 puntos: planteamiento e hipótesis, 0.5; ecuaciones y desarrollo, 0.75; resultados con unidades, 0.5; interpretación o comprobación, 0.25. Un error aritmético arrastrado se penaliza una sola vez si el procedimiento posterior es coherente.
+        enunciados += [r'\chapter{Simulacro '+str(i)+'}',r'\objetivos{Resolver cinco situaciones de temas diferentes en 150 minutos. Reserva unos 25 minutos por problema y 25 minutos para comprobar.}',r'''Calculadora científica y una hoja de fórmulas propia permitidas. No se necesita ordenador. Cada problema vale 2 puntos: planteamiento e hipótesis, 0{,}5; ecuaciones y desarrollo, 0{,}75; resultados con unidades, 0{,}5; interpretación o comprobación, 0{,}25. Un error aritmético arrastrado se penaliza una sola vez si el procedimiento posterior es coherente.
 ''']
         for j,p in enumerate(group,1):
             enunciados += [r'\par\medskip\noindent\begin{minipage}{\linewidth}',r'\section{Problema '+str(j)+r' · 2 puntos}',p['question'],table(p,local=True),r'\par\medskip\textbf{Condiciones del modelo.} '+p['hypotheses'],r'\par\textit{Entrega: ecuaciones justificadas, resultados con unidades y una comprobación física o matemática.}',r'\end{minipage}\par\medskip']
@@ -201,8 +203,8 @@ def write():
         enunciados += [worked(p,True) for p in group]
         enunciados.append(r'\studiumchaptercheck')
     (ROOT/'content/exam-papers-and-solutions.tex').write_text('\n\n'.join(enunciados)+'\n')
-    (ROOT/'latex/simulacros.tex').write_text(shell('simulacros','Cuatro simulacros originales y soluciones',r'\input{../content/exam-papers-and-solutions.tex}'))
+    (ROOT/'latex/simulacros.tex').write_text(shell('simulacros','Seis simulacros originales, soluciones razonadas y criterios de corrección',r'\input{../content/exam-papers-and-solutions.tex}'))
     out=dict(provenance='Original hypothetical educational data; derived models; no official exams',gravity_m_s2=9.81,problems=bank,exams=exams())
     (ROOT/'content/fluid-bank.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
-    print('48 worked cases and 20 exam variants rendered')
+    print('48 worked cases and 30 exam variants rendered')
 if __name__=='__main__':write()

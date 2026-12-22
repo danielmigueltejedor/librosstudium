@@ -1,0 +1,79 @@
+{
+  "schema": "studium-ule-guia-docente/v1",
+  "course": {
+    "code": "0710321",
+    "name": "Teoría de Estructuras",
+    "degree": "Graduado en Ingeniería Aeroespacial",
+    "institution": "Universidad de León",
+    "academic_year": "2026-2027",
+    "year": 3,
+    "semester": 1,
+    "credits_ects": 6,
+    "language": "CASTELLANO",
+    "modality": "Presencial",
+    "english_friendly": true
+  },
+  "official_source": {
+    "api_url": "https://guiadocenteapi.unileon.es/syllabuses/downloadPdf/2026-2027/0710321",
+    "cvd": "4A4D-5931-5568*414C-3969",
+    "signed_utc": "2026-08-18T15:46:29Z",
+    "pages": 6,
+    "verified_from_downloaded_pdf": true
+  },
+  "methodologies": {
+    "lectures": {"contact": 30, "noncontact": 45, "total": 75},
+    "problem_sessions": {"contact": 20, "noncontact": 30, "total": 50},
+    "mixed_exams": {"contact": 9, "noncontact": 13.5, "total": 22.5},
+    "tutoring": {"contact": 1, "noncontact": 1.5, "total": 2.5},
+    "contact_total": 60,
+    "noncontact_total": 90,
+    "total_hours": 150
+  },
+  "assessment": {
+    "final_exam_weight": 0.70,
+    "four_partial_exams_weight": 0.15,
+    "individual_assignments_weight": 0.15,
+    "final_exam_weight_without_assignments": 0.80,
+    "minimum_final_exam_out_of_10": 4.0,
+    "passing_final_grade_out_of_10": 5.0,
+    "semester_scores_retained_in_second_call": true
+  },
+  "blocks": [
+    {
+      "id": "B1",
+      "title": "Bloque I: Conceptos básicos",
+      "topics": [
+        {"id": "T1", "title": "Introducción (estructuras aeronáuticas, materiales, hipótesis básicas)"},
+        {"id": "T2", "title": "Tensión y deformación (conceptos y leyes de comportamiento)"},
+        {"id": "T3", "title": "Modelo monodimensional (secciones, equilibrio estático, elástico e interno)"}
+      ],
+      "manual_chapters": [1, 2, 3]
+    },
+    {
+      "id": "B2",
+      "title": "Bloque II: Tensiones y deformaciones en barras rectas",
+      "topics": [
+        {"id": "T4", "title": "Esfuerzo axil y momento flector (Navier, pared delgada, idealización, secciones mixtas, elástica)"},
+        {"id": "T5", "title": "Momento torsor (pared delgada cerrada unicelular y multicelular)"},
+        {"id": "T6", "title": "Esfuerzo cortante (flujo cortante, centro de cortadura, abiertas, cerradas uni/multicelulares, idealizadas)"}
+      ],
+      "manual_chapters": [4, 5, 6]
+    },
+    {
+      "id": "B3",
+      "title": "Bloque III: Teoremas energéticos",
+      "topics": [
+        {"id": "T7", "title": "Energía elástica de deformación (teoremas energéticos, trabajos virtuales, hiperestáticas)"}
+      ],
+      "manual_chapters": [7]
+    },
+    {
+      "id": "B4",
+      "title": "Bloque IV: Elasticidad",
+      "topics": [
+        {"id": "T8", "title": "Elasticidad tridimensional (tensores, equilibrio, compatibilidad, plastificación, tensión plana)"}
+      ],
+      "manual_chapters": [8]
+    }
+  ]
+}

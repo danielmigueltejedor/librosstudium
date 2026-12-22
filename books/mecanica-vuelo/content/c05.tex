@@ -71,7 +71,7 @@ porque $\vect\omega\cdot(\vect\omega\times I\vect\omega)=0$. Sin momento externo
 \caso{Ejemplo: producto de inercia no nulo}{Considérese
 \[
 I=\begin{bmatrix}8500&0&-620\\0&13000&0\\-620&0&17000\end{bmatrix}\SIu{kg\,m^2},\quad
-\vect\omega=(0.12,-0.08,0.15)\SIu{rad\,s^{-1}},
+\vect\omega=(0{,}12,-0{,}08,0{,}15)\SIu{rad\,s^{-1}},
 \]
 y $\vect M=(950,-500,340)\SIu{N\,m}$. Se calcula primero $\vect H=I\vect\omega$ y después $\dot{\vect\omega}=I^{-1}[\vect M-\vect\omega\times\vect H]$. Sustituir el resultado en la ecuación vectorial recupera los tres momentos con residuo menor que $10^{-10}\SIu{N\,m}$ en doble precisión. El residuo comprueba esta operación, no la correspondencia de esos parámetros con un avión real. El archivo reproducible conserva el vector numérico sin redondeo.
 \input{solutions/methods/manual-c05.tex}
@@ -119,4 +119,4 @@ Esta relación explica por qué un trim completo de viraje es distinto de equili
 
 \repaso{¿Permite la simetría geométrica imponer siempre $I_{xz}=0$?}{No. La simetría en $xz$ anula $I_{xy}$ e $I_{yz}$. Para anular $I_{xz}$ hay que elegir ejes principales en ese plano o disponer de una distribución de masa que lo haga cero.}
 \resumen{Los balances se derivan en un sistema inercial y se expresan en cuerpo mediante transporte. Los signos de los productos de inercia dependen de su definición integral. La reducción de punto material necesita hipótesis de trim y no sustituye el equilibrio de momentos.}
-\fuentes{How, MIT 16.333, lección 4, pp. 4--2 a 4--3. Esa fuente usa un elemento cruzado con otra notación; aquí se define explícitamente la integral y se rehace la expansión. JSBSim 1.3.3: FGAccelerations, FGPropagate y FGMassBalance como referencia de implementación, no como identidad del modelo terrestre simplificado.}
+\fuentes{How, MIT 16,333, lección 4, pp. 4--2 a 4--3. Esa fuente usa un elemento cruzado con otra notación; aquí se define explícitamente la integral y se rehace la expansión. JSBSim 1.3.3: FGAccelerations, FGPropagate y FGMassBalance como referencia de implementación, no como identidad del modelo terrestre simplificado.}

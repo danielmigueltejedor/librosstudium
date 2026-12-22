@@ -1,20 +1,20 @@
 {
   "status": "PASSED",
   "volumes": 21,
-  "pages": 2218,
+  "pages": 2634,
   "scope": "Every page: text bounds, empty pages, replacement glyphs, internal destinations, cover status; final LaTeX warnings. Does not establish scientific correctness or replace visual inspection.",
   "documents": [
     {
       "slug": "estructuras-aeroespaciales",
       "volume": "Manual",
       "file": "dist/studium/estructuras-aeroespaciales/estructuras-aeroespaciales-manual.pdf",
-      "pages": 278,
-      "sha256": "184cdb24967e6780fc9a851b87b2270dfa381f4ae204b084fd68f13010cf001f",
+      "pages": 305,
+      "sha256": "55517488b4405ee86167c495e4e4f778892b2beb75c0d8c0b5bd887febf9e405",
       "bookmarks": 50,
       "text_spans_by_size": [
         [
           9.9,
-          9667
+          10156
         ],
         [
           10.0,
@@ -27,13 +27,13 @@
       "slug": "estructuras-aeroespaciales",
       "volume": "105 problemas resueltos",
       "file": "dist/studium/estructuras-aeroespaciales/estructuras-aeroespaciales-problemas.pdf",
-      "pages": 163,
-      "sha256": "dd6ea05c6cfe00da9bf28529dbf7195b1c4fd48242851a4d6b59fcc0a6829e92",
+      "pages": 157,
+      "sha256": "d3c03a9edc13d06c0eb36b515704154a5986acbca9489a44a86534106d588054",
       "bookmarks": 117,
       "text_spans_by_size": [
         [
           9.9,
-          3510
+          4041
         ],
         [
           10.0,
@@ -44,15 +44,15 @@
     },
     {
       "slug": "estructuras-aeroespaciales",
-      "volume": "Cuatro simulacros de entrenamiento y soluciones",
+      "volume": "Seis simulacros de entrenamiento y soluciones",
       "file": "dist/studium/estructuras-aeroespaciales/estructuras-aeroespaciales-simulacros.pdf",
-      "pages": 51,
-      "sha256": "8fef80298c57f8ffac7c3453d5258addf28f510278cf3874e59af96eee36908e",
-      "bookmarks": 54,
+      "pages": 67,
+      "sha256": "84d79c61c080ac9c299ac4a501526988f9ae4744f33a5b44d5b68aa6f70f8bc0",
+      "bookmarks": 78,
       "text_spans_by_size": [
         [
           9.9,
-          1251
+          1763
         ],
         [
           10.0,
@@ -65,13 +65,13 @@
       "slug": "materiales-mantenimiento-motores",
       "volume": "Manual",
       "file": "dist/studium/materiales-mantenimiento-motores/materiales-mantenimiento-motores-manual.pdf",
-      "pages": 108,
-      "sha256": "b13b2f1c9533417bb2698546f25693c373b4f5cd768422991f1bf3e147fb4844",
-      "bookmarks": 272,
+      "pages": 140,
+      "sha256": "4a6a92b4dd8f6e3355eee57a4bf516eabdf687a3a8768756bba3931631b005b6",
+      "bookmarks": 330,
       "text_spans_by_size": [
         [
           9.9,
-          17072
+          21057
         ],
         [
           10.0,
@@ -96,17 +96,21 @@
       "slug": "materiales-mantenimiento-motores",
       "volume": "Problemas resueltos y casos académicos",
       "file": "dist/studium/materiales-mantenimiento-motores/materiales-mantenimiento-motores-problemas.pdf",
-      "pages": 39,
-      "sha256": "5b14f2fb15325b637c395f4146eeed890b4cab2de093066ca13c20873cd5ab9e",
-      "bookmarks": 60,
+      "pages": 54,
+      "sha256": "7943b0d14293ac641fb99515c6697118142c83b4e66fb4c77b9ad1d5f6bb97b0",
+      "bookmarks": 87,
       "text_spans_by_size": [
         [
           9.9,
-          3360
+          4041
+        ],
+        [
+          14.2,
+          63
         ],
         [
           10.0,
-          83
+          54
         ]
       ],
       "issues": []
@@ -115,13 +119,21 @@
       "slug": "materiales-mantenimiento-motores",
       "volume": "Simulacros y soluciones",
       "file": "dist/studium/materiales-mantenimiento-motores/materiales-mantenimiento-motores-simulacros.pdf",
-      "pages": 20,
-      "sha256": "17ed590491147bb35db722bb05eb29eacfee99de87a82017fe105a4721799ba2",
-      "bookmarks": 41,
+      "pages": 59,
+      "sha256": "963dd1e0261ca2865c73a77d20f80980805bc7f52d921a23ad877b1b41f472f1",
+      "bookmarks": 71,
       "text_spans_by_size": [
         [
           9.9,
-          1398
+          3063
+        ],
+        [
+          10.0,
+          445
+        ],
+        [
+          11.8,
+          81
         ]
       ],
       "issues": []
@@ -130,13 +142,13 @@
       "slug": "mecanica-fluidos",
       "volume": "Manual",
       "file": "dist/studium/mecanica-fluidos/mecanica-fluidos-manual.pdf",
-      "pages": 312,
-      "sha256": "2180d2e660a600646e35597db13ff8640b488edae695fa0cebadcc17852d1005",
-      "bookmarks": 136,
+      "pages": 357,
+      "sha256": "4190089f3b239909066f92b0e9f37ce65b2b948bc62381899ee3fd090ab35afb",
+      "bookmarks": 140,
       "text_spans_by_size": [
         [
           9.9,
-          19293
+          21699
         ],
         [
           10.0,
@@ -145,6 +157,10 @@
         [
           9.0,
           880
+        ],
+        [
+          14.2,
+          31
         ]
       ],
       "issues": []
@@ -153,13 +169,13 @@
       "slug": "mecanica-fluidos",
       "volume": "Problemas resueltos y talleres de cálculo",
       "file": "dist/studium/mecanica-fluidos/mecanica-fluidos-problemas.pdf",
-      "pages": 67,
-      "sha256": "664b562f408c07914cabe896d2a6549e27b68b63d72171ee323d8594a6cacbdc",
+      "pages": 128,
+      "sha256": "f7520d210675aba6e0a8651940096cd287e5c58196ffec30968ae7380e30ef56",
       "bookmarks": 99,
       "text_spans_by_size": [
         [
           9.9,
-          4712
+          4816
         ],
         [
           9.0,
@@ -176,13 +192,13 @@
       "slug": "mecanica-fluidos",
       "volume": "Simulacros originales y soluciones",
       "file": "dist/studium/mecanica-fluidos/mecanica-fluidos-simulacros.pdf",
-      "pages": 36,
-      "sha256": "c2fb90c4cab3e7e80f8e294fb3dde273f48e0f1ad713a6b70e9a13d009f0ed0d",
-      "bookmarks": 54,
+      "pages": 86,
+      "sha256": "bffcb4446e03d7136cec5755e6a75819f32b09af13407965fde6f2d246839438",
+      "bookmarks": 78,
       "text_spans_by_size": [
         [
           9.9,
-          2139
+          4036
         ],
         [
           10.0,
@@ -195,13 +211,13 @@
       "slug": "mecanica-vuelo",
       "volume": "Manual universitario",
       "file": "dist/studium/mecanica-vuelo/mecanica-vuelo-manual.pdf",
-      "pages": 144,
-      "sha256": "9b6869a3e4841c42c04d14c93f9a418840a5d6227c7f343dee23168594245fca",
+      "pages": 157,
+      "sha256": "2b7a4b01d57d7cd03d38b9a989223c40e77a2ba42bd3f4b0c0920c1d5fceb7f1",
       "bookmarks": 302,
       "text_spans_by_size": [
         [
           9.9,
-          9791
+          10134
         ],
         [
           8.5,
@@ -226,13 +242,13 @@
       "slug": "mecanica-vuelo",
       "volume": "Cuaderno de problemas",
       "file": "dist/studium/mecanica-vuelo/mecanica-vuelo-problemas.pdf",
-      "pages": 50,
-      "sha256": "6c1b3b7876217513e2959ab75f214fe01ea9224ce693f926a95ee9351465f4b3",
+      "pages": 64,
+      "sha256": "15dbc72724bfb65f5862c42cf11cf883fc6136a2cc6a167dd4c0353eeb759256",
       "bookmarks": 47,
       "text_spans_by_size": [
         [
           9.9,
-          925
+          1266
         ],
         [
           14.2,
@@ -245,13 +261,13 @@
       "slug": "mecanica-vuelo",
       "volume": "Simulacros y soluciones",
       "file": "dist/studium/mecanica-vuelo/mecanica-vuelo-simulacros.pdf",
-      "pages": 31,
-      "sha256": "b95323b3a308bf49d2464da050202e5c15fb5040d636a6dd8a2c926934aeffc9",
+      "pages": 40,
+      "sha256": "1b5cbdf430d61dff1c21ff244da91f51f6fdf9221f55bfbd9adb8290453402da",
       "bookmarks": 50,
       "text_spans_by_size": [
         [
           9.9,
-          221
+          416
         ]
       ],
       "issues": []
@@ -260,13 +276,13 @@
       "slug": "motores-cohete",
       "volume": "Manual",
       "file": "dist/studium/motores-cohete/motores-cohete-manual.pdf",
-      "pages": 160,
-      "sha256": "72b290879a6d6e9c7fa668f0aa6e0824531eecd4317db8a56aeb94547fd3ddf3",
+      "pages": 164,
+      "sha256": "6c4856a93dda0870bf63d2c001c8427c1c49ae427425f3a8f2feecee392b58f1",
       "bookmarks": 294,
       "text_spans_by_size": [
         [
           9.9,
-          19636
+          19899
         ],
         [
           10.0,
@@ -291,13 +307,13 @@
       "slug": "motores-cohete",
       "volume": "Problemas resueltos",
       "file": "dist/studium/motores-cohete/motores-cohete-problemas.pdf",
-      "pages": 35,
-      "sha256": "27d5b2080c4f2bb7f578e80423be9da18e92a8e53ee1bb92d56df617c42c42cd",
-      "bookmarks": 46,
+      "pages": 43,
+      "sha256": "958af1c2c16cc8a6854e7ef5b6e4bb210fb60d858bb63215630eda2312f9c9ba",
+      "bookmarks": 45,
       "text_spans_by_size": [
         [
           9.9,
-          1743
+          2195
         ]
       ],
       "issues": []
@@ -306,13 +322,17 @@
       "slug": "motores-cohete",
       "volume": "Simulacros",
       "file": "dist/studium/motores-cohete/motores-cohete-simulacros.pdf",
-      "pages": 25,
-      "sha256": "0ea1f5bfd419d2850640a759cd7e0b353f489de4ae85f5d198c372d5d7d8785c",
-      "bookmarks": 45,
+      "pages": 51,
+      "sha256": "bede52bdc4fe4ea92e91b1985f2bdbe94f7d33c0947edbc688edb61cf95fb78a",
+      "bookmarks": 83,
       "text_spans_by_size": [
         [
           9.9,
-          1453
+          1948
+        ],
+        [
+          14.2,
+          60
         ]
       ],
       "issues": []
@@ -321,13 +341,13 @@
       "slug": "tecnologia-aeroespacial",
       "volume": "Manual",
       "file": "dist/studium/tecnologia-aeroespacial/tecnologia-aeroespacial-manual.pdf",
-      "pages": 164,
-      "sha256": "a263bba18daa7e905e6d26cca45aa109884683f998f119b22981e3ab20c7ee7d",
+      "pages": 187,
+      "sha256": "156cbe6611ee712a245861909cca7279721875ae1fc2367fa92ee34b204df8d5",
       "bookmarks": 306,
       "text_spans_by_size": [
         [
           9.9,
-          26477
+          27130
         ],
         [
           8.7,
@@ -335,7 +355,7 @@
         ],
         [
           10.0,
-          892
+          947
         ],
         [
           6.5,
@@ -352,13 +372,13 @@
       "slug": "tecnologia-aeroespacial",
       "volume": "Problemas resueltos",
       "file": "dist/studium/tecnologia-aeroespacial/tecnologia-aeroespacial-problemas.pdf",
-      "pages": 37,
-      "sha256": "8ee774d4bd0e934f7950de94c8d3b84ae4c1bc36bae7783a95b031d8f2ceae37",
-      "bookmarks": 36,
+      "pages": 44,
+      "sha256": "4337437fae8bf06e80ae5a9677f7e2efdc2675d040b34ae19bef63f3df4ac32e",
+      "bookmarks": 47,
       "text_spans_by_size": [
         [
           9.9,
-          1223
+          1364
         ]
       ],
       "issues": []
@@ -367,13 +387,17 @@
       "slug": "tecnologia-aeroespacial",
       "volume": "Simulacros",
       "file": "dist/studium/tecnologia-aeroespacial/tecnologia-aeroespacial-simulacros.pdf",
-      "pages": 7,
-      "sha256": "a30c947f0d4e3c16564a55e2317be155f23cced977f3032a178252fe06012b02",
-      "bookmarks": 17,
+      "pages": 31,
+      "sha256": "c6dceb397bcc55d8523d133f523ca5ff7773f79d15517d138677b5f81caefc7f",
+      "bookmarks": 40,
       "text_spans_by_size": [
         [
           9.9,
-          426
+          1398
+        ],
+        [
+          14.2,
+          63
         ]
       ],
       "issues": []
@@ -382,13 +406,13 @@
       "slug": "turbomaquinas",
       "volume": "Manual",
       "file": "dist/studium/turbomaquinas/turbomaquinas-manual.pdf",
-      "pages": 282,
-      "sha256": "41275f81b48154f6fefbd0d02edc9716b462d807530f7898923429bfa93c2bed",
+      "pages": 278,
+      "sha256": "c1b5c6ece1d6701036924c14e25cc3ffa3506c1ea4eb84750db214700f7f39bc",
       "bookmarks": 166,
       "text_spans_by_size": [
         [
           9.9,
-          19601
+          18927
         ],
         [
           10.0,
@@ -405,13 +429,13 @@
       "slug": "turbomaquinas",
       "volume": "Problemas resueltos",
       "file": "dist/studium/turbomaquinas/turbomaquinas-problemas.pdf",
-      "pages": 199,
-      "sha256": "521fbd1c3668c13dfdb1c58de39a1a0f6f795af07d79f72c0e03f8a21b65825f",
+      "pages": 195,
+      "sha256": "a58bbcd3490d908bfcaad20f50722f635bbbea0ecb222dfde13203049526f316",
       "bookmarks": 21,
       "text_spans_by_size": [
         [
           9.9,
-          7552
+          7048
         ],
         [
           10.0,
@@ -424,13 +448,13 @@
       "slug": "turbomaquinas",
       "volume": "Simulacros",
       "file": "dist/studium/turbomaquinas/turbomaquinas-simulacros.pdf",
-      "pages": 10,
-      "sha256": "755b6d2f67cadbcc84b0db0ef11e2ce26382a0e465fbe88bc4d66a8306d7f825",
-      "bookmarks": 10,
+      "pages": 27,
+      "sha256": "2c06bec70e5d8ddefacaf62e724e8133031d865b378a35c1d310ff9b19ee1fb4",
+      "bookmarks": 38,
       "text_spans_by_size": [
         [
           9.9,
-          218
+          846
         ]
       ],
       "issues": []

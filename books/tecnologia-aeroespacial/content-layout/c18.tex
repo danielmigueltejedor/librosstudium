@@ -77,6 +77,19 @@ El control coordina potencia solicitada, alimentación, régimen y, cuando proce
 \input{../solutions/generated/M18-1.tex}
 \end{studiumworked}
 
+\section{Del diagrama de presión al cigüeñal}
+\subsection*{Geometría, ciclos y trabajo}
+El volumen barrido por un pistón de diámetro $d$ y carrera $s$ es $V_u=\pi d^2s/4$. La cilindrada total es $V_d=zV_u$ para $z$ cilindros. La cámara $V_c$ permanece al llegar al punto muerto superior. La relación de compresión es $r=(V_u+V_c)/V_c$, de donde $V_c=V_u/(r-1)$ por cilindro. En P51 no añada las cámaras a la cilindrada.
+La presión media es la presión ficticia que, al multiplicar por el volumen barrido, da el trabajo del ciclo. El cuatro tiempos completa admisión, compresión, expansión y escape en dos vueltas. A $N$ rpm se tienen $N/120$ ciclos por segundo en cada cilindro. Con $p_m$ en Pa y $V_d$ en m$^3$,
+\[
+ P=p_mV_d\frac{N}{120},\qquad \omega=\frac{2\pi N}{60},\qquad
+ C=\frac P\omega=\frac{p_mV_d}{4\pi}.
+\]
+En un dos tiempos ideal hay un ciclo por vuelta y cambia el divisor. Con presión media indicada se obtiene potencia indicada. Con presión media efectiva al freno se obtiene la disponible en el eje. Aplicar otra vez el rendimiento mecánico en el segundo caso contaría dos veces las pérdidas.
+\caja{Ejemplo de banco}{Con 4 litros, 10 bar efectivos y 2400 rpm, el trabajo es $10^6\cdot0{,}004=4000$ J por ciclo del conjunto. Hay 20 ciclos/s. Resultan 80 kW y 318,3 N m. Si suben las rpm un 10\,\% sin cambiar $p_m$, la potencia aumenta un 10\,\% y el par permanece constante. Un caballo de vapor equivale aproximadamente a 735,5 W.}
+\subsection*{Resolver el problema inverso}
+En P52, despeje $V_d=120P/(p_m N)$. Si $s=k d$, entonces $d=[4V_d/(z\pi k)]^{1/3}$. Volver a multiplicar las dimensiones recupera la cilindrada. En P53 se parte del avión. Con $E=L/D$, la potencia útil de crucero es $WV/E$. Divida por el número de motores y por los rendimientos de transmisión y hélice para hallar la potencia al freno de cada uno. El producto de los rendimientos es menor que uno y el sentido inverso exige más potencia.
+
 \section{Ejercicios propuestos y autoevaluación}
 \begin{enumerate}
 \item Básico. Calcule $\eta_{\rm Otto}$ para $r=8$ y $\gamma=1{,}4$.

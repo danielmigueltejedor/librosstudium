@@ -83,6 +83,9 @@ La deformación estructural también modifica las cargas aerodinámicas. Una tor
 \input{../solutions/generated/M16-1.tex}
 \end{studiumworked}
 
+\section{Localizar la fibra crítica}
+Corte el larguero y equilibre las cargas de un solo lado. Con flexión simple, $\sigma_x=-My/I$. Para una sección rectangular de ancho $b$ y canto $h$, $I=bh^3/12$ y la tensión extrema en módulo es $6|M|/(bh^2)$. Al duplicar el canto a ancho fijo se reduce a un cuarto. El factor ocho corresponde a la inercia, pero la distancia extrema también se duplica. Este control ayuda a detectar errores de potencias en P32.
+
 \section{Ejercicios propuestos y autoevaluación}
 \begin{enumerate}
 \item Nivel básico. Una barra de $1\,\mathrm{m}$, área $200\,\mathrm{mm^2}$ y $E=70\,\mathrm{GPa}$ recibe $10\,\mathrm{kN}$ de tracción. Determine tensión y alargamiento.

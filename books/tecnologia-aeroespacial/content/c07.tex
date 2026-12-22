@@ -132,6 +132,17 @@ Antes de usar una ecuación conviene formular qué se conserva y cómo cruza la 
 
 Un cierre numérico puede comprobarse por residuos: masa entrante menos saliente, fuerzas menos flujo de momento y energía recibida menos cambio de energía. Que esos residuos sean pequeños confirma coherencia con las ecuaciones utilizadas; no demuestra que las pérdidas omitidas sean pequeñas. Esa segunda pregunta requiere datos, un modelo de mayor fidelidad o comparación experimental.
 
+\section{Elegir entre continuidad, energía y cantidad de movimiento}
+Rodee el dispositivo con una superficie de control. Si no acumula masa, sume los gastos $\rho AV_n$ de cada entrada y salida usando velocidades normales medias y densidades uniformes. La fuerza externa neta coincide con el flujo saliente de momento menos el entrante. Dibuje aparte las fuerzas de presión. La reacción del fluido sobre el dispositivo tiene sentido opuesto.
+\subsection*{Qué información da un tubo de Pitot}
+En flujo estacionario ideal, proyectar Euler a lo largo de una línea de corriente da $dp/\rho+V\,dV+g\,dz=0$. A densidad y cota constantes, frenar la corriente recupera $p_t-p=\rho V^2/2$. Si un manómetro diferencial contiene líquido de densidad $\rho_l$, tomas a la misma altura y aire en las ramas, $\Delta p=(\rho_l-\rho)g\Delta h$. Primero convierta la lectura en Pa y después despeje $V$.
+\[
+\frac{p_t}{p}=\left(1+\frac{\gamma-1}{2}M^2\right)^{\gamma/(\gamma-1)},\qquad
+M=\sqrt{\frac{2}{\gamma-1}\left[(p_t/p)^{(\gamma-1)/\gamma}-1\right]} .
+\]
+La segunda ruta supone frenado isentrópico de gas perfecto. Si aparece una onda de choque delante de la sonda, disminuye la presión total y hace falta modelar ese salto.
+\caja{Del tubo a la superficie}{En P41, $C_p=(p_s-p_\infty)/q_\infty$. Aplicando Bernoulli desde la corriente libre hasta el borde de la capa límite resulta $V_s/V_\infty=\sqrt{1-C_p}$. Un $C_p$ negativo indica aceleración exterior. La velocidad justo en la pared adherente es cero.}
+
 \section{Ejercicios propuestos}
 \begin{enumerate}
 \item \textbf{Básico.} Un caudal másico de $2{,}4\,\mathrm{kg\,s^{-1}}$ atraviesa un área de $0{,}08\,\mathrm{m^2}$ con densidad $1{,}2\,\mathrm{kg\,m^{-3}}$. Hallar velocidad media.

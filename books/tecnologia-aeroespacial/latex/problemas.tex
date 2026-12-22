@@ -2,22 +2,23 @@
 \hypersetup{pdftitle={Tecnología Aeroespacial — Problemas resueltos originales}}
 \renewcommand{\studiumvolumetype}{problemas}
 \begin{document}
-\studiumcover{TECNOLOGÍA\\AEROESPACIAL}{37 problemas resueltos organizados por bloques de la guía ULE}{PROBLEMAS RESUELTOS}
+\studiumcover{TECNOLOGÍA\\AEROESPACIAL}{63 problemas resueltos organizados por bloques de la guía ULE}{PROBLEMAS RESUELTOS}
 \frontmatter
 \studiumreadingguide
 \chapter*{Presentación y alcance}
 \addcontentsline{toc}{chapter}{Presentación y alcance}
-Estos treinta y siete problemas originales (P01--P37) complementan los ejemplos desarrollados en el manual y se organizan siguiendo los bloques de la guía docente ULE 2026/2027 (0710312). Sus identificadores P01--P37 se conservan inalterados al cambiar la paginación. Las soluciones completas de los seis simulacros se recogen en el volumen específico de simulacros para mantener una separación clara entre práctica guiada y entrenamiento de examen. Son ejercicios originales de aprendizaje, sin atribuirlos al profesorado ni a convocatorias oficiales.
+Los 63 problemas se pueden trabajar en dos vueltas. Resuelva P01--P37 para afianzar cada principio. Después utilice P38--P63 para decidir qué modelo usar cuando el enunciado no se lo indica. P43 encadena ensayo, geometría, crucero, cambio de incidencia, pérdida de empuje y planeo. Para comprobar si puede hacerlo sin ayuda, reserve el simulacro 7.
 
-Las comprobaciones de cálculo, dimensiones y rutas alternativas se ejecutan mediante el banco reproducible del proyecto y se conservan en los informes. Una ruta alternativa (balance, inversión o algoritmo numérico dentro del mismo modelo) verifica la aritmética y el álgebra, pero no demuestra por sí sola que la idealización represente una aeronave real. Las hipótesis y límites forman parte inseparable de cada respuesta. En los casos P01--P30, $Y$ designa la incógnita principal del banco verificable, cuya magnitud queda definida por su unidad y el enunciado.
+\caja{Datos de referencia para P38--P63}{En SI, salvo indicación expresa, $g_0=9{,}80665$, $R=287{,}05287$, $\gamma=1{,}4$. Hasta 11 km de altitud geopotencial, con $H$ en metros, $T=288{,}15-0{,}0065H$ en K y $p=101325(T/288{,}15)^{g_0/(0{,}0065R)}$ en Pa. Calcule $\rho=p/(RT)$ y $a=\sqrt{\gamma RT}$. Conserve las cifras intermedias.}
+Son problemas originales de práctica. Las verificaciones de cada solución acotan errores de cálculo dentro de las hipótesis indicadas. Las prestaciones ideales no constituyen instrucciones de operación.
 \tableofcontents
 \mainmatter
 \chapter{Bloque II. Atmósfera estándar, atmósfera real y meteorología}
 \section{P01 · Presión a seis kilómetros}
 \begin{studiumworked}{P01 · Presión a seis kilómetros}
-\textbf{1. Enunciado.} Calcule la presión estándar a 6000 m y explique por qué no es proporcional a la altura.
+\textbf{Enunciado.} Durante la calibración de un altímetro, la cámara reproduce una altitud ISA de 6000 m. Determine la presión absoluta que debe indicar el patrón y explique por qué no basta restar una caída constante por kilómetro.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $pb$ & $101325\,\mathrm{Pa}$ & Presión base\\
 $Tb$ & $288{,}15\,\mathrm K$ & Temperatura base\\
@@ -26,30 +27,26 @@ $H$ & $6000\,\mathrm m$ & Altitud geopotencial\\
 $g$ & $9{,}80665\,\mathrm{m/s^2}$ & Gravedad convencional\\
 $R$ & $287{,}053\,\mathrm{J/(kg\,K)}$ & Constante aire\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{Pa}$.
+\textbf{Incógnita.} Se busca $p$, expresada en $\mathrm{Pa}$.
 
-\textbf{4. Esquema.} Una columna atmosférica une una base conocida con el nivel de cálculo.
+\textbf{Planteamiento.} Trace una columna de 0 a 6 km. La presión soporta el peso de aire que queda encima. Como la densidad varía, hay que integrar antes de sustituir la altura.
 
-\textbf{5. Hipótesis.} Aire seco ideal; altitud geopotencial. Equilibrio hidrostático con g0; gradiente constante en la capa.
-
-\textbf{6. Modelo físico.} Integrar dp/p=-g dH/[R(Tb-beta H)].
+\textbf{Hipótesis.} Aire seco ideal; altitud geopotencial. Equilibrio hidrostático con g0; gradiente constante en la capa.
 
 \input{../solutions/generated/P01.tex}
-\textbf{10. Resultado.} $Y=47181\,\mathrm{Pa}$.
+\textbf{Resultado.} $p=47181\,\mathrm{Pa}$.
 
-\textbf{11. Interpretación física.} La presión disminuye; su curvatura evita extrapolar una recta hasta gran altitud.
+\textbf{Interpretación física.} La presión disminuye; su curvatura evita extrapolar una recta hasta gran altitud.
 
-\textbf{12. Comprobación por otra ruta.} Integre la ecuación diferencial hidrostática con un método adaptativo y compare; script check\_science.py usa una integración independiente en alturas de control. La ejecución de la ruta alternativa da $Y_{alt}=47181\,\mathrm{Pa}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Sólo troposfera 0–11 km; no atmósfera real.
 
-\textbf{13. Limitaciones.} Sólo troposfera 0–11 km; no atmósfera real.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} A igual salto de altura, la columna superior contiene menos masa. Al bajar el patrón a $H=0$ la potencia pasa a uno y queda $p_b$.
 \end{studiumworked}
 \section{P02 · Densidad troposférica}
 \begin{studiumworked}{P02 · Densidad troposférica}
-\textbf{1. Enunciado.} Obtenga la densidad estándar a 6000 m sin redondear primero la temperatura.
+\textbf{Enunciado.} Se dimensiona la entrada de un sensor de caudal a 6000 m ISA. Determine la masa de aire contenida en un metro cúbico y explique qué error se cometería al usar la densidad al nivel del mar.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $pb$ & $101325\,\mathrm{Pa}$ & Presión base\\
 $Tb$ & $288{,}15\,\mathrm K$ & Temperatura base\\
@@ -58,30 +55,26 @@ $H$ & $6000\,\mathrm m$ & Altitud\\
 $g$ & $9{,}80665\,\mathrm{m/s^2}$ & Gravedad\\
 $R$ & $287{,}053\,\mathrm{J/(kg\,K)}$ & Constante aire\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{kg\,m^{-3}}$.
+\textbf{Incógnita.} Se busca $\rho$, expresada en $\mathrm{kg\,m^{-3}}$.
 
-\textbf{4. Esquema.} Una columna atmosférica une una base conocida con el nivel de cálculo.
+\textbf{Planteamiento.} Calcule $T$ y $p$ del mismo nivel y cierre con $\rho=p/(RT)$. Multiplique por el volumen de la muestra para pasar de densidad a masa.
 
-\textbf{5. Hipótesis.} Aire seco ideal; altitud geopotencial. Equilibrio hidrostático con g0; gradiente constante en la capa.
-
-\textbf{6. Modelo físico.} Combinar p(H) y rho=p/(RT).
+\textbf{Hipótesis.} Aire seco ideal; altitud geopotencial. Equilibrio hidrostático con g0; gradiente constante en la capa.
 
 \input{../solutions/generated/P02.tex}
-\textbf{10. Resultado.} $Y=0{,}659697\,\mathrm{kg\,m^{-3}}$.
+\textbf{Resultado.} $\rho=0{,}659697\,\mathrm{kg\,m^{-3}}$.
 
-\textbf{11. Interpretación física.} Densidad menor exige mayor TAS para igual sustentación y CL.
+\textbf{Interpretación física.} Densidad menor exige mayor TAS para igual sustentación y CL.
 
-\textbf{12. Comprobación por otra ruta.} Compruebe rho R T=p usando P01 y T=Tb-beta H; es un cierre de estado, no evidencia independiente de la atmósfera real. La ejecución de la ruta alternativa da $Y_{alt}=0{,}659697\,\mathrm{kg\,m^{-3}}$, con diferencia relativa $2{,}22\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No incorporar humedad sin modificar la ecuación de estado.
 
-\textbf{13. Limitaciones.} No incorporar humedad sin modificar la ecuación de estado.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Con el mismo caudal volumétrico, usar $1{,}225$ en lugar de $0{,}660$ kg/m$^3$ sobreestima el gasto másico por un factor cercano a $1{,}86$.
 \end{studiumworked}
 \section{P03 · Capa isoterma}
 \begin{studiumworked}{P03 · Capa isoterma}
-\textbf{1. Enunciado.} Determine la presión a 16 km utilizando la base de 11 km.
+\textbf{Enunciado.} Una sonda asciende desde la tropopausa hasta 16 km ISA. Utilice el estado tabulado a 11 km y calcule la presión en la sonda. Decida qué altura entra en la exponencial.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $pb$ & $22632\,\mathrm{Pa}$ & Presión base\\
 $Tb$ & $216{,}65\,\mathrm K$ & Temperatura capa\\
@@ -89,58 +82,50 @@ $dH$ & $5000\,\mathrm m$ & Salto de altitud\\
 $g$ & $9{,}80665\,\mathrm{m/s^2}$ & Gravedad\\
 $R$ & $287{,}053\,\mathrm{J/(kg\,K)}$ & Constante aire\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{Pa}$.
+\textbf{Incógnita.} Se busca $p$, expresada en $\mathrm{Pa}$.
 
-\textbf{4. Esquema.} Una columna atmosférica une una base conocida con el nivel de cálculo.
+\textbf{Planteamiento.} Marque 11 km como origen de la segunda capa. La temperatura deja de variar y la incógnita se obtiene integrando $d\ln p/dH$ constante.
 
-\textbf{5. Hipótesis.} Capa 11–20 km isoterma; gas ideal seco.
-
-\textbf{6. Modelo físico.} Integración de la hidrostática con temperatura constante.
+\textbf{Hipótesis.} Capa 11–20 km isoterma; gas ideal seco.
 
 \input{../solutions/generated/P03.tex}
-\textbf{10. Resultado.} $Y=10287{,}4\,\mathrm{Pa}$.
+\textbf{Resultado.} $p=10287{,}4\,\mathrm{Pa}$.
 
-\textbf{11. Interpretación física.} Se continúa desde la base de capa; no se reinicia con presión de nivel del mar.
+\textbf{Interpretación física.} Se continúa desde la base de capa; no se reinicia con presión de nivel del mar.
 
-\textbf{12. Comprobación por otra ruta.} El límite del modelo de gradiente cuando éste tiende a cero coincide simbólicamente con la exponencial. La ejecución de la ruta alternativa da $Y_{alt}=10287{,}4\,\mathrm{Pa}$, con diferencia relativa $1{,}77\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} La altitud dada es geopotencial.
 
-\textbf{13. Limitaciones.} La altitud dada es geopotencial.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} En la frontera $\Delta H=0$ se recupera $22632$ Pa. Introducir 16 km descontaría otra vez la columna inferior.
 \end{studiumworked}
 \section{P04 · Altitud geométrica y geopotencial}
 \begin{studiumworked}{P04 · Altitud geométrica y geopotencial}
-\textbf{1. Enunciado.} Convierta 14 km geométricos al argumento de la atmósfera estándar.
+\textbf{Enunciado.} Un receptor entrega 14 km geométricos sobre la esfera de referencia. Para consultar la tabla ISA determine la altitud geopotencial y el error en metros de identificar ambas alturas.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $Rearth$ & $6{,}35677\times10^{6}\,\mathrm m$ & Radio geopotencial convencional\\
 $z$ & $14000\,\mathrm m$ & Altitud geométrica\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm m$.
+\textbf{Incógnita.} Se busca $H$, expresada en $\mathrm m$.
 
-\textbf{4. Esquema.} Una columna atmosférica une una base conocida con el nivel de cálculo.
+\textbf{Planteamiento.} Compare la energía para elevar un kilogramo usando gravedad variable y usando $g_0$. Igualar ambas energías define $H$.
 
-\textbf{5. Hipótesis.} Gravedad inversa al cuadrado en el modelo esférico.
-
-\textbf{6. Modelo físico.} Igualar potencial específico con g0 H.
+\textbf{Hipótesis.} Gravedad inversa al cuadrado en el modelo esférico.
 
 \input{../solutions/generated/P04.tex}
-\textbf{10. Resultado.} $Y=13969{,}2\,\mathrm m$.
+\textbf{Resultado.} $H=13969{,}2\,\mathrm m$.
 
-\textbf{11. Interpretación física.} H es ligeramente menor que z, no otra medida barométrica.
+\textbf{Interpretación física.} H es ligeramente menor que z, no otra medida barométrica.
 
-\textbf{12. Comprobación por otra ruta.} Sustituya H en z=Rearth H/(Rearth-H) y recupere el dato. La ejecución de la ruta alternativa da $Y_{alt}=13969{,}2\,\mathrm m$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No es conversión de altura elipsoidal GNSS a altitud ortométrica.
 
-\textbf{13. Limitaciones.} No es conversión de altura elipsoidal GNSS a altitud ortométrica.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La diferencia $z-H$ es aproximadamente $30{,}77$ m y positiva porque la gravedad disminuye con la altura.
 \end{studiumworked}
 \section{P05 · Altitud de densidad}
 \begin{studiumworked}{P05 · Altitud de densidad}
-\textbf{1. Enunciado.} Una masa de aire tiene densidad 0,90 kg/m3. Halle su altitud de densidad troposférica.
+\textbf{Enunciado.} En la pista, el sistema de ensayos estima una densidad de $0{,}900$ kg/m$^3$. Halle el nivel ISA que reproduce esa densidad y explique si su respuesta basta para determinar la elevación del aeródromo.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $\rho$ & $0{,}9\,\mathrm{kg\,m^{-3}}$ & Densidad observada\\
 $\rho_{0}$ & $1{,}225\,\mathrm{kg\,m^{-3}}$ & Densidad estándar base\\
@@ -149,71 +134,63 @@ $\beta$ & $0{,}0065\,\mathrm{K/m}$ & Descenso térmico\\
 $g$ & $9{,}80665\,\mathrm{m/s^2}$ & Gravedad\\
 $R$ & $287{,}053\,\mathrm{J/(kg\,K)}$ & Constante aire\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm m$.
+\textbf{Incógnita.} Se busca $H_\rho$, expresada en $\mathrm m$.
 
-\textbf{4. Esquema.} Una columna atmosférica une una base conocida con el nivel de cálculo.
+\textbf{Planteamiento.} Busque la altura que reproduce la densidad, no la presión. Aísle primero la razón $T/T_b$ y después despeje la diferencia de alturas.
 
-\textbf{5. Hipótesis.} Aire seco ideal; altitud geopotencial. Equilibrio hidrostático con g0; gradiente constante en la capa.
-
-\textbf{6. Modelo físico.} Invertir la relación estándar rho(H), no integrar la atmósfera real.
+\textbf{Hipótesis.} Aire seco ideal; altitud geopotencial. Equilibrio hidrostático con g0; gradiente constante en la capa.
 
 \input{../solutions/generated/P05.tex}
-\textbf{10. Resultado.} $Y=3097{,}82\,\mathrm m$.
+\textbf{Resultado.} $H_\rho=3097{,}82\,\mathrm m$.
 
-\textbf{11. Interpretación física.} La altitud de densidad es una equivalencia de prestaciones.
+\textbf{Interpretación física.} La altitud de densidad es una equivalencia de prestaciones.
 
-\textbf{12. Comprobación por otra ruta.} Sustituya el H hallado en rhoISA(H); la inversión debe devolver 0,90 kg/m3. La ejecución de la ruta alternativa da $Y_{alt}=3097{,}82\,\mathrm m$, con diferencia relativa $2{,}94\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} La raíz debe permanecer en 0–11 km.
 
-\textbf{13. Limitaciones.} La raíz debe permanecer en 0–11 km.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La equivalencia fija una densidad y admite varias parejas de presión y temperatura reales. No identifica la cota topográfica.
 \end{studiumworked}
 \section{P13 · Carga útil de un globo}
 \begin{studiumworked}{P13 · Carga útil de un globo}
-\textbf{1. Enunciado.} Calcule la masa útil que deja un margen ascensional nulo para un globo de 380 m3, aire de 1,05 kg/m3, helio de 0,15 kg/m3 y estructura de 115 kg.
+\textbf{Enunciado.} Un globo de 380 m$^3$ transporta 115 kg de estructura y equipos. Las densidades del aire y del helio son 1,05 y 0,15 kg/m$^3$. Determine la carga útil de equilibrio y la fuerza inicial si se retiran 8 kg.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $rhoair$ & $1{,}05\,\mathrm{kg\,m^{-3}}$ & Densidad aire\\
 $rhogas$ & $0{,}15\,\mathrm{kg\,m^{-3}}$ & Densidad helio\\
 $Vol$ & $380\,\mathrm{m^3}$ & Volumen\\
 $ms$ & $115\,\mathrm{kg}$ & Masa estructura\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{kg}$.
+\textbf{Incógnita.} Se busca $m_u$, expresada en $\mathrm{kg}$.
 
-\textbf{4. Esquema.} Una columna atmosférica une una base conocida con el nivel de cálculo.
+\textbf{Planteamiento.} En el diagrama vertical, el empuje de Arquímedes compensa tres pesos. Al dividir por $g_0$ quedan masas de aire desplazado, gas, estructura y carga.
 
-\textbf{5. Hipótesis.} Volumen y densidades dados en condiciones de equilibrio. Masa del gas contabilizada por separado.
-
-\textbf{6. Modelo físico.} Arquímedes y equilibrio de fuerzas.
+\textbf{Hipótesis.} Volumen y densidades dados en condiciones de equilibrio. Masa del gas contabilizada por separado.
 
 \input{../solutions/generated/P13.tex}
-\textbf{10. Resultado.} $Y=227\,\mathrm{kg}$.
+\textbf{Resultado.} $m_u=227\,\mathrm{kg}$.
 
-\textbf{11. Interpretación física.} El margen es masa transportable, no una fuerza.
+\textbf{Interpretación física.} El margen es masa transportable, no una fuerza.
 
-\textbf{12. Comprobación por otra ruta.} Sume estructura, carga y helio y compare con la masa de aire desplazada. La ejecución de la ruta alternativa da $Y_{alt}=227\,\mathrm{kg}$, con diferencia relativa $1{,}25\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No incluye aceleración, venteo, expansión límite o masa de equipos omitidos.
 
-\textbf{13. Limitaciones.} No incluye aceleración, venteo, expansión límite o masa de equipos omitidos.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Al retirar 8 kg se conserva instantáneamente el volumen. Aparecen $8g_0\simeq78{,}45$ N hacia arriba. La velocidad de ascenso requiere además una ley de resistencia.
 \end{studiumworked}
 \section{P31 · Viento geostrófico y fuerza de Coriolis}
 \begin{studiumworked}{P31 · Viento geostrófico y fuerza de Coriolis}
-\textbf{1. Enunciado.} A latitud $42{,}6^\circ$ norte, el gradiente horizontal de presión es $1{,}8\,\mathrm{hPa}$ cada $100\,\mathrm{km}$ y la densidad del aire es $\rho=1{,}15\,\mathrm{kg\,m^{-3}}$. Calcule el parámetro de Coriolis y la velocidad del viento geostrófico.
+\textbf{Enunciado.} Un análisis meteorológico a latitud $42{,}6^\circ$ N muestra isobaras rectas separadas 100 km por cada 1,8 hPa. Con densidad 1,15 kg/m$^3$, calcule Coriolis y viento geostrófico, e indique dónde están las bajas presiones respecto al movimiento.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $\partial p/\partial n$ & $1{,}8\times10^{-3}\,\mathrm{Pa\,m^{-1}}$ & Gradiente horizontal de presión\\
 $\rho$ & $1{,}15\,\mathrm{kg\,m^{-3}}$ & Densidad del aire\\
 $\Omega$ & $7{,}2921159\times10^{-5}\,\mathrm{s^{-1}}$ & Velocidad angular terrestre\\
 $\varphi$ & $42{,}6^\circ$ & Latitud norte\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Velocidad del viento geostrófico $V_g$ en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Velocidad del viento geostrófico $V_g$ en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Hipótesis.} Flujo estacionario, horizontal, sin rozamiento (por encima de la capa límite planetaria) y con isobaras rectas en latitudes medias.
+\textbf{Hipótesis.} Flujo estacionario, horizontal, sin rozamiento (por encima de la capa límite planetaria) y con isobaras rectas en latitudes medias.
 
-\textbf{5. Modelo físico y desarrollo.} El equilibrio geostrófico iguala la fuerza por unidad de masa debida al gradiente de presión con la aceleración de Coriolis:
+\textbf{Modelo físico y desarrollo.} El equilibrio geostrófico iguala la fuerza por unidad de masa debida al gradiente de presión con la aceleración de Coriolis:
 \[
 f = 2\Omega\sin\varphi = 2\cdot 7{,}2921159\times10^{-5}\sin(42{,}6^\circ) = 9{,}87172\times10^{-5}\,\mathrm{s^{-1}},
 \]
@@ -221,105 +198,95 @@ f = 2\Omega\sin\varphi = 2\cdot 7{,}2921159\times10^{-5}\sin(42{,}6^\circ) = 9{,
 V_g = \frac{1}{\rho f}\frac{\partial p}{\partial n} = \frac{1{,}8\times10^{-3}}{1{,}15\cdot 9{,}87172\times10^{-5}} = 15{,}8556\,\mathrm{m\,s^{-1}}.
 \]
 
-\textbf{6. Resultado.} $V_g = 15{,}86\,\mathrm{m\,s^{-1}}$ (unos $57{,}1\,\mathrm{km\,h^{-1}}$).
+\textbf{Resultado.} $V_g = 15{,}86\,\mathrm{m\,s^{-1}}$ (unos $57{,}1\,\mathrm{km\,h^{-1}}$).
 
-\textbf{7. Interpretación física y comprobación.} En el hemisferio norte, mirando en el sentido del viento geostrófico, las bajas presiones quedan a la izquierda (ley de Buys-Ballot). Al recalcular el gradiente $\rho f V_g = 1{,}15\cdot 9{,}87172\times10^{-5}\cdot 15{,}8556 = 1{,}8000\times10^{-3}\,\mathrm{Pa\,m^{-1}}$, se recupera exactamente el dato de partida.
+\textbf{Interpretación física y comprobación.} En el hemisferio norte, mirando en el sentido del viento geostrófico, las bajas presiones quedan a la izquierda (ley de Buys-Ballot). Al recalcular el gradiente $\rho f V_g = 1{,}15\cdot 9{,}87172\times10^{-5}\cdot 15{,}8556 = 1{,}8000\times10^{-3}\,\mathrm{Pa\,m^{-1}}$, se recupera exactamente el dato de partida.
 
-\textbf{8. Limitaciones.} No es aplicable en la banda ecuatorial ($f\to 0$), en borrascas de fuerte curvatura (viento de gradiente) ni cerca del suelo donde el rozamiento gira el viento hacia las bajas presiones.
+\textbf{Limitaciones.} No es aplicable en la banda ecuatorial ($f\to 0$), en borrascas de fuerte curvatura (viento de gradiente) ni cerca del suelo donde el rozamiento gira el viento hacia las bajas presiones.
+
+\textbf{Cómo detectar un error.} Mirando en el sentido del movimiento quedan a la izquierda en el hemisferio norte. Cerca del ecuador, dividir por $f$ deja de ser un modelo válido.
 \end{studiumworked}
 \chapter{Bloque III (parte A). Conceptos fundamentales de mecánica de fluidos}
 \section{P06 · Mach de crucero}
 \begin{studiumworked}{P06 · Mach de crucero}
-\textbf{1. Enunciado.} Calcule Mach con TAS=175 m/s y T=249 K.
+\textbf{Enunciado.} En un ensayo el anemómetro corregido da una TAS de 175 m/s y la sonda estática registra 249 K. Determine el Mach local y decida si conviene tratar el flujo como incompresible al calcular la presión de impacto.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $V$ & $175\,\mathrm{m\,s^{-1}}$ & TAS\\
 $\gamma$ & $1{,}4\,\text{(adimensional)}$ & Razón calores\\
 $R$ & $287{,}053\,\mathrm{J/(kg\,K)}$ & Constante aire\\
 $T$ & $249\,\mathrm K$ & Temperatura estática\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $M$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Obtenga la rapidez local del sonido con la temperatura estática. La razón entre TAS y esa rapidez mide la importancia de la compresibilidad.
 
-\textbf{5. Hipótesis.} Gas caloríficamente perfecto.
-
-\textbf{6. Modelo físico.} Sonido adiabático a²=gamma RT; M=V/a.
+\textbf{Hipótesis.} Gas caloríficamente perfecto.
 
 \input{../solutions/generated/P06.tex}
-\textbf{10. Resultado.} $Y=0{,}553214\,\text{(adimensional)}$.
+\textbf{Resultado.} $M=0{,}553214\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} El régimen es subsónico, pero la compresibilidad no es despreciable por defecto.
+\textbf{Interpretación física.} El régimen es subsónico, pero la compresibilidad no es despreciable por defecto.
 
-\textbf{12. Comprobación por otra ruta.} Verifique V=M a; compare la presión de impacto isentrópica con q para estimar el error incompresible. La ejecución de la ruta alternativa da $Y_{alt}=0{,}553214\,\text{(adimensional)}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} La temperatura es estática y absoluta.
 
-\textbf{13. Limitaciones.} La temperatura es estática y absoluta.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La velocidad del sonido local ronda 316 m/s. Superar $M=0{,}3$ aconseja cuantificar la compresibilidad aunque el vuelo siga siendo subsónico.
 \end{studiumworked}
 \section{P07 · Semiángulo de Mach}
 \begin{studiumworked}{P07 · Semiángulo de Mach}
-\textbf{1. Enunciado.} Una fuente se mueve a Mach 1.65. Calcule el semiángulo de su cono acústico.
+\textbf{Enunciado.} Un avión en régimen uniforme vuela a $M=1{,}65$. Determine el semiángulo que forma una onda débil con la trayectoria e indique si el cono se abre o se cierra al acelerar.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $Ma$ & $1{,}65\,\text{(adimensional)}$ & Número de Mach\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en ${}^\circ$.
+\textbf{Incógnita.} Se busca $\mu$, expresada en ${}^\circ$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Dibuje el segmento $Vt$ recorrido por el avión y la circunferencia de radio $at$ del frente antiguo. La tangente forma un triángulo rectángulo.
 
-\textbf{5. Hipótesis.} Velocidad supersónica uniforme; medio homogéneo.
-
-\textbf{6. Modelo físico.} Geometría de la envolvente: sin(mu)=1/M.
+\textbf{Hipótesis.} Velocidad supersónica uniforme; medio homogéneo.
 
 \input{../solutions/generated/P07.tex}
-\textbf{10. Resultado.} $Y=37{,}3052\,{}^\circ$.
+\textbf{Resultado.} $\mu=37{,}3052\,{}^\circ$.
 
-\textbf{11. Interpretación física.} Mayor Mach estrecha el cono; el ángulo de un choque finito puede ser distinto.
+\textbf{Interpretación física.} Mayor Mach estrecha el cono; el ángulo de un choque finito puede ser distinto.
 
-\textbf{12. Comprobación por otra ruta.} Calcule seno del ángulo en radianes y recupere 1/M. La ejecución de la ruta alternativa da $Y_{alt}=37{,}3052\,{}^\circ$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No confundir Mach con ángulo de choque oblicuo.
 
-\textbf{13. Limitaciones.} No confundir Mach con ángulo de choque oblicuo.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Al pasar de $M=1{,}65$ a 2, el semiángulo se reduce hasta $30^\circ$. El ángulo completo sería el doble.
 \end{studiumworked}
 \section{P08 · Cuerda a partir de Reynolds}
 \begin{studiumworked}{P08 · Cuerda a partir de Reynolds}
-\textbf{1. Enunciado.} Dimensione la cuerda del modelo de túnel a partir del Reynolds exigido.
+\textbf{Enunciado.} En un túnel se exige $Re=2{,}70\cdot10^6$ con aire de densidad $1{,}12$ kg/m$^3$ y viscosidad $1{,}76\cdot10^{-5}$ Pa s a 28 m/s. Determine la cuerda y compruebe si un modelo de 1,20 m cumple el objetivo.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $Re$ & $2{,}7\times10^{6}\,\text{(adimensional)}$ & Reynolds\\
 $\mu$ & $1{,}76\times10^{-5}\,\mathrm{Pa\,s}$ & Viscosidad\\
 $\rho$ & $1{,}12\,\mathrm{kg\,m^{-3}}$ & Densidad\\
 $V$ & $28\,\mathrm{m\,s^{-1}}$ & Velocidad\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm m$.
+\textbf{Incógnita.} Se busca $c$, expresada en $\mathrm m$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Aísle la longitud en el grupo de Reynolds. La viscosidad está en Pa s, de modo que aún hay que dividir por la densidad.
 
-\textbf{5. Hipótesis.} Flujo exterior caracterizado con cuerda y propiedades uniformes.
-
-\textbf{6. Modelo físico.} Re=rho V c/mu.
+\textbf{Hipótesis.} Flujo exterior caracterizado con cuerda y propiedades uniformes.
 
 \input{../solutions/generated/P08.tex}
-\textbf{10. Resultado.} $Y=1{,}51531\,\mathrm m$.
+\textbf{Resultado.} $c=1{,}51531\,\mathrm m$.
 
-\textbf{11. Interpretación física.} Una cuerda mayor permite mantener Re con menor velocidad.
+\textbf{Interpretación física.} Una cuerda mayor permite mantener Re con menor velocidad.
 
-\textbf{12. Comprobación por otra ruta.} Reconstruya Re con la cuerda obtenida y pruebe que duplicar V divide c por dos. La ejecución de la ruta alternativa da $Y_{alt}=1{,}51531\,\mathrm m$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Igualar Re no iguala Mach, rugosidad o turbulencia de entrada.
 
-\textbf{13. Limitaciones.} Igualar Re no iguala Mach, rugosidad o turbulencia de entrada.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} A 1,20 m se alcanza solo $Re\simeq2{,}14\cdot10^6$. Para conservar el Reynolds al reducir la cuerda habría que aumentar la velocidad o modificar el aire.
 \end{studiumworked}
 \section{P09 · Continuidad compresible}
 \begin{studiumworked}{P09 · Continuidad compresible}
-\textbf{1. Enunciado.} En un conducto entran aire de 1,15 kg/m3 a 130 m/s por 0,42 m2 y salen a 210 m/s por 0,31 m2. Halle rho de salida.
+\textbf{Enunciado.} Por el tramo de entrada de un conducto de $0{,}42$ m$^2$ pasan 130 m/s con densidad $1{,}15$ kg/m$^3$. Aguas abajo se miden 210 m/s y $0{,}31$ m$^2$. Descarte fugas y halle la densidad de salida. ¿Se conserva el caudal volumétrico?
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $\rho_{1}$ & $1{,}15\,\mathrm{kg\,m^{-3}}$ & Densidad entrada\\
 $A_{1}$ & $0{,}42\,\mathrm{m^2}$ & Área entrada\\
@@ -327,262 +294,226 @@ $V_{1}$ & $130\,\mathrm{m\,s^{-1}}$ & Velocidad entrada\\
 $A_{2}$ & $0{,}31\,\mathrm{m^2}$ & Área salida\\
 $V_{2}$ & $210\,\mathrm{m\,s^{-1}}$ & Velocidad salida\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{kg\,m^{-3}}$.
+\textbf{Incógnita.} Se busca $\rho_2$, expresada en $\mathrm{kg\,m^{-3}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Dibuje una entrada y una salida. En régimen permanente, cada segundo debe salir la misma masa que entra, aunque el volumen sea distinto.
 
-\textbf{5. Hipótesis.} Estacionario, sin fugas; valores uniformes de sección.
-
-\textbf{6. Modelo físico.} Balance integral de masa.
+\textbf{Hipótesis.} Estacionario, sin fugas; valores uniformes de sección.
 
 \input{../solutions/generated/P09.tex}
-\textbf{10. Resultado.} $Y=0{,}964516\,\mathrm{kg\,m^{-3}}$.
+\textbf{Resultado.} $\rho_2=0{,}964516\,\mathrm{kg\,m^{-3}}$.
 
-\textbf{11. Interpretación física.} La densidad cambia: A V no se conserva por sí solo.
+\textbf{Interpretación física.} La densidad cambia: A V no se conserva por sí solo.
 
-\textbf{12. Comprobación por otra ruta.} Compare los dos caudales másicos rho A V; este cierre no fija presión ni temperatura. La ejecución de la ruta alternativa da $Y_{alt}=0{,}964516\,\mathrm{kg\,m^{-3}}$, con diferencia relativa $2{,}22\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Continuidad no determina si el conducto es adiabático o isentrópico.
 
-\textbf{13. Limitaciones.} Continuidad no determina si el conducto es adiabático o isentrópico.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Las secciones dan $54{,}6$ y $65{,}1$ m$^3$/s. En ambas debe pasar la misma masa de $62{,}79$ kg/s.
 \end{studiumworked}
 \section{P10 · Aceleración por caída de presión}
 \begin{studiumworked}{P10 · Aceleración por caída de presión}
-\textbf{1. Enunciado.} En una corriente de baja velocidad, p1-p2=420 Pa y V1=24 m/s. Halle V2 a rho=1,18 kg/m3.
+\textbf{Enunciado.} En un túnel horizontal la presión estática cae 420 Pa desde una sección con velocidad 24 m/s. Suponga densidad $1{,}18$ kg/m$^3$ y pérdidas despreciables. Calcule la velocidad final y razone el signo del cambio.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $V_{1}$ & $24\,\mathrm{m\,s^{-1}}$ & Velocidad inicial\\
 $dp$ & $420\,\mathrm{Pa}$ & Caída presión\\
 $\rho$ & $1{,}18\,\mathrm{kg\,m^{-3}}$ & Densidad\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $V_2$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Sitúe los dos puntos sobre una línea de corriente horizontal. La caída de presión se emplea en aumentar energía cinética por unidad de volumen.
 
-\textbf{5. Hipótesis.} Estacionario, incompresible, sin viscosidad relevante en la línea seguida. Misma cota; sin máquinas ni pérdidas.
-
-\textbf{6. Modelo físico.} Integrar Euler a lo largo de la corriente.
+\textbf{Hipótesis.} Estacionario, incompresible, sin viscosidad relevante en la línea seguida. Misma cota; sin máquinas ni pérdidas.
 
 \input{../solutions/generated/P10.tex}
-\textbf{10. Resultado.} $Y=35{,}8868\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $V_2=35{,}8868\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} Menor presión estática acompaña mayor energía cinética específica.
+\textbf{Interpretación física.} Menor presión estática acompaña mayor energía cinética específica.
 
-\textbf{12. Comprobación por otra ruta.} Compruebe la diferencia de energías cinéticas rho(V2²−V1²)/2=dp y evalúe Mach. La ejecución de la ruta alternativa da $Y_{alt}=35{,}8868\,\mathrm{m\,s^{-1}}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No trasladar la igualdad a un conducto real con pérdidas sin añadirlas.
 
-\textbf{13. Limitaciones.} No trasladar la igualdad a un conducto real con pérdidas sin añadirlas.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Al sumar $p+\rho V^2/2$ en las dos secciones se debe obtener el mismo valor. Una pérdida positiva reduciría la aceleración.
 \end{studiumworked}
 \section{P11 · Pitot de baja velocidad}
 \begin{studiumworked}{P11 · Pitot de baja velocidad}
-\textbf{1. Enunciado.} Un Pitot mide presión de impacto de 760 Pa en aire de densidad 1,19 kg/m3. Estime TAS y juzgue la aproximación.
+\textbf{Enunciado.} En una pasada de baja velocidad la diferencia entre tomas total y estática es 760 Pa y la densidad local es $1{,}19$ kg/m$^3$. Estime la TAS y contraste el régimen usando $a=338$ m/s.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $qc$ & $760\,\mathrm{Pa}$ & Presión de impacto\\
 $\rho$ & $1{,}19\,\mathrm{kg\,m^{-3}}$ & Densidad\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $V$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} La diferencia de las dos tomas representa el incremento de presión al frenar. Estime la velocidad y compruebe después si el Mach es pequeño.
 
-\textbf{5. Hipótesis.} Flujo subsónico de Mach pequeño; tomas alineadas y calibradas.
-
-\textbf{6. Modelo físico.} pt-p=q bajo aproximación incompresible.
+\textbf{Hipótesis.} Flujo subsónico de Mach pequeño; tomas alineadas y calibradas.
 
 \input{../solutions/generated/P11.tex}
-\textbf{10. Resultado.} $Y=35{,}7395\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $V=35{,}7395\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} La raíz cuadrada impide que doble presión implique doble velocidad.
+\textbf{Interpretación física.} La raíz cuadrada impide que doble presión implique doble velocidad.
 
-\textbf{12. Comprobación por otra ruta.} Calcule q del resultado y compare con una inversión compresible si se conoce p y T. La ejecución de la ruta alternativa da $Y_{alt}=35{,}7395\,\mathrm{m\,s^{-1}}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No se puede verificar Mach sólo con rho y qc sin datos térmicos adicionales.
 
-\textbf{13. Limitaciones.} No se puede verificar Mach sólo con rho y qc sin datos térmicos adicionales.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} El Mach estimado ronda 0,106. La aproximación incompresible es razonable para una primera estimación.
 \end{studiumworked}
 \section{P12 · Pitot subsónico compresible}
 \begin{studiumworked}{P12 · Pitot subsónico compresible}
-\textbf{1. Enunciado.} Con p=47 kPa y pt=65 kPa, determine el Mach utilizando la relación isentrópica.
+\textbf{Enunciado.} En un ensayo subsónico se miden 65 kPa de presión total y 47 kPa de presión estática absoluta. Invierta la ley de remanso del aire ideal y confirme que la hipótesis subsónica es coherente.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $pt$ & $65000\,\mathrm{Pa}$ & Presión total\\
 $p$ & $47000\,\mathrm{Pa}$ & Presión estática\\
 $\gamma$ & $1{,}4\,\text{(adimensional)}$ & Razón calores\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $M$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Identifique toma total y estática. Despeje primero $M^2$ en la relación de presiones absolutas y conserve la raíz positiva.
 
-\textbf{5. Hipótesis.} Subsónico, desaceleración isentrópica ideal hasta la toma.
-
-\textbf{6. Modelo físico.} Relación entre presión total y estática del gas perfecto.
+\textbf{Hipótesis.} Subsónico, desaceleración isentrópica ideal hasta la toma.
 
 \input{../solutions/generated/P12.tex}
-\textbf{10. Resultado.} $Y=0{,}696659\,\text{(adimensional)}$.
+\textbf{Resultado.} $M=0{,}696659\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} Se obtiene Mach sin conocer T; TAS sí exige temperatura.
+\textbf{Interpretación física.} Se obtiene Mach sin conocer T; TAS sí exige temperatura.
 
-\textbf{12. Comprobación por otra ruta.} Recalcule pt/p con el Mach encontrado y compruebe M<1. La ejecución de la ruta alternativa da $Y_{alt}=0{,}696659\,\text{(adimensional)}$, con diferencia relativa $4{,}44\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Supersónico exige pérdida de presión total a través del choque.
 
-\textbf{13. Limitaciones.} Supersónico exige pérdida de presión total a través del choque.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} El cociente $65/47$ es menor que el crítico $1{,}893$ a Mach uno. Usar la diferencia en lugar del cociente rompería la ley isentrópica.
 \end{studiumworked}
 \chapter{Bloque III (parte B). Aerodinámica y principios de la mecánica del vuelo}
 \section{P14 · Superficie de un ala trapezoidal}
 \begin{studiumworked}{P14 · Superficie de un ala trapezoidal}
-\textbf{1. Enunciado.} Calcule la superficie alar para b=13,5 m, cr=2,4 m y ct/cr=0.48.
+\textbf{Enunciado.} El fabricante proporciona una envergadura total de 13,5 m, cuerda de raíz de 2,4 m y estrechamiento de 0,48. Calcule el área en planta del ala trapezoidal completa y la cuerda de punta.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $b$ & $13{,}5\,\mathrm m$ & Envergadura\\
 $cr$ & $2{,}4\,\mathrm m$ & Cuerda raíz\\
 $lam$ & $0{,}48\,\text{(adimensional)}$ & Estrechamiento\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m^2}$.
+\textbf{Incógnita.} Se busca $S$, expresada en $\mathrm{m^2}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Calcule la punta multiplicando la raíz por el estrechamiento. La planta son dos trapecios de altura $b/2$ cada uno.
 
-\textbf{5. Hipótesis.} Planta trapezoidal simétrica; superficie de referencia completa.
-
-\textbf{6. Modelo físico.} Área de dos trapecios semialares.
+\textbf{Hipótesis.} Planta trapezoidal simétrica; superficie de referencia completa.
 
 \input{../solutions/generated/P14.tex}
-\textbf{10. Resultado.} $Y=23{,}976\,\mathrm{m^2}$.
+\textbf{Resultado.} $S=23{,}976\,\mathrm{m^2}$.
 
-\textbf{11. Interpretación física.} La superficie no es b multiplicado por cuerda de raíz.
+\textbf{Interpretación física.} La superficie no es b multiplicado por cuerda de raíz.
 
-\textbf{12. Comprobación por otra ruta.} Integre una cuerda que varía linealmente con la coordenada transversal; el área debe coincidir. La ejecución de la ruta alternativa da $Y_{alt}=23{,}976\,\mathrm{m^2}$, con diferencia relativa $1{,}48\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No representa superficie mojada ni planta elíptica.
 
-\textbf{13. Limitaciones.} No representa superficie mojada ni planta elíptica.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La punta mide $1{,}152$ m. La superficie queda entre los rectángulos construidos con ambas cuerdas y la envergadura completa.
 \end{studiumworked}
 \section{P15 · Cuerda aerodinámica media}
 \begin{studiumworked}{P15 · Cuerda aerodinámica media}
-\textbf{1. Enunciado.} Halle la CAM del ala anterior.
+\textbf{Enunciado.} Para una planta trapezoidal de raíz 2,4 m y estrechamiento 0,48, la oficina de diseño necesita la cuerda aerodinámica media para referir los momentos. Compárela con la cuerda geométrica media.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $cr$ & $2{,}4\,\mathrm m$ & Cuerda raíz\\
 $lam$ & $0{,}48\,\text{(adimensional)}$ & Estrechamiento\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm m$.
+\textbf{Incógnita.} Se busca $\bar c$, expresada en $\mathrm m$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Pondere cada cuerda por el área de su franja. Esto introduce $c^2$ en el numerador y explica la diferencia con el promedio de los extremos.
 
-\textbf{5. Hipótesis.} Planta trapezoidal, definición CAM=(1/S) integral c² dy.
-
-\textbf{6. Modelo físico.} Integración geométrica de c² sobre envergadura.
+\textbf{Hipótesis.} Planta trapezoidal, definición CAM=(1/S) integral c² dy.
 
 \input{../solutions/generated/P15.tex}
-\textbf{10. Resultado.} $Y=1{,}84908\,\mathrm m$.
+\textbf{Resultado.} $\bar c=1{,}84908\,\mathrm m$.
 
-\textbf{11. Interpretación física.} La CAM difiere de S/b cuando la cuerda cambia.
+\textbf{Interpretación física.} La CAM difiere de S/b cuando la cuerda cambia.
 
-\textbf{12. Comprobación por otra ruta.} En el límite lambda=1 se recupera cr; con lambda=0 se obtiene 2cr/3. La ejecución de la ruta alternativa da $Y_{alt}=1{,}84908\,\mathrm m$, con diferencia relativa $2{,}4\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} La posición longitudinal de CAM exige geometría de flecha.
 
-\textbf{13. Limitaciones.} La posición longitudinal de CAM exige geometría de flecha.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La media geométrica es $(2{,}4+1{,}152)/2=1{,}776$ m. La aerodinámica pondera con $c^2$ y resulta mayor. Coinciden para planta rectangular.
 \end{studiumworked}
 \section{P16 · Pendiente del ala finita}
 \begin{studiumworked}{P16 · Pendiente del ala finita}
-\textbf{1. Enunciado.} Un perfil tiene a0=5,9 rad-1. Calcule la pendiente del ala de AR=8,2 y ei=0.91.
+\textbf{Enunciado.} Una sección tiene pendiente $5{,}9$ rad$^{-1}$. Al montarla en un ala de alargamiento 8,2 y eficiencia de envergadura 0,91, estime la pendiente tridimensional y el cambio de $C_L$ al subir un grado.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $a_{0}$ & $5{,}9\,\text{(adimensional)}$ & Pendiente perfil por radián\\
 $ei$ & $0{,}91\,\text{(adimensional)}$ & Eficiencia envergadura\\
 $AR$ & $8{,}2\,\text{(adimensional)}$ & Alargamiento\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $a$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Reste la incidencia inducida a la geométrica antes de aplicar la pendiente bidimensional. Agrupe los términos que contienen $C_L$.
 
-\textbf{5. Hipótesis.} Teoría lineal de ala finita; sin pérdida, ala poco barrida.
-
-\textbf{6. Modelo físico.} Incluir ángulo inducido CL/(pi ei AR).
+\textbf{Hipótesis.} Teoría lineal de ala finita; sin pérdida, ala poco barrida.
 
 \input{../solutions/generated/P16.tex}
-\textbf{10. Resultado.} $Y=4{,}71367\,\text{(adimensional)}$.
+\textbf{Resultado.} $a=4{,}71367\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} La pendiente tridimensional es menor que a0.
+\textbf{Interpretación física.} La pendiente tridimensional es menor que a0.
 
-\textbf{12. Comprobación por otra ruta.} Sustituya CL=a(alpha-alpha0) en alpha efectiva; al AR infinito se recupera a0. La ejecución de la ruta alternativa da $Y_{alt}=4{,}71367\,\text{(adimensional)}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} La pendiente se interpreta por radián, no por grado; no corrección transónica.
 
-\textbf{13. Limitaciones.} La pendiente se interpreta por radián, no por grado; no corrección transónica.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} El incremento es $a\pi/180\simeq0{,}0823$. Multiplicar directamente por uno usaría un radián en lugar de un grado.
 \end{studiumworked}
 \section{P17 · Oswald con resistencia de perfil cuadrática}
 \begin{studiumworked}{P17 · Oswald con resistencia de perfil cuadrática}
-\textbf{1. Enunciado.} Calcule eO si ei=0,92, AR=9 y kperfil=0.008.
+\textbf{Enunciado.} Una polar incluye un término de perfil $0{,}008C_L^2$ además de la resistencia inducida de un ala con $e_i=0{,}92$ y $AR=9$. Determine el Oswald equivalente y explique el sentido de la diferencia.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $ei$ & $0{,}92\,\text{(adimensional)}$ & Eficiencia envergadura\\
 $AR$ & $9\,\text{(adimensional)}$ & Alargamiento\\
 $kp$ & $0{,}008\,\text{(adimensional)}$ & Cuadrático de perfil\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $e_O$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Escriba una vez la polar con curvatura de perfil e inducida separadas y otra vez con un solo factor global. Iguale los términos en $C_L^2$.
 
-\textbf{5. Hipótesis.} CD=CD0+[1/(pi ei AR)+kp] CL².
-
-\textbf{6. Modelo físico.} Igualar coeficiente K total con 1/(pi eO AR).
+\textbf{Hipótesis.} CD=CD0+[1/(pi ei AR)+kp] CL².
 
 \input{../solutions/generated/P17.tex}
-\textbf{10. Resultado.} $Y=0{,}761527\,\text{(adimensional)}$.
+\textbf{Resultado.} $e_O=0{,}761527\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} eO es menor que ei en este modelo con kp positivo.
+\textbf{Interpretación física.} eO es menor que ei en este modelo con kp positivo.
 
-\textbf{12. Comprobación por otra ruta.} Reconstruya K por ambos métodos y pruebe el límite kp→0. La ejecución de la ruta alternativa da $Y_{alt}=0{,}761527\,\text{(adimensional)}$, con diferencia relativa $1{,}11\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} eO es parámetro de ajuste, no distribución de carga pura.
 
-\textbf{13. Limitaciones.} eO es parámetro de ajuste, no distribución de carga pura.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La curvatura total crece al sumar $k_p$. Por eso $e_O<e_i$. Al anular $k_p$ se recupera $e_i$.
 \end{studiumworked}
 \section{P18 · Sustentación de equilibrio}
 \begin{studiumworked}{P18 · Sustentación de equilibrio}
-\textbf{1. Enunciado.} Calcule CL para W=48 kN, S=24 m2, rho=0,85 kg/m3 y TAS=85 m/s.
+\textbf{Enunciado.} Un avión de peso 48 kN vuela horizontalmente a 85 m/s. La superficie es 24 m$^2$ y la densidad $0{,}85$ kg/m$^3$. Determine el coeficiente necesario y su tendencia si la TAS baja un 10\,\%.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $W$ & $48000\,\mathrm N$ & Peso\\
 $\rho$ & $0{,}85\,\mathrm{kg\,m^{-3}}$ & Densidad\\
 $V$ & $85\,\mathrm{m\,s^{-1}}$ & TAS\\
 $S$ & $24\,\mathrm{m^2}$ & Superficie\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $C_L$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Proyecte las fuerzas en vertical. Con sustentación igual al peso, el producto $qS$ indica cuántos newtons proporciona cada unidad de $C_L$.
 
-\textbf{5. Hipótesis.} Vuelo horizontal rectilíneo, empuje horizontal y sin aceleración.
-
-\textbf{6. Modelo físico.} Equilibrio L=W y definición de CL de aeronave.
+\textbf{Hipótesis.} Vuelo horizontal rectilíneo, empuje horizontal y sin aceleración.
 
 \input{../solutions/generated/P18.tex}
-\textbf{10. Resultado.} $Y=0{,}651333\,\text{(adimensional)}$.
+\textbf{Resultado.} $C_L=0{,}651333\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} CL aumenta al disminuir velocidad; necesita margen frente a CLmax.
+\textbf{Interpretación física.} CL aumenta al disminuir velocidad; necesita margen frente a CLmax.
 
-\textbf{12. Comprobación por otra ruta.} Reconstruya L=qSCL y compruebe que las fuerzas verticales se equilibran. La ejecución de la ruta alternativa da $Y_{alt}=0{,}651333\,\text{(adimensional)}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No introducir pendiente de perfil como si fuera del avión completo.
 
-\textbf{13. Limitaciones.} No introducir pendiente de perfil como si fuera del avión completo.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Al mantener peso y altura, $C_L$ debe dividirse por $0{,}9^2$, pasando a unos $0{,}804$. La presión dinámica cae con el cuadrado de la velocidad.
 \end{studiumworked}
 \section{P19 · Empuje necesario en crucero}
 \begin{studiumworked}{P19 · Empuje necesario en crucero}
-\textbf{1. Enunciado.} Halle T necesario con los datos de P18, CD0=0,027 y K=0.049.
+\textbf{Enunciado.} En vuelo rectilíneo horizontal a 85 m/s, un avión de 48 kN y 24 m$^2$ tiene polar $C_D=0{,}027+0{,}049C_L^2$. A densidad $0{,}85$ kg/m$^3$, halle el empuje del conjunto y la potencia útil.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $W$ & $48000\,\mathrm N$ & Peso\\
 $\rho$ & $0{,}85\,\mathrm{kg\,m^{-3}}$ & Densidad\\
@@ -591,30 +522,26 @@ $S$ & $24\,\mathrm{m^2}$ & Superficie\\
 $CD_{0}$ & $0{,}027\,\text{(adimensional)}$ & Coeficiente parásito\\
 $K$ & $0{,}049\,\text{(adimensional)}$ & Coeficiente cuadrático\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm N$.
+\textbf{Incógnita.} Se busca $F$, expresada en $\mathrm N$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Cierre primero el equilibrio vertical para obtener $C_L$. Entre en la polar y utilice después el equilibrio horizontal para calcular el empuje.
 
-\textbf{5. Hipótesis.} Vuelo horizontal uniforme; polar válida en el estado considerado.
-
-\textbf{6. Modelo físico.} T=D=qSCD y CL=W/(qS).
+\textbf{Hipótesis.} Vuelo horizontal uniforme; polar válida en el estado considerado.
 
 \input{../solutions/generated/P19.tex}
-\textbf{10. Resultado.} $Y=3521{,}7\,\mathrm N$.
+\textbf{Resultado.} $F=3521{,}7\,\mathrm N$.
 
-\textbf{11. Interpretación física.} El motor debe proporcionar ese empuje disponible si el crucero se mantiene.
+\textbf{Interpretación física.} El motor debe proporcionar ese empuje disponible si el crucero se mantiene.
 
-\textbf{12. Comprobación por otra ruta.} Calcule por otra ruta CL, CD y qSCD y compare con la forma A V²+B/V². La ejecución de la ruta alternativa da $Y_{alt}=3521{,}7\,\mathrm N$, con diferencia relativa $1{,}29\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No es potencia del eje ni empuje máximo del motor.
 
-\textbf{13. Limitaciones.} No es potencia del eje ni empuje máximo del motor.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Multiplicar la fuerza por 85 m/s da $299{,}34$ kW. Este valor es potencia aerodinámica y habría que dividirlo por el rendimiento para subir al eje.
 \end{studiumworked}
 \section{P20 · Velocidad de mínima resistencia}
 \begin{studiumworked}{P20 · Velocidad de mínima resistencia}
-\textbf{1. Enunciado.} Halle la TAS de mínima resistencia para el modelo de P19.
+\textbf{Enunciado.} Para un avión de 48 kN, 24 m$^2$ y polar $0{,}027+0{,}049C_L^2$, halle la TAS de mínima resistencia en vuelo nivelado a $\rho=0{,}85$ kg/m$^3$. Verifique qué dos contribuciones se igualan.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $W$ & $48000\,\mathrm N$ & Peso\\
 $\rho$ & $0{,}85\,\mathrm{kg\,m^{-3}}$ & Densidad\\
@@ -622,30 +549,26 @@ $S$ & $24\,\mathrm{m^2}$ & Superficie\\
 $CD_{0}$ & $0{,}027\,\text{(adimensional)}$ & Coeficiente parásito\\
 $K$ & $0{,}049\,\text{(adimensional)}$ & Coeficiente cuadrático\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $V_D$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Sustituya $C_L=W/(qS)$ antes de derivar la resistencia respecto a la velocidad. Dejar $C_L$ constante cambiaría el peso soportado.
 
-\textbf{5. Hipótesis.} Modelo parabólico; parámetros constantes, vuelo nivelado.
-
-\textbf{6. Modelo físico.} Derivar D=A V²+B/V² y anular dD/dV.
+\textbf{Hipótesis.} Modelo parabólico; parámetros constantes, vuelo nivelado.
 
 \input{../solutions/generated/P20.tex}
-\textbf{10. Resultado.} $Y=79{,}6212\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $V_D=79{,}6212\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} Equilibra resistencia parásita y término cuadrático total.
+\textbf{Interpretación física.} Equilibra resistencia parásita y término cuadrático total.
 
-\textbf{12. Comprobación por otra ruta.} Minimice D numéricamente y contraste con la expresión cerrada. La ejecución de la ruta alternativa da $Y_{alt}=79{,}6212\,\mathrm{m\,s^{-1}}$, con diferencia relativa $1{,}07\times10^{-8}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} La velocidad óptima sólo es accesible si no viola pérdida, Mach o límites estructurales.
 
-\textbf{13. Limitaciones.} La velocidad óptima sólo es accesible si no viola pérdida, Mach o límites estructurales.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} En el óptimo $K C_L^2=C_{D0}$. La resistencia total es el doble de la parásita en ese punto.
 \end{studiumworked}
 \section{P21 · Velocidad de mínima potencia necesaria}
 \begin{studiumworked}{P21 · Velocidad de mínima potencia necesaria}
-\textbf{1. Enunciado.} Calcule la TAS de mínima potencia aerodinámica para el mismo modelo.
+\textbf{Enunciado.} Un avión de hélice de 48 kN, con superficie 24 m$^2$ y polar $0{,}027+0{,}049C_L^2$, busca minimizar la potencia aerodinámica a $\rho=0{,}85$ kg/m$^3$. Determine su TAS y compárela con la de mínima resistencia.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $W$ & $48000\,\mathrm N$ & Peso\\
 $\rho$ & $0{,}85\,\mathrm{kg\,m^{-3}}$ & Densidad\\
@@ -653,238 +576,212 @@ $S$ & $24\,\mathrm{m^2}$ & Superficie\\
 $CD_{0}$ & $0{,}027\,\text{(adimensional)}$ & Coeficiente parásito\\
 $K$ & $0{,}049\,\text{(adimensional)}$ & Coeficiente cuadrático\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $V_P$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Multiplique la resistencia por la velocidad antes de buscar el mínimo. La contribución parásita pasa a crecer con el cubo de la velocidad.
 
-\textbf{5. Hipótesis.} Vuelo nivelado; CD0 y K constantes.
-
-\textbf{6. Modelo físico.} Derivar Pn=A V³+B/V.
+\textbf{Hipótesis.} Vuelo nivelado; CD0 y K constantes.
 
 \input{../solutions/generated/P21.tex}
-\textbf{10. Resultado.} $Y=60{,}499\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $V_P=60{,}499\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} Es menor que la velocidad de mínima resistencia por un factor $3^{-1/4}$.
+\textbf{Interpretación física.} Es menor que la velocidad de mínima resistencia por un factor $3^{-1/4}$.
 
-\textbf{12. Comprobación por otra ruta.} Evalúe el signo de dPn/dV a ambos lados; compare su relación con P20. La ejecución de la ruta alternativa da $Y_{alt}=60{,}499\,\mathrm{m\,s^{-1}}$, con diferencia relativa $1{,}87\times10^{-9}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Autonomía de hélice exige además modelo de consumo y rendimiento propulsivo.
 
-\textbf{13. Limitaciones.} Autonomía de hélice exige además modelo de consumo y rendimiento propulsivo.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} El cociente $V_P/V_D=3^{-1/4}\simeq0{,}760$ se obtiene sin conocer el peso. Falta comprobar el límite de pérdida antes de adoptar esa velocidad.
 \end{studiumworked}
 \section{P22 · Máxima eficiencia}
 \begin{studiumworked}{P22 · Máxima eficiencia}
-\textbf{1. Enunciado.} Calcule la eficiencia aerodinámica máxima para CD0=0,027 y K=0.049.
+\textbf{Enunciado.} Para la polar $C_D=0{,}027+0{,}049C_L^2$, determine la mayor relación entre sustentación y resistencia y estime el alcance ideal desde 1 km de altura en aire inmóvil.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $CD_{0}$ & $0{,}027\,\text{(adimensional)}$ & Coeficiente parásito\\
 $K$ & $0{,}049\,\text{(adimensional)}$ & Cuadrático total\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $E_{\max}$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Divida la polar por $C_L$. Minimizar $C_{D0}/C_L+KC_L$ maximiza la distancia horizontal por unidad de altura perdida.
 
-\textbf{5. Hipótesis.} Polar parabólica; CL positivo.
-
-\textbf{6. Modelo físico.} Derivar CL/(CD0+K CL²).
+\textbf{Hipótesis.} Polar parabólica; CL positivo.
 
 \input{../solutions/generated/P22.tex}
-\textbf{10. Resultado.} $Y=13{,}7464\,\text{(adimensional)}$.
+\textbf{Resultado.} $E_{\max}=13{,}7464\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} La eficiencia no depende directamente del peso si la polar no cambia.
+\textbf{Interpretación física.} La eficiencia no depende directamente del peso si la polar no cambia.
 
-\textbf{12. Comprobación por otra ruta.} Verifique que CD0=KCL² en CL=sqrt(CD0/K), y que la pendiente de L/D cambia de signo. La ejecución de la ruta alternativa da $Y_{alt}=13{,}7464\,\text{(adimensional)}$, con diferencia relativa $1{,}5\times10^{-13}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No implica igualdad de resistencia inducida aislada y parásita con kp no nulo.
 
-\textbf{13. Limitaciones.} No implica igualdad de resistencia inducida aislada y parásita con kp no nulo.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La fineza no tiene dimensiones. En el planeo ideal el alcance es aproximadamente $13{,}75$ km por kilómetro de altura.
 \end{studiumworked}
 \section{P23 · Ascenso estacionario}
 \begin{studiumworked}{P23 · Ascenso estacionario}
-\textbf{1. Enunciado.} Una aeronave de 42 kN vuela a 72 m/s, con T=5,2 kN y D=3,0 kN. Halle régimen de ascenso.
+\textbf{Enunciado.} Un avión de 42 kN asciende a TAS constante de 72 m/s con empuje alineado de 5,2 kN y resistencia de 3,0 kN. Determine potencia excedente y velocidad vertical.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $T$ & $5200\,\mathrm N$ & Empuje disponible\\
 $D$ & $3000\,\mathrm N$ & Resistencia en el estado\\
 $V$ & $72\,\mathrm{m\,s^{-1}}$ & TAS\\
 $W$ & $42000\,\mathrm N$ & Peso\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $V_z$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Multiplique la diferencia entre empuje y resistencia por la TAS. En ascenso uniforme esa potencia aumenta la energía potencial por segundo.
 
-\textbf{5. Hipótesis.} Ascenso rectilíneo uniforme, empuje alineado con trayectoria. D es la resistencia del estado de ascenso, no una imposición de L=W.
-
-\textbf{6. Modelo físico.} Balance tangencial T-D=W sin(gamma); ROC=V sin(gamma).
+\textbf{Hipótesis.} Ascenso rectilíneo uniforme, empuje alineado con trayectoria. D es la resistencia del estado de ascenso, no una imposición de L=W.
 
 \input{../solutions/generated/P23.tex}
-\textbf{10. Resultado.} $Y=3{,}77143\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $V_z=3{,}77143\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} La potencia excedente se transforma en energía potencial por unidad de tiempo.
+\textbf{Interpretación física.} La potencia excedente se transforma en energía potencial por unidad de tiempo.
 
-\textbf{12. Comprobación por otra ruta.} Compruebe W ROC=(T-D)V y que |T-D|/W<=1. La ejecución de la ruta alternativa da $Y_{alt}=3{,}77143\,\mathrm{m\,s^{-1}}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Si cambia velocidad, parte de potencia modifica energía cinética.
 
-\textbf{13. Limitaciones.} Si cambia velocidad, parte de potencia modifica energía cinética.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Los $158{,}4$ kW excedentes deben coincidir con $WV_z$. Si se igualan empuje y resistencia, el ascenso estacionario desaparece.
 \end{studiumworked}
 \section{P24 · Planeo sin viento}
 \begin{studiumworked}{P24 · Planeo sin viento}
-\textbf{1. Enunciado.} Desde 2100 m sobre el destino, estime alcance horizontal con L/D=15.5.
+\textbf{Enunciado.} Un planeador dispone de 2100 m de altura sobre la pista y mantiene $L/D=15{,}5$ sin viento. Determine la distancia horizontal y la altura restante sobre la pista si esta se encuentra a 30 km.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $height$ & $2100\,\mathrm m$ & Altura disponible\\
 $LD$ & $15{,}5\,\text{(adimensional)}$ & Eficiencia\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm m$.
+\textbf{Incógnita.} Se busca $X$, expresada en $\mathrm m$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Construya el triángulo de la trayectoria. La razón entre avance y altura perdida es igual a la razón entre sustentación y resistencia.
 
-\textbf{5. Hipótesis.} Planeo estabilizado en aire quieto; eficiencia constante; terreno plano.
-
-\textbf{6. Modelo físico.} tan(gamma\_desc)=D/L; distancia horizontal=h L/D.
+\textbf{Hipótesis.} Planeo estabilizado en aire quieto; eficiencia constante; terreno plano.
 
 \input{../solutions/generated/P24.tex}
-\textbf{10. Resultado.} $Y=32550\,\mathrm m$.
+\textbf{Resultado.} $X=32550\,\mathrm m$.
 
-\textbf{11. Interpretación física.} El resultado es geométrico ideal, sin reserva ni maniobra de aproximación.
+\textbf{Interpretación física.} El resultado es geométrico ideal, sin reserva ni maniobra de aproximación.
 
-\textbf{12. Comprobación por otra ruta.} Dibuje triángulo trayectoria y recupere altura a partir de tan(gamma). La ejecución de la ruta alternativa da $Y_{alt}=32550\,\mathrm m$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Viento, virajes, hélice en molinete y configuración alteran el alcance.
 
-\textbf{13. Limitaciones.} Viento, virajes, hélice en molinete y configuración alteran el alcance.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Se consumen $30000/15{,}5\simeq1935{,}5$ m. Sobran unos $164{,}5$ m en el modelo sin viento, virajes ni reservas.
 \end{studiumworked}
 \section{P25 · Radio de giro coordinado}
 \begin{studiumworked}{P25 · Radio de giro coordinado}
-\textbf{1. Enunciado.} Halle el radio de giro horizontal coordinado a 80 m/s e inclinación 30 grados.
+\textbf{Enunciado.} Una aeronave gira a 80 m/s de TAS con 30 grados de alabeo. Suponiendo viraje coordinado y horizontal, calcule radio y factor de carga.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $V$ & $80\,\mathrm{m\,s^{-1}}$ & TAS\\
 $\phi$ & $0{,}523599\,\text{(adimensional)}$ & Inclinación en radianes\\
 $g$ & $9{,}80665\,\mathrm{m/s^2}$ & Gravedad\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm m$.
+\textbf{Incógnita.} Se busca $r$, expresada en $\mathrm m$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} La componente vertical de la sustentación compensa el peso y la horizontal proporciona la aceleración centrípeta. Divida ambas ecuaciones.
 
-\textbf{5. Hipótesis.} Giro horizontal estacionario, sin resbalamiento; viento no altera radio relativo al aire.
-
-\textbf{6. Modelo físico.} Lcos(phi)=W; Lsin(phi)=mV²/r.
+\textbf{Hipótesis.} Giro horizontal estacionario, sin resbalamiento; viento no altera radio relativo al aire.
 
 \input{../solutions/generated/P25.tex}
-\textbf{10. Resultado.} $Y=1130{,}37\,\mathrm m$.
+\textbf{Resultado.} $r=1130{,}37\,\mathrm m$.
 
-\textbf{11. Interpretación física.} La inclinación aumenta carga y velocidad de pérdida.
+\textbf{Interpretación física.} La inclinación aumenta carga y velocidad de pérdida.
 
-\textbf{12. Comprobación por otra ruta.} Compruebe aceleración V²/r=g tan(phi) y n=1/cos(phi). La ejecución de la ruta alternativa da $Y_{alt}=1130{,}37\,\mathrm m$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Trayectoria sobre suelo con viento puede no ser circular.
 
-\textbf{13. Limitaciones.} Trayectoria sobre suelo con viento puede no ser circular.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La carga vale $1/\cos30^\circ=1{,}155$. Si se duplica la TAS a igual alabeo, el radio se cuadruplica.
 \end{studiumworked}
 \section{P26 · Margen estático}
 \begin{studiumworked}{P26 · Margen estático}
-\textbf{1. Enunciado.} Con punto neutro en 0,41 CAM y CG en 0,29 CAM, determine margen estático.
+\textbf{Enunciado.} En un ensayo de centrado se obtiene un punto neutro al 41\,\% de la CAM y un centro de gravedad al 29\,\%, medidos desde el mismo origen hacia atrás. Halle el margen estático y diagnostique un desplazamiento posterior del CG de 14 puntos porcentuales.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $hn$ & $0{,}41\,\text{(adimensional)}$ & Punto neutro relativo a CAM\\
 $hcg$ & $0{,}29\,\text{(adimensional)}$ & CG relativo a CAM\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\text{(adimensional)}$.
+\textbf{Incógnita.} Se busca $SM$, expresada en $\text{(adimensional)}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Coloque ambos puntos sobre la misma cuerda de referencia. La distancia del centro de gravedad al punto neutro determina el margen y su signo.
 
-\textbf{5. Hipótesis.} Configuración fija, mandos bloqueados; modelo longitudinal lineal.
-
-\textbf{6. Modelo físico.} SM=(xNP-xCG)/CAM.
+\textbf{Hipótesis.} Configuración fija, mandos bloqueados; modelo longitudinal lineal.
 
 \input{../solutions/generated/P26.tex}
-\textbf{10. Resultado.} $Y=0{,}12\,\text{(adimensional)}$.
+\textbf{Resultado.} $SM=0{,}12\,\text{(adimensional)}$.
 
-\textbf{11. Interpretación física.} Margen positivo favorece estabilidad estática longitudinal.
+\textbf{Interpretación física.} Margen positivo favorece estabilidad estática longitudinal.
 
-\textbf{12. Comprobación por otra ruta.} Con CLa positivo, Cmα=-CLa SM es negativo. La ejecución de la ruta alternativa da $Y_{alt}=0{,}12\,\text{(adimensional)}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No establece amortiguamiento dinámico ni autoridad suficiente del timón.
 
-\textbf{13. Limitaciones.} No establece amortiguamiento dinámico ni autoridad suficiente del timón.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} El margen pasa de $+12$ a $-2$ puntos de CAM. Con la convención adoptada se ha cruzado el límite de estabilidad estática.
 \end{studiumworked}
 \chapter{Bloque IV. Estructuras, materiales y sistemas de la aeronave}
 \section{P32 · Tensión normal máxima por flexión en un larguero}
 \begin{studiumworked}{P32 · Tensión normal máxima por flexión en un larguero}
-\textbf{1. Enunciado.} El larguero principal de un ala soporta en una sección de estudio un momento flector $M_f=185\,\mathrm{kN\,m}$. La sección transversal tiene un momento de inercia $I_z=2{,}60\times10^{-4}\,\mathrm{m^4}$ respecto al eje neutro y su fibra más alejada se encuentra a $y_{\max}=0{,}14\,\mathrm m$. Calcule la tensión normal máxima y el módulo resistente.
+\textbf{Enunciado.} En una revisión de carga de un larguero, el momento flector máximo es 185 kN m, la fibra extrema está a 140 mm y la inercia vale $2{,}6\cdot10^{-4}$ m$^4$. Calcule la tensión normal extrema y explique qué cambiaría al invertir el momento.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $M_f$ & $185000\,\mathrm{N\,m}$ & Momento flector en la sección\\
 $y_{\max}$ & $0{,}14\,\mathrm m$ & Distancia máxima al eje neutro\\
 $I_z$ & $2{,}60\times10^{-4}\,\mathrm{m^4}$ & Momento de inercia\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Tensión normal máxima $\sigma_{\max}$ en $\mathrm{Pa}$ ($\mathrm{MPa}$).
+\textbf{Incógnita.} Tensión normal máxima $\sigma_{\max}$ en $\mathrm{Pa}$ ($\mathrm{MPa}$).
 
-\textbf{4. Hipótesis.} Viga esbelta elástica lineal, flexión pura respecto a eje principal de inercia, secciones planas (Bernoulli--Euler) y pequeñas deformaciones.
+\textbf{Hipótesis.} Viga esbelta elástica lineal, flexión pura respecto a eje principal de inercia, secciones planas (Bernoulli--Euler) y pequeñas deformaciones.
 
-\textbf{5. Modelo físico y desarrollo.} Aplicando la fórmula de Navier:
+\textbf{Modelo físico y desarrollo.} Aplicando la fórmula de Navier:
 \[
 \sigma_{\max} = \frac{M_f\,y_{\max}}{I_z} = \frac{185000\cdot 0{,}14}{2{,}60\times10^{-4}} = 9{,}96154\times10^{7}\,\mathrm{Pa} = 99{,}62\,\mathrm{MPa}.
 \]
 
-\textbf{6. Resultado.} $\sigma_{\max} = 99{,}62\,\mathrm{MPa}$.
+\textbf{Resultado.} $\sigma_{\max} = 99{,}62\,\mathrm{MPa}$.
 
-\textbf{7. Interpretación física y comprobación.} En vuelo positivo, el cordón superior del larguero trabaja a compresión y el inferior a tracción. Por la ruta del módulo resistente $W_z=I_z/y_{\max}=1{,}85714\times10^{-3}\,\mathrm{m^3}$, se obtiene $\sigma_{\max}=M_f/W_z=99{,}6154\,\mathrm{MPa}$, coincidente y dimensionalmente consistente ($\mathrm{N\,m/m^3}=\mathrm{Pa}$).
+\textbf{Interpretación física y comprobación.} En vuelo positivo, el cordón superior del larguero trabaja a compresión y el inferior a tracción. Por la ruta del módulo resistente $W_z=I_z/y_{\max}=1{,}85714\times10^{-3}\,\mathrm{m^3}$, se obtiene $\sigma_{\max}=M_f/W_z=99{,}6154\,\mathrm{MPa}$, coincidente y dimensionalmente consistente ($\mathrm{N\,m/m^3}=\mathrm{Pa}$).
 
-\textbf{8. Limitaciones.} No contempla concentración de tensiones en remaches ni pandeo local del cordón comprimido.
+\textbf{Limitaciones.} No contempla concentración de tensiones en remaches ni pandeo local del cordón comprimido.
+
+\textbf{Cómo detectar un error.} La fibra opuesta tiene signo contrario si está a la misma distancia del eje neutro. Invertir el momento intercambia tracción y compresión.
 \end{studiumworked}
 \section{P30 · Potencia hidráulica}
 \begin{studiumworked}{P30 · Potencia hidráulica}
-\textbf{1. Enunciado.} Una bomba entrega 0,00075 m3/s con salto de 18 MPa y rendimiento 0.84. Halle potencia de entrada.
+\textbf{Enunciado.} Una bomba aporta una diferencia de presión de 18 MPa a 45 L/min con rendimiento total 0,84. Determine potencia de entrada y calor generado si todas las pérdidas se disipan localmente.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $dp$ & $1{,}8\times10^{7}\,\mathrm{Pa}$ & Incremento presión\\
 $Q$ & $0{,}00075\,\mathrm{m^3/s}$ & Caudal\\
 $\eta$ & $0{,}84\,\text{(adimensional)}$ & Rendimiento\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm W$.
+\textbf{Incógnita.} Se busca $P_{in}$, expresada en $\mathrm W$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Convierta litros por minuto a metros cúbicos por segundo. El producto por el salto de presión da la potencia útil del fluido. Remonte las pérdidas hasta el eje.
 
-\textbf{5. Hipótesis.} Régimen estacionario; rendimiento global dado, 0<eta<=1.
-
-\textbf{6. Modelo físico.} Potencia útil dp Q y definición eta=Pu/Pentrada.
+\textbf{Hipótesis.} Régimen estacionario; rendimiento global dado, 0<eta<=1.
 
 \input{../solutions/generated/P30.tex}
-\textbf{10. Resultado.} $Y=16071{,}4\,\mathrm W$.
+\textbf{Resultado.} $P_{in}=16071{,}4\,\mathrm W$.
 
-\textbf{11. Interpretación física.} Las pérdidas elevan la demanda sobre dpQ.
+\textbf{Interpretación física.} Las pérdidas elevan la demanda sobre dpQ.
 
-\textbf{12. Comprobación por otra ruta.} Calcule pérdida Pentrada-dpQ y compruebe que es positiva. La ejecución de la ruta alternativa da $Y_{alt}=16071{,}4\,\mathrm W$, con diferencia relativa $1{,}13\times10^{-16}$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No predice calentamiento sin balance térmico ni caudal de fugas.
 
-\textbf{13. Limitaciones.} No predice calentamiento sin balance térmico ni caudal de fugas.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La potencia hidráulica es 13,5 kW. La diferencia respecto a la entrada es unos 2,57 kW. La conversión a caudal SI exige dividir los L/min por 60000.
 \end{studiumworked}
 \section{P33 · Caída de tensión y pérdidas en barra eléctrica de 28 V}
 \begin{studiumworked}{P33 · Caída de tensión y pérdidas en barra eléctrica de 28 V}
-\textbf{1. Enunciado.} Una barra de corriente continua de $V_s=28{,}0\,\mathrm V$ alimenta una carga resistiva equivalente $R_L=0{,}65\,\Omega$ a través de un cableado de ida y retorno con resistencia total $R_c=0{,}045\,\Omega$. Determine la corriente del circuito, la tensión real en bornes de la carga y el rendimiento de la línea.
+\textbf{Enunciado.} Una barra de 28 V alimenta una carga resistiva de $0{,}65\,\Omega$. El cableado completo añade $0{,}045\,\Omega$ en serie. Determine la tensión de carga y si se alcanzan 26 V en sus bornes.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $V_s$ & $28{,}0\,\mathrm V$ & Tensión regulada en barra\\
 $R_L$ & $0{,}65\,\Omega$ & Resistencia equivalente de la carga\\
 $R_c$ & $0{,}045\,\Omega$ & Resistencia total de cableado\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Tensión efectiva en la carga $V_L$ en $\mathrm V$.
+\textbf{Incógnita.} Tensión efectiva en la carga $V_L$ en $\mathrm V$.
 
-\textbf{4. Hipótesis.} Régimen estacionario de corriente continua, fuente ideal de tensión constante y resistencias independientes de la temperatura.
+\textbf{Hipótesis.} Régimen estacionario de corriente continua, fuente ideal de tensión constante y resistencias independientes de la temperatura.
 
-\textbf{5. Modelo físico y desarrollo.} Por la ley de Ohm y el divisor resistivo:
+\textbf{Modelo físico y desarrollo.} Por la ley de Ohm y el divisor resistivo:
 \[
 I = \frac{V_s}{R_L+R_c} = \frac{28{,}0}{0{,}65+0{,}045} = 40{,}2878\,\mathrm A,
 \]
@@ -893,188 +790,184 @@ V_L = V_s\frac{R_L}{R_L+R_c} = 28{,}0\cdot\frac{0{,}65}{0{,}695} = 26{,}1871\,\m
 \]
 La potencia útil en carga es $P_L=I^2R_L=1055{,}02\,\mathrm W$ y la pérdida por efecto Joule en el cableado es $P_c=I^2R_c=73{,}04\,\mathrm W$.
 
-\textbf{6. Resultado.} $V_L = 26{,}19\,\mathrm V$ (caída de $1{,}81\,\mathrm V$, rendimiento de distribución $\eta=V_L/V_s=93{,}53\,\%$).
+\textbf{Resultado.} $V_L = 26{,}19\,\mathrm V$ (caída de $1{,}81\,\mathrm V$, rendimiento de distribución $\eta=V_L/V_s=93{,}53\,\%$).
 
-\textbf{7. Interpretación física y comprobación.} El balance energético cierra exactamente: $P_s = V_s I = 1128{,}06\,\mathrm W = P_L + P_c = 1055{,}02 + 73{,}04\,\mathrm W$. En aeronaves reales, limitar la caída de tensión determina la sección mínima del conductor junto con el criterio térmico.
+\textbf{Interpretación física y comprobación.} El balance energético cierra exactamente: $P_s = V_s I = 1128{,}06\,\mathrm W = P_L + P_c = 1055{,}02 + 73{,}04\,\mathrm W$. En aeronaves reales, limitar la caída de tensión determina la sección mínima del conductor junto con el criterio térmico.
 
-\textbf{8. Limitaciones.} Las cargas de aviónica con convertidores conmutados se comportan a potencia constante, no como resistencia fija, por lo que al bajar la tensión aumentan la corriente demandada.
+\textbf{Limitaciones.} Las cargas de aviónica con convertidores conmutados se comportan a potencia constante, no como resistencia fija, por lo que al bajar la tensión aumentan la corriente demandada.
+
+\textbf{Cómo detectar un error.} La tensión supera los 26 V en unos 0,19 V. Compruebe que la caída $I R_c$ más la tensión de carga reconstruye los 28 V.
 \end{studiumworked}
 \chapter{Bloque V. Sistemas propulsivos: motor alternativo, reactor y cohete}
 \section{P34 · Rendimiento térmico ideal de un ciclo Otto}
 \begin{studiumworked}{P34 · Rendimiento térmico ideal de un ciclo Otto}
-\textbf{1. Enunciado.} Un motor alternativo aeronáutico de cuatro tiempos y encendido provocado opera con una relación de compresión volumétrica $r_c=8{,}5$. Bajo el modelo de ciclo Otto de aire estándar ($\gamma=1{,}4$), determine su rendimiento térmico ideal y explique qué fenómeno limita el aumento de $r_c$.
+\textbf{Enunciado.} Para un ciclo Otto ideal de aire con $\gamma=1{,}4$ y relación volumétrica 8,5, estime la fracción del calor aportado que se transforma en trabajo y explique por qué este valor no es el rendimiento de la hélice.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $r_c$ & $8{,}5\,\text{(adimensional)}$ & Relación de compresión volumétrica\\
 $\gamma$ & $1{,}4\,\text{(adimensional)}$ & Razón de calores específicos\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Rendimiento térmico ideal $\eta_{\mathrm{Otto}}$ (adimensional).
+\textbf{Incógnita.} Rendimiento térmico ideal $\eta_{\mathrm{Otto}}$ (adimensional).
 
-\textbf{4. Hipótesis.} Ciclo cerrado de aire estándar: gas caloríficamente perfecto, compresión (1--2) y expansión (3--4) isentrópicas, y aportación/cesión de calor a volumen constante (2--3 y 4--1).
+\textbf{Hipótesis.} Ciclo cerrado de aire estándar: gas caloríficamente perfecto, compresión (1--2) y expansión (3--4) isentrópicas, y aportación/cesión de calor a volumen constante (2--3 y 4--1).
 
-\textbf{5. Modelo físico y desarrollo.} De las relaciones isentrópicas $T_2/T_1=T_3/T_4=r_c^{\gamma-1}$ resulta:
+\textbf{Modelo físico y desarrollo.} De las relaciones isentrópicas $T_2/T_1=T_3/T_4=r_c^{\gamma-1}$ resulta:
 \[
 \eta_{\mathrm{Otto}} = 1 - \frac{Q_{\mathrm{ced}}}{Q_{\mathrm{abs}}} = 1 - \frac{T_4-T_1}{T_3-T_2} = 1 - \frac{1}{r_c^{\gamma-1}} = 1 - 8{,}5^{-0{,}4} = 0{,}575153.
 \]
 
-\textbf{6. Resultado.} $\eta_{\mathrm{Otto}} = 0{,}5752$ ($57{,}52\,\%$).
+\textbf{Resultado.} $\eta_{\mathrm{Otto}} = 0{,}5752$ ($57{,}52\,\%$).
 
-\textbf{7. Interpretación física y comprobación.} Fijando cualquier estado arbitrario (por ejemplo $T_1=300\,\mathrm K$ y $T_3=1800\,\mathrm K$), se obtienen $T_2=706{,}14\,\mathrm K$ y $T_4=764{,}72\,\mathrm K$, con $1-(T_4-T_1)/(T_3-T_2)=0{,}575153$. En motores de gasolina de aviación, elevar excesivamente $r_c$ dispara $T_2$ y provoca detonación o picado.
+\textbf{Interpretación física y comprobación.} Fijando cualquier estado arbitrario (por ejemplo $T_1=300\,\mathrm K$ y $T_3=1800\,\mathrm K$), se obtienen $T_2=706{,}14\,\mathrm K$ y $T_4=764{,}72\,\mathrm K$, con $1-(T_4-T_1)/(T_3-T_2)=0{,}575153$. En motores de gasolina de aviación, elevar excesivamente $r_c$ dispara $T_2$ y provoca detonación o picado.
 
-\textbf{8. Limitaciones.} El rendimiento indicado y efectivo real es notablemente inferior por pérdidas de calor a paredes, duración finita de combustión, pérdidas de bombeo y fricción mecánica.
+\textbf{Limitaciones.} El rendimiento indicado y efectivo real es notablemente inferior por pérdidas de calor a paredes, duración finita de combustión, pérdidas de bombeo y fricción mecánica.
+
+\textbf{Cómo detectar un error.} El ciclo ideal no incluye pérdidas mecánicas ni del propulsor. Si $r_c$ tiende a uno, desaparece la ganancia térmica del modelo.
 \end{studiumworked}
 \section{P35 · Rendimiento térmico ideal de un ciclo Brayton}
 \begin{studiumworked}{P35 · Rendimiento térmico ideal de un ciclo Brayton}
-\textbf{1. Enunciado.} El núcleo térmico de un turborreactor se modela mediante un ciclo Brayton ideal de aire estándar con relación de presiones en el compresor $r_p=18{,}0$ y $\gamma=1{,}4$. Calcule el rendimiento térmico ideal y compárelo conceptualmente con el ciclo Otto.
+\textbf{Enunciado.} Un banco reproduce un ciclo Brayton ideal con relación de presiones 18 y $\gamma=1{,}4$. Calcule su rendimiento térmico y explique por qué la expresión sola no fija el empuje.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $r_p$ & $18{,}0\,\text{(adimensional)}$ & Relación de presiones total\\
 $\gamma$ & $1{,}4\,\text{(adimensional)}$ & Razón de calores específicos\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Rendimiento térmico ideal $\eta_{\mathrm{Brayton}}$ (adimensional).
+\textbf{Incógnita.} Rendimiento térmico ideal $\eta_{\mathrm{Brayton}}$ (adimensional).
 
-\textbf{4. Hipótesis.} Ciclo Brayton ideal cerrado equivalente: gas caloríficamente perfecto, compresor y turbina isentrópicos, y aportación/cesión térmica isobárica.
+\textbf{Hipótesis.} Ciclo Brayton ideal cerrado equivalente: gas caloríficamente perfecto, compresor y turbina isentrópicos, y aportación/cesión térmica isobárica.
 
-\textbf{5. Modelo físico y desarrollo.} Con $T_2/T_1 = T_3/T_4 = r_p^{(\gamma-1)/\gamma}$:
+\textbf{Modelo físico y desarrollo.} Con $T_2/T_1 = T_3/T_4 = r_p^{(\gamma-1)/\gamma}$:
 \[
 \eta_{\mathrm{Brayton}} = 1 - \frac{T_1}{T_2} = 1 - r_p^{-(\gamma-1)/\gamma} = 1 - 18{,}0^{-0{,}4/1{,}4} = 0{,}562124.
 \]
 
-\textbf{6. Resultado.} $\eta_{\mathrm{Brayton}} = 0{,}5621$ ($56{,}21\,\%$).
+\textbf{Resultado.} $\eta_{\mathrm{Brayton}} = 0{,}5621$ ($56{,}21\,\%$).
 
-\textbf{7. Interpretación física y comprobación.} Para $T_1=288{,}15\,\mathrm K$, la salida isentrópica del compresor alcanza $T_2=658{,}06\,\mathrm K$, confirmando $1-T_1/T_2=0{,}562124$. A igual relación de compresión de presiones, el rendimiento crece de forma monótona con $r_p$, aunque en un motor real existe un $r_p$ óptimo por las eficiencias politrópicas finitas y la temperatura máxima admisible en turbina.
+\textbf{Interpretación física y comprobación.} Para $T_1=288{,}15\,\mathrm K$, la salida isentrópica del compresor alcanza $T_2=658{,}06\,\mathrm K$, confirmando $1-T_1/T_2=0{,}562124$. A igual relación de compresión de presiones, el rendimiento crece de forma monótona con $r_p$, aunque en un motor real existe un $r_p$ óptimo por las eficiencias politrópicas finitas y la temperatura máxima admisible en turbina.
 
-\textbf{8. Limitaciones.} No contempla pérdidas de presión total en cámara de combustión, rendimientos de compresor y turbina inferiores a la unidad ni variación de $c_p$ con la temperatura.
+\textbf{Limitaciones.} No contempla pérdidas de presión total en cámara de combustión, rendimientos de compresor y turbina inferiores a la unidad ni variación de $c_p$ con la temperatura.
+
+\textbf{Cómo detectar un error.} Dos motores con la misma relación de presiones pueden tener gastos y velocidades de chorro diferentes. Para calcular fuerza falta el balance de momento.
 \end{studiumworked}
 \section{P29 · Delta v ideal de una etapa}
 \begin{studiumworked}{P29 · Delta v ideal de una etapa}
-\textbf{1. Enunciado.} Calcule el incremento ideal de velocidad con Isp=305 s y relación de masas 3.2.
+\textbf{Enunciado.} Una etapa ideal parte con una masa igual a 3,2 veces la masa final. Su impulso específico constante es 305 s. Calcule el incremento de velocidad en vacío sin gravedad y la fracción de masa consumida.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $Isp$ & $305\,\mathrm s$ & Impulso específico\\
 $g$ & $9{,}80665\,\mathrm{m/s^2}$ & Gravedad convencional\\
 $ratio$ & $3{,}2\,\text{(adimensional)}$ & Masa inicial/final\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $\Delta v$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Exprese el módulo de la velocidad efectiva como $g_0 I_{sp}$. La masa va disminuyendo durante la combustión, de ahí la integral de $dm/m$.
 
-\textbf{5. Hipótesis.} Isp constante; etapa aislada; sin gravedad, resistencia o maniobras.
-
-\textbf{6. Modelo físico.} Conservación del momento e integración de dm/m.
+\textbf{Hipótesis.} Isp constante; etapa aislada; sin gravedad, resistencia o maniobras.
 
 \input{../solutions/generated/P29.tex}
-\textbf{10. Resultado.} $Y=3479{,}02\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $\Delta v=3479{,}02\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} La relación de masas entra logarítmicamente; la masa final incluye estructura y carga.
+\textbf{Interpretación física.} La relación de masas entra logarítmicamente; la masa final incluye estructura y carga.
 
-\textbf{12. Comprobación por otra ruta.} Integre -c dm/m numéricamente y compare con el logaritmo. La ejecución de la ruta alternativa da $Y_{alt}=3479{,}02\,\mathrm{m\,s^{-1}}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No es velocidad orbital alcanzada desde la superficie con pérdidas.
 
-\textbf{13. Limitaciones.} No es velocidad orbital alcanzada desde la superficie con pérdidas.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} La fracción consumida es $1-1/3{,}2=68{,}75\,\%$. Duplicar el cociente de masas añade $g_0 I_{sp}\ln 2$, sin duplicar la velocidad ganada.
 \end{studiumworked}
 \chapter{Bloque VI. Aeropuertos y sistemas de ayuda a la navegación aérea}
 \section{P36 · Componente de viento cruzado en pista OACI}
 \begin{studiumworked}{P36 · Componente de viento cruzado en pista OACI}
-\textbf{1. Enunciado.} Una pista orientada al rumbo magnético $050^\circ$ (designación OACI 05/23) recibe un viento en superficie de intensidad $V_w=11{,}0\,\mathrm{m\,s^{-1}}$ formando un ángulo $\delta=40^\circ$ con el eje de pista. Calcule la componente de viento cruzado y la componente longitudinal.
+\textbf{Enunciado.} Para comparar dos orientaciones de pista, el viento de 11 m/s forma un ángulo de $40^\circ$ con el eje elegido. Determine la componente transversal y compárela con la que resultaría al reducir el ángulo a $20^\circ$.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $V_w$ & $11{,}0\,\mathrm{m\,s^{-1}}$ & Intensidad del viento\\
 $\delta$ & $40^\circ$ & Ángulo entre viento y eje de pista\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Componente transversal (viento cruzado) $V_{\mathrm{cruz}}$ en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Componente transversal (viento cruzado) $V_{\mathrm{cruz}}$ en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Hipótesis.} Viento estacionario y uniforme sobre una pista rectilínea.
+\textbf{Hipótesis.} Viento estacionario y uniforme sobre una pista rectilínea.
 
-\textbf{5. Modelo físico y desarrollo.} Proyectando el vector viento sobre la normal y la dirección del eje de pista:
+\textbf{Modelo físico y desarrollo.} Proyectando el vector viento sobre la normal y la dirección del eje de pista:
 \begin{align*}
 V_{\mathrm{cruz}} &= V_w\sin\delta = 11{,}0\sin(40^\circ) = 7{,}07066\,\mathrm{m\,s^{-1}},\\
 V_{\mathrm{long}} &= V_w\cos\delta = 11{,}0\cos(40^\circ) = 8{,}42649\,\mathrm{m\,s^{-1}}.
 \end{align*}
 
-\textbf{6. Resultado.} $V_{\mathrm{cruz}} = 7{,}07\,\mathrm{m\,s^{-1}}$ (unos $13{,}7\,\mathrm{kt}$).
+\textbf{Resultado.} $V_{\mathrm{cruz}} = 7{,}07\,\mathrm{m\,s^{-1}}$ (unos $13{,}7\,\mathrm{kt}$).
 
-\textbf{7. Interpretación física y comprobación.} En el Anexo 14 de la OACI, la orientación de pistas se diseña para garantizar un coeficiente de utilización mínimo (típicamente $95\,\%$) sin superar la componente transversal admisible de las aeronaves de referencia. Comprobación pitagórica: $\sqrt{7{,}07066^2+8{,}42649^2}=11{,}0000\,\mathrm{m\,s^{-1}}$.
+\textbf{Interpretación física y comprobación.} En el Anexo 14 de la OACI, la orientación de pistas se diseña para garantizar un coeficiente de utilización mínimo (típicamente $95\,\%$) sin superar la componente transversal admisible de las aeronaves de referencia. Comprobación pitagórica: $\sqrt{7{,}07066^2+8{,}42649^2}=11{,}0000\,\mathrm{m\,s^{-1}}$.
 
-\textbf{8. Limitaciones.} Las operaciones reales deben considerar rachas instantáneas, declinación magnética y estado de fricción del pavimento (pista húmeda o contaminada).
+\textbf{Limitaciones.} Las operaciones reales deben considerar rachas instantáneas, declinación magnética y estado de fricción del pavimento (pista húmeda o contaminada).
+
+\textbf{Cómo detectar un error.} Al pasar a $20^\circ$, la componente baja a $11\sin20^\circ\simeq3{,}76$ m/s. Para viento alineado se anula.
 \end{studiumworked}
 \section{P27 · Corrección de viento cruzado}
 \begin{studiumworked}{P27 · Corrección de viento cruzado}
-\textbf{1. Enunciado.} Con TAS 70 m/s y viento transversal de 12 m/s, halle la corrección angular para mantener derrota.
+\textbf{Enunciado.} Para mantener una derrota recta con TAS de 70 m/s y viento de 12 m/s desde la derecha, calcule la corrección de rumbo y su sentido. No hay viento longitudinal.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $cross$ & $12\,\mathrm{m\,s^{-1}}$ & Viento transversal\\
 $V$ & $70\,\mathrm{m\,s^{-1}}$ & TAS\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en ${}^\circ$.
+\textbf{Incógnita.} Se busca $\delta$, expresada en ${}^\circ$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Oriente un eje según la derrota pedida. Anule la velocidad transversal sobre el suelo sumando la contribución del avión y la del viento.
 
-\textbf{5. Hipótesis.} Viento estacionario, horizontal; deriva compensada exactamente.
-
-\textbf{6. Modelo físico.} Anular componente transversal de Va+Vw.
+\textbf{Hipótesis.} Viento estacionario, horizontal; deriva compensada exactamente.
 
 \input{../solutions/generated/P27.tex}
-\textbf{10. Resultado.} $Y=9{,}87089\,{}^\circ$.
+\textbf{Resultado.} $\delta=9{,}87089\,{}^\circ$.
 
-\textbf{11. Interpretación física.} El morro debe orientarse hacia el viento, con signo según el lado de procedencia.
+\textbf{Interpretación física.} El morro debe orientarse hacia el viento, con signo según el lado de procedencia.
 
-\textbf{12. Comprobación por otra ruta.} Proyecte V sin(corrección) y recupere 12 m/s. La ejecución de la ruta alternativa da $Y_{alt}=9{,}87089\,{}^\circ$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} Requiere |cross|<=V; sin viento longitudinal todavía no se conoce velocidad sobre suelo completa.
 
-\textbf{13. Limitaciones.} Requiere |cross|<=V; sin viento longitudinal todavía no se conoce velocidad sobre suelo completa.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} Apunte hacia la derecha. La componente lateral del avión cancela al viento y la velocidad sobre el suelo es $\sqrt{70^2-12^2}\simeq68{,}96$ m/s.
 \end{studiumworked}
 \chapter{Bloque VII. Sistema Solar, leyes de Kepler y entorno espacial}
 \section{P28 · Velocidad orbital circular}
 \begin{studiumworked}{P28 · Velocidad orbital circular}
-\textbf{1. Enunciado.} Calcule velocidad circular terrestre a radio 6971 km.
+\textbf{Enunciado.} Un vehículo orbita en trayectoria circular a 6971 km del centro terrestre. Usando el parámetro gravitatorio de la tabla, determine su rapidez y su periodo ideal.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $\mu$ & $3{,}986\times10^{14}\,\mathrm{m^3/s^2}$ & Parámetro gravitatorio educativo\\
 $r$ & $6{,}971\times10^{6}\,\mathrm m$ & Radio desde centro\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Se busca $Y$, expresada en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Se busca $v_c$, expresada en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Esquema.} Se separan las magnitudes dadas del sistema y el resultado buscado; el modelo relaciona ambos sin introducir un dato de solución en el esquema.
+\textbf{Planteamiento.} Iguale aceleración gravitatoria y centrípeta a la misma distancia del centro de la Tierra. La masa del satélite se cancela.
 
-\textbf{5. Hipótesis.} Dos cuerpos; órbita circular; no atmósfera ni oblaticidad.
-
-\textbf{6. Modelo físico.} Aceleración gravitatoria igual a centrípeta.
+\textbf{Hipótesis.} Dos cuerpos; órbita circular; no atmósfera ni oblaticidad.
 
 \input{../solutions/generated/P28.tex}
-\textbf{10. Resultado.} $Y=7561{,}73\,\mathrm{m\,s^{-1}}$.
+\textbf{Resultado.} $v_c=7561{,}73\,\mathrm{m\,s^{-1}}$.
 
-\textbf{11. Interpretación física.} La velocidad depende del radio al centro, no sólo de la altura.
+\textbf{Interpretación física.} La velocidad depende del radio al centro, no sólo de la altura.
 
-\textbf{12. Comprobación por otra ruta.} Verifique energía específica -mu/(2r) y periodo 2pi r/V. La ejecución de la ruta alternativa da $Y_{alt}=7561{,}73\,\mathrm{m\,s^{-1}}$, con diferencia relativa $0$. La consistencia dimensional se comprobó por separado. El alcance es el del modelo declarado.
+\textbf{Limitaciones.} No confundir velocidad orbital con velocidad de escape.
 
-\textbf{13. Limitaciones.} No confundir velocidad orbital con velocidad de escape.
-
-\textbf{Transferencia.} Antes de recalcular, prediga cómo cambiaría el resultado si variase un dato independiente un 5\,\%. Elija un dato que pueda cambiarse físicamente manteniendo los demás; si no puede hacerlo, explique la restricción de equilibrio o de dominio.\par
+\textbf{Cómo detectar un error.} $2\pi r/v_c$ da unos $96{,}5$ minutos. Sumar otra vez el radio terrestre convertiría un radio ya geocéntrico en uno ficticio.
 \end{studiumworked}
 \section{P37 · Transferencia orbital de Hohmann}
 \begin{studiumworked}{P37 · Transferencia orbital de Hohmann}
-\textbf{1. Enunciado.} Una nave espacial describe una órbita circular terrestre de radio $r_1=6771\,\mathrm{km}$ (altitud de $400\,\mathrm{km}$) y ejecuta una transferencia de Hohmann coplanar hasta otra órbita circular de radio $r_2=13542\,\mathrm{km}$. Calcule los dos impulsos de velocidad, el $\Delta V$ total y el tiempo de vuelo.
+\textbf{Enunciado.} Un vehículo debe pasar de una órbita circular de radio 6771 km a otra coplanaria de radio 13542 km mediante una transferencia de Hohmann ideal. Calcule los dos impulsos, su suma y el tiempo de transferencia.
 
-\textbf{2. Datos.}
+\textbf{Datos.}
 \begin{longtable}{p{.16\linewidth}p{.35\linewidth}p{.38\linewidth}}\toprule Símbolo & Valor y unidad & Significado\\\midrule\endhead
 $\mu$ & $3{,}986004418\times10^{14}\,\mathrm{m^3\,s^{-2}}$ & Parámetro gravitatorio terrestre\\
 $r_1$ & $6{,}771\times10^{6}\,\mathrm m$ & Radio orbital inicial\\
 $r_2$ & $1{,}3542\times10^{7}\,\mathrm m$ & Radio orbital final\\
 \bottomrule\end{longtable}
-\textbf{3. Incógnita.} Incremento total de velocidad $\Delta V_{\mathrm{tot}}$ en $\mathrm{m\,s^{-1}}$.
+\textbf{Incógnita.} Incremento total de velocidad $\Delta V_{\mathrm{tot}}$ en $\mathrm{m\,s^{-1}}$.
 
-\textbf{4. Hipótesis.} Problema ideal de dos cuerpos, órbitas coplanares e impulsos instantáneos tangenciales.
+\textbf{Hipótesis.} Problema ideal de dos cuerpos, órbitas coplanares e impulsos instantáneos tangenciales.
 
-\textbf{5. Modelo físico y desarrollo.} El semieje mayor de la elipse de transferencia es $a_t=(r_1+r_2)/2=10156{,}5\,\mathrm{km}$. Mediante la ecuación vis-viva:
+\textbf{Modelo físico y desarrollo.} El semieje mayor de la elipse de transferencia es $a_t=(r_1+r_2)/2=10156{,}5\,\mathrm{km}$. Mediante la ecuación vis-viva:
 \[
 v_1 = \sqrt{\frac{\mu}{r_1}} = 7672{,}60\,\mathrm{m\,s^{-1}}, \qquad
 v_2 = \sqrt{\frac{\mu}{r_2}} = 5425{,}35\,\mathrm{m\,s^{-1}},
@@ -1093,10 +986,13 @@ Los impulsos tangenciales y el tiempo de transferencia (media órbita por la ter
 t_{\mathrm{Hoh}} = \pi\sqrt{\frac{a_t^3}{\mu}} = 5093{,}27\,\mathrm s \approx 84{,}89\,\mathrm{min}.
 \]
 
-\textbf{6. Resultado.} $\Delta V_{\mathrm{tot}} = 2182{,}52\,\mathrm{m\,s^{-1}}$ en $84{,}89\,\mathrm{min}$.
+\textbf{Resultado.} $\Delta V_{\mathrm{tot}} = 2182{,}52\,\mathrm{m\,s^{-1}}$ en $84{,}89\,\mathrm{min}$.
 
-\textbf{7. Interpretación física y comprobación.} El momento angular específico en la elipse de transferencia se conserva exactamente: $r_1 v_p = 5{,}99880\times10^{10}\,\mathrm{m^2\,s^{-1}}$ y $r_2 v_a = 5{,}99880\times10^{10}\,\mathrm{m^2\,s^{-1}}$. Como $r_2/r_1=2$, también se verifica $v_a = v_p/2$.
+\textbf{Interpretación física y comprobación.} El momento angular específico en la elipse de transferencia se conserva exactamente: $r_1 v_p = 5{,}99880\times10^{10}\,\mathrm{m^2\,s^{-1}}$ y $r_2 v_a = 5{,}99880\times10^{10}\,\mathrm{m^2\,s^{-1}}$. Como $r_2/r_1=2$, también se verifica $v_a = v_p/2$.
 
-\textbf{8. Limitaciones.} Ignora pérdidas por encendido finito, perturbaciones gravitatorias ($J_2$) y eventuales cambios de plano orbital.
+\textbf{Limitaciones.} Ignora pérdidas por encendido finito, perturbaciones gravitatorias ($J_2$) y eventuales cambios de plano orbital.
+
+\textbf{Cómo detectar un error.} En el apogeo la velocidad de la elipse es inferior a la circular de destino. El segundo impulso también acelera. El tiempo es medio periodo de la elipse.
 \end{studiumworked}
+\input{../content/casos-tae.tex}
 \end{document}

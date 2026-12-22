@@ -133,6 +133,21 @@ El nivel cero tampoco es sinónimo de cualquier pista. Una pista elevada tiene u
 
 Finalmente, el modelo debe asociarse a la precisión requerida. Para una estimación inicial puede bastar interpolar una tabla; para comparar resultados de programas conviene calcular con las mismas constantes y bases de capa. Más cifras no mejoran una atmósfera real desconocida: reducen únicamente el error numérico dentro del modelo adoptado.
 
+\section{Reconstruir el aire antes de calcular una fuerza}
+En un elemento de columna, la diferencia de presión soporta su peso. De $dp=-\rho g_0\,dH$ y $p=\rho RT$ sale $d\ln p=-g_0\,dH/(RT)$. Si se conoce el estado de la base, defina $\Delta H=H-H_b$ y $\beta=-dT/dH$. Integre desde esa base:
+\[
+\frac{p}{p_b}=
+\begin{cases}
+(1-\beta\Delta H/T_b)^{g_0/(R\beta)},&\beta\ne0,\\
+\exp[-g_0\Delta H/(RT_b)],&\beta=0.
+\end{cases}
+\]
+Al cruzar una frontera, calcule el extremo de la capa inferior y úselo como base de la siguiente. La presión es continua aunque cambie la pendiente térmica. En una inversión $\beta<0$ y la presión sigue disminuyendo.
+\subsection*{Una presión, dos aplicaciones}
+En un aerostato flexible a la temperatura ambiente, cada metro cúbico desplaza $\rho_a$ kg de aire pero contiene $\rho_{He}$ kg de helio. El equilibrio es $(\rho_a-\rho_{He})\mathcal V=m_{\rm envolvente+carga}$. El factor $g_0$ se cancela porque todos los términos eran fuerzas. Si el volumen máximo es insuficiente, no hay flotación neutra en ese nivel con esa carga.
+En un avión, $a=\sqrt{\gamma RT}$, $V=Ma$ y $q=\rho V^2/2=\gamma p M^2/2$. En aire con $p=40$ kPa y $M=0{,}7$ se obtiene $q=13{,}72$ kPa. Al fijar Mach y presión desaparece $T$ del cálculo de $q$, pero sigue siendo necesaria para dar la velocidad verdadera en m/s.
+\caja{Ensayo y crucero}{P38 y P43 requieren propiedades locales. Si el túnel está presurizado o se especifica una temperatura medida, use sus condiciones, no las del aire exterior. P40 aplica el balance de masa del aerostato.}
+
 \section{Ejercicios propuestos}
 \begin{enumerate}
 \item \textbf{Básico.} Calcular la temperatura ISA a $3000\,\mathrm{m}$ geopotenciales y expresarla también en grados Celsius.

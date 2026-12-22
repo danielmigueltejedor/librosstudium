@@ -101,6 +101,14 @@ Un perfil vertical describe un lugar y un instante, mientras que una estructura 
 
 También debe distinguirse el aire que rodea al vehículo del que se ha frenado o comprimido en una entrada o sobre un sensor. La temperatura estática ambiental y la temperatura de remanso no coinciden durante movimiento rápido. Utilizar la segunda como si fuera un sondeo atmosférico sobreestima la temperatura de la corriente libre. La instrumentación necesita un modelo del proceso de medida además de un modelo de la atmósfera.
 
+\section{Qué altura mide cada instrumento}
+La vertical local sigue la gravedad. El geoide se aproxima a una superficie equipotencial del nivel medio del mar, mientras el elipsoide es una superficie matemática. Si el receptor da altura elipsoidal $h$ y la ondulación es $N$, la altura ortométrica es aproximadamente $h-N$. Para $h=835$ m y $N=51$ m resulta 784 m. Aún hay que distinguir esa referencia de la variable geopotencial que usa la atmósfera estándar.
+\[
+g_0H=\int_0^z g(z')\,dz',\qquad H=\frac{R_E z}{R_E+z}
+\]
+La última igualdad usa gravedad inversamente proporcional al cuadrado de la distancia al centro y Tierra esférica. Se recupera $H\simeq z$ a pequeña altura. En P04 interesa cuánto difieren.
+\caja{La referencia del altímetro}{Con QFE el altímetro marca aproximadamente cero en la referencia del aeródromo. Con QNH marca allí su elevación. Con reglaje estándar se leen niveles de presión. En aire más frío que el estándar, dos superficies de presión quedan más próximas. Por eso una indicación barométrica no garantiza por sí sola una separación geométrica.}
+
 \section{Ejercicios propuestos}
 \begin{enumerate}
 \item \textbf{Básico.} Hallar densidad de aire seco a $90000\,\mathrm{Pa}$ y $300\,\mathrm{K}$. Compararla con el mismo aire a $280\,\mathrm{K}$ y presión fija.

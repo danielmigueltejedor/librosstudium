@@ -1,0 +1,279 @@
+\chapter{Ensayos de perfil, aire y medida}
+\section{P38 · Qué mide la balanza del túnel}
+Una sección simétrica de cuerda $1{,}35$ m trabaja a $780$ m ISA, Mach $0{,}19$ y $6^\circ$. El ajuste bidimensional da $a_0=5{,}7$ rad$^{-1}$ y $c_d=0{,}009$. Con $\mu=1{,}76\cdot10^{-5}$ Pa s, calcule Reynolds y ambas fuerzas por metro de envergadura. ¿Bastan para deducir la resistencia de un avión?
+\begin{studiumworked}{Resolución de P38}
+\par\smallskip\noindent\textbf{Paso 1. Reconstruir el estado local.}\enspace Con $T=283{,}08$ K, $\rho=1{,}13586$ kg/m$^3$ y $a=337{,}287$ m/s, $V=Ma=64{,}0845$ m/s. La inercia se compara con la viscosidad a escala de la cuerda, $Re=\rho Vc/\mu=5{,}58342\cdot10^{6}$.
+
+\par\smallskip\noindent\textbf{Paso 2. Proyectar la carga.}\enspace La simetría fija $\alpha_0=0$ en el modelo lineal. Por tanto $c_l=5{,}7(6\pi/180)=0{,}596903$. Con $q=0{,}7pM^2=2332{,}39$ Pa, $L'=qc c_l=1879{,}49$ N/m y $D'=qc c_d=28{,}3386$ N/m.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace El área de referencia por metro es $c$ y no la superficie del avión. Falta, entre otras contribuciones, la resistencia inducida del ala finita.
+\end{studiumworked}
+\section{P39 · Retraso del estampido y cono de Mach}
+Un observador mide $3{,}6$ s desde que el avión pasa por su vertical hasta que le alcanza la onda. Se supone vuelo recto horizontal uniforme a $1800$ m sobre el observador, aire inmóvil a $277$ K y un cono de Mach ideal. Determine la velocidad, el Mach y el semiángulo. ¿Admite cualquier retraso este modelo?
+\begin{studiumworked}{Resolución de P39}
+\par\smallskip\noindent\textbf{Paso 1. Localizar el vértice.}\enspace Al oír el estampido el avión ya ha avanzado $V\Delta t$. El cono que toca al observador cumple $\tan\mu=H/(V\Delta t)$. El sonido no ha recorrido simplemente la vertical desde el instante del paso.
+
+\par\smallskip\noindent\textbf{Paso 2. Eliminar el ángulo.}\enspace Como $\sin\mu=1/M$, $\tan\mu=1/\sqrt{M^2-1}$. Sustituya $V=Ma$ y eleve al cuadrado. Con $a=\sqrt{\gamma RT}=333{,}645$ m/s,
+\[a\Delta t/H=0{,}66729,\qquad M=[1-(a\Delta t/H)^2]^{-1/2}=1{,}34265.\]
+
+\par\smallskip\noindent\textbf{Paso 3. Volver a la geometría.}\enspace $V=447{,}968$ m/s y $\mu=\arcsin(1/M)=48{,}1417^\circ$. La altura reconstruida es $V\Delta t\tan\mu=1800$ m. Si $a\Delta t/H\geq1$ no hay Mach finito compatible.
+\end{studiumworked}
+\section{P40 · Volumen de un aerostato flexible}
+Una radiosonda, su carga y la envolvente suman $215$ kg sin helio. Se desea flotación neutra a $7300$ m ISA. El helio, con $R_{He}=2077{,}1$ J/(kg K), está a la presión y temperatura exteriores. Calcule volumen y masa del gas. ¿Qué cambia en una envolvente de volumen limitado?
+\begin{studiumworked}{Resolución de P40}
+\par\smallskip\noindent\textbf{Paso 1. Dibujar las fuerzas.}\enspace El empuje de Arquímedes compensa el peso del equipo y del helio. Dividir por $g$ deja $\rho_a V=m+\rho_{He}V$.
+
+\par\smallskip\noindent\textbf{Paso 2. Usar el mismo ambiente para los dos gases.}\enspace A $T=240{,}7$ K y $p=39355{,}8$ Pa se obtiene $\rho_a=0{,}569601$ y $\rho_{He}=p/(R_{He}T)=0{,}0787182$ kg/m$^3$. Cada metro cúbico soporta la diferencia de densidades en kg.
+
+\par\smallskip\noindent\textbf{Paso 3. Despejar y comprobar.}\enspace $V=215/(0{,}569601-0{,}0787182)=437{,}986$ m$^3$ y $m_{He}=\rho_{He}V=34{,}4775$ kg. Si la envolvente no admite ese volumen, no hay equilibrio con esos datos. Una sobrepresión cambiaría además la densidad del gas.
+\end{studiumworked}
+\section{P41 · Toma de pared y sonda de remanso}
+En un túnel de baja velocidad la corriente uniforme tiene $V_\infty=42$ m/s, $p_\infty=98200$ Pa y $\rho=1{,}19$ kg/m$^3$. Una toma del extradós indica $C_p=-0{,}58$. Estime la presión local, la velocidad exterior a la capa límite y la lectura de un Pitot ideal en la corriente libre. Justifique la diferencia entre pared y exterior.
+\begin{studiumworked}{Resolución de P41}
+\par\smallskip\noindent\textbf{Paso 1. Fijar la referencia.}\enspace $q_\infty=\rho V_\infty^2/2=1049{,}58$ Pa. De la definición de $C_p$ se obtiene $p_s=98200+(-0{,}58)1049{,}58=97591{,}2$ Pa. El signo negativo indica succión relativa.
+
+\par\smallskip\noindent\textbf{Paso 2. Aplicar Bernoulli por fuera de la capa límite.}\enspace Sin pérdidas apreciables ni desnivel, $p_s+\rho V_e^2/2=p_\infty+q_\infty$. Así $V_e=V_\infty\sqrt{1-C_p}=52{,}7932$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace $p_t=98200+1049{,}58=99249{,}6$ Pa coincide con $p_s+\rho V_e^2/2$. En la pared fija el aire viscoso cumple adherencia. La presión casi uniforme a través de una capa delgada permite inferir la velocidad de su borde.
+\end{studiumworked}
+\chapter{De la polar a la misión de vuelo}
+\section{P42 · Reconstrucción de la polar con dos vuelos}
+En dos tramos nivelados, un avión con $W=43500$ N y $S=27$ m$^2$ registra las ternas $(\rho,V,F)$ en SI $(1{,}11,\,66,\,3168)$ y $(0{,}79,\,103,\,3715)$. No cambia la configuración. Ajuste $C_D=C_{D0}+KC_L^2$ y calcule la máxima fineza. Explique cuándo fallaría el ajuste.
+\begin{studiumworked}{Resolución de P42}
+\par\smallskip\noindent\textbf{Paso 1. Eliminar el efecto de la escala.}\enspace Forme $Q=\rho V^2S/2$. Los valores son $65274{,}7$ y $113145$ N. Como $L=W$ y $D=F$, los pares $(C_L,C_D)$ son $(0{,}666415,\,0{,}0485334)$ y $(0{,}384462,\,0{,}032834)$.
+
+\par\smallskip\noindent\textbf{Paso 2. Ajustar una recta en el plano correcto.}\enspace La abscisa es $C_L^2$. Restando ecuaciones desaparece la ordenada.
+\[ K=\frac{0{,}032834-0{,}0485334}{0{,}384462^2-0{,}666415^2}=0{,}0529853,\qquad C_{D0}=C_{D1}-K C_{L1}^2=0{,}0250021.\]
+
+\par\smallskip\noindent\textbf{Paso 3. Buscar el óptimo.}\enspace Minimice $D/L=C_{D0}/C_L+KC_L$. Se igualan los dos términos para $C_L=0{,}686928$, con $E_{\max}=1/(2\sqrt{KC_{D0}})=13{,}7374$. Si $Q_1=Q_2$, las dos filas del sistema coinciden. Dos alturas distintas no garantizan dos puntos independientes.
+\end{studiumworked}
+\section{P43 · Del túnel al desvío de ruta}
+Una maqueta reproduce a escala natural la cuerda de raíz de un ala trapezoidal. En aire ISA a $650$ m se mide $Re=4{,}1\cdot10^6$ a $18$ m/s, con $\mu=1{,}72\cdot10^{-5}$ Pa s. El avión pesa lo correspondiente a $64200$ kg y tiene $\lambda=c_t/c_r=0{,}62$. En este modelo, $C_D=0{,}022+0{,}031 C_L^2$ y toda la parte cuadrática es inducida, con $e_i=e_O=0{,}84$. Los perfiles son simétricos, $a_0=5{,}8$ rad$^{-1}$. Suponga pendiente lineal, $C_{L,\max}=1{,}6$ y polar invariantes en el intervalo del ejercicio.
+\begin{enumerate}[label=\alph*)]
+\item Reconstruya $S$ sin conocer la envergadura. Halle el empuje total en crucero horizontal ISA a $7600$ m y $M=0{,}71$.
+\item El piloto aumenta la incidencia $1^\circ$. Conserve masa y altura. Determine el nuevo Mach y el empuje para otro equilibrio.
+\item Queda disponible un $16\,\%$ menos de empuje que en b). Para volar a $M=0{,}58$ con ese empuje, ¿qué masa habría que retirar idealmente? Exprese también la variación de peso.
+\item Con la masa de c), se pierde otro $75\,\%$ del empuje de c). Compruebe si existe crucero a alguna velocidad. Si no existe, evalúe el planeo con motores parados a pistas situadas a 95, 160 y 220 km, a nivel del mar, sin viento ni reserva de altura.
+\end{enumerate}
+\begin{studiumworked}{Resolución de P43}
+\par\smallskip\noindent\textbf{Paso 1. Reconstruir la geometría antes de entrar en crucero.}\enspace El Reynolds usa la densidad del ensayo. La cuerda del ensayo coincide aquí con la raíz por hipótesis. Con $T_t=283{,}925$ K y $\rho_t=1{,}15036$ kg/m$^3$,
+\[
+ c_r=\frac{Re\,\mu}{\rho_t V_t}=\frac{4{,}1\cdot10^6\cdot 1{,}72\cdot10^{-5}}{1{,}15036\cdot 18}=3{,}40569\ \mathrm m,\qquad
+ AR=\frac{1}{\pi e_i K}=12{,}2239 .
+\]
+La media geométrica es $c_g=c_r(1+\lambda)/2=2{,}75861$ m. De $S=bc_g$ y $AR=b^2/S$ salen $b=AR\,c_g=33{,}7209$ m y $S=AR\,c_g^2=93{,}0228$ m$^2$. Sin la identificación de la cuerda o sin la hipótesis sobre $K$, la reconstrucción sería indeterminada.
+
+\par\smallskip\noindent\textbf{Paso 2. Cerrar las dos fuerzas del primer crucero.}\enspace A $7600$ m, $T=238{,}75$ K, $p=37{,}7087$ kPa y $a=309{,}754$ m/s. Luego $V=Ma=219{,}925$ m/s. Como $a^2=\gamma p/\rho$, resulta
+\[
+ q=0{,}7pM^2=13306{,}3\ \mathrm{Pa},\quad C_{L1}=\frac{64200\,g_0}{13306{,}3\cdot 93{,}0228}=0{,}50864.
+\]
+El equilibrio horizontal exige
+\[
+ F_1=qS(C_{D0}+KC_{L1}^2)=37{,}1585\ \mathrm{kN}.
+\]
+
+\par\smallskip\noindent\textbf{Paso 3. Cambiar el ángulo sin violar el equilibrio.}\enspace La pendiente del ala es $a_w=a_0/(1+a_0K)=4{,}91609$ rad$^{-1}$ bajo las hipótesis dadas. El incremento se introduce en radianes. A igual peso, aumentar $C_L$ reduce $q$.
+\[
+ C_{L2}=0{,}50864+4{,}91609\,\frac{1\pi}{180}=0{,}594442,\quad
+ V_2=V_1\sqrt{C_{L1}/C_{L2}}=203{,}435\ \mathrm{m/s},\quad M_2=0{,}656763 .
+\]
+Ahora $F_2=W(C_{D0}/C_{L2}+KC_{L2})=34{,}9025$ kN. Conservar también el Mach habría producido $L>W$.
+
+\par\smallskip\noindent\textbf{Paso 4. Despejar el peso en la condición impuesta.}\enspace Con $Q=q_3S=0{,}7p M_3^2 S=826009$ N y $F_3=(1-0{,}16)F_2=29{,}3181$ kN, la ecuación de crucero es $F_3=C_{D0}Q+KW_3^2/Q$. Descuente primero la resistencia parásita. Si supera al empuje, ni siquiera descargar toda la masa resolvería el balance.
+\[
+ W_3=\sqrt{\frac{(F_3-C_{D0}Q)Q}{K}}=544967\ \mathrm N,\quad
+ m_3=W_3/g_0=55571{,}1\ \mathrm{kg},\qquad C_{L3}=0{,}659759.
+\]
+Se retiran $8628{,}87$ kg, equivalentes a $84{,}6203$ kN. Los empujes se sustituyen en N. La reserva de combustible real queda fuera del modelo.
+
+\par\smallskip\noindent\textbf{Paso 5. Comprobar si existe alguna velocidad y evaluar el planeo.}\enspace Tras la segunda pérdida, $F_4=(1-0{,}75)F_3=7{,}32953$ kN. Al minimizar $C_{D0}Q+KW_3^2/Q$ resulta $D_{\min}=2W_3\sqrt{KC_{D0}}=28{,}4637$ kN. Como $F_4<D_{\min}$, no hay velocidad de equilibrio horizontal. Con empuje nulo y $E_{\max}=1/(2\sqrt{KC_{D0}})=19{,}146$, el alcance horizontal ideal es $7600\,E_{\max}/1000=145{,}51$ km. Queda dentro del alcance ideal solo la pista de 95 km.
+
+\par\smallskip\noindent\textbf{Paso 6. Verificación física.}\enspace Recomponga $Q(C_{D0}+KC_{L3}^2)$ y compare con $F_3$. El planeo se evalúa expresamente con motores parados. Con empuje residual el balance tangencial sería distinto.
+\end{studiumworked}
+\section{P44 · Dos velocidades matemáticas, una admisible}
+Para $W=51000$ N, $S=26$ m$^2$, $\rho=0{,}91$ kg/m$^3$, $C_D=0{,}025+0{,}049C_L^2$ y $C_{L,\max}=1{,}42$, el empuje disponible a mando fijo vale $5900$ N. Determine los equilibrios horizontales y compruebe la pérdida. Repita el diagnóstico para la mitad de empuje.
+\begin{studiumworked}{Resolución de P44}
+\par\smallskip\noindent\textbf{Paso 1. Reducir el problema a una cuadrática.}\enspace Sustituya $C_L=W/(qS)$ en $D=qSC_D$. Así $D=AV^2+B/V^2$, con $A=\rho SC_{D0}/2=0{,}29575$ y $B=2KW^2/(\rho S)=1{,}07734\cdot10^{7}$ en SI. Para $x=V^2$ resuelva $Ax^2-Fx+B=0$.
+
+\par\smallskip\noindent\textbf{Paso 2. Interpretar el discriminante.}\enspace $D_{\min}=2\sqrt{AB}=3570$ N. Para el empuje inicial se obtienen $V_-=45{,}0912$ y $V_+=133{,}851$ m/s. Ambas raíces satisfacen el balance de empuje.
+
+\par\smallskip\noindent\textbf{Paso 3. Imponer sustentación máxima.}\enspace $V_s=\sqrt{2W/(\rho SC_{L,\max})}=55{,}0996$ m/s. Descarte la lenta. Con medio empuje ni siquiera se alcanza $D_{\min}$, por lo que la cuadrática no tiene raíces reales.
+\end{studiumworked}
+\section{P45 · Viraje horizontal y margen de velocidad}
+Un avión con velocidad de pérdida en vuelo horizontal de $52$ m/s gira a $72$ m/s con $48^\circ$ de alabeo. Suponga giro coordinado, nivelado y a densidad constante. Calcule radio, factor de carga y velocidad de pérdida en viraje. ¿Qué alabeo agota el margen aerodinámico?
+\begin{studiumworked}{Resolución de P45}
+\par\smallskip\noindent\textbf{Paso 1. Separar las proyecciones.}\enspace $L\cos\phi=W$ y $L\sin\phi=mV^2/r$. Al dividir, $n=1/\cos\phi=1{,}49448$ y $r=V^2/(g_0\tan\phi)=475{,}972$ m.
+
+\par\smallskip\noindent\textbf{Paso 2. Relacionar carga y pérdida.}\enspace Si $C_{L,\max}$ no varía, exigir $n$ veces la fuerza multiplica la velocidad mínima por $\sqrt n$. Sale $V_{s,\phi}=63{,}5694$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Invertir el límite.}\enspace Al imponer $V_{s,\phi}=V$, $\phi_{\max}=\arccos[(V_s/V)^2]=58{,}56^\circ$. Es un límite del modelo de sustentación. Habría que comprobar empuje y resistencia estructural por separado.
+\end{studiumworked}
+\chapter{Hélices y rotores}
+\section{P46 · Hélice con potencia conocida}
+Una hélice de diámetro $2{,}3$ m recibe $264$ kW en vuelo axial a $66$ m/s. La densidad es $1{,}03$ kg/m$^3$. Con disco ideal uniforme, calcule velocidad inducida, gasto másico, empuje, velocidad de estela y rendimiento. Indique cómo resolvería la ecuación sin una tecla de raíces cúbicas.
+\begin{studiumworked}{Resolución de P46}
+\par\smallskip\noindent\textbf{Paso 1. Elegir la velocidad correcta.}\enspace $A=\pi D^2/4=4{,}15476$ m$^2$. Cruza el disco $\dot m=\rho A(V+v_i)$ y el salto hasta la estela es $2v_i$. Con $F=2\dot m v_i$, la potencia entregada al aire es $P=F(V+v_i)$.
+
+\par\smallskip\noindent\textbf{Paso 2. Encerrar la raíz.}\enspace Evalúe $2\rho A v_i(V+v_i)^2/1000$ en kW. A 5 m/s da $215{,}725$ y a 10 m/s da $494{,}356$. Es creciente para $v_i>0$. Pruebe el punto medio y sustituya el extremo cuya potencia esté del mismo lado que el ensayo. Repita hasta obtener $v_i=5{,}95721$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Comprobar el balance.}\enspace $\dot m=307{,}934$ kg/s, $F=1000\cdot 264/(66+5{,}95721)=3668{,}85$ N y $V_w=77{,}9144$ m/s. Se recupera el mismo empuje con $\dot m(V_w-V)$. La fracción útil es $\eta_p=V/(V+v_i)=0{,}917212$.
+\end{studiumworked}
+\section{P47 · Paso de pala y régimen de giro}
+La sección de punta de una hélice de $2{,}15$ m forma $17^\circ$ con el plano de giro. A $47$ m/s la velocidad inducida axial es $4$ m/s. Busque las rpm para una incidencia de $3^\circ$ sin remolino. Evalúe el Mach relativo de punta si $a=340$ m/s.
+\begin{studiumworked}{Resolución de P47}
+\par\smallskip\noindent\textbf{Paso 1. Fijar el ángulo.}\enspace El flujo relativo forma $\phi=\beta-\alpha=14^\circ$ con el plano de giro. Su cateto axial es $V+v_i$ y el tangencial $\Omega D/2$.
+
+\par\smallskip\noindent\textbf{Paso 2. Despejar el régimen.}\enspace $U=(47+4)/\tan(14^\circ)=204{,}55$ m/s. Cada vuelta recorre $\pi D$, de modo que $N=60U/(\pi D)=1817{,}03$ rpm.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace $W=\sqrt{U^2+(V+v_i)^2}=210{,}812$ m/s y $M_{rel}=0{,}620035$. Usar solo la velocidad de vuelo ocultaría el efecto de la rotación.
+\end{studiumworked}
+\section{P48 · Dimensionado inverso de una hélice}
+Un avión de $820$ kg vuela nivelado a $58$ m/s con fineza $12$. El disco acelera $190$ kg/s de aire de densidad $1{,}08$ kg/m$^3$. Si la transmisión rinde el 94\,\%, calcule diámetro ideal, potencia exigida al motor y fracción de ella que compensa la resistencia.
+\begin{studiumworked}{Resolución de P48}
+\par\smallskip\noindent\textbf{Paso 1. Empezar por el avión.}\enspace $F=D_{aero}=mg_0/E=670{,}121$ N. Como el salto de velocidad de la estela es $F/\dot m$, en el disco se induce la mitad, $v_i=1{,}76348$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 2. Pasar del gasto al diámetro.}\enspace $A=\dot m/[\rho(V+v_i)]=2{,}9437$ m$^2$ y $d=\sqrt{4A/\pi}=1{,}93599$ m.
+
+\par\smallskip\noindent\textbf{Paso 3. Recorrer la cadena de potencia hacia el motor.}\enspace El disco exige $F(V+v_i)=40{,}0488$ kW. El motor entrega $40{,}0488/0{,}94=42{,}6051$ kW. La eficiencia conjunta es $FV/P_m=0{,}912263$, inferior a la de la transmisión.
+\end{studiumworked}
+\section{P49 · Potencia de sustentación con discos separados}
+Una aeronave de $4300$ kg se mantiene inmóvil mediante $2$ rotores iguales, de diámetro $8$ m, sin solape ni interferencia. Con $\rho=1{,}18$ kg/m$^3$, figura de mérito $0{,}76$ y rendimiento de transmisión $0{,}93$, halle gasto y velocidad de estela de cada rotor y potencia total de motor.
+\begin{studiumworked}{Resolución de P49}
+\par\smallskip\noindent\textbf{Paso 1. Repartir el peso.}\enspace Cada disco soporta $F=mg_0/2=21084{,}3$ N y tiene $A=\pi D^2/4=50{,}2655$ m$^2$. En estacionario no hay avance, pero sí caudal.
+
+\par\smallskip\noindent\textbf{Paso 2. Cerrar cantidad de movimiento.}\enspace $F=2\rho A v_i^2$ da $v_i=13{,}3318$ m/s. Pasan $\rho A v_i=790{,}752$ kg/s por disco y la estela lejana lleva $2v_i=26{,}6636$ m/s respecto al rotor.
+
+\par\smallskip\noindent\textbf{Paso 3. Deshacer las pérdidas.}\enspace La potencia ideal conjunta es $2 Fv_i=562{,}183$ kW. La figura de mérito relaciona potencia ideal con la real en los discos. El motor debe entregar $P_m=562{,}183/(0{,}76\cdot 0{,}93)=795{,}392$ kW. Compruebe $2\dot m(2v_i)=mg_0$.
+\end{studiumworked}
+\section{P50 · Ascenso axial y potencia inducida}
+Un rotor ideal de $10$ m sostiene $1820$ kg en aire de densidad $1{,}21$ kg/m$^3$. Pasa de estacionario a ascenso vertical uniforme a $4$ m/s. Calcule las velocidades inducidas y separe potencia de ascenso e inducida. Desprecie resistencia del fuselaje.
+\begin{studiumworked}{Resolución de P50}
+\par\smallskip\noindent\textbf{Paso 1. Construir la referencia.}\enspace $F=mg_0=17848{,}1$ N. En estacionario $v_h=\sqrt{F/(2\rho A)}=9{,}69044$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 2. Resolver la rama de ascenso.}\enspace En el rotor el aire entra a $V_c+v_i$. De $v_i(V_c+v_i)=v_h^2$ se deduce $v_i=\sqrt{v_h^2+V_c^2/4}-V_c/2=7{,}89467$ m/s. La otra raíz contradice el flujo supuesto.
+
+\par\smallskip\noindent\textbf{Paso 3. Interpretar.}\enspace $P_i=Fv_i=140{,}905$ kW y $P_c=FV_c=71{,}3924$ kW. La suma vale $212{,}297$ kW. Disminuye la velocidad inducida porque atraviesa el disco más masa de aire, pero ahora hay que ganar energía potencial. Para $V_c=0$ se recupera $v_h$.
+\end{studiumworked}
+\chapter{Motor alternativo y transmisión}
+\section{P51 · Cilindrada, cámara, par y potencia al freno}
+Un motor de cuatro tiempos tiene $6$ cilindros de diámetro $92$ mm, carrera $98$ mm y compresión volumétrica $9{,}2$. El banco registra $11$ bar de presión media efectiva al freno a $2450$ rpm. Calcule cilindrada, volumen de cámara por cilindro, potencia en kW y CV y par de eje. Un CV equivale a $735{,}49875$ W.
+\begin{studiumworked}{Resolución de P51}
+\par\smallskip\noindent\textbf{Paso 1. Separar volúmenes.}\enspace El barrido de un cilindro es $V_u=\pi d^2s/4=651{,}466$ cm$^3$. El total es $3908{,}79$ cm$^3$. De $r_c=(V_u+V_c)/V_c$ sale $V_c=V_u/(r_c-1)=79{,}447$ cm$^3$ por cilindro.
+
+\par\smallskip\noindent\textbf{Paso 2. Contar ciclos.}\enspace En cuatro tiempos hay $N/120$ ciclos por segundo. El banco da presión efectiva, por lo que las pérdidas mecánicas ya están descontadas.
+\[P_b=(11\cdot10^5)(3908{,}79\cdot10^{-6})2450/120=87{,}785\cdot10^3\ \mathrm W=119{,}354\ \mathrm{CV}.\]
+
+\par\smallskip\noindent\textbf{Paso 3. Contrastar el par.}\enspace $C=P_b/(2\pi N/60)=342{,}157$ N m. También se obtiene al repartir $p_{me}V_d$ entre $4\pi$ radianes por ciclo.
+\end{studiumworked}
+\section{P52 · Dimensionado de cilindros desde la potencia indicada}
+Un cuatro tiempos de $6$ cilindros debe desarrollar $174$ kW indicados a $2600$ rpm. La presión media indicada es $13{,}8$ bar y la carrera vale $1{,}16$ diámetros. Halle diámetro y carrera. ¿Puede usar directamente esa potencia como potencia de hélice?
+\begin{studiumworked}{Resolución de P52}
+\par\smallskip\noindent\textbf{Paso 1. Invertir el trabajo de ciclo.}\enspace $V_d=120P_i/(Np_{mi})=120(174\cdot10^3)/(2600\cdot 13{,}8\cdot10^5)=0{,}0058194$ m$^3$, equivalentes a $5819{,}4$ cm$^3$.
+
+\par\smallskip\noindent\textbf{Paso 2. Imponer la geometría.}\enspace Al sustituir $s=1{,}16\,d$ en $V_d=6\pi d^2s/4$ aparece una cúbica. Su raíz positiva da $d=[4V_d/(6\pi\cdot 1{,}16)]^{1/3}=102{,}108$ mm y $s=118{,}445$ mm.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace Se puede recomponer la cilindrada multiplicando el volumen barrido unitario por $6$. Para llegar a la hélice faltan el rendimiento mecánico y el de transmisión.
+\end{studiumworked}
+\section{P53 · Del crucero al régimen de cada cigüeñal}
+Un bimotor de $1760$ kg mantiene $68$ m/s con $L/D=11{,}4$. Cada cuatro tiempos tiene $4{,}2$ L de cilindrada y $10{,}6$ bar de presión media efectiva al freno. Cada reductora rinde 0,96 y cada hélice 0,81. Determine potencia útil total, potencia al freno, régimen y par por motor a reparto simétrico.
+\begin{studiumworked}{Resolución de P53}
+\par\smallskip\noindent\textbf{Paso 1. Partir de la misión.}\enspace $D=mg_0/E=1514{,}01$ N, por lo que el conjunto cede $DV=102{,}953$ kW al avión.
+
+\par\smallskip\noindent\textbf{Paso 2. Remontar la transmisión.}\enspace Cada motor entrega $P_b=102{,}953/(2\cdot0{,}81\cdot0{,}96)=66{,}199$ kW. El resultado debe superar la mitad de la potencia útil.
+
+\par\smallskip\noindent\textbf{Paso 3. Obtener régimen y par.}\enspace $N=120P_b/(p_{me}V_d)=120(66{,}199\cdot10^3)/(10{,}6\cdot10^5\cdot 4{,}2\cdot10^{-3})=1784{,}34$ rpm. El par es $C=60P_b/(2\pi N)=354{,}279$ N m con $P_b$ en vatios. No vuelva a multiplicar la cilindrada total por el número de cilindros.
+\end{studiumworked}
+\chapter{Aerorreactores y potencia útil}
+\section{P54 · Empuje neto en un modelo de una corriente}
+En un ensayo ideal sin resistencia de instalación entran $33$ kg/s de aire a $192$ m/s y se añaden $0{,}022$ kg de combustible por kg de aire. El chorro sale a $528$ m/s por $0{,}34$ m$^2$ a $52$ kPa frente a $48$ kPa exteriores. Calcule empuje neto, empuje específico por kg/s de aire y consumo específico en kg/(kN h).
+\begin{studiumworked}{Resolución de P54}
+\par\smallskip\noindent\textbf{Paso 1. Cerrar masa antes de cerrar momento.}\enspace Salen $\dot m_g=33(1+0{,}022)=33{,}726$ kg/s. El combustible entra sin velocidad axial relativa apreciable al motor. El cambio de flujo de momento aporta $33{,}726\cdot 528-33\cdot 192=11471{,}3$ N.
+
+\par\smallskip\noindent\textbf{Paso 2. Añadir la presión.}\enspace La sección de salida aporta $(52-48)10^3\cdot 0{,}34=1360$ N. El empuje total es $12831{,}3$ N. Si se adaptase la presión sin cambiar los demás datos, desaparecería este término.
+
+\par\smallskip\noindent\textbf{Paso 3. Distinguir los dos cocientes.}\enspace $F/\dot m_a=388{,}828$ m/s y $c_T=3600\cdot1000\,33\cdot 0{,}022/12831{,}3=203{,}689$ kg/(kN h). Se divide por aire en el primer caso y por empuje en el segundo.
+\end{studiumworked}
+\section{P55 · Consumo con empuje fijo y con peso variable}
+Un reactor de masa inicial $56000$ kg mantiene $E=15$ durante $1{,}6$ h con $c_T=62$ kg/(kN h). Estime la masa y volumen de combustible si se congela el empuje inicial. Repita para crucero cuasiestacionario con peso variable y fineza constante. Tome $\rho_f=805$ kg/m$^3$.
+\begin{studiumworked}{Resolución de P55}
+\par\smallskip\noindent\textbf{Paso 1. Usar unidades coherentes.}\enspace $F_0=m_0g_0/(1000E)=36{,}6115$ kN. El consumo inicial es $62\cdot 36{,}6115=2269{,}91$ kg/h. Congelarlo conduce a $3631{,}86$ kg y $4{,}51163$ m$^3$.
+
+\par\smallskip\noindent\textbf{Paso 2. Permitir que cambie el peso.}\enspace Con tiempo en horas, $dm/dt=-c_Tmg_0/(1000E)$. Al separar variables, $\ln(m_0/m_f)=c_T g_0t/(1000E)=0{,}0648546$. Se consumen $m_0(1-e^{-0{,}0648546})=3516{,}59$ kg.
+
+\par\smallskip\noindent\textbf{Paso 3. Interpretar.}\enspace El primer cálculo sobreestima la masa porque el empuje requerido va bajando. La aproximación $1-e^{-x}\simeq x$ recupera precisamente la estimación inicial.
+\end{studiumworked}
+\section{P56 · Turbofán de corrientes separadas}
+Un turbofán capta $282$ kg/s de aire con relación de derivación $5$. Vuela a $229$ m/s, con salidas adaptadas a $316$ m/s en el flujo frío y $537$ m/s en el caliente. El dosado del núcleo es $0{,}021$. Determine gastos, aportación de cada chorro y empuje específico referido al aire total.
+\begin{studiumworked}{Resolución de P56}
+\par\smallskip\noindent\textbf{Paso 1. Resolver el reparto.}\enspace $B=\dot m_b/\dot m_c$ y $\dot m_a=\dot m_b+\dot m_c$ implican $\dot m_c=282/(1+5)=47$ kg/s y $\dot m_b=235$ kg/s.
+
+\par\smallskip\noindent\textbf{Paso 2. Contar el combustible una sola vez.}\enspace El flujo frío proporciona $235(316-229)=20445$ N y el núcleo $47[(1+0{,}021)537-229]=15006$ N. No hay término de presión.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace Se obtiene $F=35451$ N, un $57{,}6711\,\%$ del flujo frío y $F/\dot m_a=125{,}713$ m/s. Compruebe restando una sola vez $\dot m_a V$ al momento de las dos salidas.
+\end{studiumworked}
+\section{P57 · Velocidades de salida a partir del empuje}
+En crucero a $204$ m/s un turbofán adaptado entrega $24200$ N. Absorbe $185$ kg/s de aire, la derivación es $3{,}5$ y el chorro caliente es $1{,}65$ veces más rápido que el frío. Desprecie masa de combustible. Determine las dos velocidades y explique si bastaría el valor del empuje por sí solo.
+\begin{studiumworked}{Resolución de P57}
+\par\smallskip\noindent\textbf{Paso 1. Contar incógnitas.}\enspace Sin la razón de velocidades habría una ecuación de momento y dos velocidades. El reparto de aire da $\dot m_c=41{,}1111$ y $\dot m_b=143{,}889$ kg/s.
+
+\par\smallskip\noindent\textbf{Paso 2. Sustituir antes de dividir.}\enspace Llamando $u$ a la velocidad fría, $F=(\dot m_b+1{,}65\dot m_c)u-\dot m_a V$. Por tanto $u=(24200+185\cdot 204)/(143{,}889+1{,}65\cdot 41{,}1111)=292{,}553$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Comprobar el chorro caliente.}\enspace $V_c=1{,}65\,u=482{,}713$ m/s. La suma $\dot m_c(V_c-V)+\dot m_b(u-V)$ debe recuperar $24200$ N, con ambas velocidades medidas respecto al motor.
+\end{studiumworked}
+\section{P58 · Reparto óptimo entre hélice y chorro}
+Un chorro adaptado saldría a $535$ m/s a velocidad de vuelo $165$ m/s. Una turbina libre puede reducir su velocidad hasta $u$, entre $V$ y $535$ m/s. La fracción de la energía extraída que acaba como potencia útil de hélice es $0{,}84$. Desprecie el combustible en el balance de masa. Maximice el empuje específico total y compárelo con el reactor sin extracción.
+\begin{studiumworked}{Resolución de P58}
+\par\smallskip\noindent\textbf{Paso 1. Poner ambas contribuciones en las mismas unidades.}\enspace Por cada kg/s de aire se pueden extraer $(V_j^2-u^2)/2$ J/kg. Multiplicar por $\eta$ y dividir por la velocidad de vuelo convierte potencia útil específica en empuje específico.
+\[f_s(u)=u-V+\eta(V_j^2-u^2)/(2V).\]
+
+\par\smallskip\noindent\textbf{Paso 2. Derivar y comprobar el intervalo.}\enspace $f_s'=1-\eta u/V=0$ da $u=V/\eta=196{,}429$ m/s. Está entre los límites y $f_s''=-\eta/V<0$. En otro caso se comparan los extremos.
+
+\par\smallskip\noindent\textbf{Paso 3. Evaluar.}\enspace Se extraen $123820$ J/kg y llegan $104009$ J/kg a potencia útil de hélice. El total es $661{,}787$ m/s frente a $370$ m/s sin extracción. Conservar todo el salto en el chorro favorece velocidad de salida, no necesariamente empuje combinado.
+\end{studiumworked}
+\chapter{Toberas, etapas y masa de misión}
+\section{P59 · Tobera ideal y empuje no adaptado}
+En un ejercicio de gas perfecto se dan $p_0=2{,}1$ MPa, $T_0=2850$ K, $A_*=14$ cm$^2$, $p_e=47$ kPa y $p_a=31$ kPa. Con $\gamma=1{,}25$, $R=355$ J/(kg K) y expansión isentrópica supersónica sin separación, determine gasto, velocidad, área de salida, empuje e impulso específico.
+\begin{studiumworked}{Resolución de P59}
+\par\smallskip\noindent\textbf{Paso 1. Usar el estado sónico en la garganta.}\enspace El cociente de salida $p_e/p_0=0{,}022381$ es menor que el crítico $0{,}554929$ y es compatible con la rama dada. Convierta $A_*=14\cdot10^{-4}$ m$^2$.
+\[\dot m=A_*p_0\sqrt{\frac{\gamma}{RT_0}}\left(\frac{2}{\gamma+1}\right)^{(\gamma+1)/(2(\gamma-1))}=1{,}92344\ \mathrm{kg/s}.\]
+
+\par\smallskip\noindent\textbf{Paso 2. Cerrar energía y continuidad.}\enspace $T_e=T_0(p_e/p_0)^{(\gamma-1)/\gamma}=1332{,}97$ K. Con $c_p=\gamma R/(\gamma-1)$, $V_e=\sqrt{2c_p(T_0-T_e)}=2320{,}66$ m/s, $M_e=3{,}01739$. Al sustituir $\rho_e=p_e/(RT_e)$ sale $A_e=\dot m RT_e/(p_eV_e)=0{,}00834486$ m$^2$.
+
+\par\smallskip\noindent\textbf{Paso 3. Recuperar empuje e impulso.}\enspace $F=\dot mV_e+(47-31)1000A_e=4597{,}17$ N. El impulso específico es $F/(\dot m g_0)=243{,}72$ s. La sobrepresión suma empuje y $A_e>A_*$.
+\end{studiumworked}
+\section{P60 · Adaptación y ganancia de empuje en vacío}
+Una tobera ideal de área de salida $85$ cm$^2$ opera con $M_e=2{,}7$, $p_0=3{,}2$ MPa, $T_0=3200$ K, $\gamma=1{,}24$ y $R=350$ J/(kg K). Calcule la presión ambiente de adaptación, el gasto y los empujes adaptado y en vacío con el mismo estado de salida.
+\begin{studiumworked}{Resolución de P60}
+\par\smallskip\noindent\textbf{Paso 1. Reconstruir el estado estático.}\enspace $T_e=T_0/[1+(\gamma-1)M_e^2/2]=1706{,}85$ K y $p_e=p_0(T_e/T_0)^{\gamma/(\gamma-1)}=124{,}418$ kPa. Adaptación significa $p_a=p_e$.
+
+\par\smallskip\noindent\textbf{Paso 2. Obtener el momento.}\enspace $V_e=M_e\sqrt{\gamma RT_e}=2323{,}84$ m/s y $\dot m=p_e A_eV_e/(RT_e)=4{,}11381$ kg/s. Así $F_{ad}=\dot m V_e=9559{,}85$ N y $F_v=F_{ad}+p_eA_e=10617{,}4$ N.
+
+\par\smallskip\noindent\textbf{Paso 3. Verificación independiente.}\enspace Como $\rho_e V_e^2=\gamma p_e M_e^2$, debe cumplirse $F_v/F_{ad}=1+1/(\gamma M_e^2)=1{,}11062$.
+\end{studiumworked}
+\section{P61 · Dos etapas y separación de masa seca}
+Un vehículo ideal tiene $5400$ kg al inicio. En la primera etapa consume $3050$ kg con $I_{sp}=272$ s y separa una estructura de $690$ kg. En la segunda consume $1170$ kg con $I_{sp}=319$ s. Calcule el incremento ideal de velocidad y compare con retener la estructura. Ignore fuerzas exteriores e impulso de separación.
+\begin{studiumworked}{Resolución de P61}
+\par\smallskip\noindent\textbf{Paso 1. Separar los instantes.}\enspace La primera combustión termina con $2350$ kg. La segunda comienza con $1660$ kg y acaba con $490$ kg. El salto de masa por separación no genera velocidad en este modelo.
+
+\par\smallskip\noindent\textbf{Paso 2. Aplicar un logaritmo por combustión.}\enspace $\Delta v_1=g_0\,272\ln(5400/2350)=2219{,}24$ m/s y $\Delta v_2=g_0\,319\ln(1660/490)=3817{,}08$ m/s. Se suman para dar $6036{,}32$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Contrastar.}\enspace Sin separación habría que usar $2350/(2350-1170)$ en el segundo logaritmo. El total baja a $4374{,}34$ m/s porque se acelera estructura inerte.
+\end{studiumworked}
+\section{P62 · Del impulso total al volumen de combustible}
+Un equipo de ensayo caracteriza un sistema ideal de $72$ kN durante $64$ s, con impulso específico de $308$ s. La relación másica oxidante/combustible vale $2{,}5$. Determine el volumen de combustible de densidad $816$ kg/m$^3$ y la altura equivalente en un cilindro de diámetro $1{,}1$ m sin volumen libre.
+\begin{studiumworked}{Resolución de P62}
+\par\smallskip\noindent\textbf{Paso 1. Pasar de empuje a masa total.}\enspace $\dot m=F/(g_0 I_{sp})=23{,}8375$ kg/s, de manera que la masa conjunta es $1525{,}6$ kg.
+
+\par\smallskip\noindent\textbf{Paso 2. Distinguir los dos depósitos.}\enspace Si $m_o=2{,}5\,m_f$, entonces $m_f=1525{,}6/(1+2{,}5)=435{,}886$ kg. A la densidad indicada le corresponden $0{,}534174$ m$^3$.
+
+\par\smallskip\noindent\textbf{Paso 3. Cerrar geometría.}\enspace $\ell=4V/(\pi d^2)=0{,}562092$ m. El producto del área por la longitud reconstruye el volumen de combustible. Dividir por la densidad la masa conjunta habría incluido el oxidante.
+\end{studiumworked}
+\section{P63 · Presupuesto de maniobras repetidas}
+Un satélite de $980$ kg debe efectuar $7$ correcciones de $18$ m/s cada una con $I_{sp}=228$ s y empuje de $165$ N. Halle el propelente total y el tiempo acumulado de encendido. Compare con multiplicar por $7$ el consumo del primer encendido.
+\begin{studiumworked}{Resolución de P63}
+\par\smallskip\noindent\textbf{Paso 1. Usar razones de masa.}\enspace Cada maniobra multiplica la masa por $\exp[-\Delta v/(g_0 I_{sp})]$. Después de $7$ maniobras se obtiene $m_f=980\exp[-7\cdot 18/(g_0\cdot 228)]=926{,}302$ kg.
+
+\par\smallskip\noindent\textbf{Paso 2. Restar antes de calcular el tiempo.}\enspace Se consumen $53{,}6984$ kg. Como $\dot m=F/(g_0 I_{sp})$, el tiempo es $53{,}6984\cdot g_0\cdot 228/165=727{,}668$ s.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace La primera maniobra consume $7{,}85771$ kg. Multiplicarla por $7$ sobreestima el total porque la masa de partida disminuye en cada encendido.
+\end{studiumworked}

@@ -128,6 +128,16 @@ Una ficha útil de perfil acompaña las curvas con condiciones, ejes, unidades y
 
 \figura{stall}{Curva cualitativa original de sustentación con un máximo y descenso posterior por pérdida. No procede de medidas ni determina el comportamiento de una aeronave concreta.}
 
+\section{Del campo de presiones a las fuerzas por metro}
+Al integrar la presión sobre el contorno, cada elemento aporta una fuerza normal hacia el interior. El esfuerzo viscoso aporta además una fuerza tangencial. Proyecte la suma perpendicular y paralelamente a la corriente libre. Para un perfil delgado y ángulos pequeños, el área entre las curvas de presión aproxima la sustentación:
+\[
+ c_l\simeq\int_0^1(C_{p,\rm intradós}-C_{p,\rm extradós})\,d(x/c),\qquad
+ L'=q\,c\,c_l,\quad D'=q\,c\,c_d.
+\]
+En P38 se da directamente la pendiente $a_0$. Convierta el ángulo a radianes y aplique $c_l=a_0(\alpha-\alpha_{L=0})$ dentro del tramo lineal. Si el perfil es simétrico sin deflexión, $\alpha_{L=0}=0$. Con $q=1500$ Pa, $c=2$ m y $c_l=0{,}5$ salen 1500 N/m. La unidad avisa de que aún falta integrar en envergadura para tener una fuerza total.
+\subsection*{Por qué la resistencia real no desaparece}
+En flujo potencial estacionario e incompresible alrededor de un cuerpo cerrado sin estela disipativa, la resistencia teórica se anula. Es la paradoja de d'Alembert. En un flujo real la condición de adherencia crea una capa límite. Donde aumenta la presión corriente abajo, la zona menos energética puede invertir el movimiento y separarse. La estela explica parte de la resistencia de presión. La transición a turbulento suele elevar la fricción pero puede retrasar la separación. Una polar extrapolada más allá de la pérdida omite precisamente ese cambio.
+
 \section{Ejercicios propuestos y guía de respuestas}
 \begin{enumerate}
 \item Un perfil tiene $a_0=5{,}8\ \mathrm{rad^{-1}}$ y $\alpha_{l=0}=-1{,}5^\circ$. Calcule $c_l$ a $3^\circ$. Respuesta: $0{,}4555$.

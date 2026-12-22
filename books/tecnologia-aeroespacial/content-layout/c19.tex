@@ -104,6 +104,44 @@ El control electrónico o hidromecánico ajusta combustible y, cuando existen, g
 \input{../solutions/generated/M19-1.tex}
 \end{studiumworked}
 
+\section{Cómo modelar una hélice o un rotor}
+\subsection*{El disco y la estela son secciones distintas}
+Considere un disco de área $A=\pi D^2/4$ que produce una discontinuidad de presión y una velocidad continua. El aire entra a $V$, cruza el disco a $V_d$ y sale lejos a $V_j$. Por cantidad de movimiento $F=\dot m(V_j-V)$. La potencia entregada al aire es a la vez $FV_d$ y $\dot m(V_j^2-V^2)/2$. Al dividir, $V_d=(V+V_j)/2$. Escriba $V_d=V+v_i$:
+\[
+ V_j=V+2v_i,\quad \dot m=\rho A(V+v_i),\quad F=2\rho A v_i(V+v_i).
+\]
+La presión sube $F/A$ al cruzar el disco. No aplique Bernoulli atravesando el aporte de energía. La potencia del disco ideal es $F(V+v_i)$, la útil $FV$ y la inducida $Fv_i$. Con $V>0$ el rendimiento propulsivo ideal vale $V/(V+v_i)$.
+\caja{Qué hacer según el dato disponible}{Con empuje conocido resuelva $v_i=\sqrt{V^2/4+F/(2\rho A)}-V/2$. Con potencia de disco conocida busque la raíz positiva de $2\rho A v_i(V+v_i)^2-P=0$. La función crece. Si el primer intervalo encierra la raíz, calcule el punto medio y conserve la mitad donde cambia el signo. En P46, compruebe el empuje con el salto de momento. Con gasto y empuje conocidos, P48 da $v_i=F/(2\dot m)$ y $A=\dot m/[\rho(V+v_i)]$.}
+\subsection*{En la pala hay otra velocidad}
+En una sección a radio $r$, $U=2\pi rN/60$. Sin giro de la estela, el flujo relativo tiene componentes $U$ y $V+v_i$. Su módulo determina el Mach local. Si el ángulo de paso $\beta$ se mide desde el plano de giro, la incidencia es $\alpha=\beta-\arctan[(V+v_i)/U]$. En P47 use $r=D/2$ en punta. Un Mach de vuelo bajo puede coexistir con un Mach relativo alto.
+\subsection*{Estacionario y ascenso}
+Para $n$ rotores iguales sin solape, use $F=W/n$ y el área de un rotor. A $V=0$, $v_h=\sqrt{F/(2\rho A)}$ y la potencia ideal total es $Wv_h$. Se consume potencia aunque no cambie la altura. La figura de mérito es la potencia ideal dividida por la real del rotor. Para remontar hasta el motor divida además por el rendimiento de transmisión.
+En ascenso axial uniforme a $V_c>0$, $v_i=\sqrt{v_h^2+V_c^2/4}-V_c/2$ y $P=W(V_c+v_i)$. Aumentar el diámetro reduce la carga de disco y la potencia inducida en estacionario. El modelo no representa la interacción entre rotores ni el descenso con recirculación. Practique P49, P50 y S10.
+\section{Aerorreactores, derivación y consumo}
+\subsection*{Elegir un volumen de control}
+Fije el sistema al motor. Tome positivas las velocidades axiales relativas en el sentido del flujo. La entrada remota está a presión ambiente. Si $f=\dot m_f/\dot m_a$, la salida única transporta $(1+f)\dot m_a$. El módulo algebraico del empuje hacia delante es
+\[
+ F=\dot m_a[(1+f)V_e-V]+(p_e-p_a)A_e .
+\]
+En P54 convierta primero kPa a Pa. Salida adaptada significa $p_e=p_a$. El término de presión se anula pero puede quedar empuje de cantidad de movimiento. Si el chorro sale a menor presión que el exterior, la contribución de presión resta.
+En P56 y P57 la derivación es $B=\dot m_b/\dot m_c$ entre flujo frío y núcleo. El gasto total de aire es $(1+B)\dot m_c$. Si las dos salidas están adaptadas,
+\[
+ F=\dot m_c[(1+f)V_c-V]+\dot m_b(V_b-V).
+\]
+Aquí $V_c$ denota el chorro caliente. Solo el núcleo recibe combustible. Si se desprecia $f$ y $V_c=kV_b$, agrupe las salidas y despeje $V_b=(F+\dot m_a V)/(\dot m_b+k\dot m_c)$. Si se da una fracción fría del total $x$, entonces $B=x/(1-x)$.
+\subsection*{Consumo específico y reducción de peso}
+En P55, con consumo específico $c$ en kg/(kN h), tiempo en horas y empuje en kN, $\dot m_f=cF$. Para empuje fijo multiplique por el tiempo. En equilibrio a fineza constante $F=mg_0/(1000E)$ en kN. Integrar $dm/dt=-cg_0m/(1000E)$ da
+\[
+ m(t)=m(0)\exp[-cg_0t/(1000E)] .
+\]
+El modelo con empuje inicial constante consume más. Para pasar a litros, divida los kg consumidos por la densidad en kg/m$^3$ y multiplique por mil.
+\subsection*{Cuánto conviene extraer del chorro}
+En P58, un chorro de velocidad inicial $V_j$ queda a $u$ tras extraer energía para una hélice. Para $V>0$, sin cambios de presión ni gasto y con rendimiento global constante $\eta$, el empuje específico es
+\[
+ \frac F{\dot m}=u-V+\eta\frac{V_j^2-u^2}{2V}.
+\]
+La primera parte disminuye al extraer potencia y la segunda aumenta. Derivar respecto a $u$ da $1-\eta u/V$. Como la segunda derivada es negativa, $V/\eta$ maximiza la expresión si pertenece al intervalo permitido. En caso contrario compare los extremos. En estático se necesita un modelo de disco porque dividir por $V$ deja de tener sentido.
+
 \section{Ejercicios propuestos y autoevaluación}
 \begin{enumerate}
 \item Básico. Calcule la temperatura isentrópica de salida de un compresor para $T_{t1}=288\,\mathrm{K}$, $r_p=8$ y $\gamma=1{,}4$.

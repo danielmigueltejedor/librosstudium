@@ -148,6 +148,15 @@ El modelo ignora viento, refracción por perfiles térmicos, maniobras y relieve
 \section{Una comprobación transversal de los modelos}
 Conviene ordenar las aproximaciones por sus hipótesis, sin suponer que una ecuación más corta sea siempre menos correcta. Bernoulli incompresible es adecuado para un frenado lento con pequeñas variaciones de densidad. La relación isentrópica de remanso permite densidad variable y excluye irreversibilidad. Las relaciones de choque admiten una discontinuidad irreversible y conservan los balances entre estados. Cada modelo responde a una pregunta distinta; elegirlo requiere identificar el proceso físico antes de sustituir números.
 
+\section{Dibujar el retraso de un estampido}
+Un frente sonoro elemental recorre $at$ mientras la fuente avanza $Vt$. La tangente a las esferas emitidas forma el semicono de Mach. Su seno es $a/V=1/M$. Se mide desde el eje de vuelo, no desde la vertical. Cuando la onda alcanza al observador situado bajo la trayectoria, el avión ha avanzado $V\Delta t$ desde el paso por su vertical.
+\[
+\tan\mu=\frac{H}{V\Delta t}=\frac{1}{\sqrt{M^2-1}},
+\qquad \frac{a\Delta t}{H}=\sqrt{1-\frac{1}{M^2}} .
+\]
+En P39 y S8 la incógnita está en los dos lados de la geometría. Forme $u=a\Delta t/H$ y despeje $M=(1-u^2)^{-1/2}$. Si $u=0{,}6$, el resultado es 1,25. El control es $0<u<1$. Si se incumple, revise el origen de tiempos, la altura sobre el observador o la aproximación de atmósfera uniforme.
+\caja{Límites del dibujo}{Cuando $M$ se acerca a uno por encima, el cono se abre y disminuye el retraso. A Mach muy alto el tiempo tiende a $H/a$. Una onda de choque de intensidad finita puede tener un ángulo distinto del de una perturbación débil.}
+
 \section{Ejercicios propuestos}
 \begin{enumerate}
 \item \textbf{Básico.} Calcular $a$ en aire a $250\,\mathrm{K}$ y el Mach de una corriente a $200\,\mathrm{m\,s^{-1}}$.

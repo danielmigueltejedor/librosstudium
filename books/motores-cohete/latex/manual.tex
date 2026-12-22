@@ -25,38 +25,94 @@ El manual es autónomo: desarrolla teoría, derivaciones, figuras y 28 casos res
 \mainmatter
 \part{Bloque 1. Introducción y fundamentos}
 \input{c01.tex}
+\studiumdecision{Cómo comparar dos propuestas}{Distingue fuerza instantánea, impulso acumulado y masa consumida. Para empuje constante durante un intervalo, $I=F\Delta t$. Dos sistemas que proporcionen el mismo impulso pueden requerir tiempos muy diferentes. Comprueba qué magnitud restringe el supuesto antes de compararlos.}
+
 \input{c02.tex}
+\studiumdecision{Por qué importa la presión exterior}{En el modelo axial uniforme, separa $\dot m v_e$ de $(p_e-p_a)A_e$. El primer término mide flujo de cantidad de movimiento. El segundo se anula con salida adaptada. Si el ambiente supera la presión de salida, la contribución de presión es negativa.}
+
 \input{c03.tex}
+\studiumdecision{Dónde se transforma la entalpía}{Para flujo estacionario adiabático sin trabajo de eje, $h_0=h+V^2/2$. Si $h$ viene en kJ/kg, multiplica la caída por mil antes de despejar la rapidez en m/s. Una velocidad calculada que exceda la permitida por el salto disponible revela una inconsistencia.}
+
 \input{c04.tex}
+\studiumdecision{Cómo localizar el origen de una diferencia}{Al dividir $F$ entre $\dot m$ e introducir $p_cA_t$ arriba y abajo, aparece $F/\dot m=C_Fc^*$. El producto tiene dimensiones de velocidad. Permite distinguir si cambia el coeficiente de empuje o la velocidad característica al comparar dos resultados.}
+
 \part{Bloque 2. Toberas}
 \input{c05.tex}
+\studiumdecision{Por qué el mismo conducto puede acelerar o frenar}{En flujo ideal cuasiunidimensional, $dA/A=(M^2-1)\,dV/V$. Con área creciente, la rapidez disminuye en subsónico y aumenta en supersónico. El cambio de signo explica por qué hace falta identificar el régimen antes de interpretar una geometría.}
+
 \input{c06.tex}
+\studiumdecision{Cómo escoger la raíz de Mach}{Para $A/A^*>1$ existen dos ramas isentrópicas. Anota qué información del enunciado sitúa la sección antes o después del paso sónico y si aparecen discontinuidades. Sustituye la raíz en la relación de áreas y comprueba también la rama.}
+
 \input{c07.tex}
+\studiumdecision{Cómo comparar dos ambientes}{Si el problema mantiene idéntico el estado de salida, restar ambas ecuaciones de empuje deja $\Delta F=-A_e\Delta p_a$. La pendiente tiene unidades de superficie. La comparación deja de ser válida si al variar el ambiente cambia el régimen interno.}
+
 \input{c08.tex}
+\studiumdecision{Qué se conserva a través de un choque}{En un choque normal adiabático sin trabajo, la entalpía total permanece constante mientras se pierde presión total. Separa las dos zonas isentrópicas y emplea en cada una su presión de remanso. El gasto másico debe coincidir a ambos lados.}
+
 \input{c09.tex}
+\studiumdecision{Qué velocidad entra en el empuje}{Para una corriente inclinada un ángulo $\theta$ respecto al eje, la componente axial vale $V\cos\theta$. Una misma rapidez puede aportar distinto momento axial. En un flujo no uniforme compara las contribuciones ponderadas por el gasto de cada corriente.}
+
 \part{Bloque 3. Motores de propulsante sólido}
 \input{c10.tex}
+\studiumdecision{Qué superficie aparece en el balance}{En un esquema de propulsante sólido distingue volumen de material, superficie activa y sección de paso. Sus unidades permiten detectar intercambios. Multiplicar una superficie por una velocidad normal da un volumen por unidad de tiempo.}
+
 \input{c11.tex}
+\studiumdecision{Cómo interpretar una curva de área}{Identifica en el croquis qué caras participan en el cambio geométrico. Cuando una de ellas desaparece, la expresión del área puede cambiar de tramo. Compara los límites laterales y comprueba si cualquier salto se explica por la geometría del supuesto.}
+
 \input{c12.tex}
+\studiumdecision{Cómo interpretar la acumulación}{El cambio de masa almacenada es la diferencia entre generación y salida integradas en el tiempo. En equilibrio se igualan las tasas. Si ambas cambian durante un transitorio, comparar solo los valores finales no permite reconstruir la masa acumulada.}
+
 \input{c13.tex}
+\studiumdecision{Qué distingue equilibrio de estabilidad}{Para una variable $x$ con $\dot x=f(x)$, el equilibrio exige $f(x_e)=0$. Una perturbación pequeña satisface aproximadamente $\dot{\delta x}=f'(x_e)\delta x$. Una pendiente negativa favorece el retorno local. Si es nula, el término lineal resulta insuficiente.}
+
 \part{Bloque 4. Motores de propulsante líquido}
 \input{c14.tex}
+\studiumdecision{Cómo comprobar una razón de mezcla}{Si el cociente definido es $r=\dot m_o/\dot m_f$, las fracciones másicas de ambas corrientes son $r/(1+r)$ y $1/(1+r)$. Comprueba que suman uno y que su cociente reproduce el dato. Invertir el orden de las corrientes intercambia las fracciones.}
+
 \input{c15.tex}
+\studiumdecision{Qué comparar en una tabla termoquímica}{Lee en la misma columna la estación, la composición y el estado. Comprueba si la composición se ha mantenido congelada o se ha recalculado en equilibrio. Al contrastar modelos, anota qué hipótesis se modificó y conserva las unidades de cada salida.}
+
 \input{c16.tex}
+\studiumdecision{Qué mide una longitud característica}{El cociente $V_c/A_t$ tiene dimensiones de longitud. Dos cámaras con ese mismo cociente pueden tener formas muy distintas. Sin información adicional sobre el campo de flujo, esa igualdad geométrica no demuestra que sus tiempos de residencia coincidan.}
+
 \input{c17.tex}
+\studiumdecision{Flujo térmico o calor por segundo}{Una densidad de flujo $q''$ está en $\mathrm{W/m^2}$. Para obtener la potencia térmica integra sobre el área. Solo con flujo uniforme se reduce a $q''A$. En régimen estacionario compara la potencia que entra y sale por cada capa sin generación interna.}
+
 \input{c18.tex}
+\studiumdecision{Cómo leer una expansión de gas}{Para el modelo politrópico $pV^n=\mathrm{cte}$, usa presiones absolutas. Si el volumen aumenta y $n>0$, la presión debe disminuir. Comprueba el caso $n=1$ con el producto presión por volumen constante antes de interpretar otra evolución.}
+
 \input{c19.tex}
+\studiumdecision{Qué potencia se está comparando}{Para un líquido de densidad constante, el producto de caudal volumétrico y salto de presión tiene unidades de potencia. Distingue la potencia hidráulica de la de eje. Si se incluyen pérdidas, la bomba absorbe más potencia mecánica de la que comunica al fluido.}
+
 \input{c20.tex}
+\studiumdecision{Cómo interpretar una señal oscilatoria}{Resta el valor medio y compara amplitudes de ciclos sucesivos bajo las mismas condiciones. La separación temporal entre máximos da el período. La tendencia de la envolvente informa del crecimiento o amortiguamiento y es independiente de la frecuencia observada.}
+
 \part{Bloque 5. Propulsión eléctrica}
 \input{c21.tex}
+\studiumdecision{Por qué gran impulso específico no implica gran empuje}{En el modelo de chorro uniforme, $P_j=\dot m v_e^2/2$ y $F=\dot m v_e$. Eliminar el caudal da $F=2P_j/v_e$. A potencia de chorro constante, aumentar la rapidez de salida reduce la fuerza.}
+
 \input{c22.tex}
+\studiumdecision{Cómo leer el rendimiento energético}{Dibuja por separado potencia eléctrica recibida, potencia térmica transferida y potencia cinética útil. Si cada rendimiento se refiere a la etapa anterior, el rendimiento global es el producto. Verifica que el balance deje una pérdida no negativa.}
+
 \input{c23.tex}
+\studiumdecision{Qué determina la energía de un ion}{En el modelo electrostático ideal, una carga de módulo $q$ que atraviesa una caída de potencial $\Delta V$ adquiere energía $q\Delta V$. Desde reposo, $v=\sqrt{2q\Delta V/m}$. Distingue masa de una partícula y caudal másico colectivo.}
+
 \input{c24.tex}
+\studiumdecision{De un pulso al promedio}{El impulso de un pulso es el área bajo su curva de fuerza. Si los pulsos son idénticos y tienen frecuencia $f$, el empuje medio vale $fI_{\mathrm{pulso}}$. Comprueba las unidades y distingue el máximo instantáneo de ese valor medio.}
+
 \part{Bloque 6. Vehículos propulsados por motores cohete}
 \input{c25.tex}
+\studiumdecision{Qué masa queda al final}{En $\Delta v=c\ln(m_i/m_f)$ la masa final incluye todo lo que sigue unido al vehículo. Comprueba que ambas masas correspondan a los extremos del mismo tramo. Si se duplica su cociente, el incremento adicional es $c\ln 2$ para $c$ constante.}
+
 \input{c26.tex}
+\studiumdecision{Cómo contabilizar una separación}{Anota tres masas para una etapa, la inicial, la de fin de combustión y la posterior a la separación. La primera razón de masas termina antes de desprender la estructura. La siguiente etapa empieza después. Así se evita contar estructura como masa expulsada durante la combustión.}
+
 \input{c27.tex}
+\studiumdecision{Del incremento ideal a la velocidad observada}{Proyecta gravedad y resistencia sobre la trayectoria e integra sus contribuciones con el tiempo. La resistencia se opone al movimiento relativo al aire. La componente tangencial de la gravedad cambia con la inclinación, por lo que sustituirla por $g$ exige justificar la trayectoria.}
+
 \input{c28.tex}
+\studiumdecision{Qué cambia al orientar una fuerza}{Descompón la aceleración en tangencial y normal. La primera modifica la rapidez y la segunda curva la trayectoria. Si una fuerza permanece perpendicular a la velocidad, su potencia instantánea es cero aunque cambie la dirección del movimiento.}
+
 
 \input{../content/aplicaciones-manual.tex}
 \input{../content/appendices-core.tex}\input{../content/answers.tex}\input{bibliography.tex}\input{source-audit.tex}\input{verification.tex}\input{study.tex}\end{document}

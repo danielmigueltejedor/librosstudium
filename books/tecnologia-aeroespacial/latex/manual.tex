@@ -24,25 +24,75 @@ La evaluación oficial asigna 85\,\% a pruebas escritas y 15\,\% a prácticas. E
 \listoffigures
 \mainmatter
 \part{Introducción a la tecnología aeroespacial}
-\input{../content-layout/c01.tex}\input{../content-layout/c02.tex}
+\input{../content-layout/c01.tex}
+\studiumdecision{Del requisito al sistema}{Convierte una frase de misión en una magnitud observable, por ejemplo distancia, tiempo o carga útil. Identifica qué subsistemas intervienen y qué datos faltan para comprobarla. Distingue una condición de partida de una prestación que se debe demostrar.}
+\input{../content-layout/c02.tex}
+\studiumdecision{Cómo explicar un cambio tecnológico}{Ordena cada caso en tres pasos. Identifica la limitación previa, explica qué modificación permitió superarla y señala qué prestación cambió. Al comparar fechas, distingue ensayo, primer vuelo y entrada en servicio para que el criterio temporal sea el mismo.}
+
 \part{Atmósfera y meteorología}
-\input{../content-layout/c03.tex}\input{../content-layout/c04.tex}\input{../content-layout/c05.tex}
+\input{../content-layout/c03.tex}
+\studiumdecision{Qué cambia al cruzar una capa}{La pendiente de la temperatura puede cambiar en una frontera de la atmósfera modelo. Toma la temperatura y la presión alcanzadas al final de la primera capa como condiciones iniciales de la siguiente. Comprueba que ambas magnitudes sean continuas al evaluar el límite por los dos lados.}
+\input{../content-layout/c04.tex}
+\studiumdecision{Cómo reconocer la expresión ISA correcta}{Combina $dp/dH=-\rho g$ con $p=\rho RT$. Si $T=T_b-\beta(H-H_b)$ y $\beta>0$, integrar da $p/p_b=(T/T_b)^{g/(R\beta)}$. Con temperatura constante se integra una exponencial. Comprueba que la presión disminuya al subir.}
+\input{../content-layout/c05.tex}
+\studiumdecision{Altitud de presión frente a densidad}{Compara dos días con la misma presión. Si la temperatura absoluta aumenta, $\rho=p/(RT)$ disminuye. La altitud de presión sigue siendo la misma. La densidad corresponde a una cota más alta de la atmósfera estándar en la troposfera.}
+
 \part{Fundamentos de mecánica de fluidos}
-\input{../content-layout/c06.tex}\input{../content-layout/c07.tex}\input{../content-layout/c08.tex}
+\input{../content-layout/c06.tex}
+\studiumdecision{Qué viscosidad usar}{La dinámica $\mu$ relaciona tensión y gradiente de velocidad. La cinemática $\nu=\mu/\rho$ tiene unidades de superficie por tiempo. Reconstruye Reynolds como $\rho VL/\mu=VL/\nu$ para detectar si has introducido dos veces la densidad.}
+\input{../content-layout/c07.tex}
+\studiumdecision{Qué aporta cada balance}{En un conducto estacionario sin derivaciones, continuidad relaciona $\rho AV$ entre secciones. Para hallar una reacción usa el balance vectorial de cantidad de movimiento. Si también necesitas una presión, indica las hipótesis de energía y las pérdidas que se han especificado.}
+\input{../content-layout/c08.tex}
+\studiumdecision{Qué mide un tubo de Pitot}{La diferencia $p_0-p$ es la presión de impacto. En el límite de baja compresibilidad se aproxima a $\rho V^2/2$. Si el ejercicio exige corrección compresible, usa el cociente de presiones absolutas y comprueba el régimen antes de invertir la relación.}
+
 \part{Aerodinámica}
-\input{../content-layout/c09.tex}\input{../content-layout/c10.tex}
+\input{../content-layout/c09.tex}
+\studiumdecision{Cómo leer los coeficientes del perfil}{Distingue la cuerda de referencia y la fuerza por unidad de envergadura. En un perfil bidimensional, $L'=qc\,c_l$ tiene unidades de N/m. Para obtener la fuerza del ala habría que integrar la distribución a lo largo de la envergadura.}
+\input{../content-layout/c10.tex}
+\studiumdecision{Qué cambia con el alargamiento}{En el modelo $C_{D_i}=C_L^2/(\pi e\,AR)$, compara alas al mismo $C_L$ y eficiencia $e$. Duplicar el alargamiento reduce a la mitad la contribución inducida. La resistencia total incluye además las demás contribuciones de la polar.}
+
 \part{Mecánica del vuelo}
-\input{../content-layout/c11.tex}\input{../content-layout/c12.tex}
+\input{../content-layout/c11.tex}
+\studiumdecision{Cómo escalar la velocidad de pérdida}{En vuelo nivelado, $V_s=\sqrt{2W/(\rho SC_{L,\max})}$. Al comparar dos pesos con el resto fijo, la razón de velocidades es la raíz de la razón de pesos. Si cambia la configuración, revisa antes el coeficiente máximo.}
+\input{../content-layout/c12.tex}
+\studiumdecision{Qué ocurre tras una perturbación}{Localiza el equilibrio de momentos. Aumenta ligeramente la incidencia sin mover el mando. Con momento positivo de encabritado, una disminución del momento tiende a restaurar la incidencia inicial. Para describir la evolución temporal también necesitarías información dinámica.}
+
 \part{Navegación aérea}
-\input{../content-layout/c13.tex}\input{../content-layout/c14.tex}
+\input{../content-layout/c13.tex}
+\studiumdecision{Cómo leer las distancias declaradas}{Dibuja la pista en el sentido de operación indicado. Marca el inicio de carrera, el umbral de aterrizaje y las extensiones que contempla el supuesto. Relaciona cada distancia con su maniobra antes de comparar la longitud requerida y la disponible.}
+\input{../content-layout/c14.tex}
+\studiumdecision{Cómo construir el triángulo de viento}{Dibuja el vector de viento hacia donde se desplaza el aire. Suma el vector de velocidad aérea para obtener el terrestre. Si se fija la derrota, compensa la componente transversal y calcula después el avance sobre la ruta. Comprueba que desaparece la deriva con viento nulo.}
+
 \part{Tecnología espacial}
 \input{../content-layout/c15.tex}
+\studiumdecision{Altura sobre la superficie o radio orbital}{En una órbita circular, igualar $\mu/r^2$ a $v^2/r$ da $v=\sqrt{\mu/r}$. Usa la distancia al centro $r=R+h$. Al aumentar la altura baja la rapidez circular mientras crece el recorrido de una vuelta. Por eso el período aumenta.}
+
 \part{Estructuras y materiales}
-\input{../content-layout/c16.tex}\input{../content-layout/c17.tex}
+\input{../content-layout/c16.tex}
+\studiumdecision{Cómo seguir el camino de una carga}{Aísla el ala e identifica las cargas distribuidas y las concentradas. Sustituye cada distribución por su resultante aplicada en el centroide para calcular las reacciones. Recupera la distribución original al cortar dentro del tramo cargado.}
+\input{../content-layout/c17.tex}
+\studiumdecision{Qué propiedad interesa al reducir masa}{Si manda el alargamiento axial, relaciona la masa con la rigidez mediante $m=\rho L^2 k/E$. Si manda la rotura, compara la tensión de trabajo con la resistencia pertinente. Justifica por qué se usa una u otra propiedad en el componente estudiado.}
+
 \part{Propulsión}
-\input{../content-layout/c18.tex}\input{../content-layout/c19.tex}\input{../content-layout/c20.tex}
+\input{../content-layout/c18.tex}
+\studiumdecision{Cómo convertir par en potencia}{Usa $P=M\omega$. Si el régimen $n$ está en revoluciones por minuto, $\omega=2\pi n/60$ en radianes por segundo. Comprueba que el resultado con par en N\,m esté en vatios antes de pasar a kilovatios.}
+\input{../content-layout/c19.tex}
+\studiumdecision{Empuje neto o empuje bruto}{En un aerorreactor, separa la cantidad de movimiento de la descarga de la que ya llevaba el aire captado. Resta el flujo de momento entrante y conserva el término de presión si la salida está desadaptada. En banco sin viento se anula la velocidad de entrada lejana.}
+\input{../content-layout/c20.tex}
+\studiumdecision{Del caudal al impulso total}{Para un empuje variable, integra $F(t)$ en el intervalo de funcionamiento. El resultado se expresa en N\,s. Si se conoce la masa consumida, dividir el impulso por esa masa da la velocidad efectiva media ponderada por gasto.}
+
 \part{Sistemas de aeronaves}
-\input{../content-layout/c21.tex}\input{../content-layout/c22.tex}\input{../content-layout/c23.tex}\input{../content-layout/c24.tex}\input{../content-layout/c25.tex}
+\input{../content-layout/c21.tex}
+\studiumdecision{Fuerza y velocidad de un actuador}{En un actuador ideal de una sola cara efectiva, $F=\Delta p A$ y $v=Q/A$. A la misma presión diferencial y caudal, duplicar el área duplica la fuerza y reduce la velocidad a la mitad. El producto $Fv$ conserva la potencia hidráulica.}
+\input{../content-layout/c22.tex}
+\studiumdecision{Cómo construir un balance eléctrico}{Agrupa los consumidores que funcionan simultáneamente. En corriente continua y a tensión común, suma potencias y divide por la tensión del bus para obtener la corriente. Distingue potencia instantánea de energía acumulada durante un intervalo.}
+\input{../content-layout/c23.tex}
+\studiumdecision{Cómo detectar una transferencia interna}{Escribe un balance por depósito y suma todos los balances. Lo que sale de uno hacia otro debe cancelarse en el total. La masa conjunta cambia por consumo o intercambio exterior, aunque una transferencia interna sí puede modificar el centrado.}
+\input{../content-layout/c24.tex}
+\studiumdecision{Cómo explicar una función de protección}{En el esquema del capítulo identifica qué se detecta, qué señal se produce y qué parte actúa. Distingue la prevención de la acumulación de hielo de su eliminación una vez formado. En detección de incendio separa aviso y actuación al explicar la cadena funcional.}
+\input{../content-layout/c25.tex}
+\studiumdecision{Cómo comprobar una interfaz}{Identifica el servicio de tierra y el receptor de a bordo. Compara en ambos lados la misma magnitud y sus unidades. Por ejemplo, conocer la energía total disponible no determina si se puede suministrar la potencia que exige una carga durante su arranque.}
+
 \input{../content-layout/apendices.tex}
 \backmatter
 \input{bibliografia.tex}

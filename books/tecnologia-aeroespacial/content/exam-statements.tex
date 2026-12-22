@@ -1,3 +1,7 @@
+\chapter*{Qué modelo encaja en cada apartado}\addcontentsline{toc}{chapter}{Qué modelo encaja en cada apartado}
+\caja{Antes de empezar}{Separa el estado atmosférico, la geometría y la condición de operación. En una cuestión de sistemas traza el recorrido de energía o de fluido e identifica la función de cada elemento.}
+\studiumdecision{Al terminar}{En prestaciones comprueba que densidad, velocidad y presión dinámica correspondan al mismo punto. En sistemas explica qué magnitud variaría primero si fallase el componente señalado y qué dato permitiría detectarlo.}
+\noindent\textbf{Corrección en dos pasadas.} Marca la primera línea donde tu solución se desvía del modelo. Tapa el resto del desarrollo y rehace el apartado desde esa línea. Al comparar de nuevo, distingue un error de planteamiento de un fallo de cálculo arrastrado.
 \chapter{Simulacro 1: atmósfera, medidas y fluidos}
 El equipo de ensayos debe validar las medidas de una jornada de vuelo. Indique en cada apartado qué valor se mide y cuál debe inferirse.
 
@@ -39,7 +43,7 @@ Obtenga $S$, $AR$, $K$ total y $e_O$. Explique por qué $e_O$ y $e_i$ no coincid
 \section{Condición de crucero: 3 puntos}
 Calcule la densidad ISA, el $C_L$ requerido, la pendiente tridimensional, el ángulo de ataque en grados, el coeficiente de resistencia, el empuje necesario y la potencia aerodinámica necesaria. Compruebe el margen respecto de $C_{L\max}$ y el número de Mach aproximado. Explique la diferencia entre la potencia calculada y la potencia que debería entregar un eje de hélice.
 \section{Óptimo y pérdida de empuje: 3 puntos}
-Derive la condición de mínima resistencia y calcule $D_{\min}$ y su TAS. El empuje máximo disponible se reduce ahora al 80\,\% del que exigía el crucero anterior y se considera constante con velocidad en el intervalo. Determine si existe cualquier velocidad que mantenga vuelo nivelado con el mismo peso, altitud y polar. Justifique por mínimo global y por discriminante, evitando suponer que la respuesta se obtiene reduciendo la velocidad un 20\,\%.
+Derive la condición de mínima resistencia y calcule $D_{\min}$ y su TAS. El empuje máximo disponible se reduce ahora al 80\,\% del que exigía el crucero anterior y se considera constante con velocidad en el intervalo. \studiumtask Determine si existe cualquier velocidad que mantenga vuelo nivelado con el mismo peso, altitud y polar. Justifique por mínimo global y por discriminante, evitando suponer que la respuesta se obtiene reduciendo la velocidad un 20\,\%.
 \section{Teoría aplicada: 2 puntos}
 Si se aumenta el ángulo de ataque conservando peso y altitud, razone qué debe cambiar para seguir en equilibrio. Después considere un empuje constante de $1.2D_{\min}$: plantee las dos raíces matemáticas de velocidad e indique cómo se decide cuáles son físicamente admisibles. No hace falta atribuir estabilidad dinámica a ninguna raíz.
 \chapter{Simulacro 3: actuaciones, espacio e integración}
@@ -54,9 +58,9 @@ Una aeronave de $W=36000\,\mathrm N$ y $S=20\,\mathrm{m^2}$ opera en aire de $\r
 \item Compruebe por separado sustentación máxima y empuje disponible. Determine si el giro se sostiene a esa velocidad y explique por qué un margen frente a pérdida no basta para afirmarlo. (1,4)
 \end{enumerate}
 \section{Etapa cohete y órbita: 3 puntos}
-Una etapa tiene $m_0=1800\,\mathrm{kg}$, $m_f=650\,\mathrm{kg}$ e $I_{sp}=298\,\mathrm s$ constante. Calcule su $\Delta V$ ideal. Una órbita circular terrestre de radio $6971\,\mathrm{km}$ se modela con $\mu_g=3{,}986004418\times10^{14}\,\mathrm{m^3/s^2}$. Halle velocidad y periodo orbitales. Explique por qué comparar ambos valores de velocidad no constituye un dimensionamiento completo de lanzamiento desde la superficie, aunque sea un primer contraste de escala.
+Una etapa tiene $m_0=1800\,\mathrm{kg}$, $m_f=650\,\mathrm{kg}$ e $I_{sp}=298\,\mathrm s$ constante. \studiumtask Calcule su $\Delta V$ ideal. Una órbita circular terrestre de radio $6971\,\mathrm{km}$ se modela con $\mu_g=3{,}986004418\times10^{14}\,\mathrm{m^3/s^2}$. Halle velocidad y periodo orbitales. Explique por qué comparar ambos valores de velocidad no constituye un dimensionamiento completo de lanzamiento desde la superficie, aunque sea un primer contraste de escala.
 \section{Energía de sistemas: 3 puntos}
-Un circuito hidráulico suministra $Q=3{,}0\times10^{-4}\,\mathrm{m^3/s}$ con incremento de presión de $14\,\mathrm{MPa}$ y rendimiento global $0{,}80$. Obtenga la potencia de entrada. De forma independiente, una carga eléctrica ideal demanda $1200\,\mathrm W$ a $28\,\mathrm V$, con resistencia total de ida y retorno de $0{,}040\,\Omega$.
+Un circuito hidráulico suministra $Q=3{,}0\times10^{-4}\,\mathrm{m^3/s}$ con incremento de presión de $14\,\mathrm{MPa}$ y rendimiento global $0{,}80$. \studiumtask Obtenga la potencia de entrada. De forma independiente, una carga eléctrica ideal demanda $1200\,\mathrm W$ a $28\,\mathrm V$, con resistencia total de ida y retorno de $0{,}040\,\Omega$.
 \begin{enumerate}[label=\alph*)]
 \item Halle corriente nominal y pérdida resistiva utilizando esa corriente. Indique la aproximación en el uso de 28 V como tensión de la carga. (1,0)
 \item Compare potencias y describa un camino de disipación térmica que el diseño debería prever. (1,0)

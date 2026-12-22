@@ -20,6 +20,9 @@
 
 \noindent\textit{Lectura de contraste 2026:} para las leyes de Newton, momentos, oscilaciones y referencias no inerciales se toma como referencia matemática complementaria el tratado de Taylor \cite{ref26-taylor}.\par
 
+
+\studiumdecision{Fuerza y potencia en una pendiente}{Con rapidez constante, la suma de fuerzas tangenciales vale cero. Aun así la tracción aporta potencia $P=Fv$. Si se duplica la rapidez, la parte de potencia que vence una resistencia $kv^2$ se multiplica por ocho. La que vence al peso en una pendiente fija solo se duplica.}
+
 \section{Leyes de Newton y sistemas de referencia inerciales}
 
 Las leyes de Newton no se enuncian en el vacío: presuponen un sistema de referencia en el que valen. Un sistema de referencia inercial es aquel en el que una partícula sobre la que no actúa ninguna fuerza neta permanece en reposo o se mueve con velocidad constante en línea recta; en él las leyes de la naturaleza se observan sin necesidad de corregir por la aceleración del propio observador. La primera ley, o ley de inercia, desempeña precisamente esa función operativa: define la clase de sistemas de referencia en los que la segunda ley puede escribirse sin términos adicionales. Dos sistemas inerciales cualesquiera se mueven uno respecto a otro con velocidad relativa constante y están relacionados por una transformación de Galileo, \(\mathbf{r}' = \mathbf{r} - \mathbf{V}_0 t\), que deja invariantes las aceleraciones. Esta invariancia es la razón profunda de que la física de un ensayo en túnel aerodinámico, con el aire moviéndose y el modelo en reposo, sea la misma que la de un avión que vuela a través de aire en calma. En la práctica ningún laboratorio terrestre es estrictamente inercial, porque la Tierra gira; el error que se comete al tratarlo como tal es pequeño para la mayoría de los problemas de ingeniería, pero deja de serlo en la dinámica de la atmósfera y del océano, como se verá en los capítulos 2 y 16.
@@ -32,16 +35,16 @@ Las leyes de Newton no se enuncian en el vacío: presuponen un sistema de refere
 \draw[->,thick] (0,0) node[below left]{$O$} -- (6.2,0) node[right]{$x$};
 \draw[->,thick] (0,0) -- (0,4.4) node[above]{$y$};
 \draw[dashed,rounded corners=12pt] (1.6,0.8) rectangle (6.0,4.0);
-\fill (2.4,1.6) circle (2.2pt) node[below left]{$m_1$};
-\fill (4.9,1.4) circle (2.2pt) node[below right]{$m_2$};
+\fill (2.4,1.6) circle (2.2pt) node[above left]{$m_1$};
+\fill (4.9,1.4) circle (2.2pt) node[above right]{$m_2$};
 \fill (3.6,3.3) circle (2.2pt) node[above left]{$m_3$};
-\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[above]{\scriptsize $\mathbf{f}_{12}$};
+\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[below]{\scriptsize $\mathbf{f}_{12}$};
 \draw[->,thick,blue] (4.9,1.4) -- (4.2,1.45) node[below]{\scriptsize $\mathbf{f}_{21}$};
-\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[left]{$\mathbf{F}_1^{\mathrm{ext}}$};
+\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[below]{$\mathbf{F}_1^{\mathrm{ext}}$};
 \draw[->,thick,red] (3.6,3.3) -- (3.3,4.3) node[left]{$\mathbf{F}_3^{\mathrm{ext}}$};
 \draw[->,thick,red] (4.9,1.4) -- (5.8,0.9) node[right]{$\mathbf{F}_2^{\mathrm{ext}}$};
-\draw (3.63,2.1) circle (3pt); \draw (3.63,2.1) node[right]{\small $G$};
-\draw[->,thick] (0,0) -- (3.55,2.05) node[midway,above left]{$\mathbf{R}_G$};
+\draw (3.63,2.45) circle (3pt); \draw (3.63,2.45) node[right]{\small $G$};
+\draw[->,thick] (0,0) -- (3.55,2.40) node[pos=.25,above left]{$\mathbf{R}_G$};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -79,16 +82,16 @@ Las leyes de Newton no se enuncian en el vacío: presuponen un sistema de refere
 \draw[->,thick] (0,0) node[below left]{$O$} -- (6.2,0) node[right]{$x$};
 \draw[->,thick] (0,0) -- (0,4.4) node[above]{$y$};
 \draw[dashed,rounded corners=12pt] (1.6,0.8) rectangle (6.0,4.0);
-\fill (2.4,1.6) circle (2.2pt) node[below left]{$m_1$};
-\fill (4.9,1.4) circle (2.2pt) node[below right]{$m_2$};
+\fill (2.4,1.6) circle (2.2pt) node[above left]{$m_1$};
+\fill (4.9,1.4) circle (2.2pt) node[above right]{$m_2$};
 \fill (3.6,3.3) circle (2.2pt) node[above left]{$m_3$};
-\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[above]{\scriptsize $\mathbf{f}_{12}$};
+\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[below]{\scriptsize $\mathbf{f}_{12}$};
 \draw[->,thick,blue] (4.9,1.4) -- (4.2,1.45) node[below]{\scriptsize $\mathbf{f}_{21}$};
-\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[left]{$\mathbf{F}_1^{\mathrm{ext}}$};
+\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[below]{$\mathbf{F}_1^{\mathrm{ext}}$};
 \draw[->,thick,red] (3.6,3.3) -- (3.3,4.3) node[left]{$\mathbf{F}_3^{\mathrm{ext}}$};
 \draw[->,thick,red] (4.9,1.4) -- (5.8,0.9) node[right]{$\mathbf{F}_2^{\mathrm{ext}}$};
-\draw (3.63,2.1) circle (3pt); \draw (3.63,2.1) node[right]{\small $G$};
-\draw[->,thick] (0,0) -- (3.55,2.05) node[midway,above left]{$\mathbf{R}_G$};
+\draw (3.63,2.45) circle (3pt); \draw (3.63,2.45) node[right]{\small $G$};
+\draw[->,thick] (0,0) -- (3.55,2.40) node[pos=.25,above left]{$\mathbf{R}_G$};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
@@ -96,32 +99,32 @@ Las leyes de Newton no se enuncian en el vacío: presuponen un sistema de refere
 \draw[->,thick] (0,0) node[below left]{$O$} -- (6.2,0) node[right]{$x$};
 \draw[->,thick] (0,0) -- (0,4.4) node[above]{$y$};
 \draw[dashed,rounded corners=12pt] (1.6,0.8) rectangle (6.0,4.0);
-\fill (2.4,1.6) circle (2.2pt) node[below left]{$m_1$};
-\fill (4.9,1.4) circle (2.2pt) node[below right]{$m_2$};
+\fill (2.4,1.6) circle (2.2pt) node[above left]{$m_1$};
+\fill (4.9,1.4) circle (2.2pt) node[above right]{$m_2$};
 \fill (3.6,3.3) circle (2.2pt) node[above left]{$m_3$};
-\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[above]{\scriptsize $\mathbf{f}_{12}$};
+\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[below]{\scriptsize $\mathbf{f}_{12}$};
 \draw[->,thick,blue] (4.9,1.4) -- (4.2,1.45) node[below]{\scriptsize $\mathbf{f}_{21}$};
-\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[left]{$\mathbf{F}_1^{\mathrm{ext}}$};
+\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[below]{$\mathbf{F}_1^{\mathrm{ext}}$};
 \draw[->,thick,red] (3.6,3.3) -- (3.3,4.3) node[left]{$\mathbf{F}_3^{\mathrm{ext}}$};
 \draw[->,thick,red] (4.9,1.4) -- (5.8,0.9) node[right]{$\mathbf{F}_2^{\mathrm{ext}}$};
-\draw (3.63,2.1) circle (3pt); \draw (3.63,2.1) node[right]{\small $G$};
-\draw[->,thick] (0,0) -- (3.55,2.05) node[midway,above left]{$\mathbf{R}_G$};
+\draw (3.63,2.45) circle (3pt); \draw (3.63,2.45) node[right]{\small $G$};
+\draw[->,thick] (0,0) -- (3.55,2.40) node[pos=.25,above left]{$\mathbf{R}_G$};
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
 \draw[->,thick] (0,0) node[below left]{$O$} -- (6.2,0) node[right]{$x$};
 \draw[->,thick] (0,0) -- (0,4.4) node[above]{$y$};
 \draw[dashed,rounded corners=12pt] (1.6,0.8) rectangle (6.0,4.0);
-\fill (2.4,1.6) circle (2.2pt) node[below left]{$m_1$};
-\fill (4.9,1.4) circle (2.2pt) node[below right]{$m_2$};
+\fill (2.4,1.6) circle (2.2pt) node[above left]{$m_1$};
+\fill (4.9,1.4) circle (2.2pt) node[above right]{$m_2$};
 \fill (3.6,3.3) circle (2.2pt) node[above left]{$m_3$};
-\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[above]{\scriptsize $\mathbf{f}_{12}$};
+\draw[->,thick,blue] (2.4,1.6) -- (3.1,1.55) node[below]{\scriptsize $\mathbf{f}_{12}$};
 \draw[->,thick,blue] (4.9,1.4) -- (4.2,1.45) node[below]{\scriptsize $\mathbf{f}_{21}$};
-\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[left]{$\mathbf{F}_1^{\mathrm{ext}}$};
+\draw[->,thick,red] (2.4,1.6) -- (1.7,0.6) node[below]{$\mathbf{F}_1^{\mathrm{ext}}$};
 \draw[->,thick,red] (3.6,3.3) -- (3.3,4.3) node[left]{$\mathbf{F}_3^{\mathrm{ext}}$};
 \draw[->,thick,red] (4.9,1.4) -- (5.8,0.9) node[right]{$\mathbf{F}_2^{\mathrm{ext}}$};
-\draw (3.63,2.1) circle (3pt); \draw (3.63,2.1) node[right]{\small $G$};
-\draw[->,thick] (0,0) -- (3.55,2.05) node[midway,above left]{$\mathbf{R}_G$};
+\draw (3.63,2.45) circle (3pt); \draw (3.63,2.45) node[right]{\small $G$};
+\draw[->,thick] (0,0) -- (3.55,2.40) node[pos=.25,above left]{$\mathbf{R}_G$};
 \end{tikzpicture}%
 \fi
 \fi
@@ -768,6 +771,9 @@ Con los datos del ejercicio anterior (coche de 1600 kg, área frontal 2,3 m\(^2\
 
 \studiumchapterguide{Este capítulo completa el Tema 1 con tres ideas que reaparecerán en el estudio de los fluidos. La primera es la descripción del movimiento desde sistemas de referencia no inerciales, imprescindible para entender la atmósfera terrestre, las turbomáquinas y los ensayos en centrifugadora. La segunda es la mecánica lagrangiana, que sustituye la contabilidad de fuerzas por una función escalar y permite tratar con elegancia sistemas con ligaduras. La tercera es el caos determinista: sistemas de ecuaciones sencillas y perfectamente deterministas cuya evolución es, en la práctica, impredecible a largo plazo, una propiedad que está en la raíz de la turbulencia y de los límites de la predicción meteorológica.}
 
+
+\studiumdecision{Cómo leer las flechas de un sistema giratorio}{Dibuja primero la velocidad relativa. La fuerza de Coriolis $-2m\boldsymbol{\Omega}\times\mathbf v'$ es perpendicular a ella, de modo que su potencia relativa es cero. Al invertir el movimiento cambia su sentido. La centrífuga permanece igual en el mismo punto si el giro se mantiene.}
+
 \section{Sistemas de referencia no inerciales y fuerzas ficticias}
 
 Las leyes de Newton se formulan en sistemas inerciales, pero muchas veces resulta más natural describir el movimiento desde un sistema que acelera: la cabina de un avión que despega, el rotor de un compresor o la superficie de la Tierra. Si el origen de un sistema de referencia se traslada sin girar con aceleración \(\mathbf{a}_0\) respecto a un sistema inercial, la aceleración de una partícula medida en el sistema móvil es \(\mathbf{a}' = \mathbf{a} - \mathbf{a}_0\), y la segunda ley adopta la forma \(m\mathbf{a}' = \mathbf{F} - m\mathbf{a}_0\). El término \(-m\mathbf{a}_0\) no procede de ninguna interacción física: es una fuerza de inercia, o pseudofuerza, que el observador acelerado debe añadir a las fuerzas reales para que la segunda ley siga siendo aplicable en su sistema. Un pasajero en un avión que acelera en pista se siente empujado contra el respaldo exactamente por esa razón; en el sistema de la pista, que es aproximadamente inercial, lo que ocurre es que el respaldo empuja al pasajero hacia delante. Las fuerzas de inercia más importantes en la práctica aparecen cuando el sistema de referencia gira: la fuerza centrífuga, que parece empujar los cuerpos hacia fuera del eje de giro, la fuerza de Coriolis, que actúa sobre los cuerpos que se mueven respecto al sistema giratorio, y la fuerza de Euler, que aparece cuando la velocidad angular del sistema varía.
@@ -776,17 +782,18 @@ Las leyes de Newton se formulan en sistemas inerciales, pero muchas veces result
 \noindent\begin{minipage}{\linewidth}
 \centering
 \begingroup
-\setbox0=\hbox{\begin{tikzpicture}
-\draw[->,thick] (0,0) -- (0,3.6) node[above]{$z$};
-\draw[->,very thick,blue] (0,0.4) -- (0,1.6) node[left]{$\mathbf{\Omega}$};
-\draw[->] (-0.35,2.6) arc (200:520:0.35 and 0.12);
-\draw[dashed] (0,2.0) -- (3.0,2.0);
-\fill (3.0,2.0) circle (2.4pt) node[above right]{$m$};
-\draw[<->] (0,1.75) -- node[below]{$\rho$} (3.0,1.75);
-\draw[->,very thick,red] (3.0,2.0) -- (4.3,2.0) node[right]{$-m\mathbf{\Omega}\times(\mathbf{\Omega}\times\mathbf{r}')$};
-\draw[->,very thick] (3.0,2.0) -- (3.0,3.2) node[above]{$\mathbf{v}'$};
-\draw[->,very thick,teal] (3.0,2.0) -- (2.1,2.9) node[above left]{$-2m\mathbf{\Omega}\times\mathbf{v}'$};
-\draw[->,thick] (0,0) -- (2.95,1.95) node[midway,below right]{$\mathbf{r}'$};
+\setbox0=\hbox{\begin{tikzpicture}[>=stealth]
+\draw[gray,densely dashed] (0,0) circle (1.7);
+\draw[->,studiumBlue,thick] (0,1.36) arc (90:171:1.36);
+\node[studiumBlue] at (0,0) {\Large$\odot$};
+\node[studiumBlue,below] at (0,-.14) {$\boldsymbol{\Omega}$};
+\draw[->,thick] (.19,0)--(1.7,0) node[midway,below] {$\mathbf r'$};
+\fill (1.7,0) circle (2pt) node[above right] {$m$};
+\draw[->,very thick] (1.7,0)--(3.2,1.5) node[above] {$\mathbf v'$};
+\draw[->,very thick,teal!80!black] (1.7,0)--(3.2,-1.5) node[right] {$-2m\boldsymbol{\Omega}\times\mathbf v'$};
+\draw[->,very thick,red!75!black] (1.7,0)--(4.05,0) node[right] {$m\Omega^2\mathbf r'$};
+\draw (1.94,.24)--(2.18,0)--(1.94,-.24);
+\node[below,font=\small] at (1.85,-1.96) {Vista en planta. El eje positivo sale del papel.};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -820,44 +827,47 @@ Las leyes de Newton se formulan en sistemas inerciales, pero muchas veces result
 \count8=\numexpr\count2*\count4/\count0\relax
 \fi
 \ifnum\count8>\count6
-\resizebox{\linewidth}{!}{\begin{tikzpicture}
-\draw[->,thick] (0,0) -- (0,3.6) node[above]{$z$};
-\draw[->,very thick,blue] (0,0.4) -- (0,1.6) node[left]{$\mathbf{\Omega}$};
-\draw[->] (-0.35,2.6) arc (200:520:0.35 and 0.12);
-\draw[dashed] (0,2.0) -- (3.0,2.0);
-\fill (3.0,2.0) circle (2.4pt) node[above right]{$m$};
-\draw[<->] (0,1.75) -- node[below]{$\rho$} (3.0,1.75);
-\draw[->,very thick,red] (3.0,2.0) -- (4.3,2.0) node[right]{$-m\mathbf{\Omega}\times(\mathbf{\Omega}\times\mathbf{r}')$};
-\draw[->,very thick] (3.0,2.0) -- (3.0,3.2) node[above]{$\mathbf{v}'$};
-\draw[->,very thick,teal] (3.0,2.0) -- (2.1,2.9) node[above left]{$-2m\mathbf{\Omega}\times\mathbf{v}'$};
-\draw[->,thick] (0,0) -- (2.95,1.95) node[midway,below right]{$\mathbf{r}'$};
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[>=stealth]
+\draw[gray,densely dashed] (0,0) circle (1.7);
+\draw[->,studiumBlue,thick] (0,1.36) arc (90:171:1.36);
+\node[studiumBlue] at (0,0) {\Large$\odot$};
+\node[studiumBlue,below] at (0,-.14) {$\boldsymbol{\Omega}$};
+\draw[->,thick] (.19,0)--(1.7,0) node[midway,below] {$\mathbf r'$};
+\fill (1.7,0) circle (2pt) node[above right] {$m$};
+\draw[->,very thick] (1.7,0)--(3.2,1.5) node[above] {$\mathbf v'$};
+\draw[->,very thick,teal!80!black] (1.7,0)--(3.2,-1.5) node[right] {$-2m\boldsymbol{\Omega}\times\mathbf v'$};
+\draw[->,very thick,red!75!black] (1.7,0)--(4.05,0) node[right] {$m\Omega^2\mathbf r'$};
+\draw (1.94,.24)--(2.18,0)--(1.94,-.24);
+\node[below,font=\small] at (1.85,-1.96) {Vista en planta. El eje positivo sale del papel.};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
-\resizebox{!}{\dimexpr\textheight/100*38\relax}{\begin{tikzpicture}
-\draw[->,thick] (0,0) -- (0,3.6) node[above]{$z$};
-\draw[->,very thick,blue] (0,0.4) -- (0,1.6) node[left]{$\mathbf{\Omega}$};
-\draw[->] (-0.35,2.6) arc (200:520:0.35 and 0.12);
-\draw[dashed] (0,2.0) -- (3.0,2.0);
-\fill (3.0,2.0) circle (2.4pt) node[above right]{$m$};
-\draw[<->] (0,1.75) -- node[below]{$\rho$} (3.0,1.75);
-\draw[->,very thick,red] (3.0,2.0) -- (4.3,2.0) node[right]{$-m\mathbf{\Omega}\times(\mathbf{\Omega}\times\mathbf{r}')$};
-\draw[->,very thick] (3.0,2.0) -- (3.0,3.2) node[above]{$\mathbf{v}'$};
-\draw[->,very thick,teal] (3.0,2.0) -- (2.1,2.9) node[above left]{$-2m\mathbf{\Omega}\times\mathbf{v}'$};
-\draw[->,thick] (0,0) -- (2.95,1.95) node[midway,below right]{$\mathbf{r}'$};
+\resizebox{!}{\dimexpr\textheight/100*38\relax}{\begin{tikzpicture}[>=stealth]
+\draw[gray,densely dashed] (0,0) circle (1.7);
+\draw[->,studiumBlue,thick] (0,1.36) arc (90:171:1.36);
+\node[studiumBlue] at (0,0) {\Large$\odot$};
+\node[studiumBlue,below] at (0,-.14) {$\boldsymbol{\Omega}$};
+\draw[->,thick] (.19,0)--(1.7,0) node[midway,below] {$\mathbf r'$};
+\fill (1.7,0) circle (2pt) node[above right] {$m$};
+\draw[->,very thick] (1.7,0)--(3.2,1.5) node[above] {$\mathbf v'$};
+\draw[->,very thick,teal!80!black] (1.7,0)--(3.2,-1.5) node[right] {$-2m\boldsymbol{\Omega}\times\mathbf v'$};
+\draw[->,very thick,red!75!black] (1.7,0)--(4.05,0) node[right] {$m\Omega^2\mathbf r'$};
+\draw (1.94,.24)--(2.18,0)--(1.94,-.24);
+\node[below,font=\small] at (1.85,-1.96) {Vista en planta. El eje positivo sale del papel.};
 \end{tikzpicture}}%
 \else
-\begin{tikzpicture}
-\draw[->,thick] (0,0) -- (0,3.6) node[above]{$z$};
-\draw[->,very thick,blue] (0,0.4) -- (0,1.6) node[left]{$\mathbf{\Omega}$};
-\draw[->] (-0.35,2.6) arc (200:520:0.35 and 0.12);
-\draw[dashed] (0,2.0) -- (3.0,2.0);
-\fill (3.0,2.0) circle (2.4pt) node[above right]{$m$};
-\draw[<->] (0,1.75) -- node[below]{$\rho$} (3.0,1.75);
-\draw[->,very thick,red] (3.0,2.0) -- (4.3,2.0) node[right]{$-m\mathbf{\Omega}\times(\mathbf{\Omega}\times\mathbf{r}')$};
-\draw[->,very thick] (3.0,2.0) -- (3.0,3.2) node[above]{$\mathbf{v}'$};
-\draw[->,very thick,teal] (3.0,2.0) -- (2.1,2.9) node[above left]{$-2m\mathbf{\Omega}\times\mathbf{v}'$};
-\draw[->,thick] (0,0) -- (2.95,1.95) node[midway,below right]{$\mathbf{r}'$};
+\begin{tikzpicture}[>=stealth]
+\draw[gray,densely dashed] (0,0) circle (1.7);
+\draw[->,studiumBlue,thick] (0,1.36) arc (90:171:1.36);
+\node[studiumBlue] at (0,0) {\Large$\odot$};
+\node[studiumBlue,below] at (0,-.14) {$\boldsymbol{\Omega}$};
+\draw[->,thick] (.19,0)--(1.7,0) node[midway,below] {$\mathbf r'$};
+\fill (1.7,0) circle (2pt) node[above right] {$m$};
+\draw[->,very thick] (1.7,0)--(3.2,1.5) node[above] {$\mathbf v'$};
+\draw[->,very thick,teal!80!black] (1.7,0)--(3.2,-1.5) node[right] {$-2m\boldsymbol{\Omega}\times\mathbf v'$};
+\draw[->,very thick,red!75!black] (1.7,0)--(4.05,0) node[right] {$m\Omega^2\mathbf r'$};
+\draw (1.94,.24)--(2.18,0)--(1.94,-.24);
+\node[below,font=\small] at (1.85,-1.96) {Vista en planta. El eje positivo sale del papel.};
 \end{tikzpicture}%
 \fi
 \fi
@@ -1211,6 +1221,9 @@ Un astronauta de 75 kg está en un cohete que, cerca de la superficie terrestre,
 
 \studiumchapterguide{Un fluido está formado por moléculas que se mueven y chocan, pero la mecánica de fluidos no las sigue una a una: describe el fluido mediante campos continuos de densidad, velocidad, presión y temperatura. Este capítulo justifica esa descripción y fija sus límites con el número de Knudsen, precisa qué es un fluido y en qué se distingue de un sólido, clasifica las fuerzas que actúan sobre una porción de fluido en fuerzas de volumen y de superficie, e introduce la viscosidad y el modelo de fluido newtoniano, que será el modelo constitutivo de todo el libro.}
 
+
+\studiumdecision{Qué promedio representa la densidad}{Imagina cubos concéntricos cada vez más pequeños y calcula masa dividida por volumen. Busca una escala a la que el cociente apenas cambie y el cubo siga siendo pequeño frente al fenómeno. Esa separación de escalas permite usar un valor local en los balances.}
+
 \section{Descripción molecular e hipótesis del continuo}
 
 Para dar sentido a la densidad en un punto, consideremos un pequeño volumen \(\delta V\) centrado en él que contiene una masa \(\delta m\) y estudiemos el cociente \(\delta m/\delta V\) al reducir \(\delta V\). Mientras el volumen es grande comparado con las distancias intermoleculares, el cociente se estabiliza en un valor bien definido; si \(\delta V\) se hace tan pequeño que solo contiene unas pocas moléculas, el cociente fluctúa de forma errática según entren o salgan moléculas. La hipótesis del continuo consiste en suponer que existe un intervalo de escalas en el que \(\delta V\) es a la vez pequeño frente a las longitudes del problema y grande frente a la escala molecular, y en definir
@@ -1230,9 +1243,9 @@ donde \(\delta V^{*}\) es ese volumen intermedio. La estimación numérica muest
 \draw[thick] (2.5,0) -- (2.5,2);
 \foreach \y in {0.4,0.8,1.2,1.6,2.0} { \draw[->,blue] (2.5,\y) -- ({2.5+1.6*\y/2},\y); }
 \draw[blue,thick] (2.5,0) -- (4.1,2);
-\draw[<->] (0.6,0) -- node[left]{$h$} (0.6,2);
-\draw[->] (0.2,0.15) -- (0.2,0.85) node[above]{$y$};
-\node at (4.6,0.9) {$u = U y/h$};
+\draw[<->] (0.6,0) -- node[right]{$h$} (0.6,2);
+\draw[->] (-0.26,0) -- (-0.26,0.85) node[above]{$y$};
+\node at (4.88,0.77) {$u = U y/h$};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -1273,9 +1286,9 @@ donde \(\delta V^{*}\) es ese volumen intermedio. La estimación numérica muest
 \draw[thick] (2.5,0) -- (2.5,2);
 \foreach \y in {0.4,0.8,1.2,1.6,2.0} { \draw[->,blue] (2.5,\y) -- ({2.5+1.6*\y/2},\y); }
 \draw[blue,thick] (2.5,0) -- (4.1,2);
-\draw[<->] (0.6,0) -- node[left]{$h$} (0.6,2);
-\draw[->] (0.2,0.15) -- (0.2,0.85) node[above]{$y$};
-\node at (4.6,0.9) {$u = U y/h$};
+\draw[<->] (0.6,0) -- node[right]{$h$} (0.6,2);
+\draw[->] (-0.26,0) -- (-0.26,0.85) node[above]{$y$};
+\node at (4.88,0.77) {$u = U y/h$};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
@@ -1286,9 +1299,9 @@ donde \(\delta V^{*}\) es ese volumen intermedio. La estimación numérica muest
 \draw[thick] (2.5,0) -- (2.5,2);
 \foreach \y in {0.4,0.8,1.2,1.6,2.0} { \draw[->,blue] (2.5,\y) -- ({2.5+1.6*\y/2},\y); }
 \draw[blue,thick] (2.5,0) -- (4.1,2);
-\draw[<->] (0.6,0) -- node[left]{$h$} (0.6,2);
-\draw[->] (0.2,0.15) -- (0.2,0.85) node[above]{$y$};
-\node at (4.6,0.9) {$u = U y/h$};
+\draw[<->] (0.6,0) -- node[right]{$h$} (0.6,2);
+\draw[->] (-0.26,0) -- (-0.26,0.85) node[above]{$y$};
+\node at (4.88,0.77) {$u = U y/h$};
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
@@ -1298,9 +1311,9 @@ donde \(\delta V^{*}\) es ese volumen intermedio. La estimación numérica muest
 \draw[thick] (2.5,0) -- (2.5,2);
 \foreach \y in {0.4,0.8,1.2,1.6,2.0} { \draw[->,blue] (2.5,\y) -- ({2.5+1.6*\y/2},\y); }
 \draw[blue,thick] (2.5,0) -- (4.1,2);
-\draw[<->] (0.6,0) -- node[left]{$h$} (0.6,2);
-\draw[->] (0.2,0.15) -- (0.2,0.85) node[above]{$y$};
-\node at (4.6,0.9) {$u = U y/h$};
+\draw[<->] (0.6,0) -- node[right]{$h$} (0.6,2);
+\draw[->] (-0.26,0) -- (-0.26,0.85) node[above]{$y$};
+\node at (4.88,0.77) {$u = U y/h$};
 \end{tikzpicture}%
 \fi
 \fi
@@ -1700,6 +1713,9 @@ Una placa de \(0{,}50\) m\(^2\) se arrastra a \(2{,}0\) m/s sobre una película 
 \label{chap:c04}
 
 \studiumchapterguide{Antes de preguntarse por las fuerzas que mueven un fluido hay que saber describir su movimiento. Este capítulo presenta las dos descripciones posibles, la lagrangiana, que sigue a cada partícula, y la euleriana, que observa puntos fijos del espacio; define las tres familias de curvas con que se visualiza un flujo, que solo coinciden en flujo estacionario; deduce la derivada material, la herramienta que traduce las leyes de la mecánica, formuladas para partículas, al lenguaje de campos, y termina con la clasificación de los flujos y las condiciones iniciales y de contorno que completan cualquier planteamiento.}
+
+
+\studiumdecision{Aceleración sin variación temporal}{En el campo unidimensional estacionario $u=ax$, una partícula recorre regiones con distinta velocidad. Por la regla de la cadena, $Du/Dt=u\,du/dx=a^2x$. En el origen se anula. Este ejemplo es cinemático, pues para representar un fluido incompresible habría que compensar la divergencia.}
 
 \section{Descripciones lagrangiana y euleriana}
 
@@ -2271,6 +2287,9 @@ El campo plano \(u = K x^{2} y\), \(v = -K x y^{2}\), con \(K = 0{,}50\) m\(^{-2
 
 \studiumchapterguide{La estática de fluidos estudia los fluidos en reposo, o en movimiento de sólido rígido, en los que no hay esfuerzos cortantes y la única fuerza de superficie es la presión. Es el primer caso de estudio de la guía docente y el más sencillo, pero de él dependen la medida de presiones con manómetros, el cálculo de las fuerzas sobre depósitos, compuertas y paredes, la flotabilidad de globos y dirigibles y, sobre todo para un ingeniero aeroespacial, el modelo de atmósfera estándar con el que se calculan las actuaciones de cualquier aeronave. El capítulo deduce la ecuación fundamental de la hidrostática a partir del equilibrio de un elemento de fluido y la aplica a esos cuatro problemas.}
 
+
+\studiumdecision{Por qué el empuje queda bajo el centroide}{En una placa vertical rectangular con borde superior en la superficie libre, la presión manométrica crece como $\rho gy$. El diagrama es triangular. Su área por el ancho $b$ da $F=\rho gbH^2/2$ y su centro está a $2H/3$ desde arriba. Al duplicar la profundidad mojada se cuadruplica la fuerza.}
+
 \section{Ecuación fundamental de la hidrostática}
 
 Como se vio en el capítulo 3, un fluido en reposo no soporta esfuerzos cortantes y el vector tensión sobre cualquier superficie es \(-p\,\mathbf{n}\). Que la presión sea la misma para cualquier orientación de la superficie se demuestra aplicando el equilibrio a un prisma triangular infinitesimal: las fuerzas sobre sus caras son proporcionales a sus áreas, mientras que el peso es proporcional al volumen y se anula a un orden superior al reducir el prisma; el equilibrio de las fuerzas de superficie exige entonces que la presión sobre la cara inclinada sea igual a la presión sobre las caras horizontales y verticales. La presión es, por tanto, un escalar, una propiedad del punto. Consideremos ahora un paralelepípedo elemental de lados \(dx\), \(dy\) y \(dz\), con \(z\) vertical hacia arriba, como el de la figura~\ref{fig:c05-elemento}. La fuerza neta de presión en la dirección \(x\), \([p(x) - p(x + dx)]\,dy\,dz\), vale \(-(\partial p/\partial x)\,dV\), y análogamente en las otras direcciones, de modo que la fuerza de presión neta por unidad de volumen es \(-\nabla p\). El equilibrio con el peso por unidad de volumen, \(\rho\mathbf{g}\), da la ecuación general de la hidrostática,
@@ -2341,10 +2360,10 @@ La presión no varía en planos horizontales dentro de un mismo fluido continuo 
 \draw[thick] (0,0) -- (0,3);
 \draw[thick] (0,3) -- (2.4,0) -- (0,0);
 \foreach \y in {0.3,0.9,1.5,2.1,2.7} { \draw[->,red] (0.05,\y) -- ({2.4*(3-\y)/3},\y); }
-\draw[->,ultra thick] (0.35,1.0) -- (3.2,1.0) node[pos=1.0,right]{$F$};
-\draw[dashed] (-0.5,1.5) -- (0.5,1.5) node[above right]{\small centroide};
+\draw[->,ultra thick] (0.35,1.0) -- (2.17,1.0) node[pos=1.0,right]{$F$};
+\draw[dashed] (-.1,1.5) -- (-1.26,1.5) node[above]{\small centroide};
 \draw[<->] (-3.4,3) -- node[left]{$H$} (-3.4,0);
-\draw[<->] (2.9,3) -- node[right]{$2H/3$} (2.9,1.0);
+\draw[<->] (3.12,3) -- node[right]{$2H/3$} (3.12,1.0);
 \node at (1.5,3.3) {$p = 0$};
 \node[below] at (2.4,0) {$\rho g H$};
 \end{tikzpicture}}%
@@ -2387,10 +2406,10 @@ La presión no varía en planos horizontales dentro de un mismo fluido continuo 
 \draw[thick] (0,0) -- (0,3);
 \draw[thick] (0,3) -- (2.4,0) -- (0,0);
 \foreach \y in {0.3,0.9,1.5,2.1,2.7} { \draw[->,red] (0.05,\y) -- ({2.4*(3-\y)/3},\y); }
-\draw[->,ultra thick] (0.35,1.0) -- (3.2,1.0) node[pos=1.0,right]{$F$};
-\draw[dashed] (-0.5,1.5) -- (0.5,1.5) node[above right]{\small centroide};
+\draw[->,ultra thick] (0.35,1.0) -- (2.17,1.0) node[pos=1.0,right]{$F$};
+\draw[dashed] (-.1,1.5) -- (-1.26,1.5) node[above]{\small centroide};
 \draw[<->] (-3.4,3) -- node[left]{$H$} (-3.4,0);
-\draw[<->] (2.9,3) -- node[right]{$2H/3$} (2.9,1.0);
+\draw[<->] (3.12,3) -- node[right]{$2H/3$} (3.12,1.0);
 \node at (1.5,3.3) {$p = 0$};
 \node[below] at (2.4,0) {$\rho g H$};
 \end{tikzpicture}}%
@@ -2403,10 +2422,10 @@ La presión no varía en planos horizontales dentro de un mismo fluido continuo 
 \draw[thick] (0,0) -- (0,3);
 \draw[thick] (0,3) -- (2.4,0) -- (0,0);
 \foreach \y in {0.3,0.9,1.5,2.1,2.7} { \draw[->,red] (0.05,\y) -- ({2.4*(3-\y)/3},\y); }
-\draw[->,ultra thick] (0.35,1.0) -- (3.2,1.0) node[pos=1.0,right]{$F$};
-\draw[dashed] (-0.5,1.5) -- (0.5,1.5) node[above right]{\small centroide};
+\draw[->,ultra thick] (0.35,1.0) -- (2.17,1.0) node[pos=1.0,right]{$F$};
+\draw[dashed] (-.1,1.5) -- (-1.26,1.5) node[above]{\small centroide};
 \draw[<->] (-3.4,3) -- node[left]{$H$} (-3.4,0);
-\draw[<->] (2.9,3) -- node[right]{$2H/3$} (2.9,1.0);
+\draw[<->] (3.12,3) -- node[right]{$2H/3$} (3.12,1.0);
 \node at (1.5,3.3) {$p = 0$};
 \node[below] at (2.4,0) {$\rho g H$};
 \end{tikzpicture}}%
@@ -2418,10 +2437,10 @@ La presión no varía en planos horizontales dentro de un mismo fluido continuo 
 \draw[thick] (0,0) -- (0,3);
 \draw[thick] (0,3) -- (2.4,0) -- (0,0);
 \foreach \y in {0.3,0.9,1.5,2.1,2.7} { \draw[->,red] (0.05,\y) -- ({2.4*(3-\y)/3},\y); }
-\draw[->,ultra thick] (0.35,1.0) -- (3.2,1.0) node[pos=1.0,right]{$F$};
-\draw[dashed] (-0.5,1.5) -- (0.5,1.5) node[above right]{\small centroide};
+\draw[->,ultra thick] (0.35,1.0) -- (2.17,1.0) node[pos=1.0,right]{$F$};
+\draw[dashed] (-.1,1.5) -- (-1.26,1.5) node[above]{\small centroide};
 \draw[<->] (-3.4,3) -- node[left]{$H$} (-3.4,0);
-\draw[<->] (2.9,3) -- node[right]{$2H/3$} (2.9,1.0);
+\draw[<->] (3.12,3) -- node[right]{$2H/3$} (3.12,1.0);
 \node at (1.5,3.3) {$p = 0$};
 \node[below] at (2.4,0) {$\rho g H$};
 \end{tikzpicture}%
@@ -2924,6 +2943,9 @@ Calcule la presión de la atmósfera estándar a 8000 m con el modelo de gradien
 
 \studiumchapterguide{Los flujos laminares entre placas y en tubos son de los pocos casos en que las ecuaciones del movimiento de un fluido viscoso tienen solución exacta. La guía docente los incluye entre los casos de estudio con nombre propio: flujos de Couette y de Poiseuille. Este capítulo los obtiene a partir de un balance de fuerzas sobre una lámina de fluido, sin necesidad todavía de las ecuaciones de Navier-Stokes, con las que se recuperarán en el capítulo 14 como soluciones exactas. Los resultados tienen aplicación directa en lubricación, en las fugas a través de holguras de válvulas hidráulicas, en los viscosímetros y en el diseño de conductos de pequeño diámetro, y proporcionan además la referencia laminar con la que se compararán los flujos turbulentos.}
 
+
+\studiumdecision{Cómo separar arrastre y gradiente de presión}{Entre placas a distancia $h$, con la inferior fija y la superior a velocidad $U$, el perfil laminar desarrollado es $Uy/h-(dp/dx)y(h-y)/(2\mu)$. El término curvo vale cero en ambas paredes. Si $dp/dx<0$, eleva el perfil. Integra por unidad de ancho para obtener $Uh/2-h^3(dp/dx)/(12\mu)$.}
+
 \section{Flujo de Couette}
 
 Consideremos un fluido newtoniano entre dos placas planas, paralelas e indefinidas separadas una distancia \(h\); la placa inferior está fija y la superior se mueve en su propio plano con velocidad \(U\) en la dirección \(x\). Buscamos una solución estacionaria y unidireccional, \(\mathbf{u} = (u(y), 0, 0)\), en la que el perfil de velocidad es el mismo en todas las secciones: un flujo completamente desarrollado. Para un fluido incompresible esa forma satisface automáticamente la conservación de la masa, porque el caudal que entra en una sección sale por la siguiente. Como la velocidad de cada partícula es constante a lo largo de su trayectoria rectilínea, su aceleración es nula y las fuerzas sobre cualquier porción de fluido deben equilibrarse. Tomemos una lámina de espesor \(dy\) y longitud \(dx\) por unidad de anchura. En la dirección \(x\) actúan la presión sobre las caras verticales y el esfuerzo cortante sobre las horizontales: \([p(x) - p(x + dx)]\,dy + [\tau(y + dy) - \tau(y)]\,dx = 0\), es decir,
@@ -2944,12 +2966,12 @@ Si no se impone ningún gradiente de presión, el esfuerzo es uniforme y, con la
 \foreach \y in {-1.2,-0.8,-0.4,0,0.4,0.8,1.2} { \draw[->,blue] (1,\y) -- ({1+1.6*(1-(\y/1.5)^2)},\y); }
 \draw (1,-1.5) -- (1,1.5);
 \draw[thick,red] (3.6,-0.7) rectangle (5.4,0.7);
-\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,left]{\scriptsize $p_1$};
-\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,right]{\scriptsize $p_2$};
-\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above]{\scriptsize $\tau$};
+\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,below]{\scriptsize $p_1$};
+\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,below]{\scriptsize $p_2$};
+\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above,inner sep=1pt]{\scriptsize $\tau$};
 \draw[<->] (6.5,0) -- node[right]{$R$} (6.5,1.5);
-\draw[<->] (5.6,0) -- node[right]{\scriptsize $r$} (5.6,0.7);
-\node at (1.9,1.15) {$u(r)$};
+\draw[<->] (5.86,.06) -- node[right]{\scriptsize $r$} (5.86,0.76);
+\node at (2.72,1.09) {$u(r)$};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -2991,12 +3013,12 @@ Si no se impone ningún gradiente de presión, el esfuerzo es uniforme y, con la
 \foreach \y in {-1.2,-0.8,-0.4,0,0.4,0.8,1.2} { \draw[->,blue] (1,\y) -- ({1+1.6*(1-(\y/1.5)^2)},\y); }
 \draw (1,-1.5) -- (1,1.5);
 \draw[thick,red] (3.6,-0.7) rectangle (5.4,0.7);
-\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,left]{\scriptsize $p_1$};
-\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,right]{\scriptsize $p_2$};
-\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above]{\scriptsize $\tau$};
+\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,below]{\scriptsize $p_1$};
+\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,below]{\scriptsize $p_2$};
+\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above,inner sep=1pt]{\scriptsize $\tau$};
 \draw[<->] (6.5,0) -- node[right]{$R$} (6.5,1.5);
-\draw[<->] (5.6,0) -- node[right]{\scriptsize $r$} (5.6,0.7);
-\node at (1.9,1.15) {$u(r)$};
+\draw[<->] (5.86,.06) -- node[right]{\scriptsize $r$} (5.86,0.76);
+\node at (2.72,1.09) {$u(r)$};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
@@ -3008,12 +3030,12 @@ Si no se impone ningún gradiente de presión, el esfuerzo es uniforme y, con la
 \foreach \y in {-1.2,-0.8,-0.4,0,0.4,0.8,1.2} { \draw[->,blue] (1,\y) -- ({1+1.6*(1-(\y/1.5)^2)},\y); }
 \draw (1,-1.5) -- (1,1.5);
 \draw[thick,red] (3.6,-0.7) rectangle (5.4,0.7);
-\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,left]{\scriptsize $p_1$};
-\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,right]{\scriptsize $p_2$};
-\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above]{\scriptsize $\tau$};
+\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,below]{\scriptsize $p_1$};
+\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,below]{\scriptsize $p_2$};
+\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above,inner sep=1pt]{\scriptsize $\tau$};
 \draw[<->] (6.5,0) -- node[right]{$R$} (6.5,1.5);
-\draw[<->] (5.6,0) -- node[right]{\scriptsize $r$} (5.6,0.7);
-\node at (1.9,1.15) {$u(r)$};
+\draw[<->] (5.86,.06) -- node[right]{\scriptsize $r$} (5.86,0.76);
+\node at (2.72,1.09) {$u(r)$};
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
@@ -3024,12 +3046,12 @@ Si no se impone ningún gradiente de presión, el esfuerzo es uniforme y, con la
 \foreach \y in {-1.2,-0.8,-0.4,0,0.4,0.8,1.2} { \draw[->,blue] (1,\y) -- ({1+1.6*(1-(\y/1.5)^2)},\y); }
 \draw (1,-1.5) -- (1,1.5);
 \draw[thick,red] (3.6,-0.7) rectangle (5.4,0.7);
-\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,left]{\scriptsize $p_1$};
-\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,right]{\scriptsize $p_2$};
-\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above]{\scriptsize $\tau$};
+\draw[->,red] (3.1,0) -- (3.6,0) node[pos=0,below]{\scriptsize $p_1$};
+\draw[->,red] (5.9,0) -- (5.4,0) node[pos=0,below]{\scriptsize $p_2$};
+\draw[<-,red] (3.8,0.85) -- (5.2,0.85) node[midway,above,inner sep=1pt]{\scriptsize $\tau$};
 \draw[<->] (6.5,0) -- node[right]{$R$} (6.5,1.5);
-\draw[<->] (5.6,0) -- node[right]{\scriptsize $r$} (5.6,0.7);
-\node at (1.9,1.15) {$u(r)$};
+\draw[<->] (5.86,.06) -- node[right]{\scriptsize $r$} (5.86,0.76);
+\node at (2.72,1.09) {$u(r)$};
 \end{tikzpicture}%
 \fi
 \fi
@@ -3809,6 +3831,9 @@ Un eje de 25 mm de radio gira a 150 rad/s sumergido en un gran depósito de acei
 
 \studiumchapterguide{Un cuerpo que se mueve en el seno de un fluido, o un fluido que fluye alrededor de un cuerpo, da lugar a una fuerza que en aeronáutica se descompone en resistencia, paralela a la corriente incidente, y sustentación, perpendicular a ella. Estas dos fuerzas deciden la viabilidad de cualquier vehículo aéreo. La guía docente las incluye como caso de estudio de los flujos externos. Este capítulo explica su origen físico en las distribuciones de presión y de esfuerzo cortante, introduce los coeficientes adimensionales con que se miden y comparan, describe los distintos regímenes de la resistencia de cuerpos romos y fuselados, presenta las ideas básicas de la sustentación de un perfil y de un ala, y las aplica al vuelo horizontal y a la velocidad terminal.}
 
+
+\studiumdecision{Sobre qué ejes proyectar la fuerza}{Traza el flujo relativo antes de dibujar la resultante. La resistencia sobre el cuerpo es paralela a ese flujo y la sustentación es perpendicular. Por ortogonalidad, la magnitud de la resultante es $\sqrt{L^2+D^2}$. Proyectarla en los ejes del perfil exige conocer el ángulo entre ambas bases.}
+
 \section{Fuerzas aerodinámicas sobre cuerpos}
 
 La fuerza que un fluido ejerce sobre un cuerpo tiene solo dos orígenes, la presión y el esfuerzo cortante, que actúan sobre cada elemento de su superficie. Si \(\mathbf{n}\) es la normal exterior al cuerpo y \(\boldsymbol{\tau}_w\) el vector esfuerzo cortante en la pared, la fuerza total es
@@ -3825,13 +3850,16 @@ Su componente en la dirección de la corriente incidente es la resistencia \(D\)
 \draw[thick,fill=gray!20] plot[smooth cycle] coordinates {(0,0) (0.4,0.32) (1.5,0.55) (3.0,0.42) (4.5,0.12) (5.2,0) (4.5,-0.03) (3.0,-0.08) (1.5,-0.15) (0.4,-0.17)};
 \draw[->,thick] (-2.4,-0.9) -- (-0.8,-0.5) node[midway,above left]{$V_\infty$};
 \draw[dashed] (0,0) -- (5.8,0); \draw[dashed] (0,0) -- (5.6,1.4);
-\draw (2.2,0) arc (0:14:2.2); \node at (2.6,0.25) {\scriptsize $\alpha$};
-\draw[->,very thick,blue] (1.6,0.1) -- (1.0,2.5) node[above]{$L$};
-\draw[->,very thick,red] (1.6,0.1) -- (2.8,0.4) node[right]{$D$};
-\draw[->,thick] (1.6,0.1) -- (1.88,1.54) node[right]{\scriptsize resultante};
-\foreach \x/\y/\dx/\dy in {0.6/0.38/0.08/-0.3, 2.2/0.52/0.0/-0.3, 3.6/0.32/-0.03/-0.3} { \draw[->,teal] (\x+\dx*-1,\y+0.3) -- (\x,\y); }
-\node[teal] at (2.2,1.2) {\scriptsize $-p\,\mathbf{n}$};
-\draw[->,orange] (3.4,0.62) -- (4.0,0.5) node[right]{\scriptsize $\tau_w$};
+\draw (4.7,0) arc (0:14.036:4.7);
+\node[fill=white,inner sep=1pt] at (5.06,.59) {$\alpha$};
+\draw[->,teal!85!black,thick] (.85,1.25)--(.95,.47) node[pos=0,above] {$-p\,\mathbf n$};
+\draw[->,orange!75!black,thick] (2.69,.55)--(3.76,.39) node[pos=.7,above=3pt] {$\tau_w$};
+\begin{scope}[xshift=8cm,yshift=-.24cm]
+\draw[gray,dashed] (-.6,2.4)--(.6,2.7)--(1.2,.3);
+\draw[->,very thick,studiumBlue] (0,0)--(-.6,2.4) node[left] {$L$};
+\draw[->,very thick,red!75!black] (0,0)--(1.2,.3) node[right] {$D$};
+\draw[->,very thick] (0,0)--(.6,2.7) node[above] {$\mathbf L+\mathbf D$};
+\end{scope}
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -3869,13 +3897,16 @@ Su componente en la dirección de la corriente incidente es la resistencia \(D\)
 \draw[thick,fill=gray!20] plot[smooth cycle] coordinates {(0,0) (0.4,0.32) (1.5,0.55) (3.0,0.42) (4.5,0.12) (5.2,0) (4.5,-0.03) (3.0,-0.08) (1.5,-0.15) (0.4,-0.17)};
 \draw[->,thick] (-2.4,-0.9) -- (-0.8,-0.5) node[midway,above left]{$V_\infty$};
 \draw[dashed] (0,0) -- (5.8,0); \draw[dashed] (0,0) -- (5.6,1.4);
-\draw (2.2,0) arc (0:14:2.2); \node at (2.6,0.25) {\scriptsize $\alpha$};
-\draw[->,very thick,blue] (1.6,0.1) -- (1.0,2.5) node[above]{$L$};
-\draw[->,very thick,red] (1.6,0.1) -- (2.8,0.4) node[right]{$D$};
-\draw[->,thick] (1.6,0.1) -- (1.88,1.54) node[right]{\scriptsize resultante};
-\foreach \x/\y/\dx/\dy in {0.6/0.38/0.08/-0.3, 2.2/0.52/0.0/-0.3, 3.6/0.32/-0.03/-0.3} { \draw[->,teal] (\x+\dx*-1,\y+0.3) -- (\x,\y); }
-\node[teal] at (2.2,1.2) {\scriptsize $-p\,\mathbf{n}$};
-\draw[->,orange] (3.4,0.62) -- (4.0,0.5) node[right]{\scriptsize $\tau_w$};
+\draw (4.7,0) arc (0:14.036:4.7);
+\node[fill=white,inner sep=1pt] at (5.06,.59) {$\alpha$};
+\draw[->,teal!85!black,thick] (.85,1.25)--(.95,.47) node[pos=0,above] {$-p\,\mathbf n$};
+\draw[->,orange!75!black,thick] (2.69,.55)--(3.76,.39) node[pos=.7,above=3pt] {$\tau_w$};
+\begin{scope}[xshift=8cm,yshift=-.24cm]
+\draw[gray,dashed] (-.6,2.4)--(.6,2.7)--(1.2,.3);
+\draw[->,very thick,studiumBlue] (0,0)--(-.6,2.4) node[left] {$L$};
+\draw[->,very thick,red!75!black] (0,0)--(1.2,.3) node[right] {$D$};
+\draw[->,very thick] (0,0)--(.6,2.7) node[above] {$\mathbf L+\mathbf D$};
+\end{scope}
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
@@ -3883,26 +3914,32 @@ Su componente en la dirección de la corriente incidente es la resistencia \(D\)
 \draw[thick,fill=gray!20] plot[smooth cycle] coordinates {(0,0) (0.4,0.32) (1.5,0.55) (3.0,0.42) (4.5,0.12) (5.2,0) (4.5,-0.03) (3.0,-0.08) (1.5,-0.15) (0.4,-0.17)};
 \draw[->,thick] (-2.4,-0.9) -- (-0.8,-0.5) node[midway,above left]{$V_\infty$};
 \draw[dashed] (0,0) -- (5.8,0); \draw[dashed] (0,0) -- (5.6,1.4);
-\draw (2.2,0) arc (0:14:2.2); \node at (2.6,0.25) {\scriptsize $\alpha$};
-\draw[->,very thick,blue] (1.6,0.1) -- (1.0,2.5) node[above]{$L$};
-\draw[->,very thick,red] (1.6,0.1) -- (2.8,0.4) node[right]{$D$};
-\draw[->,thick] (1.6,0.1) -- (1.88,1.54) node[right]{\scriptsize resultante};
-\foreach \x/\y/\dx/\dy in {0.6/0.38/0.08/-0.3, 2.2/0.52/0.0/-0.3, 3.6/0.32/-0.03/-0.3} { \draw[->,teal] (\x+\dx*-1,\y+0.3) -- (\x,\y); }
-\node[teal] at (2.2,1.2) {\scriptsize $-p\,\mathbf{n}$};
-\draw[->,orange] (3.4,0.62) -- (4.0,0.5) node[right]{\scriptsize $\tau_w$};
+\draw (4.7,0) arc (0:14.036:4.7);
+\node[fill=white,inner sep=1pt] at (5.06,.59) {$\alpha$};
+\draw[->,teal!85!black,thick] (.85,1.25)--(.95,.47) node[pos=0,above] {$-p\,\mathbf n$};
+\draw[->,orange!75!black,thick] (2.69,.55)--(3.76,.39) node[pos=.7,above=3pt] {$\tau_w$};
+\begin{scope}[xshift=8cm,yshift=-.24cm]
+\draw[gray,dashed] (-.6,2.4)--(.6,2.7)--(1.2,.3);
+\draw[->,very thick,studiumBlue] (0,0)--(-.6,2.4) node[left] {$L$};
+\draw[->,very thick,red!75!black] (0,0)--(1.2,.3) node[right] {$D$};
+\draw[->,very thick] (0,0)--(.6,2.7) node[above] {$\mathbf L+\mathbf D$};
+\end{scope}
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
 \draw[thick,fill=gray!20] plot[smooth cycle] coordinates {(0,0) (0.4,0.32) (1.5,0.55) (3.0,0.42) (4.5,0.12) (5.2,0) (4.5,-0.03) (3.0,-0.08) (1.5,-0.15) (0.4,-0.17)};
 \draw[->,thick] (-2.4,-0.9) -- (-0.8,-0.5) node[midway,above left]{$V_\infty$};
 \draw[dashed] (0,0) -- (5.8,0); \draw[dashed] (0,0) -- (5.6,1.4);
-\draw (2.2,0) arc (0:14:2.2); \node at (2.6,0.25) {\scriptsize $\alpha$};
-\draw[->,very thick,blue] (1.6,0.1) -- (1.0,2.5) node[above]{$L$};
-\draw[->,very thick,red] (1.6,0.1) -- (2.8,0.4) node[right]{$D$};
-\draw[->,thick] (1.6,0.1) -- (1.88,1.54) node[right]{\scriptsize resultante};
-\foreach \x/\y/\dx/\dy in {0.6/0.38/0.08/-0.3, 2.2/0.52/0.0/-0.3, 3.6/0.32/-0.03/-0.3} { \draw[->,teal] (\x+\dx*-1,\y+0.3) -- (\x,\y); }
-\node[teal] at (2.2,1.2) {\scriptsize $-p\,\mathbf{n}$};
-\draw[->,orange] (3.4,0.62) -- (4.0,0.5) node[right]{\scriptsize $\tau_w$};
+\draw (4.7,0) arc (0:14.036:4.7);
+\node[fill=white,inner sep=1pt] at (5.06,.59) {$\alpha$};
+\draw[->,teal!85!black,thick] (.85,1.25)--(.95,.47) node[pos=0,above] {$-p\,\mathbf n$};
+\draw[->,orange!75!black,thick] (2.69,.55)--(3.76,.39) node[pos=.7,above=3pt] {$\tau_w$};
+\begin{scope}[xshift=8cm,yshift=-.24cm]
+\draw[gray,dashed] (-.6,2.4)--(.6,2.7)--(1.2,.3);
+\draw[->,very thick,studiumBlue] (0,0)--(-.6,2.4) node[left] {$L$};
+\draw[->,very thick,red!75!black] (0,0)--(1.2,.3) node[right] {$D$};
+\draw[->,very thick] (0,0)--(.6,2.7) node[above] {$\mathbf L+\mathbf D$};
+\end{scope}
 \end{tikzpicture}%
 \fi
 \fi
@@ -4504,6 +4541,9 @@ Un esquiador de 80 kg desciende en línea recta y en la misma postura por dos pi
 
 \studiumchapterguide{Cualquier sistema en equilibrio estable oscila alrededor de él cuando se le perturba ligeramente, y los sistemas fluidos no son una excepción: oscilan la columna de un manómetro, un cuerpo que flota, el aire de una cavidad o la estructura que soporta la corriente. La guía docente incluye en los casos de estudio las oscilaciones, los sistemas amortiguados y forzados y la resonancia. Este capítulo desarrolla el modelo del oscilador lineal con dos ejemplos fluidos, introduce el amortiguamiento viscoso y lo relaciona con la ley de Hagen-Poiseuille, estudia la respuesta forzada y la resonancia, y termina con el desprendimiento de torbellinos, el mecanismo por el que un flujo estacionario puede excitar oscilaciones peligrosas en estructuras aeroespaciales.}
 
+
+\studiumdecision{Qué longitud oscila en un tubo en U}{Si una superficie sube $x$ y la otra baja $x$, el desnivel es $2x$. En sección uniforme la masa móvil es $\rho AL$, con $L$ la longitud total de líquido. Sin pérdidas, $\rho AL\ddot x=-2\rho gAx$. El período crece con $\sqrt L$ y es independiente de la sección.}
+
 \section{Oscilaciones libres}
 
 Un sistema mecánico con un grado de libertad \(x\) cuya energía potencial tiene un mínimo en \(x = 0\) puede aproximarse cerca de él por \(E_p \approx \tfrac12 k x^{2}\), con \(k = d^{2}E_p/dx^{2} > 0\); la fuerza recuperadora es \(-kx\) y, si no hay otras fuerzas, la segunda ley da el oscilador armónico simple,
@@ -5014,6 +5054,9 @@ El soporte elástico de un equipo de aviónica tiene un factor de amortiguamient
 \label{chap:c09}
 
 \studiumchapterguide{Los motores a reacción y los aerogeneradores, que la guía docente cita expresamente entre los casos de estudio, se analizan con una herramienta común: el balance de masa y de cantidad de movimiento en un volumen de control. En lugar de seguir a cada partícula a través del motor o de la turbina, se elige una región del espacio que los contiene y se contabiliza lo que entra y lo que sale por su frontera. El método permite calcular fuerzas y potencias sin conocer el detalle del flujo interior, lo que lo convierte en uno de los más potentes de la ingeniería aeroespacial. Este capítulo lo presenta para flujos estacionarios con entradas y salidas uniformes, lo aplica a cohetes, turborreactores, aerogeneradores y rotores de helicóptero, y prepara el teorema del transporte de Reynolds del capítulo 12, que lo generaliza.}
+
+
+\studiumdecision{Cómo asignar el signo al chorro}{Dibuja las normales salientes del volumen de control. En la entrada $\mathbf v\cdot\mathbf n<0$, aunque la velocidad apunte hacia el eje positivo. Calcula la fuerza externa sobre el fluido y después invierte la interacción con la pared para obtener la carga sobre el conducto.}
 
 \section{Balances integrales en volúmenes de control}
 
@@ -5623,6 +5666,9 @@ Una etapa de cohete tiene una masa inicial de 500 t y una masa final de 125 t, y
 \label{chap:c10}
 
 \studiumchapterguide{Muy pocos problemas de la mecánica de fluidos tienen solución analítica; la mayoría de los datos de ingeniería, como los coeficientes de resistencia, los factores de fricción o las polares de las alas, proceden de experimentos con modelos. El análisis dimensional es lo que permite organizar esos experimentos, reducir el número de variables que hay que explorar y trasladar los resultados del modelo al prototipo. Este capítulo, que desarrolla el Tema 4 de la guía, presenta la homogeneidad dimensional, el teorema Pi de Buckingham y el método de las variables repetidas, los grupos adimensionales más importantes de la aerodinámica, los coeficientes aerodinámicos, el factor de fricción de Darcy-Weisbach y las condiciones de semejanza en flujos externos e internos.}
+
+
+\studiumdecision{Qué conservar al cambiar la escala}{Con el mismo fluido, reducir la longitud a la mitad exige duplicar la velocidad para mantener Reynolds. Para conservar Froude habría que multiplicarla por $1/\sqrt 2$. Si importan ambos efectos, una sola velocidad no reproduce los dos. Explica cuál domina el ensayo.}
 
 \section{Homogeneidad dimensional}
 
@@ -6316,6 +6362,9 @@ Con la misma tabla, un ensayo con \(d = 4{,}0\) mm, agua (\(\mu = 1{,}0\) mPa s,
 
 \studiumchapterguide{Las leyes de conservación de la mecánica de fluidos pueden escribirse de dos maneras equivalentes: como balances integrales sobre volúmenes finitos, como en el capítulo 9, o como ecuaciones diferenciales que valen en cada punto. El puente entre ambas son los operadores diferenciales vectoriales y los teoremas integrales de Gauss y de Stokes. La guía docente dedica a este formalismo la primera parte del Tema 5. Este capítulo repasa el gradiente, la divergencia, el rotacional y el laplaciano con su interpretación física en un campo de velocidades, define el flujo y la circulación, y presenta los teoremas de Gauss, Stokes y Helmholtz, que serán imprescindibles para deducir la ecuación de continuidad, introducir la vorticidad y el potencial de velocidad, y obtener las ecuaciones de Navier-Stokes.}
 
+
+\studiumdecision{Distinguir expansión y rotación}{Para $u=-ay$ y $v=ax$, la divergencia es cero y la componente normal del rotacional vale $2a$. Un elemento gira sin dilatarse. Esta prueba corta detecta tanto un intercambio de derivadas como la confusión entre vorticidad y velocidad angular.}
+
 \section{Gradiente, divergencia, rotacional y laplaciano}
 
 El operador nabla, que en coordenadas cartesianas es \(\nabla = \mathbf{i}\,\partial/\partial x + \mathbf{j}\,\partial/\partial y + \mathbf{k}\,\partial/\partial z\), genera los tres operadores diferenciales de primer orden. Aplicado a un campo escalar \(f\) da su gradiente, \(\nabla f\), un vector que apunta en la dirección de máximo crecimiento de \(f\) y cuyo módulo es la tasa de crecimiento en esa dirección. La derivada de \(f\) en la dirección de un vector unitario \(\mathbf{e}\) es \(\mathbf{e}\cdot\nabla f\), y la variación de \(f\) entre dos puntos próximos es \(df = \nabla f\cdot d\mathbf{x}\); por eso el gradiente es perpendicular a las superficies de nivel \(f = \mathrm{cte}\). Ya han aparecido dos gradientes con significado físico: en el capítulo 1, la fuerza conservativa \(-\nabla E_p\), y en el capítulo 5, la fuerza neta de presión por unidad de volumen \(-\nabla p\), que empuja el fluido de las zonas de alta presión hacia las de baja. La divergencia del gradiente es el laplaciano, \(\nabla^{2}f = \partial^{2}f/\partial x^{2} + \partial^{2}f/\partial y^{2} + \partial^{2}f/\partial z^{2}\), que mide cuánto se aparta el valor de \(f\) en un punto del valor medio de \(f\) en una pequeña esfera a su alrededor. Por eso aparece en todos los procesos de difusión, que tienden a suavizar las diferencias: en la conducción del calor, en la difusión de masa y, como se verá, en la difusión viscosa de la cantidad de movimiento.
@@ -6859,6 +6908,9 @@ Calcule la divergencia del campo de velocidades \(\mathbf{u} = (2x,\ -3y,\ z)\) 
 \label{chap:c12}
 
 \studiumchapterguide{Este capítulo reúne los resultados centrales del Tema 5: el teorema del transporte de Reynolds, que generaliza el método del volumen de control del capítulo 9; la ecuación de continuidad, forma local de la conservación de la masa; la función de corriente y la vorticidad, que describen de forma compacta los flujos planos; el flujo potencial, que permite resolver con métodos lineales el flujo de un fluido ideal alrededor de cuerpos; y la ecuación de Bernoulli, probablemente la relación más usada y peor aplicada de la mecánica de fluidos. El objetivo es que el lector sepa no solo usar estos resultados, sino también reconocer las hipótesis en que se apoyan y, por tanto, cuándo dejan de valer.}
+
+
+\studiumdecision{Qué atraviesa una frontera móvil}{Si el contorno se mueve con velocidad $\mathbf w$, usa $(\mathbf v-\mathbf w)\cdot\mathbf n$ para el caudal volumétrico por unidad de área. Una frontera material anula ese flujo. La cantidad almacenada dentro aún puede variar por fuerzas o intercambio de energía.}
 
 \section{Teorema del transporte de Reynolds}
 
@@ -7783,6 +7835,9 @@ En un ensayo de arranque, el campo plano de agua (\(\rho = 1000\) kg/m\(^3\)) ti
 
 \studiumchapterguide{Este capítulo cierra el Tema 5 con los ingredientes que faltan para escribir las ecuaciones de Navier-Stokes. Primero, los mecanismos de transporte por difusión, que la guía menciona expresamente: la ley de Fick para la masa, la de Fourier para el calor y su análoga para la cantidad de movimiento, que es la viscosidad. Después, la descripción completa de las fuerzas de superficie mediante el tensor de esfuerzos de Cauchy, y la descripción completa de la deformación mediante el tensor gradiente de velocidad y su descomposición en velocidad de deformación y rotación. Finalmente, el modelo constitutivo que liga ambos tensores en un fluido newtoniano, generalización tridimensional de la ley de Newton del capítulo 3.}
 
+
+\studiumdecision{Por qué importa el gradiente de velocidad}{En un fluido newtoniano en cizalladura simple, $\tau=\mu\,du/dy$. Sumar una traslación uniforme a todo el perfil conserva el gradiente y la tensión. Comprueba las unidades multiplicando viscosidad dinámica en Pa\,s por una tasa en $\mathrm{s^{-1}}$.}
+
 \section{Transporte por difusión y conducción}
 
 Una magnitud transportada por un fluido, sea la concentración de una especie química, la energía térmica o la cantidad de movimiento, se mueve por dos mecanismos. El primero es la convección o advección: el fluido arrastra consigo la magnitud con su velocidad macroscópica, y el flujo correspondiente es el producto de la concentración por la velocidad. El segundo es la difusión: aunque el fluido esté en reposo, la agitación molecular mezcla las partículas y transporta la magnitud desde las zonas donde es más alta hacia las zonas donde es más baja. Las leyes de la difusión, todas experimentales en su origen, tienen la misma estructura: el flujo difusivo es proporcional al gradiente con signo opuesto. Para la masa de una especie, la ley de Fick establece \(\mathbf{J} = -D_m\nabla c\), donde \(c\) es la concentración y \(D_m\) el coeficiente de difusión; para el calor, la ley de Fourier establece \(\mathbf{q} = -\kappa\nabla T\), donde \(\kappa\) es la conductividad térmica. La analogía, ya señalada en su época por Fick, se extiende a la ley de Darcy del flujo en medios porosos y a la ley de Ohm. El signo menos expresa que la difusión siempre actúa en el sentido de suavizar las diferencias, y por eso es un proceso irreversible.
@@ -8277,6 +8332,9 @@ En un punto de un fluido el estado de esfuerzos plano es \(\sigma_{xx} = \sigma_
 \label{chap:c14}
 
 \studiumchapterguide{Con la cinemática del capítulo 4, el teorema del transporte del capítulo 12 y el modelo constitutivo del capítulo 13, todo está preparado para escribir las ecuaciones que gobiernan el movimiento de los fluidos. Este capítulo, que abre el Tema 6, aplica los principios de conservación de la masa, del momento lineal, del momento angular y de la energía a un fluido continuo; obtiene la ecuación de Cauchy, válida para cualquier medio, la ecuación de Euler para el fluido ideal y las ecuaciones de Navier-Stokes para el fluido newtoniano incompresible; interpreta cada uno de sus términos, comprueba sus soluciones exactas más sencillas y termina con la ecuación de la energía mecánica, que muestra cómo la viscosidad disipa energía.}
+
+
+\studiumdecision{Cómo reducir la ecuación de cantidad de movimiento}{Para velocidad estacionaria $u(y)$ en un canal recto, sin velocidad transversal, la aceleración convectiva axial se anula porque $\partial u/\partial x=0$. Sin fuerza másica axial queda $\mu u''=dp/dx$ si $\mu$ es constante. Las dos condiciones de pared fijan las constantes de integración.}
 
 \section{Conservación de la masa y del momento lineal}
 
@@ -9120,6 +9178,9 @@ Un tubo de 20 mm de radio, muy largo, gira a 50 rad/s alrededor de su eje dentro
 
 \studiumchapterguide{Las ecuaciones de Navier-Stokes describen desde la sedimentación de una gota de niebla hasta la circulación general de la atmósfera, pero en cada problema concreto solo algunos de sus términos son importantes. Este capítulo muestra cómo identificarlos. La adimensionalización convierte el análisis dimensional del capítulo 10 en una herramienta para simplificar ecuaciones y demuestra formalmente las condiciones de semejanza dinámica; los dos límites extremos del número de Reynolds conducen al flujo de Stokes, lento y dominado por la viscosidad, y a la idea de capa límite; y las capas delgadas, en las que una dimensión es mucho menor que las otras, justifican la teoría de la lubricación y la aproximación hidrostática, base de los modelos de la atmósfera y del océano.}
 
+
+\studiumdecision{Qué permite despreciar la inercia}{Compara $\rho U^2/L$ con $\mu U/L^2$. Su cociente es Reynolds. Si es pequeño, la convección pierde peso frente a la difusión viscosa. En movimiento oscilatorio hay que comparar además $\rho U/t_c$ con el término viscoso antes de descartar la aceleración local.}
+
 \section{Forma adimensional y similaridad dinámica}
 
 Elijamos una velocidad característica \(U\) y una longitud característica \(L\) del problema, por ejemplo la velocidad de vuelo y la cuerda de un ala, y definamos variables adimensionales \(\mathbf{x}^{*} \equiv \mathbf{x}/L\), \(\mathbf{u}^{*} \equiv \mathbf{u}/U\), \(t^{*} \equiv tU/L\) y \(p^{*} \equiv (p - p_\infty)/(\rho U^{2})\). Sustituyendo en las ecuaciones de Navier-Stokes y dividiendo por \(\rho U^{2}/L\), el orden de magnitud de la inercia, se obtiene
@@ -9630,6 +9691,9 @@ Con la aproximación de aguas someras, la velocidad de propagación de una onda 
 
 \noindent\textit{Lectura de contraste 2026:} el tratamiento de inestabilidades y fenómenos geofísicos se cotejará con Tritton \cite{ref26-tritton}; la evidencia localizada de cada afirmación sigue pendiente de auditarse por separado.\par
 
+
+\studiumdecision{Presión en un líquido que gira en bloque}{En equilibrio relativo, $dp/dr=\rho\Omega^2r$ a altura fija. Con densidad constante, la diferencia respecto al eje vale $\rho\Omega^2r^2/2$. En la superficie libre la presión se mantiene, por lo que la elevación compensa ese incremento y vale $\Omega^2r^2/(2g)$.}
+
 \section{Aproximación de Boussinesq}
 
 En muchos flujos la densidad varía poco, por diferencias de temperatura o de composición, pero esas pequeñas diferencias son la causa del movimiento: el aire caliente que asciende sobre una pista soleada, el viento catabático que desciende por una ladera fría o la circulación oceánica. La aproximación de Boussinesq consiste en escribir la densidad como \(\rho = \rho_0 + \rho'\), con \(|\rho'| \ll \rho_0\), y en despreciar \(\rho'\) en todos los términos salvo en el que aparece multiplicado por la gravedad. La razón es que la gravedad es grande frente a las aceleraciones del flujo, de modo que \(\rho' g\) puede ser comparable a los demás términos aunque \(\rho'/\rho_0\) sea pequeño, mientras que la corrección de la inercia, \(\rho'\,D\mathbf{u}/Dt\), es despreciable. Restando el equilibrio hidrostático de referencia, \(\nabla p_0 = \rho_0\mathbf{g}\), las ecuaciones quedan
@@ -9647,8 +9711,8 @@ donde \(p^{\prime}\) es la desviación de la presión respecto a la hidrostátic
 \node at (4,3.0) {\small B (baja presión)};
 \node at (4,-0.6) {\small A (alta presión)};
 \fill (4,1.2) circle (2pt);
-\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[above left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
-\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[below left]{\scriptsize Coriolis};
+\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[pos=.55,left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
+\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[pos=.55,left]{\scriptsize Coriolis};
 \draw[->,very thick] (4,1.2) -- (6.2,1.2) node[above]{$\mathbf{u}_g$};
 \end{tikzpicture}}%
 \count0=\ht0
@@ -9688,8 +9752,8 @@ donde \(p^{\prime}\) es la desviación de la presión respecto a la hidrostátic
 \node at (4,3.0) {\small B (baja presión)};
 \node at (4,-0.6) {\small A (alta presión)};
 \fill (4,1.2) circle (2pt);
-\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[above left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
-\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[below left]{\scriptsize Coriolis};
+\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[pos=.55,left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
+\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[pos=.55,left]{\scriptsize Coriolis};
 \draw[->,very thick] (4,1.2) -- (6.2,1.2) node[above]{$\mathbf{u}_g$};
 \end{tikzpicture}}%
 \else
@@ -9699,8 +9763,8 @@ donde \(p^{\prime}\) es la desviación de la presión respecto a la hidrostátic
 \node at (4,3.0) {\small B (baja presión)};
 \node at (4,-0.6) {\small A (alta presión)};
 \fill (4,1.2) circle (2pt);
-\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[above left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
-\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[below left]{\scriptsize Coriolis};
+\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[pos=.55,left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
+\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[pos=.55,left]{\scriptsize Coriolis};
 \draw[->,very thick] (4,1.2) -- (6.2,1.2) node[above]{$\mathbf{u}_g$};
 \end{tikzpicture}}%
 \else
@@ -9709,8 +9773,8 @@ donde \(p^{\prime}\) es la desviación de la presión respecto a la hidrostátic
 \node at (4,3.0) {\small B (baja presión)};
 \node at (4,-0.6) {\small A (alta presión)};
 \fill (4,1.2) circle (2pt);
-\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[above left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
-\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[below left]{\scriptsize Coriolis};
+\draw[->,very thick,blue] (4,1.2) -- (4,2.2) node[pos=.55,left]{\scriptsize $-\frac{1}{\rho}\nabla p$};
+\draw[->,very thick,red] (4,1.2) -- (4,0.2) node[pos=.55,left]{\scriptsize Coriolis};
 \draw[->,very thick] (4,1.2) -- (6.2,1.2) node[above]{$\mathbf{u}_g$};
 \end{tikzpicture}%
 \fi
@@ -10121,6 +10185,9 @@ En la termoclina de un océano la densidad aumenta 2,0 kg/m\(^3\) en 100 m de pr
 
 \studiumchapterguide{La guía docente dedica 21 horas a prácticas de ordenador y evalúa ejercicios resueltos en clase con ayuda del ordenador, de modo que la soltura con un sistema de cálculo simbólico y numérico forma parte de la asignatura. Esta séptima parte propone una secuencia de siete prácticas de unas tres horas con Wolfram Mathematica; es una propuesta de aprendizaje, no el calendario del profesor. Todo el código es original, está en la carpeta de materiales complementarios del libro (un guion .wl y un cuaderno .nb por práctica) y se ha ejecutado con Mathematica 15.0.1: los resultados numéricos que se citan son los que produjo esa ejecución, Las figuras de estas prácticas se han redibujado en formato vectorial con las mismas ecuaciones y NumPy/SciPy para mejorar su legibilidad; el registro reproducible está en evidence/practice-figure-redraws.json. Objetivos de esta primera práctica: distinguir la asignación inmediata de la diferida; definir funciones con parámetros; derivar, integrar y resolver ecuaciones de forma simbólica y numérica; representar funciones y curvas paramétricas, y explorar un modelo de forma interactiva. El hilo conductor es la atmósfera estándar del capítulo 5.}
 
+
+\studiumdecision{Una prueba para el cuaderno de cálculo}{Evalúa primero la expresión con símbolos y después sustituye los datos mediante reglas. Cambia un solo parámetro y vuelve a ejecutar desde el inicio. Si se conserva el resultado anterior, revisa las asignaciones globales y el orden de evaluación de las celdas.}
+
 \section{Variables, funciones y cálculo simbólico}
 
 Problema físico. Se quiere calcular la presión, la densidad y la temperatura de la troposfera estándar, entre 0 y 11 km, y responder a preguntas como a qué altitud la presión es la mitad de la del nivel del mar o qué masa de aire hay sobre cada metro cuadrado. Modelo matemático e hipótesis: aire seco como gas ideal, \(p = \rho R T\); gravedad uniforme \(g_0\); temperatura que disminuye linealmente con la altitud, \(T(z) = T_0 + \lambda z\) con un gradiente \(\lambda\) de \(-0{,}0065\) K/m; y equilibrio hidrostático, \(dp/dz = -\rho g_0\). Integrando la hidrostática con la ecuación de estado se obtiene
@@ -10334,6 +10401,9 @@ Ejercicios propuestos. (1) Añada la estratosfera inferior, entre 11 y 20 km, co
 \label{chap:m02}
 
 \studiumchapterguide{Objetivos: plantear ecuaciones diferenciales ordinarias a partir de un problema mecánico, resolverlas de forma exacta con \texttt{DSolve} cuando existe solución cerrada y numérica con \texttt{NDSolve} cuando no, detener una integración con un suceso (\texttt{WhenEvent}) y, sobre todo, validar una solución numérica con una solución analítica o con una ley de conservación. Los modelos son tres: un proyectil con resistencia aerodinámica cuadrática, el péndulo no lineal y el vehículo a potencia constante del capítulo 1.}
+
+
+\studiumdecision{Cómo verificar la solución de una EDO}{Para $m\dot v=-kv^2$ y $v_0>0$, comprueba que $1/v=1/v_0+kt/m$. La gráfica de $1/v$ frente al tiempo debe ser una recta. Su ordenada comprueba la condición inicial y su pendiente comprueba la ley de resistencia.}
 
 \section{Proyectil con y sin resistencia del aire}
 
@@ -10608,6 +10678,9 @@ Ejercicios propuestos. (1) Encuentre con \texttt{NDSolve} y \texttt{FindMaximum}
 
 \studiumchapterguide{Objetivos: obtener un campo de velocidad a partir de una función de corriente; calcular de forma simbólica el tensor gradiente de velocidad, la aceleración material, la vorticidad y la fuerza por unidad de volumen; visualizar el campo con líneas de corriente y curvas \(\psi = \) constante; y distinguir líneas de corriente y trayectorias en un flujo no estacionario. La práctica automatiza exactamente el método de cinco pasos del capítulo 12, de modo que el alumno puede comprobar sus cálculos a mano de los problemas de la familia de la función de corriente.}
 
+
+\studiumdecision{Trayectoria o línea de corriente}{Para una trayectoria, evalúa la velocidad en la posición y el instante que va alcanzando la partícula. Para una línea de corriente, fija el instante en todo el campo. Ensaya primero un campo estacionario con velocidad no nula y compara las curvas desde el mismo punto.}
+
 \section{Derivada material, gradientes y vorticidad}
 
 Problema y modelo. Se parte de un campo plano prescrito, matemáticamente incompresible pero no necesariamente solución de Navier--Stokes sin fuerzas de volumen, del ejemplo resuelto del capítulo 12, \(\psi = K\,(x^{2}y + 2xy^{2})\) con \(K = 1\) m\(^{-1}\)s\(^{-1}\), en agua. La velocidad es \((\partial\psi/\partial y,\ -\partial\psi/\partial x)\); \texttt{Div} comprueba la continuidad, \texttt{Grad} aplicado a la lista de componentes devuelve la matriz de derivadas \(\partial u_i/\partial x_j\) y el producto matricial de esa matriz por la velocidad (el punto, \texttt{.}) da la aceleración convectiva, como en la forma matricial del capítulo 4. \texttt{Curl} de un campo plano devuelve el escalar \(\partial v/\partial x - \partial u/\partial y\):
@@ -10732,6 +10805,9 @@ Ejercicios propuestos. (1) Repita la práctica para \(\psi = K\,(x^{3} - 3xy^{2}
 \label{chap:m04}
 
 \studiumchapterguide{Objetivos: combinar continuidad y Bernoulli en cálculos paramétricos; resolver la ecuación diferencial del vaciado de un depósito de forma exacta y numérica y elegir la rama físicamente correcta; integrar la distribución de presión sobre un cuerpo para obtener fuerzas; y aplicar un balance de cantidad de movimiento a un volumen de control. Todos los modelos proceden del capítulo 12 y del capítulo 9.}
+
+
+\studiumdecision{Cómo detectar una pérdida mal orientada}{En una conducción pasiva estacionaria con líquido incompresible, sin máquinas entre secciones, resta la carga total de salida de la de entrada. La pérdida debe ser no negativa. Una presión estática creciente es compatible con esa condición si disminuye suficiente la energía cinética.}
 
 \section{Continuidad y Bernoulli en conductos y depósitos}
 
@@ -11043,6 +11119,9 @@ Ejercicios propuestos. (1) Añada al Venturi un coeficiente de descarga de 0,98 
 
 \studiumchapterguide{Objetivos: resolver con \texttt{DSolve} problemas de contorno de flujos viscosos unidireccionales; obtener de la solución el caudal, el esfuerzo en la pared, el par y la potencia; tomar límites con \texttt{Limit}; comprobar con una integral simbólica que la disipación viscosa es igual a la potencia aportada; y validar la solución exacta con una solución numérica independiente. Los modelos son los de los capítulos 6 y 14 y cubren la familia de problemas de cilindros giratorios.}
 
+
+\studiumdecision{Dos controles para un perfil de tubo}{En Poiseuille circular, $u=u_{\max}(1-r^2/R^2)$. Para promediar, cada anillo pesa $2\pi r\,dr$. Al dividir el caudal por $\pi R^2$ resulta $u_{\max}/2$. Un promedio aritmético de radios equiespaciados sobrevalora la zona rápida del centro.}
+
 \section{Couette y Poiseuille: perfiles y esfuerzos}
 
 Couette con gradiente de presión. La ecuación \(\mu\,u'' = -G\) con \(u(0) = 0\) y \(u(h) = U\) es un problema de contorno que \texttt{DSolveValue} resuelve directamente; la práctica obtiene a partir del perfil el caudal por unidad de anchura (con \texttt{Integrate}), el esfuerzo en la placa fija (derivando) y, con \texttt{Solve}, el gradiente de presión adverso que anula ese esfuerzo, \(G = -2\mu U/h^{2}\), umbral del flujo inverso del capítulo 6. Sustituyendo \(y = \eta h\) y \(G = 2\mu U P/h^{2}\) se obtiene el perfil adimensional \(\eta\,(1 + P - P\eta)\), que la figura~\ref{fig:m05-couette} representa para cinco valores de \(P\); en un cuaderno, un \texttt{Manipulate} sobre \(P\) permite ver la aparición del flujo inverso:
@@ -11224,6 +11303,9 @@ Ejercicios propuestos. (1) Obtenga con \texttt{DSolve} el perfil de Hagen-Poiseu
 
 \studiumchapterguide{Objetivos: automatizar el teorema Pi con la matriz dimensional y su espacio nulo; comprobar la homogeneidad dimensional con cantidades con unidades; ajustar una correlación adimensional a datos experimentales; y predecir el resultado de un ensayo modificado, distinguiendo la predicción por semejanza exacta de la que exige interpolar o usar una correlación. El caso es el chorro con flotabilidad del capítulo 10.}
 
+
+\studiumdecision{Independencia de los grupos adimensionales}{Después de cancelar las dimensiones, prueba si algún grupo se obtiene multiplicando potencias de los demás. Por ejemplo, Reynolds y su inverso contienen la misma información. Conserva uno de ellos y busca la combinación ausente antes de representar los datos.}
+
 \section{Teorema Pi automatizado}
 
 Matriz dimensional. Cada variable se describe por sus exponentes de masa, longitud y tiempo; la matriz que forman tiene rango 3, y el número de grupos es \(5 - 3 = 2\). Un vector de exponentes \(\mathbf{k}\) da un grupo adimensional si y solo si la matriz por \(\mathbf{k}\) es nulo, de modo que los grupos posibles son el espacio nulo de la matriz, que \texttt{NullSpace} calcula:
@@ -11353,6 +11435,9 @@ Ejercicios propuestos. (1) Aplique \texttt{NullSpace} al problema de la resisten
 \label{chap:m07}
 
 \studiumchapterguide{Objetivos: simplificar las ecuaciones de Navier-Stokes para un problema unidimensional no estacionario; resolverlo de forma analítica (serie de Fourier y función de error) y numérica (\texttt{NDSolve} por el método de líneas); comparar ambas soluciones; y estudiar la sensibilidad del resultado numérico a la malla y a los parámetros físicos. Se eligen problemas cuya solución exacta se conoce para poder validar el método numérico, en lugar de cálculos de fluidodinámica computacional que no se podrían comprobar.}
+
+
+\studiumdecision{Cómo medir el efecto de la discretización}{Calcula el mismo caudal con pasos $h$, $h/2$ y $h/4$. Si domina un error proporcional a $h^2$, la primera diferencia debe ser unas cuatro veces la segunda. Mantén fijas las condiciones de contorno y reduce primero el error iterativo.}
 
 \section{Problemas de Navier-Stokes unidimensionales no estacionarios}
 

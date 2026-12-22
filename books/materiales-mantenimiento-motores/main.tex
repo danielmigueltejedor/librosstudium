@@ -8,35 +8,87 @@
 \mainmatter
 \part{Materiales y comportamiento en servicio}
 \input{content/c01.tex}
+\studiumdecision{De la propiedad al mecanismo}{Para explicar por qué dos piezas de igual composición responden de forma distinta, compara primero el procesado y la microestructura. Relaciona después la característica observada con una propiedad medible y esa propiedad con el modo de fallo planteado. Así se distingue una hipótesis de una causa demostrada.}
+
 \input{content/c02.tex}
+\studiumdecision{Qué se divide entre el área}{En una probeta uniforme usa la sección inicial para la tensión nominal. Si $F$ está en N y $A$ en $\mathrm{mm^2}$, el cociente da MPa. Expresa $E$ también en MPa antes de calcular $\varepsilon=\sigma/E$. Multiplica por la longitud inicial solo para obtener el alargamiento.}
+
 \input{content/c03.tex}
+\studiumdecision{Dónde se esconde el factor dos}{En una grieta central de longitud total $2a$, introduce la semilongitud en $K_I=Y\sigma\sqrt{\pi a}$. Usar la longitud completa aumenta el resultado por $\sqrt{2}$. Si la tenacidad viene en $\mathrm{MPa}\sqrt{\mathrm m}$, convierte primero $a$ a metros.}
+
 \input{content/fractura-docente-complemento.tex}
 \input{content/c04.tex}
-\input{content/c05.tex}
-\input{content/c06.tex}
-\input{content/c07.tex}
-\input{content/c08.tex}
-\input{content/c09.tex}
-\input{content/c10.tex}
-\input{content/c11.tex}
+\studiumdecision{Reconstruir el ciclo de fatiga}{Calcula $\sigma_m=(\sigma_{\max}+\sigma_{\min})/2$ y $\sigma_a=(\sigma_{\max}-\sigma_{\min})/2$. Un ciclo entre cero y tracción máxima tiene media y amplitud iguales. En uno totalmente alterno la media se anula. Reconstruye ambos extremos antes de entrar en el diagrama.}
 
-\input{content/aplicaciones-main.tex}
+\input{content/c05.tex}
+\studiumdecision{Qué significa la pendiente de fluencia}{Sobre una curva de deformación frente al tiempo, separa el salto elástico inicial de la deformación acumulada. Estima la velocidad mediante dos puntos del tramo casi recto. Extrapolar esa pendiente al tramo acelerado infravalora el crecimiento de la deformación.}
+
+\input{content/c06.tex}
+\studiumdecision{Cómo comparar dos exposiciones}{Si se perdió masa uniforme por una cara, $\Delta m/(\rho A)$ estima el espesor perdido. Divide por el tiempo para comparar velocidades medias. Una picadura concentra la pérdida en una zona pequeña y puede ser mucho más profunda de lo que indica ese promedio.}
+
+\input{content/c07.tex}
+\studiumdecision{Elegir una aleación según el requisito}{En una barra limitada por rigidez axial, la masa a igual longitud y rigidez es proporcional a $\rho/E$. Si manda la carga de tracción admisible, pasa a depender de $\rho/\sigma_{\mathrm{adm}}$. Explica qué condición domina antes de ordenar las candidatas.}
+
+\input{content/c08.tex}
+\studiumdecision{Qué comparar después del tratamiento}{Para interpretar una serie de durezas, mantén identificados el material de partida, el ciclo térmico y la posición de medida. Dos puntos de igual dureza en ramas distintas de una curva de envejecimiento pueden corresponder a evoluciones microestructurales diferentes.}
+
+\input{content/c09.tex}
+\studiumdecision{Cómo leer la secuencia de un laminado}{Escribe las capas desde una cara a la otra. La simetría se comprueba por reflexión respecto al plano medio. El equilibrio de orientaciones se comprueba contando las parejas $+\theta$ y $-\theta$ del mismo material y espesor. Son dos comprobaciones independientes.}
+
+\input{content/c10.tex}
+\studiumdecision{De la zona del motor al daño esperado}{Localiza el componente y separa tres datos del caso, temperatura, carga y ambiente. Una carga sostenida y una sucesión de arranques describen historias distintas. Vincula cada hipótesis de degradación con una observación que te permita contrastarla.}
+
+\input{content/c11.tex}
+\studiumdecision{Qué demuestra una indicación}{Describe ubicación, orientación y profundidad estimada antes de escoger la técnica del ejercicio. Relaciona la magnitud que mide con el defecto propuesto. Si faltan sensibilidad, acceso o criterio de evaluación, deja explícito qué conclusión queda abierta.}
+
+
+
 \part{Mantenimiento y aeronavegabilidad}
 \input{content/c12.tex}
+\studiumdecision{Cómo clasificar una tarea}{Pregunta qué desencadena la intervención del supuesto. Puede ser un intervalo, un parámetro observado o un fallo ya ocurrido. Dos tareas con el mismo desmontaje pueden pertenecer a estrategias distintas si difiere el motivo de apertura.}
+
 \input{content/c13.tex}
+\studiumdecision{Cómo distribuir responsabilidades en un caso}{Haz una fila por decisión. Distingue quién aporta el dato, quién ejecuta el trabajo y quién deja constancia de su resultado. Vincula cada atribución al texto que se proporciona en el ejercicio y señala si falta información para identificar al responsable.}
+
 \input{content/c14.tex}
+\studiumdecision{Cómo leer el alcance de un texto}{Antes de aplicar un párrafo, extrae el sujeto al que se dirige, la condición que lo activa y sus excepciones. Comprueba después la fecha de referencia del caso. Si falta la versión aplicable, separa lo que dice el extracto de lo que queda por verificar.}
+
 \input{content/c15.tex}
+\studiumdecision{De un requisito a una evidencia}{Elige un requisito del supuesto y escribe qué magnitud o característica habría que observar para contrastarlo. Relaciona la demostración propuesta con la configuración que se ensaya. Explica qué cambiaría en la justificación si se modificase esa configuración.}
+
 \input{content/c16.tex}
+\studiumdecision{Dos preguntas sobre la misma aeronave}{Separa la descripción del diseño de la historia del ejemplar. Para reconstruir esta última ordena modificaciones, utilización, intervenciones y registros por fecha. Una laguna en la secuencia limita la conclusión que puedes extraer del caso.}
+
 \input{content/c17.tex}
+\studiumdecision{Cómo calcular un vencimiento mixto}{Para cada contador suma el intervalo a la lectura de la última ejecución válida. Resta la lectura actual en las mismas unidades. Si el supuesto exige el primer límite alcanzado, convierte los márgenes a fechas con la utilización prevista y conserva aparte los límites originales.}
+
 \input{content/c18.tex}
+\studiumdecision{Cómo leer el alcance de una organización}{En el ejercicio cruza producto, tarea y alcance documental. Después identifica con qué medios se propone ejecutar el trabajo y qué registro cerraría el supuesto. Una coincidencia de nombre comercial resulta insuficiente para deducir todas esas condiciones.}
+
 \input{content/c19.tex}
+\studiumdecision{Cómo distinguir cualificación y tarea}{Construye dos columnas. En la primera anota lo que acreditan los documentos personales del caso. En la segunda detalla la función concreta solicitada y las condiciones que el enunciado aporta para desempeñarla. Explicita los puntos de coincidencia y las lagunas.}
+
 \input{content/c20.tex}
+\studiumdecision{Qué hace trazable una intervención}{Sigue un componente por número de serie desde el desmontaje hasta la instalación. Comprueba que fechas, identificación del equipo y contadores formen una secuencia coherente. Si dos registros discrepan, conserva ambos valores e indica qué documento resolvería la diferencia.}
+
 \input{content/c21.tex}
+\studiumdecision{Cómo razonar la aplicabilidad de una directiva}{Transforma cada condición del extracto en una pregunta sobre modelo, serie o modificación. Respeta las conjunciones y exclusiones del texto. Distingue en tu respuesta los datos que permiten decidir de los que faltan para calcular un plazo.}
+
 \input{content/c22.tex}
+\studiumdecision{Cómo interpretar una tendencia}{Compara lecturas obtenidas en condiciones equivalentes de operación. Dibuja la diferencia respecto a una referencia y anota cambios de sensor o intervenciones. Un salto coincidente con una sustitución de instrumento merece un contraste antes de atribuirlo al motor.}
+
 \input{content/c23.tex}
+\studiumdecision{Cómo comparar ámbitos distintos}{Selecciona la misma función en los dos casos y localiza el documento, el responsable y la evidencia de cierre que describe cada uno. Una función semejante puede tener distinto alcance. Limita la equivalencia a lo que justifiquen los textos del ejercicio.}
+
 \input{content/c24.tex}
+\studiumdecision{Qué denominador usar en fiabilidad}{Para comparar dos flotas con distinta utilización, divide los fallos observados por la exposición acumulada en la misma ventana. Al agrupar flotas suma fallos y horas antes de dividir. Promediar las dos tasas con igual peso solo es equivalente si ambas exposiciones coinciden o ambas tasas son iguales.}
+
 \part{Taller de integración}
 \input{content/c25.tex}
+\studiumdecision{Cómo auditar una fila del programa}{Escoge una tarea y reconstruye su fila desde el documento de partida. Sigue la referencia hasta la aplicabilidad, el intervalo, la última ejecución y el margen calculado. Distingue las lecturas supuestas para el taller de los datos transcritos y conserva sus unidades.}
+
+\input{content/aplicaciones-main.tex}
+
 \input{content/profundizacion-aplicada.tex}
 \input{content/refuerzo-docente-materiales.tex}
 \input{content/repaso-teorico-razonado.tex}

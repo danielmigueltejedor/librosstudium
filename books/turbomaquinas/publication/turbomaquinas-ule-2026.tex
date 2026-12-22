@@ -50,6 +50,9 @@ El eje axial apunta aguas abajo y la dirección tangencial positiva coincide con
 \studiumchapterguide{Objetivo: desarrollar fundamentos, clasificación y estados del gas, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDAwMSIsICJzZWN0aW9uIjogImMwMSJ9
 
+
+\studiumdecision{Qué mide cada sonda}{En un gas perfecto caloríficamente perfecto, $T_0=T+C^2/(2c_p)$. Si conoces Mach, sustituye $C^2=M^2\gamma RT$ y despeja $T=T_0/[1+(\gamma-1)M^2/2]$. Usa esa temperatura estática para la velocidad del sonido. A Mach nulo ambos estados coinciden.}
+
 \section{Introducción y objetivos}
 
 Una turbomáquina intercambia energía con una corriente continua mediante un rotor. Su interés aeronáutico no procede únicamente de producir un incremento o una caída de presión: permite hacerlo con caudales elevados y una masa compatible con el vuelo. El compresor prepara el aire para la combustión; la turbina transforma parte de la energía del gas en potencia para los ejes. El ventilador, aunque eleve poco la presión, pertenece a la misma familia física.
@@ -427,6 +430,9 @@ Para pasar de $C$ al caudal, imagine qué parte de la velocidad atraviesa la sec
 \studiumchapterguide{Objetivo: desarrollar momento angular, euler y triángulos de velocidades, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDAwOCIsICJzZWN0aW9uIjogImMwMiJ9
 
+
+\studiumdecision{Qué componente hace trabajo}{El momento angular específico es $rC_\theta$. Al multiplicar su variación por $\Omega$ aparece $U C_\theta$ en cada sección. Para una turbina de radio constante, el trabajo extraído positivo es $U(C_{\theta 2}-C_{\theta 3})$. Una salida axial anula el segundo término aunque el rotor siga girando.}
+
 \section{Introducción y objetivos}
 
 La ecuación de Euler une mecánica y termodinámica: el par ejercido sobre una corriente cambia su momento angular y, al actuar sobre una fila móvil, cambia su energía total. El objetivo es deducir esa relación, identificar su signo en ambas familias de máquinas y cerrar un triángulo sin recurrir a una figura memorizada. Pertenece al bloque I y proporciona el lenguaje de los bloques II, III y V.
@@ -488,7 +494,7 @@ Algunas referencias expresan \(\beta\) como un módulo positivo hacia el lado co
 \centering
 \begingroup
 \setbox0=\hbox{\begin{tikzpicture}
-\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[midway,above] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) node[right] {$\alpha$};\draw[dashed] (0,3.1)--(2,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) node[right] {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
+\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[pos=.77,above right] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) ;\node at (1.83,.24) {$\alpha$};\draw[dashed] (0,3.1)--(2.95,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) ;\node at (1.99,2.79) {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -523,16 +529,16 @@ Algunas referencias expresan \(\beta\) como un módulo positivo hacia el lado co
 \fi
 \ifnum\count8>\count6
 \resizebox{\linewidth}{!}{\begin{tikzpicture}
-\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[midway,above] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) node[right] {$\alpha$};\draw[dashed] (0,3.1)--(2,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) node[right] {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
+\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[pos=.77,above right] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) ;\node at (1.83,.24) {$\alpha$};\draw[dashed] (0,3.1)--(2.95,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) ;\node at (1.99,2.79) {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
 \resizebox{!}{\dimexpr\textheight/100*38\relax}{\begin{tikzpicture}
-\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[midway,above] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) node[right] {$\alpha$};\draw[dashed] (0,3.1)--(2,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) node[right] {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
+\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[pos=.77,above right] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) ;\node at (1.83,.24) {$\alpha$};\draw[dashed] (0,3.1)--(2.95,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) ;\node at (1.99,2.79) {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
-\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[midway,above] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) node[right] {$\alpha$};\draw[dashed] (0,3.1)--(2,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) node[right] {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
+\draw[->,gray] (0,0)--(5,0) node[right] {$+x$};\draw[->,gray] (0,-.5)--(0,3.8) node[above] {$+\theta$};\draw[->,blue,very thick] (0,0)--(4,1.2) node[right] {$\mathbf C$};\draw[->,orange,very thick] (0,0)--(0,3.1) node[left] {$\mathbf U$};\draw[->,teal,very thick] (0,3.1)--(4,1.2) node[pos=.77,above right] {$\mathbf W$};\draw[->] (1,0) arc (0:16.7:1) ;\node at (1.83,.24) {$\alpha$};\draw[dashed] (0,3.1)--(2.95,3.1);\draw[->] (1.2,3.1) arc (0:-25.4:1.2) ;\node at (1.99,2.79) {$\beta<0$};\node at (3,-.7) {$\mathbf C=\mathbf U+\mathbf W$};
 \end{tikzpicture}%
 \fi
 \fi
@@ -840,6 +846,9 @@ Para saber qué velocidad entra en Euler, use la cantidad de movimiento angular 
 
 \studiumchapterguide{Objetivo: desarrollar rendimientos, pérdidas y semejanza, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDAxNSIsICJzZWN0aW9uIjogImMwMyJ9
+
+
+\studiumdecision{Cómo colocar el rendimiento}{Dibuja los estados real e isentrópico a la misma presión final. En un compresor el consumo real supera al ideal, de modo que se divide el salto ideal por el rendimiento. En una turbina se multiplica la caída ideal para obtener el trabajo real. Ambos cálculos coinciden con el ideal al tomar $\eta=1$.}
 
 \section{Introducción y objetivos}
 
@@ -1281,6 +1290,9 @@ En 03.03-P se obtienen aproximadamente $2{,}090$ y $2{,}259$. Son cocientes de t
 \studiumchapterguide{Objetivo: desarrollar turbinas axiales de acción, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDAyMiIsICJzZWN0aW9uIjogImMwNCJ9
 
+
+\studiumdecision{Cómo resolver un triángulo con dos incógnitas}{En una turbina con ángulos desde el eje, llama $f=C_{x3}/C_{x2}$ y $k=f\tan\alpha_3$. Entonces $C_{\theta3}=kC_2\cos\alpha_2$. Si Euler fija la diferencia tangencial $\Delta$, divide por $C_2$ y aplica la identidad del seno de una diferencia.\par\smallskip Con $\delta=\arctan k$ queda $\sin(\alpha_2-\delta)=\Delta/(C_2\sqrt{1+k^2})$. Comprueba que el cociente esté entre $-1$ y $1$. Ensaya las dos ramas, $\arcsin s$ y $\pi-\arcsin s$, suma $\delta$ y descarta las que contradigan el sentido axial o el giro dado. Verifica sustituyendo en Euler.}
+
 \section{Introducción y objetivos}
 
 En una turbina de acción ideal la caída de entalpía estática tiene lugar en el estator. El rotor desvía la corriente y extrae trabajo sin caída estática ideal. Esta descripción no significa que no haya fuerzas de presión sobre las caras del álabe, ni que un rotor real carezca de pérdidas. El objetivo es relacionar esa arquitectura con sus triángulos, su trabajo y la energía residual de salida.
@@ -1678,6 +1690,9 @@ El último término solo puede restar trabajo. Se anula para $U=C_{\theta2}/2$. 
 
 \studiumchapterguide{Objetivo: desarrollar turbinas de reacción y rendimiento del escalón, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDAyOSIsICJzZWN0aW9uIjogImMwNSJ9
+
+
+\studiumdecision{Dónde se expande el gas}{Compara entalpías estáticas en el rotor. Para un rotor adiabático al mismo radio, $h_2+W_2^2/2=h_3+W_3^2/2$. Si disminuye $h$, aumenta la rapidez relativa. Una caída de entalpía total puede existir incluso si la caída estática es nula.}
 
 \section{Introducción y objetivos}
 
@@ -2183,6 +2198,9 @@ $\alpha$ o $\beta$ ($^\circ$) & $-22{,}96$ & $63{,}51$ & $31{,}72$ & $-61{,}11$ 
 \studiumchapterguide{Objetivo: desarrollar caudal, bloqueo sónico y diseño de turbinas, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDAzNiIsICJzZWN0aW9uIjogImMwNiJ9
 
+
+\studiumdecision{Qué fija el caudal máximo}{Para una garganta ideal con estado total fijo, el flujo másico por área alcanza su máximo en $M=1$. Calcula el área útil antes de aplicar ese límite. Si el gasto solicitado lo supera, una presión de descarga menor no resuelve la incompatibilidad.}
+
 \section{Introducción y objetivos}
 
 Una turbina no puede aumentar indefinidamente el caudal reduciendo la presión de descarga. Cuando la garganta alcanza condiciones sónicas, su capacidad de paso queda limitada para unas condiciones totales de entrada dadas. El objetivo es deducir ese máximo, relacionarlo con área y orientación y combinarlo con trabajo y velocidad de giro en un diseño preliminar.
@@ -2549,6 +2567,9 @@ A $p_b/p_0=0{,}40$ esa inversión daría $M>1$. La sección mínima queda en $M=
 
 \studiumchapterguide{Objetivo: desarrollar escalón de compresor axial al radio medio, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA0MyIsICJzZWN0aW9uIjogImMwNyJ9
+
+
+\studiumdecision{Cómo cerrar el escalón compresor}{En el rotor, $W_\theta=C_\theta-U$. Al restar $U$ solo cambia la componente tangencial. Usa $\operatorname{atan2}(W_\theta,C_x)$ para el ángulo relativo medido desde el eje. Recompón $\mathbf C=\mathbf W+\mathbf U$ y calcula el trabajo con las componentes absolutas.}
 
 \section{Introducción y objetivos}
 
@@ -3001,6 +3022,9 @@ $\alpha$ o $\beta$ ($^\circ$) & $32{,}00$ & $-45{,}97$ & $-23{,}53$ & $45{,}93$ 
 \studiumchapterguide{Objetivo: desarrollar cascadas: difusión, incidencia, desviación y pérdidas, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA1MCIsICJzZWN0aW9uIjogImMwOCJ9
 
+
+\studiumdecision{Qué velocidad difunde cada fila}{En un rotor compara las velocidades relativas de entrada y salida. En un estator compara las absolutas. Antes de calcular incidencia o desviación anota el ángulo del flujo y el ángulo metálico en el mismo sistema, con el mismo origen y signo.}
+
 \section{Introducción y objetivos}
 
 Los triángulos fijan las direcciones medias que necesita el escalón, pero el perfil debe conseguir esas direcciones con pérdidas aceptables. El paso del modelo cinemático a una cascada introduce solidez, incidencia, desviación y difusión. El objetivo es separar variables de flujo y de metal, usar indicadores de carga con cautela y reconocer cuándo una correlación requiere datos que el problema no suministra.
@@ -3399,6 +3423,9 @@ $\alpha$ o $\beta$ ($^\circ$) & $24{,}00$ & $-47{,}84$ & $-24{,}00$ & $47{,}84$ 
 \studiumchapterguide{Objetivo: desarrollar compresión multiescalón, anillo y acoplamiento, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA1NyIsICJzZWN0aW9uIjogImMwOSJ9
 
+
+\studiumdecision{Por qué se estrecha el anillo}{La continuidad da $\dot m=\rho C_x BA$, donde $B$ es la fracción útil. Si aumenta la densidad al comprimir y se mantienen las demás magnitudes salvo $A$, disminuye el área. Con radio medio aritmético fijo, $A=2\pi r_m b$ traslada esa reducción a la altura $b$.}
+
 \section{Introducción y objetivos}
 
 Una sucesión de escalones no es una repetición independiente del primero. La temperatura y la densidad cambian, las áreas se adaptan y todos los rotores del mismo eje comparten velocidad angular. El objetivo es calcular la evolución media, dimensionar el anillo y comprobar el balance de potencia de un grupo. Pertenece al bloque III.
@@ -3449,7 +3476,7 @@ La figura~\ref{fig:anillo} muestra alternativas a radio medio, punta o raíz con
 \centering
 \begingroup
 \setbox0=\hbox{\begin{tikzpicture}
-\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[midway,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[midway,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
+\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[pos=.72,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[pos=.30,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -3484,16 +3511,16 @@ La figura~\ref{fig:anillo} muestra alternativas a radio medio, punta o raíz con
 \fi
 \ifnum\count8>\count6
 \resizebox{\linewidth}{!}{\begin{tikzpicture}
-\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[midway,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[midway,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
+\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[pos=.72,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[pos=.30,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
 \resizebox{!}{\dimexpr\textheight/100*38\relax}{\begin{tikzpicture}
-\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[midway,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[midway,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
+\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[pos=.72,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[pos=.30,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
-\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[midway,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[midway,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
+\draw[dashed,->] (-.4,0)--(8,0) node[right] {$x$};\draw[thick] (0,1.1)--(7,1.6);\draw[thick] (0,3.2)--(7,2.7);\draw[dashed] (0,2.15)--(7,2.15);\draw[<->] (1,1.17)--(1,3.13) node[pos=.72,right] {$b$};\draw[<->] (5,0)--(5,2.15) node[pos=.30,left] {$r_m$};\node at (4,3.8) {$A=\pi(r_t^2-r_h^2)=2\pi r_mb$};
 \end{tikzpicture}%
 \fi
 \fi
@@ -3851,6 +3878,9 @@ Con iguales saltos reales de temperatura y eficiencia de etapa, $\pi_j=[1+\eta_j
 \studiumchapterguide{Objetivo: desarrollar arranque, pérdida rotativa, bombeo y mapas, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA2NSIsICJzZWN0aW9uIjogImMxMCJ9
 
+
+\studiumdecision{Cómo situar un punto en el mapa}{Recupera primero las referencias de presión y temperatura totales indicadas por el mapa. Dos ensayos con las mismas revoluciones mecánicas pueden caer en líneas de régimen corregido distintas. Para interpretar el margen compara puntos con la misma definición de caudal y régimen.}
+
 \section{Introducción y objetivos}
 
 El punto nominal no describe todo el funcionamiento de un compresor. Durante arranque, aceleración o cambios de carga, la relación entre velocidad axial y velocidad periférica cambia y las filas pueden trabajar a incidencias alejadas del diseño. El objetivo es interpretar esa variación y distinguir pérdida de perfil, pérdida rotativa y bombeo. Es contenido explícito del bloque III.
@@ -4205,6 +4235,9 @@ La separación local afecta a un perfil. En pérdida rotativa aparecen zonas de 
 
 \studiumchapterguide{Objetivo: desarrollar equilibrio radial y leyes de remolino, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA3MyIsICJzZWN0aW9uIjogImMxMSJ9
+
+
+\studiumdecision{Por qué el remolino disminuye hacia la punta}{La pala gira como sólido rígido, $U=\Omega r$. En torbellino libre el gas cumple $rC_\theta=K$. Al duplicar el radio, $U$ se duplica y $C_\theta$ se reduce a la mitad. El producto $UC_\theta=\Omega K$ se conserva. Esta es la razón de que cambie el triángulo aunque el trabajo pueda ser uniforme.}
 
 \section{Introducción y objetivos}
 
@@ -4665,6 +4698,9 @@ $0{,}365$ & $164{,}59$ & $111{,}02$ & $-58{,}84$ & $310{,}38$ & $141{,}212$ & $0
 \studiumchapterguide{Objetivo: desarrollar torsión, secciones y construcción geométrica de álabes, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA4MCIsICJzZWN0aW9uIjogImMxMiJ9
 
+
+\studiumdecision{Qué se retuerce al cambiar de radio}{Calcula el ángulo del flujo en raíz y punta con sus propios triángulos. Introduce después la incidencia o desviación para obtener el ángulo metálico. Superpón los perfiles por el mismo punto de apilamiento para distinguir un giro de una simple traslación.}
+
 \section{Introducción y objetivos}
 
 Una pala conecta secciones con direcciones de flujo distintas y debe transmitir cargas al disco. El objetivo es transformar leyes radiales de velocidad en ángulos de metal, generar una línea media y añadir espesor sin confundir esa construcción con un diseño aerodinámico validado. Pertenece al bloque IV y prepara la práctica de hoja de cálculo.
@@ -4698,7 +4734,7 @@ El calado de la cuerda es \(\chi=\arctan d\) y la cuerda real es \(c=c_x\sqrt{1+
 \centering
 \begingroup
 \setbox0=\hbox{\begin{tikzpicture}
-\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) node[midway,left] {$2t_n$};
+\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) ;\draw[red,thin] (2.85,1.77)--(2.47,2.41) node[above] {$2t_n$};
 \end{tikzpicture}}%
 \count0=\ht0
 \advance\count0 by \dp0
@@ -4733,16 +4769,16 @@ El calado de la cuerda es \(\chi=\arctan d\) y la cuerda real es \(c=c_x\sqrt{1+
 \fi
 \ifnum\count8>\count6
 \resizebox{\linewidth}{!}{\begin{tikzpicture}
-\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) node[midway,left] {$2t_n$};
+\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) ;\draw[red,thin] (2.85,1.77)--(2.47,2.41) node[above] {$2t_n$};
 \end{tikzpicture}}%
 \else
 \ifnum\count0>\count4
 \resizebox{!}{\dimexpr\textheight/100*38\relax}{\begin{tikzpicture}
-\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) node[midway,left] {$2t_n$};
+\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) ;\draw[red,thin] (2.85,1.77)--(2.47,2.41) node[above] {$2t_n$};
 \end{tikzpicture}}%
 \else
 \begin{tikzpicture}
-\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) node[midway,left] {$2t_n$};
+\draw[->,gray] (0,0)--(6.7,0) node[right] {$x/c_x$};\draw[->,gray] (0,-.3)--(0,2.7) node[above] {$y/c_x$};\draw[blue,very thick] (0,0) .. controls (1.8,1.5) and (3.8,2.1) .. (6,1.8);\draw[blue,very thick] (0,0) .. controls (1.8,.7) and (3.8,1.7) .. (6,1.8);\draw[dashed] (0,0) .. controls (1.8,1.1) and (3.8,1.9) .. (6,1.8);\draw[thin] (0,0)--(2,1.2);\draw[thin] (4.4,2.05)--(6.6,1.7);\node at (1.4,2.4) {$\kappa_e$};\node at (6,2.5) {$\kappa_s$};\draw[<->,red] (3,1.3)--(2.85,1.77) ;\draw[red,thin] (2.85,1.77)--(2.47,2.41) node[above] {$2t_n$};
 \end{tikzpicture}%
 \fi
 \fi
@@ -5040,6 +5076,9 @@ raíz & $119{,}68$ & $249{,}48$ & $-191{,}87$ & $-70{,}78$ & $-51{,}07$ & $-24{,
 
 \studiumchapterguide{Objetivo: desarrollar esfuerzos centrífugos, flexión y vibración, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA4NyIsICJzZWN0aW9uIjogImMxMyJ9
+
+
+\studiumdecision{Qué carga soporta una sección}{Corta el álabe en $r$ y suma la fuerza centrífuga de la porción exterior. Con sección y densidad uniformes, $\sigma(r)=\rho\Omega^2(r_t^2-r^2)/2$ si la punta está libre. La tensión desaparece en la punta y aumenta hacia la raíz.}
 
 \section{Introducción y objetivos}
 
@@ -5418,6 +5457,9 @@ Para sección constante, duplicar el área duplica fuerza y área resistente, de
 
 \studiumchapterguide{Objetivo: desarrollar transferencia térmica y refrigeración de álabes, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDA5NCIsICJzZWN0aW9uIjogImMxNCJ9
+
+
+\studiumdecision{Cómo localizar la mayor caída térmica}{En régimen estacionario y con resistencias en serie, cada salto vale $\dot Q R_i$. El mayor salto corresponde a la mayor resistencia. Comprueba que la suma de saltos recupere la diferencia entre gas y refrigerante y que la temperatura del metal quede entre ambas.}
 
 \section{Introducción y objetivos}
 
@@ -5802,6 +5844,9 @@ Esto exige $T_{aw}>T_L$ y $T_{w,c}>T_c$. Un denominador nulo requeriría convecc
 \studiumchapterguide{Objetivo: desarrollar compresores radiales: rodete, inductor y deslizamiento, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDEwMSIsICJzZWN0aW9uIjogImMxNSJ9
 
+
+\studiumdecision{Qué modifica el deslizamiento}{Escribe por separado $U_2$, la componente tangencial ideal y la real. Si la definición dada multiplica la componente ideal, aplica el factor a esa componente antes de restar el término de entrada en Euler. Con prerrotación, multiplicar todo el trabajo también modificaría la entrada.}
+
 \section{Introducción y objetivos}
 
 Un compresor radial cambia de forma importante el radio de la corriente en el rotor. Esa variación permite un trabajo específico elevado, pero obliga a mantener la forma general de Euler y de la rotalpía. El objetivo es construir los triángulos del inductor y de la salida, distinguir geometría y deslizamiento y calcular trabajo, temperatura y presión. Pertenece al bloque V.
@@ -6183,6 +6228,9 @@ En 15.02 se corrige todo el remolino ideal, con ángulo algebraico negativo. En 
 
 \studiumchapterguide{Objetivo: desarrollar difusores radiales, recuperación y geometría de paso, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDEwOCIsICJzZWN0aW9uIjogImMxNiJ9
+
+
+\studiumdecision{Cómo distinguir recuperación y pérdida}{En un difusor adiabático sin trabajo se conserva la entalpía total. Al reducir la velocidad puede subir la presión estática mientras cae la presión total por irreversibilidad. Comprueba ambas variaciones usando los mismos planos de entrada y salida.}
 
 \section{Introducción y objetivos}
 
@@ -6568,6 +6616,9 @@ Para anchura variable y momento angular constante se obtiene $\tan\alpha_3/\tan\
 \studiumchapterguide{Objetivo: desarrollar prestaciones y límites de un compresor radial, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDExNSIsICJzZWN0aW9uIjogImMxNyJ9
 
+
+\studiumdecision{Qué limita la relación de compresión}{Con gas caloríficamente perfecto, el salto real total es $w/c_p$ para trabajo específico comunicado al gas. Multiplica ese salto por el rendimiento isentrópico total a total y usa el salto ideal para reconstruir la relación de presiones. Con igual trabajo, más pérdidas reducen la compresión.}
+
 \section{Introducción y objetivos}
 
 El compresor radial debe satisfacer al mismo tiempo trabajo, capacidad de paso, eficiencia, Mach y resistencia. El objetivo es integrar esos criterios y estudiar sensibilidad a diámetro, giro, deslizamiento y contrapresión. Pertenece al bloque V; las comparaciones de diseño se realizan con modelos educativos explícitos.
@@ -6925,6 +6976,9 @@ Ante una eficiencia superior a uno en compresión adiabática, compare $T_{02}$ 
 
 \studiumchapterguide{Objetivo: desarrollar práctica reproducible: secciones a distintos radios, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDEyMiIsICJzZWN0aW9uIjogImMxOCJ9
+
+
+\studiumdecision{Antes de exportar una sección}{Elige un punto del borde de ataque y otro del borde de salida. Comprueba su distancia antes y después de rotar y trasladar el perfil. Una transformación rígida conserva la cuerda. Si cambia por un factor mil, revisa la conversión entre metros y milímetros.}
 
 \section{Introducción y objetivos}
 
@@ -7288,6 +7342,9 @@ Calcule primero $K=c_x/s$ despejando esta expresión. Pruebe una solidez, actual
 
 \studiumchapterguide{Objetivo: desarrollar simulacros originales y estrategia de resolución, declarar hipótesis y comprobar condiciones físicas.}
 % studium:end-record eyJpZCI6ICJQQVItMDEyOSIsICJzZWN0aW9uIjogImMxOSJ9
+
+
+\studiumdecision{Cómo rescatar un problema que no cierra}{Escribe una fila por estación con $C_x$, $C_\theta$, $U$, $T_0$ y $p_0$. Señala qué valores se miden y cuáles se deducen. Si dos métodos dan trabajos distintos, compara primero el sentido de Euler con $c_p\Delta T_0$ y después las unidades de ambos.}
 
 \section{Alcance y uso}
 

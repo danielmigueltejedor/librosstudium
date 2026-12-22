@@ -1,0 +1,32 @@
+\chapter{Elegir entre equilibrio, energía y rigidez}
+\section{Leer los apoyos antes de contar incógnitas}
+En el plano, una articulación exterior impide dos traslaciones y admite giro. Un rodillo ideal impide una traslación normal. Un empotramiento impide además el giro. Distingue la continuidad de la pieza del tipo de apoyo que tiene debajo. Una viga continua sobre un rodillo intermedio puede transmitir flector de un tramo a otro sin que el rodillo aplique un par.
+\caja{Primera decisión}{Dibuja la deformada compatible con los vínculos. Si un movimiento rígido queda libre, hay un mecanismo. Si las ecuaciones independientes de equilibrio bastan, calcula las fuerzas antes de las deformaciones. Si sobran reacciones, escribe qué desplazamiento o giro conocido permitirá recuperarlas.}
+\section{Barras articuladas y una carga auxiliar}
+En barras rectas con uniones articuladas y fuerzas solo en los nudos, cada esfuerzo es axial. Dibuja las incógnitas saliendo del nudo. Un valor negativo indicará compresión. Empieza por un nudo con dos direcciones desconocidas independientes y conserva el mismo signo del axil al cambiar de extremo. Lo que se invierte es el vector fuerza.
+
+Para una estructura lineal elástica de barras, $U=\sum_i N_i^2L_i/(2E_iA_i)$. Añade una fuerza auxiliar $Q$ donde se desea la flecha. La derivada $n_i=\partial N_i/\partial Q$ equivale al axil por unidad de fuerza en el sistema auxiliar. Al derivar la energía y hacer $Q=0$ queda
+\[
+ \delta_Q=\sum_i\frac{N_i n_i L_i}{E_iA_i}.
+\]
+Un producto negativo resta desplazamiento en la dirección elegida. No sustituyas módulos de los axiles antes de sumar.
+\section{Compatibilidad con un apoyo que puede despegar}
+Retira el apoyo redundante de un voladizo y considera positiva la flecha hacia abajo. Llama $\delta_0$ a la flecha libre en el apoyo y $f$ a la flecha por unidad de fuerza hacia abajo en ese punto. Una reacción ascendente $R$ deja $\delta=\delta_0-fR$. Si el apoyo tiene holgura $e\geq0$, solo entra en contacto cuando $\delta_0>e$. Entonces $R=(\delta_0-e)/f$. En otro caso $R=0$.
+\begin{studiumworked}{Cómo obtener la flexibilidad sin memorizar tablas}
+En la punta de un voladizo de longitud $L$ aplica una fuerza auxiliar vertical de valor unidad. Su diagrama por unidad de carga es $m(x)=-(L-x)$. Con $EI$ constante,
+\[
+ f=\int_0^L\frac{m^2}{EI}\,dx=\frac{L^3}{3EI}.
+\]
+Una carga descendente $P$ en $a$ desde el encastre genera $M=-P(a-x)$ hasta $a$ y cero después. Por tanto
+\[
+ \delta_0=\int_0^a\frac{P(a-x)(L-x)}{EI}\,dx
+ =\frac{Pa^2(3L-a)}{6EI}.
+\]
+Al llevar $a$ a la punta reaparece $Pf$. Si $a$ tiende a cero desaparece la flecha. Se ha despreciado la energía de cortante.
+\end{studiumworked}
+\section{Cómo se ensambla una rigidez de giro}
+Considera dos tramos de viga unidos rígidamente en un nudo sin traslación. En cada tramo mide $x$ desde el extremo empotrado hacia el nudo. Sin carga repartida, $EI v''''=0$. Imponer $v(0)=v'(0)=v(L)=0$ y giro local $v'(L)=\theta$ da
+\[
+ v(x)=\theta(x^3/L^2-x^2/L),\qquad EI v''(L)=4EI\theta/L.
+\]
+En ejes globales ambos tramos resisten el mismo giro del nudo. Cada uno aporta rigidez positiva $4EI/L$. Con un par exterior $C$ como única carga se cumple $(4E_1I_1/L_1+4E_2I_2/L_2)\theta=C$. Si el extremo lejano se articula o el nudo se desplaza, cambian las condiciones de contorno y hay que reconstruir el sistema.

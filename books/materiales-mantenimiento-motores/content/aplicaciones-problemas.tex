@@ -1,0 +1,25 @@
+\chapter{Taller de diagnóstico de probetas}
+\section{Tolerancia de una placa a una indicación}
+En una placa de ensayo se mide una grieta de borde de 2 mm. Usa $Y=1{,}12$, $K_{IC}=45$ MPa$\sqrt{\mathrm m}$, límite elástico de 650 MPa y tensión de 450 MPa. Admite las condiciones de aplicación de fractura lineal y desprecia la pérdida de sección. Obtén tamaño crítico, tensión crítica y primer límite previsto al aumentar la carga.
+\begin{studiumworked}{Dos comprobaciones de la misma frontera}
+Convierte $a=0{,}002$ m. A carga fija,
+$a_c=(45/(1{,}12\cdot450))^2/\pi=0{,}002538$ m. La fisura medida queda 0,538 mm por debajo de ese tamaño.
+
+A grieta fija, $\sigma_c=45/(1{,}12\sqrt{\pi\,0{,}002})=506{,}9$ MPa. Es inferior a 650 MPa. El modelo predice fractura antes de plastificación general. Como control, $506{,}9/450$ coincide con $\sqrt{2{,}538/2}$. La diferencia de tamaños por sí sola no determina ciclos de propagación.
+\end{studiumworked}
+\section{Invertir una curva de Wöhler}
+Un laboratorio ensaya probetas a carga alterna simétrica. La recta doble logarítmica pasa por 600 MPa a $10^3$ ciclos y 300 MPa a $10^6$ ciclos. Estima la amplitud a $10^5$ ciclos y la vida para extremos de $-400$ y $+400$ MPa. ¿Qué cambia con extremos de $-300$ y $+500$ MPa?
+\begin{studiumworked}{La misma amplitud puede ocultar otra media}
+La pendiente es $\log_{10}(300/600)/3=-0{,}100343$. La amplitud buscada vale $600(10^5/10^3)^b=378{,}0$ MPa.
+
+El rango del segundo ensayo vale 800 MPa y su amplitud 400 MPa. Al invertir, $N=10^3(400/600)^{1/b}=56871$ ciclos. Tiene sentido que sean menos de $10^5$.
+
+En el último caso la amplitud sigue siendo 400 MPa, pero la media sube a 100 MPa. Hace falta otra curva o un modelo justificado de corrección por tensión media.
+\end{studiumworked}
+\section{Holgura de un tirante caliente}
+Una probeta de 200 mm, ya estabilizada térmicamente y descargada, admite 0,50 mm de extensión total. Se aplica una tensión constante de 150 MPa. Toma $E=150$ GPa, velocidad secundaria $3\cdot10^{-6}$ h$^{-1}$ a 1000 K y $Q=180$ kJ/mol. Desprecia etapa primaria. Estima el tiempo a 1000 y 1050 K manteniendo el mismo módulo y mecanismo. Usa $R=8{,}314$ J/(mol\,K).
+\begin{studiumworked}{Separar el salto instantáneo de la pendiente}
+La deformación total admisible es $0{,}50/200=0{,}0025$. Al cargar se consumen $150/150000=0{,}001$, equivalentes a 0,20 mm. Quedan 0,30 mm para fluencia.
+
+A 1000 K, $t=0{,}0015/(3\cdot10^{-6})=500$ h. Al elevar la temperatura el factor de velocidad es $\exp[(180000/8{,}314)(1/1000-1/1050)]=2{,}804$. La nueva duración estimada es $500/2{,}804=178{,}3$ h. Se ha calculado tiempo hasta una cota dimensional, no vida a rotura.
+\end{studiumworked}

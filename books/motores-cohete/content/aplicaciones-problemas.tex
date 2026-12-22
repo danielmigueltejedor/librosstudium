@@ -1,0 +1,37 @@
+\chapter{Taller de prestaciones por intervalos}
+\section{Auditar una hoja de cálculo de dos etapas}
+Un vehículo académico transporta 200 kg de carga. La etapa superior contiene 720 kg de propulsante y 80 kg de masa seca. La inferior contiene 2700 y 300 kg respectivamente. Las velocidades efectivas son 2600 m/s abajo y 3000 m/s arriba. Sin pérdidas ni impulso de separación, calcula la capacidad ideal y cuantifica el error de usar en el primer apagado la masa ya separada.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Suceso & Antes (kg)& Después (kg)& Masa retirada (kg)\\
+\midrule
+Combustión inferior &4000&1300&2700\\
+Separación inferior &1300&1000&300\\
+Combustión superior &1000&280&720\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{studiumworked}{Reconstruir antes de calcular}
+\textbf{1.} Desde la carga hacia abajo, la masa transportada por la primera etapa es $200+80+720=1000$ kg. En el primer apagado todavía la acompañan 300 kg secos.
+
+\textbf{2.} Las dos combustiones aportan $2600\ln(4000/1300)=2922{,}2$ m/s y $3000\ln(1000/280)=3818{,}9$ m/s. Suma 6741,1 m/s.
+
+\textbf{3.} Introducir 1000 kg en el primer denominador regalaría $2600\ln(1300/1000)=682{,}1$ m/s. El cierre de masa independiente es $2700+300+720+280=4000$ kg.
+\end{studiumworked}
+\section{Comparar arquitecturas a igual carga global}
+En dos modelos ideales se retiene como carga final el 4\,\% de la masa inicial. En ambos $c=2800$ m/s y $\epsilon=0{,}10$. Compara una etapa con dos etapas de igual fracción transportada. Reconstruye las masas para una carga de 40 kg y explica de dónde sale la diferencia.
+\begin{studiumworked}{Mantener fija la condición de comparación}
+La masa inicial es $40/0{,}04=1000$ kg. Con una etapa quedan $0{,}10(960)+40=136$ kg al apagar. Por tanto $\Delta v=2800\ln(1000/136)=5586{,}3$ m/s.
+
+Con dos etapas, $\phi=\sqrt{0{,}04}=0{,}20$. La inferior transporta 200 kg y conserva 80 kg propios al apagar. La superior transporta 40 y conserva 16 kg propios. Las razones son $1000/280=200/56$. Se obtiene $2\cdot2800\ln(1/0{,}28)=7128{,}6$ m/s.
+
+La diferencia de 1542,3 m/s procede de dejar de acelerar los primeros 80 kg secos durante el tramo superior. En este cálculo no se ha penalizado la duplicación de sistemas.
+\end{studiumworked}
+\section{Igual relación de masas, distinto tiempo}
+Dos ensayos verticales ideales parten del reposo con 1200 kg y terminan con 600 kg. Toma $c=2700$ m/s, gravedad de 9,81 m/s$^2$, gasto constante en cada ensayo y resistencia nula. Compara duraciones de 60 y 30 s. Verifica antes si ambos modelos permiten el despegue.
+\begin{studiumworked}{Comprobar el instante inicial}
+Los gastos son 10 y 20 kg/s. Los empujes $c|\dot m|$ valen 27 y 54 kN. Ambos superan el peso inicial de 11,772 kN.
+
+El incremento ideal común es $2700\ln2=1871{,}5$ m/s. Al descontar 588,6 y 294,3 m/s quedan 1282,9 y 1577,2 m/s respectivamente. La diferencia es $g(60-30)$. Con resistencia aerodinámica o límites de aceleración no se podría decidir solo por la duración.
+\end{studiumworked}

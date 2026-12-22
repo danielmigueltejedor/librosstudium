@@ -1,0 +1,30 @@
+\chapter{Balances por eventos y comparación de etapas}
+\section{Una tabla antes del primer logaritmo}
+En un ejercicio de prestaciones, dibuja una línea por cada suceso que modifica el vehículo. Registra la masa inmediatamente antes y después de cada suceso. Durante la combustión se consume propulsante. Durante una separación ideal sin impulso relativo se elimina masa seca y se conserva la velocidad instantánea. Por eso cada logaritmo empieza en un encendido y termina en un apagado.
+
+Llama $s$ a la masa seca de una etapa, $p$ al propulsante consumible y $U$ a todo lo situado encima. Para un encendido ideal sin pérdidas, con velocidad efectiva constante $c$, integra $dv=-c\,dm/m$. El resultado es
+\[
+ R_m=\frac{s+p+U}{s+U},\qquad \Delta v=c\ln R_m.
+\]
+En la etapa inferior $U$ incluye las etapas superiores todavía llenas. El propulsante residual que permanece en el apagado debe contarse entre las masas retenidas.
+\section{Tres denominadores que conviene escribir}
+La fracción estructural es $\epsilon=s/(s+p)$. El capítulo de masas anidadas usa $\lambda=U/(s+p)$. También se puede dar la fracción transportada respecto al conjunto encendido, $\phi=U/(s+p+U)$. Cambiar de una a otra exige $\phi=\lambda/(1+\lambda)$. La fracción de masa que llega al apagado es
+\[
+ \frac{1}{R_m}=\epsilon(1-\phi)+\phi.
+\]
+Esto se entiende separando la masa inicial en etapa propia, $1-\phi$, y carga transportada, $\phi$. De la primera queda la fracción $\epsilon$ y de la segunda queda todo.
+\begin{studiumworked}{Una prueba de viabilidad antes de despejar masas}
+Para un incremento ideal prescrito, $\phi=(e^{-\Delta v/c}-\epsilon)/(1-\epsilon)$. Es necesario que $e^{-\Delta v/c}>\epsilon$ para conservar carga positiva. En la igualdad toda la masa retenida es estructura. Un resultado negativo indica incompatibilidad de hipótesis. Redondearlo a cero ocultaría el problema.
+\end{studiumworked}
+\section{Escalonamiento restringido}
+Supón $n$ etapas en serie con iguales $c$, $\epsilon$ y $\phi$. Al separar cada etapa, queda la fracción $\phi$ del conjunto inicial de ese tramo. La fracción global de carga $\Phi$ es el producto de las fracciones, de donde $\phi=\Phi^{1/n}$. Sumando los incrementos de cada combustión,
+\[
+ \Delta v_n=-nc\ln\left[\epsilon+(1-\epsilon)\Phi^{1/n}\right].
+\]
+Con $\epsilon=0$ desaparece la ventaja ideal de separar estructuras y queda $-c\ln\Phi$ para cualquier $n$. El modelo excluye masa adicional por interfaces y no demuestra que etapas iguales sean óptimas cuando cambian los motores, estructuras o pérdidas.
+\section{Interpretar una pérdida de velocidad}
+En un ascenso plano con empuje alineado con la velocidad, $m\dot V=T-D-mg\sin\gamma$, donde $\gamma$ se mide desde la horizontal. Con $T=-c\dot m$,
+\[
+ V_f-V_i=c\ln R_m-\int g\sin\gamma\,dt-\int D/m\,dt .
+\]
+En vertical y con gravedad constante la pérdida gravitatoria es $gt_b$. En vuelo inclinado varía la proyección. Si el enunciado aporta ya una pérdida integrada en m/s, no se multiplica de nuevo por la duración. El impulso $\int D\,dt$ en N\,s tampoco equivale a una pérdida de velocidad sin conocer cómo cambia la masa.

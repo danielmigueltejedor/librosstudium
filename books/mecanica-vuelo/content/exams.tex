@@ -1,3 +1,7 @@
+\chapter*{Elegir la velocidad correcta}\addcontentsline{toc}{chapter}{Elegir la velocidad correcta}
+\caja{Antes de empezar}{Dibuja los ejes, el viento y la trayectoria. Distingue la velocidad respecto al aire que entra en las fuerzas, la velocidad respecto al suelo que da el recorrido y la componente vertical que cambia la altura.}
+\studiumdecision{Al terminar}{Repite el razonamiento al anular el viento. En maniobra, compara la componente vertical de la sustentación con el peso y comprueba si el factor de carga obtenido concuerda con la inclinación.}
+\noindent\textbf{Corrección en dos pasadas.} Marca la primera línea donde tu solución se desvía del modelo. Tapa el resto del desarrollo y rehace el apartado desde esa línea. Al comparar de nuevo, distingue un error de planteamiento de un fallo de cálculo arrastrado.
 \part{Enunciados originales}
 
 \chapter{Ejes, planeo y maniobra}
@@ -6,19 +10,19 @@ Tiempo orientativo: 120 minutos. Puntuación total orientativa: 10 puntos. No es
 
 \section{Problema 1 · 3 puntos}
 
-Un avión tiene Euler $(\phi,\theta,\psi)=(12,6,25)^\circ$ y velocidad aérea NED $(82,-4,-3)\SIu{m/s}$. Calcule velocidad cuerpo, TAS e incidencia. Explique por qué ascenso terrestre no determina el signo de w cuerpo.
+La orientación de un avión viene dada por los ángulos de Euler $(\phi,\theta,\psi)=(12,6,25)^\circ$ y su velocidad respecto al aire, expresada en ejes NED, es $(82,-4,-3)\SIu{m/s}$. \studiumtask Calcule las componentes de la velocidad en ejes cuerpo, la velocidad verdadera (TAS) y el ángulo de ataque. Explique por qué un ascenso respecto al suelo no determina el signo de la componente $w$ en ejes cuerpo.
 
 \apartado{Datos y condiciones}{Secuencia pasiva 3--2--1; viento nulo en este caso. Horizonte local fijo, convención del manual y velocidad no nula.}
 
 \section{Problema 2 · 4 puntos}
 
-Un planeador de 490 kg y S=17,6 m² desciende de 3400 a 600 m ISA manteniendo CL de mejor planeo en calma. Polar 0,0132+0.0305CL². Calcule CL, alcance aéreo, duración y alcance terrestre con viento de cara 6 m/s.
+Un planeador de $490$ kg y superficie alar $S=17{,}6$ m$^2$ desciende en atmósfera ISA desde $3400$ hasta $600$ m. Mantiene el coeficiente de sustentación de máximo alcance en aire en calma. Su polar es $C_D=0{,}0132+0{,}0305C_L^2$. \studiumtask Determine ese $C_L$, la distancia horizontal respecto al aire y la duración del descenso. Halle después la distancia sobre el terreno con viento de cara de $6$ m/s.
 
-\apartado{Datos y condiciones}{ISA troposférica con constantes generales del cuaderno; CLmax=1.6. Masa y polar constantes; equilibrio local exacto y sucesión cuasiestacionaria; viento vertical nulo.}
+\apartado{Datos y condiciones}{ISA troposférica con constantes generales del cuaderno; $C_{L,\max}=1{,}6$. Masa y polar constantes; equilibrio local exacto y sucesión cuasiestacionaria; viento vertical nulo.}
 
 \section{Problema 3 · 3 puntos}
 
-Una aeronave vuela a 84 m/s con alabeo 38 grados. Masa 3100 kg, S=27 m², rho=0,96 kg/m³ y CLmax=1.55. Calcule n, radio, razón de giro y CL requerido; indique qué falta para probar viraje sostenido.
+Una aeronave de $3100$ kg vuela a $84$ m/s con un alabeo de $38^\circ$. Se conocen $S=27$ m$^2$, $\rho=0{,}96$ kg/m$^3$ y $C_{L,\max}=1{,}55$. \studiumtask Obtenga el factor de carga, el radio, la velocidad angular de giro y el $C_L$ requerido. Identifique qué información falta para comprobar que puede sostener el viraje.
 
 \apartado{Datos y condiciones}{Viraje coordinado en calma, altitud y rapidez constantes. Empuje paralelo a velocidad; se comprueba sólo geometría y sustentación, sin mapa de propulsión.}
 
@@ -28,19 +32,19 @@ Tiempo orientativo: 150 minutos. Puntuación total orientativa: 10 puntos. No es
 
 \section{Problema 1 · 4 puntos}
 
-Un reactor de 11400 kg y masa seca 9300 kg vuela 45 minutos a 6500 m ISA con CL de máxima autonomía. S=52 m², polar 0,024+0.044CL² y cT=1.68e-5 kg/(N s). Calcule masa final, distancia y velocidades extremas.
+Un reactor inicia un tramo de crucero con $11\,400$ kg. Su masa seca es $9300$ kg. Durante $45$ minutos mantiene $6500$ m ISA y el $C_L$ de máxima autonomía. Se conocen $S=52$ m$^2$, $C_D=0{,}024+0{,}044C_L^2$ y $c_T=1{,}68\cdot10^{-5}$ kg/(N\,s). \studiumtask Calcule la masa al final del tramo, la distancia recorrida y las velocidades extremas.
 
 \apartado{Datos y condiciones}{Se conservan altitud y CL; no hay viento ni reserva en este cálculo. Polar y consumo constantes; T=D; masa variable y vuelo cuasiestacionario.}
 
 \section{Problema 2 · 4 puntos}
 
-Desde la masa final anterior, el reactor pasa a TAS 175 m/s a la misma altitud y continúa hasta masa seca 9300 kg. Calcule duración y alcance adicionales. No mantenga artificialmente constante CL.
+A partir de la masa obtenida en el apartado anterior, el reactor mantiene la misma altitud y una velocidad verdadera de $175$ m/s hasta alcanzar la masa seca de $9300$ kg. \studiumtask Calcule la duración y el alcance de esta segunda fase teniendo en cuenta la variación de $C_L$ con el peso.
 
 \apartado{Datos y condiciones}{La fase comienza en la masa de enlace calculada; polar, S, cT y altitud de la primera fase. Cambio idealizado instantáneo de velocidad sin combustible de transición; se declara como simplificación.}
 
 \section{Problema 3 · 2 puntos}
 
-Con los mismos datos, compruebe al inicio de la fase a TAS fija si CLmax=1,5 y empuje disponible 10500 N permiten sostener esa condición. Explique qué otra información se necesitaría.
+Al inicio del tramo a velocidad verdadera constante se dispone de $10\,500$ N de empuje y $C_{L,\max}=1{,}5$. \studiumtask Compruebe si se cumplen simultáneamente las condiciones de sustentación y empuje. Explique qué información adicional haría falta para extender la conclusión al resto del vuelo.
 
 \apartado{Datos y condiciones}{Use masa final de fase A, TAS 175 m/s y densidad ISA a 6500 m. Empuje disponible dado en ese punto; sin margen añadido ni resistencia de coordinación.}
 
@@ -50,19 +54,19 @@ Tiempo orientativo: 135 minutos. Puntuación total orientativa: 10 puntos. No es
 
 \section{Problema 1 · 3 puntos}
 
-Un avión parte con 2180 kg, de los que 420 kg son combustible. Mantiene potencia al eje 230 kW durante siete minutos, consumo 0,30 kg/kWh y eficiencia 0.78. Calcule gasto, combustible consumido y masa al comenzar crucero.
+De los $2180$ kg iniciales de un avión, $420$ kg corresponden al combustible. Durante siete minutos el motor entrega $230$ kW al eje. El consumo específico es $0{,}30$ kg/kWh y el rendimiento de la hélice vale $0{,}78$. \studiumtask Determine el gasto másico, la masa de combustible consumida y la masa del avión al comenzar el crucero.
 
 \apartado{Datos y condiciones}{No hay otra pérdida de masa; el resto de datos se usará en el siguiente problema. Potencia y consumo específicos constantes en esa fase; no se calcula aquí la altura.}
 
 \section{Problema 2 · 4 puntos}
 
-Desde esa masa de enlace, el avión vuela a 2200 m ISA con CL de máximo alcance. S=21,4 m² y polar 0,028+0.049CL². Debe conservar 60 kg de combustible. Calcule masa final, alcance y tiempo, con eficiencia y consumo anteriores.
+El avión inicia el crucero con la masa obtenida en el apartado anterior y mantiene $2200$ m ISA con el $C_L$ de máximo alcance. La superficie es $21{,}4$ m$^2$ y la polar es $C_D=0{,}028+0{,}049C_L^2$. Mantenga el consumo específico y el rendimiento anteriores. \studiumtask Calcule la masa de llegada, el alcance y la duración del crucero si deben quedar $60$ kg de combustible.
 
 \apartado{Datos y condiciones}{Masa seca 1760 kg; reserva 60 kg: masa final requerida 1820 kg. CL, altitud, eficiencia y consumo constantes en crucero; sin viento.}
 
 \section{Problema 3 · 3 puntos}
 
-En una condición distinta, rho=1,02 kg/m³, m=2100 kg y TAS=59 m/s, calcule potencia necesaria con la polar anterior y tasa de ascenso aproximada con potencia al eje 230 kW. Explique por qué no basta con usar empuje máximo por un coeficiente.
+Considere ahora $\rho=1{,}02$ kg/m$^3$, $m=2100$ kg y una velocidad verdadera de $59$ m/s. El motor entrega $230$ kW al eje. \studiumtask Utilice la polar anterior para obtener la potencia necesaria y estime la velocidad vertical de ascenso. Explique por qué el producto de un empuje máximo por un factor adimensional no basta para calcular una potencia.
 
 \apartado{Datos y condiciones}{Eficiencia 0,78; S=21,4 m²; L≈W y polar de crucero como modelo docente. Ángulo pequeño, velocidad constante y potencia disponible en el punto.}
 
@@ -72,19 +76,19 @@ Tiempo orientativo: 120 minutos. Puntuación total orientativa: 10 puntos. No es
 
 \section{Problema 1 · 4 puntos}
 
-Un avión de 1720 kg debe alcanzar TAS 37 m/s con viento de cara 5 m/s. S=20 m², rho=1,17 kg/m³, empuje 5500 N, rodadura 0,03 y CL de carrera 0,60; polar 0,033+0.050CL². Calcule velocidad terrestre final y carrera por integración.
+Un avión de $1720$ kg acelera con viento de cara de $5$ m/s hasta alcanzar una velocidad verdadera de $37$ m/s. Se conocen $S=20$ m$^2$, $\rho=1{,}17$ kg/m$^3$, empuje de $5500$ N y coeficiente de rodadura $0{,}03$. Durante la carrera, $C_L=0{,}60$ y $C_D=0{,}033+0{,}050C_L^2$. \studiumtask Halle la velocidad final respecto a la pista e integre la ecuación de movimiento para obtener la distancia recorrida.
 
 \apartado{Datos y condiciones}{Vaire=Vsuelo+5 m/s; pista horizontal. Empuje finito constante; coeficientes de carrera fijos y reacción no negativa.}
 
 \section{Problema 2 · 3 puntos}
 
-En calma, la misma aeronave toma a 29 m/s con CL residual 0,16, freno 0,29 y empuje nulo. Calcule carrera de frenado y distancia añadida por una demora de 1,2 s a velocidad media prescrita de 28 m/s.
+En aire en calma, la misma aeronave toma tierra a $29$ m/s con $C_L$ residual de $0{,}16$, coeficiente de frenado $0{,}29$ y empuje nulo. \studiumtask Calcule la carrera de frenado. Determine por separado la distancia que añade una demora de $1{,}2$ s con velocidad media de $28$ m/s.
 
 \apartado{Datos y condiciones}{S, densidad y polar anteriores; la demora es una fase adicional. Frenado de Coulomb, coeficientes constantes, sin pendiente ni empuje inverso.}
 
 \section{Problema 3 · 3 puntos}
 
-Un modelo tiene aw=5,1, at=4,2, St/S=0,18, $eta_{t}$=0,9, $epsilon_{alpha}$=0,35, hac=0,25, ht=3,1 y $Cm_{alpha,f}$=0.06. Calcule hn, margen para h=0,35 y $Cm_{alpha}$. ¿Prueba esto estabilidad dinámica?
+Para un modelo longitudinal se conocen $a_w=5{,}1$, $a_t=4{,}2$, $S_t/S=0{,}18$, $\eta_t=0{,}9$, $\epsilon_\alpha=0{,}35$, $h_{ac}=0{,}25$, $h_t=3{,}1$ y $C_{m_{\alpha,f}}=0{,}06$. \studiumtask Localice el punto neutro $h_n$, calcule el margen estático para $h=0{,}35$ y obtenga $C_{m_\alpha}$. ¿Qué puede concluir sobre la estabilidad dinámica?
 
 \apartado{Datos y condiciones}{Pendientes por radián, posiciones hacia atrás en unidades de cuerda. Mando fijo y aerodinámica lineal; mismo datum y configuración.}
 
@@ -94,19 +98,19 @@ Tiempo orientativo: 135 minutos. Puntuación total orientativa: 10 puntos. No es
 
 \section{Problema 1 · 4 puntos}
 
-Use Ixx=11000, Iyy=16500, Izz=21000 e Ixz=850 kg m², con entradas cruzadas negativas. Para omega=(0,10,0,06,-0,08) rad/s y momentos (700,-450,380) N m, calcule aceleraciones y compruebe el balance vectorial.
+El tensor de inercia tiene $I_{xx}=11\,000$, $I_{yy}=16\,500$, $I_{zz}=21\,000$ e $I_{xz}=850$, todos en kg\,m$^2$. Las entradas cruzadas son $-I_{xz}$. En un instante, $\boldsymbol{\omega}=(0{,}10\,;\,0{,}06\,;\,-0{,}08)$ rad/s y $\mathbf M=(700\,;\,-450\,;\,380)$ N\,m. \studiumtask Calcule las tres aceleraciones angulares y compruebe el balance vectorial de momentos.
 
 \apartado{Datos y condiciones}{Tensor constante y momentos respecto al CG. Sólido rígido simétrico, sin masa móvil ni flujo de momento angular.}
 
 \section{Problema 2 · 3 puntos}
 
-Para q=2400 Pa, Sv=4,5 m², eficiencia 0,93, av=3,9/rad, $x_{v}$=-5,8 m y beta=2,5 grados, calcule fuerza y momento de cola. Razone el signo de $Cn_{beta}$ y qué dato faltaría para amortiguamiento en guiñada.
+Para la cola vertical se conocen $q=2400$ Pa, $S_v=4{,}5$ m$^2$, eficiencia $0{,}93$, $a_v=3{,}9$ rad$^{-1}$ y $x_v=-5{,}8$ m. El ángulo de resbalamiento vale $\beta=2{,}5^\circ$. \studiumtask Calcule la fuerza y el momento de la cola. Justifique el signo de $C_{n_\beta}$ e indique qué dato falta para estudiar el amortiguamiento en guiñada.
 
 \apartado{Datos y condiciones}{Flujo local beta igual al global; cola detrás del CG. Cola lineal y sin interferencia; no hay timón.}
 
 \section{Problema 3 · 3 puntos}
 
-Como ampliación, estudie una ecuación sintética xddot+0,5 xdot+3.24x=0. Calcule autovalores, periodo y tiempo de reducción a la mitad. Compare con cambiar el signo del término de tasa.
+Se aproxima el movimiento de una perturbación mediante $\ddot x+0{,}5\dot x+3{,}24x=0$, con el tiempo en segundos. \studiumtask Obtenga los autovalores, el período y el tiempo que tarda la envolvente en reducirse a la mitad. Describa cómo cambia la respuesta si se invierte el signo del término en $\dot x$.
 
 \apartado{Datos y condiciones}{x adimensional, tiempo en segundos; no es modelo de una aeronave identificada. Sistema lineal autónomo sin forzamiento.}
 
@@ -116,19 +120,19 @@ Tiempo orientativo: 120 minutos. Puntuación total orientativa: 10 puntos. No es
 
 \section{Problema 1 · 4 puntos}
 
-En el experimento original B747 de 28000 lbm, el tiempo simulado hasta agotamiento es el de los datos adjuntos. Compare con congelar el gasto inicial y con el modelo equivalente. Calcule diferencias relativas y explique por qué ninguna constituye validación experimental.
+En el ensayo simulado del B747 con $28\,000$ lbm de combustible, se registra el tiempo hasta el agotamiento. El apartado de datos recoge también dos estimaciones, una con gasto inicial constante y otra con un modelo equivalente. \studiumtask Compare ambas estimaciones con la simulación y calcule sus diferencias relativas. Explique por qué esta comparación no constituye una validación experimental.
 
 \apartado{Datos y condiciones}{Tiempo simulado 4113,000000 s; gasto constante 4003,098950 s; equivalente 4105,333000 s. Deriva máxima de altura 58,253 m; paso 0,1 s. Datos realmente ejecutados del modelo educativo, no mediciones de avión real.}
 
 \section{Problema 2 · 3 puntos}
 
-Un registro sintético indica empuje máximo 2500 lbf, factor de tabla 0.64, TAS 340 ft/s y EAS 285 ft/s. Calcule empuje disponible, potencia correcta y error al multiplicar por EAS. Identifique el error dimensional de llamar potencia al empuje por el factor.
+Un registro de simulación contiene un empuje máximo de $2500$ lbf, un factor tabulado de $0{,}64$, una velocidad verdadera de $340$ ft/s y una velocidad equivalente de $285$ ft/s. \studiumtask Calcule el empuje disponible y la potencia propulsiva. Cuantifique el error de usar la velocidad equivalente y justifique dimensionalmente por qué multiplicar solo el empuje por el factor no da una potencia.
 
 \apartado{Datos y condiciones}{1 lbf=4,448221615 N y 1 ft=0,3048 m; datos sintéticos originales. Factor adimensional de empuje y velocidad alineada con empuje.}
 
 \section{Problema 3 · 3 puntos}
 
-Dos configuraciones docentes tienen la misma sustentación requerida CL=0.85. Limpia: CD0=0,025, k=0.045. Flaps: CD0=0,040, k=0.047. Con qS=29000 N y empuje 4400 N, calcule márgenes de empuje. ¿Permite concluir qué configuración tiene mayor ángulo máximo global?
+Se comparan dos configuraciones a $C_L=0{,}85$. Para el avión limpio, $C_{D0}=0{,}025$ y $k=0{,}045$. Con flaps, $C_{D0}=0{,}040$ y $k=0{,}047$. En ambas condiciones $qS=29\,000$ N y el empuje es $4400$ N. \studiumtask Calcule el margen de empuje de cada configuración. ¿Permite ese único punto decidir cuál alcanza el mayor ángulo de ascenso de toda la envolvente?
 
 \apartado{Datos y condiciones}{Comparación a la misma condición local y mismo empuje; no son datos SAULE. Polar parabólica, mismas referencias y L=qS CL; empuje paralelo a trayectoria.}
 

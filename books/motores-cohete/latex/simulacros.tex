@@ -14,77 +14,81 @@ Reúne seis simulacros originales completamente diferenciados (treinta ejercicio
 Se adopta $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$ y unidades del Sistema Internacional.
 \tableofcontents
 \mainmatter
+\chapter*{Estados, secciones y unidades}\addcontentsline{toc}{chapter}{Estados, secciones y unidades}
+\caja{Antes de empezar}{Sitúa cámara, garganta, salida y ambiente en un croquis. Distingue presión total de estática y comprueba si el enunciado aporta una condición que determine la rama de Mach.}
+\studiumdecision{Al terminar}{Separa el término de cantidad de movimiento del de presión. Ambos deben quedar en newtons. Para una curva de empuje comprueba que la integral tenga unidades de impulso y que el valor medio esté entre los extremos.}
+\noindent\textbf{Corrección en dos pasadas.} Marca la primera línea donde tu solución se desvía del modelo. Tapa el resto del desarrollo y rehace el apartado desde esa línea. Al comparar de nuevo, distingue un error de planteamiento de un fallo de cálculo arrastrado.
 \part{Enunciados y criterios de evaluación}
 \chapter{Simulacro 1}
 \textbf{Tiempo orientativo: 150 minutos. Puntuación orientativa: 10 puntos.} Utilice $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$, unidades SI y la hoja de fórmulas del manual. Identifique los supuestos, muestre despejes y compruebe al menos un balance por problema. Si detecta una limitación, explique su alcance sin inventar datos.
 \section{S1.1. Tobera de Laval: geometría, régimen y prestaciones · 2 puntos}
-Un modelo de gas tiene $\gamma=1{,}32$, $R=350$ J/(kg K), $T_c=2680$ K y $p_c=2{,}52$ MPa, magnitudes totales. La garganta tiene $3{,}220000\times10^{-4}\,\mathrm{m^2}$ y $A_e/A_t=4{,}44$. Para ambiente de 25 kPa, obtenga Mach, estado de salida, caudal, $c^*$, $C_F$, empuje e $I_{sp}$. Compruebe los umbrales ideales y calcule la prestación en vacío.
+Para modelar la expansión en la tobera se adoptan $\gamma=1{,}32$, $R=350$ J/(kg K), $T_c=2680$ K y $p_c=2{,}52$ MPa, magnitudes totales. El área de garganta es $3{,}220000\times10^{-4}\,\mathrm{m^2}$ y $A_e/A_t=4{,}44$. La presión ambiente es de 25 kPa. \studiumtask Obtenga el número de Mach y el estado en la salida, el caudal, $c^*$, $C_F$, empuje e $I_{sp}$. Compruebe los umbrales ideales y calcule la prestación en vacío.
 
 \section{S1.2. Superficie y garganta variables: modelo normalizado · 2 puntos}
-En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0{,}394$. Entre dos estados el área activa se multiplica por $1{,}49$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+En el modelo de regresión se mantienen constantes la densidad, la temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0{,}394$. Entre dos estados el área activa se multiplica por $1{,}49$ y la garganta por 1,02. \studiumtask Calcule las razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
 
 \section{S1.3. Dos corrientes, duración y volumen almacenado · 2 puntos}
-Un sistema académico de dos líquidos consume $7{,}8\,\mathrm{kg/s}$ durante $118\,\mathrm{s}$, con relación másica oxidante/combustible $3{,}16$. A sus estados de referencia, las densidades son 1100 y 850 kg/m$^3$. Determine caudales separados, masas consumidas, volúmenes y densidad equivalente.
+Un sistema de alimentación con dos líquidos consume $7{,}8\,\mathrm{kg/s}$ durante $118\,\mathrm{s}$, con relación másica oxidante/combustible $3{,}16$. A sus estados de referencia, las densidades son 1100 y 850 kg/m$^3$. \studiumtask Determine caudales separados, masas consumidas, volúmenes y densidad equivalente.
 
 \section{S1.4. Potencia, empuje y duración de maniobra · 2 puntos}
-Un propulsor eléctrico académico recibe $2760\,\mathrm{W}$ con rendimiento cinético 0,60 y escape axial uniforme a $21900\,\mathrm{m/s}$. Funciona $39900\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
+Un propulsor eléctrico académico recibe $2760\,\mathrm{W}$ con rendimiento cinético 0,60 y escape axial uniforme a $21900\,\mathrm{m/s}$. Funciona $39900\,\mathrm{s}$ sobre un vehículo de masa inicial 450 kg, sin fuerzas externas. \studiumtask Halle empuje, caudal, $I_{sp}$, consumo, impulso y delta-v ideal. Compare el empuje al duplicar rapidez con igual potencia.
 
 \section{S1.5. Dos etapas: separación sin impulso · 2 puntos}
-Un vehículo ideal lleva carga de 65 kg. La primera etapa tiene masa seca $140\,\mathrm{kg}$ y propulsante $720\,\mathrm{kg}$, con $c_1=2450$ m/s. La segunda tiene 40 kg secos y $200\,\mathrm{kg}$ de propulsante, con $c_2=2900$ m/s. Calcule masas de inicio y fin de cada combustión y delta-v total. Cuantifique el error de retirar la masa seca de primera etapa antes de terminar su combustión.
+Un vehículo ideal lleva carga de 65 kg. La primera etapa tiene masa seca $140\,\mathrm{kg}$ y propulsante $720\,\mathrm{kg}$, con $c_1=2450$ m/s. La segunda tiene 40 kg secos y $200\,\mathrm{kg}$ de propulsante, con $c_2=2900$ m/s. \studiumtask Calcule masas de inicio y fin de cada combustión y delta-v total. Cuantifique el error de retirar la masa seca de primera etapa antes de terminar su combustión.
 
 \section{Rúbrica orientativa} En cada problema: 0{,}4 puntos por frontera, hipótesis y selección de modelo; 0{,}6 por ecuaciones y despejes; 0{,}6 por sustituciones, unidades y resultados; 0{,}4 por comprobación e interpretación. Un error aritmético arrastrado no se penaliza de nuevo si los pasos posteriores son coherentes. Esta rúbrica es una propuesta de autoevaluación.
 \chapter{Simulacro 2}
 \textbf{Tiempo orientativo: 150 minutos. Puntuación orientativa: 10 puntos.} Utilice $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$, unidades SI y la hoja de fórmulas del manual. Identifique los supuestos, muestre despejes y compruebe al menos un balance por problema. Si detecta una limitación, explique su alcance sin inventar datos.
 \section{S2.1. Salto normal y degradación de presión total · 2 puntos}
-Un gas académico con $\gamma=1{,}4$, $R=287$ J/(kg K), $M_1=3{,}03$, $T_1=441$ K y $p_1=30$ kPa cruza un choque normal estacionario. Determine $M_2,p_2,T_2$, relación de presiones totales y generación específica de entropía.
+Un gas de ensayo con $\gamma=1{,}4$, $R=287$ J/(kg K), $M_1=3{,}03$, $T_1=441$ K y $p_1=30$ kPa cruza un choque normal estacionario. \studiumtask Determine $M_2,p_2,T_2$, relación de presiones totales y generación específica de entropía.
 
 \section{S2.2. \texorpdfstring{Presión de equilibrio de Vieille y relación de Klemmung $K_n$}{Presión de equilibrio de Vieille y relación de Klemmung K_n} · 2 puntos}
 Un motor de propulsante sólido compuesto tiene $\rho_p=1740$ kg/m$^3$, $c^*=1520$ m/s y ley de regresión de Vieille $r_b=a\,p_c^n$ con $a=3{,}200000\times10^{-5}$ m/(s Pa$^n$) y $n=0{,}4$. Para una relación de áreas $K_n=A_b/A_t=280$ y garganta $A_t=0{,}0032$ m$^2$, calcule la presión de cámara en equilibrio $p_c$, la velocidad de regresión $r_b$ y el caudal másico.
 
 \section{S2.3. Pared y refrigerante: cierre térmico · 2 puntos}
-Una pared plana académica tiene espesor 1,50 mm y $k=18$ W/(m K). El gas tiene $T_{aw}=1186$ K y $h_g=2230$ W/(m$^2$ K); el refrigerante, 290 K y $h_l=5000$ W/(m$^2$ K). Para área 0,012 m$^2$, caudal 0,15 kg/s y $c_p=2200$ J/(kg K), obtenga flujo, temperaturas de caras y aumento térmico del refrigerante.
+Una pared plana de ensayo tiene un espesor de 1,50 mm y $k=18$ W/(m K). El gas tiene $T_{aw}=1186$ K y $h_g=2230$ W/(m$^2$ K); el refrigerante, 290 K y $h_l=5000$ W/(m$^2$ K). Para área 0,012 m$^2$, caudal 0,15 kg/s y $c_p=2200$ J/(kg K), obtenga flujo, temperaturas de caras y aumento térmico del refrigerante.
 
 \section{S2.4. Propulsor electrostático iónico de xenón y límite de Child--Langmuir · 2 puntos}
-Un motor iónico de rejillas acelera iones Xe$^+$ ($m_i=131{,}293$ u) con un voltaje de haz $V_b=1100$ V y corriente $I_b=1{,}8$ A. La utilización de propulsante es $\eta_u=0{,}88$, el factor de divergencia axial $\lambda=0{,}97$ y la separación entre rejillas $d=1{,}2$ mm. Calcule la velocidad iónica $v_i$, el empuje $F$, el $I_{sp}$, la potencia del haz y la densidad de corriente límite de carga espacial de Child--Langmuir $j_{\mathrm{CL}}$.
+Un motor iónico de rejillas acelera iones Xe$^+$ ($m_i=131{,}293$ u) con un voltaje de haz $V_b=1100$ V y corriente $I_b=1{,}8$ A. La utilización de propulsante es $\eta_u=0{,}88$, el factor de divergencia axial $\lambda=0{,}97$ y la separación entre rejillas $d=1{,}2$ mm. \studiumtask Calcule la velocidad iónica $v_i$, el empuje $F$, el $I_{sp}$, la potencia del haz y la densidad de corriente límite de carga espacial de Child--Langmuir $j_{\mathrm{CL}}$.
 
 \section{S2.5. Ascenso vertical elemental y duración · 2 puntos}
-Un modelo vertical inicia con masa $445\,\mathrm{kg}$, consume 2 kg/s durante $59\,\mathrm{s}$ y tiene $c=2450$ m/s. Considere gravedad constante $g=9{,}80665$ m/s$^2$, sin resistencia. Halle empuje, masa final, incremento ideal, contribución gravitatoria e incremento de velocidad. Compruebe empuje-peso inicial.
+Un modelo vertical inicia con masa $445\,\mathrm{kg}$, consume 2 kg/s durante $59\,\mathrm{s}$ y tiene $c=2450$ m/s. Considere gravedad constante $g=9{,}80665$ m/s$^2$, sin resistencia. \studiumtask Halle empuje, masa final, incremento ideal, contribución gravitatoria e incremento de velocidad. Compruebe empuje-peso inicial.
 
 \section{Rúbrica orientativa} En cada problema: 0{,}4 puntos por frontera, hipótesis y selección de modelo; 0{,}6 por ecuaciones y despejes; 0{,}6 por sustituciones, unidades y resultados; 0{,}4 por comprobación e interpretación. Un error aritmético arrastrado no se penaliza de nuevo si los pasos posteriores son coherentes. Esta rúbrica es una propuesta de autoevaluación.
 \chapter{Simulacro 3}
 \textbf{Tiempo orientativo: 150 minutos. Puntuación orientativa: 10 puntos.} Utilice $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$, unidades SI y la hoja de fórmulas del manual. Identifique los supuestos, muestre despejes y compruebe al menos un balance por problema. Si detecta una limitación, explique su alcance sin inventar datos.
 \section{S3.1. Tobera cónica frente a campana: divergencia y longitud · 2 puntos}
-Una tobera cónica de semiángulo $\alpha=15^\circ$ tiene diámetro de garganta $D_t=0{,}1$ m y relación de áreas $\varepsilon=14$. El empuje ideal unidimensional consta de $F_{\mathrm{cin}}=15500$ N y término de presión $F_p=650$ N. Calcule el diámetro de salida, la longitud del divergente cónico, la longitud equivalente de una campana al 80\,\%, el factor de divergencia $\lambda$ y la pérdida axial de empuje.
+Una tobera cónica de semiángulo $\alpha=15^\circ$ tiene diámetro de garganta $D_t=0{,}1$ m y relación de áreas $\varepsilon=14$. El empuje ideal unidimensional consta de $F_{\mathrm{cin}}=15500$ N y término de presión $F_p=650$ N. \studiumtask Calcule el diámetro de salida, la longitud del divergente cónico, la longitud equivalente de una campana al 80\,\%, el factor de divergencia $\lambda$ y la pérdida axial de empuje.
 
 \section{S3.2. \texorpdfstring{Sensibilidad térmica $\sigma_p$ y $\pi_K$ en motor sólido}{Sensibilidad térmica sigma_p y pi_K en motor sólido} · 2 puntos}
-Un propulsante sólido tiene sensibilidad de velocidad de regresión a la temperatura inicial $\sigma_p=0{,}002$ K$^{-1}$ y exponente $n=0{,}42$. A temperatura de referencia $T_{i,\mathrm{ref}}=20^\circ$C el motor opera a $p_c=6{,}0$ MPa. Determine la sensibilidad de presión $\pi_K$ y estime la presión de cámara en los extremos operativos de $-20^\circ$C y $+50^\circ$C.
+Un propulsante sólido tiene sensibilidad de velocidad de regresión a la temperatura inicial $\sigma_p=0{,}002$ K$^{-1}$ y exponente $n=0{,}42$. A temperatura de referencia $T_{i,\mathrm{ref}}=20^\circ$C el motor opera a $p_c=6{,}0$ MPa. \studiumtask Determine la sensibilidad de presión $\pi_K$ y estime la presión de cámara en los extremos operativos de $-20^\circ$C y $+50^\circ$C.
 
 \section{S3.3. Demanda de bomba y cierre de eje · 2 puntos}
-Una bomba académica eleva presión en $2{,}16\,\mathrm{MPa}$ para caudal $6{,}8\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0.72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0,80 y transmisión 0.95. Halle potencia demandada y caudal de turbina para equilibrio de eje.
+Durante el ensayo, una bomba eleva la presión en $2{,}16\,\mathrm{MPa}$ para un caudal de $6{,}8\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0,72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0,80 y transmisión 0.95. \studiumtask Halle potencia demandada y caudal de turbina para equilibrio de eje.
 
 \section{S3.4. Propulsor de efecto Hall (HET): empuje y relación empuje/potencia · 2 puntos}
-Un propulsor de efecto Hall de xenón opera con tensión de descarga $V_d=350$ V, corriente $I_d=5$ A, caudal másico anódico $\dot m_a=5{,}2$ mg/s y rendimiento anódico global $\eta_a=0{,}52$. Determine la potencia de descarga, la velocidad efectiva, el empuje, el impulso específico y la relación empuje/potencia en mN/kW.
+Un propulsor de efecto Hall de xenón opera con tensión de descarga $V_d=350$ V, corriente $I_d=5$ A, caudal másico anódico $\dot m_a=5{,}2$ mg/s y rendimiento anódico global $\eta_a=0{,}52$. \studiumtask Determine la potencia de descarga, la velocidad efectiva, el empuje, el impulso específico y la relación empuje/potencia en mN/kW.
 
 \section{S3.5. Capacidad de una etapa y masa requerida · 2 puntos}
-Una etapa ideal tiene velocidad efectiva $3100\,\mathrm{m/s}$, masa inicial $1300\,\mathrm{kg}$ y final de combustión $390\,\mathrm{kg}$. Halle delta-v y fracción consumida. Para conservar esa masa final y exigir 1800 m/s, determine masa propulsante necesaria.
+Una etapa ideal tiene velocidad efectiva $3100\,\mathrm{m/s}$, masa inicial $1300\,\mathrm{kg}$ y final de combustión $390\,\mathrm{kg}$. \studiumtask Halle delta-v y fracción consumida. Para conservar esa masa final y exigir 1800 m/s, determine masa propulsante necesaria.
 
 \section{Rúbrica orientativa} En cada problema: 0{,}4 puntos por frontera, hipótesis y selección de modelo; 0{,}6 por ecuaciones y despejes; 0{,}6 por sustituciones, unidades y resultados; 0{,}4 por comprobación e interpretación. Un error aritmético arrastrado no se penaliza de nuevo si los pasos posteriores son coherentes. Esta rúbrica es una propuesta de autoevaluación.
 \chapter{Simulacro 4}
 \textbf{Tiempo orientativo: 150 minutos. Puntuación orientativa: 10 puntos.} Utilice $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$, unidades SI y la hoja de fórmulas del manual. Identifique los supuestos, muestre despejes y compruebe al menos un balance por problema. Si detecta una limitación, explique su alcance sin inventar datos.
 \section{S4.1. Sobreexpansión y criterio de separación de Summerfield · 2 puntos}
-Una tobera de gran relación de expansión $\varepsilon=24$ opera a nivel del mar ($p_a=101325$ Pa) con $p_c=4{,}7$ MPa y $\gamma=1{,}3$. Determine el Mach y la presión de salida isentrópicos, evalúe $p_e/p_a$ frente al criterio empírico orientativo de Summerfield ($p_{\mathrm{sep}}\approx 0{,}4\,p_a$) y estime el Mach y la relación de áreas local donde se iniciaría la separación.
+Una tobera de gran relación de expansión $\varepsilon=24$ opera a nivel del mar ($p_a=101325$ Pa) con $p_c=4{,}7$ MPa y $\gamma=1{,}3$. \studiumtask Determine el Mach y la presión de salida isentrópicos, evalúe $p_e/p_a$ frente al criterio empírico orientativo de Summerfield ($p_{\mathrm{sep}}\approx 0{,}4\,p_a$) y estime el Mach y la relación de áreas local donde se iniciaría la separación.
 
 \section{S4.2. Geometría de grano cilíndrico perforado y fracción volumétrica · 2 puntos}
 Un grano sólido cilíndrico de longitud $L=1{,}4$ m, radio exterior $R=0{,}24$ m y canal circular interno $r_0=0{,}08$ m tiene ambos extremos inhibidos y la superficie exterior pegada a la carcasa. Con $\rho_p=1750$ kg/m$^3$ y velocidad media de regresión $\overline{r}_b=8{,}5$ mm/s, calcule el espesor de quemado (\emph{web}), las áreas inicial y final, la relación de progresividad, la fracción de carga volumétrica, la masa de propulsante y el tiempo estimado de combustión.
 
 \section{S4.3. Dimensionamiento de placa inyectora de propulsante líquido · 2 puntos}
-Una cámara de propulsante líquido opera a $p_c=5{,}5$ MPa con caída de presión en inyectores fijada en el 18\,\% de $p_c$ para desacoplar oscilaciones acústicas. Se inyectan $\dot m_o=20$ kg/s de oxidante ($\rho_o=1140$ kg/m$^3$) y $\dot m_f=8$ kg/s de combustible ($\rho_f=810$ kg/m$^3$) a través de orificios con $C_d=0{,}72$. Calcule $\Delta p_{\mathrm{iny}}$, las áreas totales de inyección $A_o$ y $A_f$, el número aproximado de orificios si $d_o=2{,}2$ mm y $d_f=1{,}8$ mm, y las velocidades medias de chorro.
+Una cámara de propulsante líquido opera a $p_c=5{,}5$ MPa con caída de presión en inyectores fijada en el 18\,\% de $p_c$ para desacoplar oscilaciones acústicas. Se inyectan $\dot m_o=20$ kg/s de oxidante ($\rho_o=1140$ kg/m$^3$) y $\dot m_f=8$ kg/s de combustible ($\rho_f=810$ kg/m$^3$) a través de orificios con $C_d=0{,}72$. \studiumtask Calcule $\Delta p_{\mathrm{iny}}$, las áreas totales de inyección $A_o$ y $A_f$, el número aproximado de orificios si $d_o=2{,}2$ mm y $d_f=1{,}8$ mm, y las velocidades medias de chorro.
 
 \section{S4.4. Propulsor electrotérmico (arcjet): calentamiento y expansión · 2 puntos}
-Un propulsor electrotérmico académico recibe $P_{el}=1500$ W con eficiencia de transferencia térmica $\eta_{th}=0{,}72$, calentando $\dot m=0{,}45$ g/s de gas ($c_p=3200$ J/(kg K)) desde $T_{\mathrm{in}}=300$ K. El gas se expande en vacío con rendimiento de conversión entálpica en tobera $\eta_n=0{,}82$. Determine la temperatura total alcanzada $T_0$, la velocidad de escape $v_e$, el empuje, el impulso específico y el rendimiento global $\eta_o$.
+Un propulsor electrotérmico académico recibe $P_{el}=1500$ W con eficiencia de transferencia térmica $\eta_{th}=0{,}72$, calentando $\dot m=0{,}45$ g/s de gas ($c_p=3200$ J/(kg K)) desde $T_{\mathrm{in}}=300$ K. El gas se expande en vacío con rendimiento de conversión entálpica en tobera $\eta_n=0{,}82$. \studiumtask Determine la temperatura total alcanzada $T_0$, la velocidad de escape $v_e$, el empuje, el impulso específico y el rendimiento global $\eta_o$.
 
 \section{S4.5. Optimización de lanzador de dos etapas iguales frente a etapa única · 2 puntos}
-Un lanzador debe entregar una carga útil $m_L=500$ kg con un presupuesto total $\Delta V=9200$ m/s usando dos etapas en serie con idéntica velocidad efectiva $c=3200$ m/s e idéntico coeficiente estructural $\varepsilon_s=m_s/(m_s+m_p)=0{,}11$. Calcule la relación de masas óptima por etapa $R$, la fracción de carga útil global $m_L/m_0$, la masa inicial total $m_0$, y demuestre si una única etapa (SSTO) sería físicamente viable con esos parámetros.
+Un lanzador debe entregar una carga útil $m_L=500$ kg con un presupuesto total $\Delta V=9200$ m/s usando dos etapas en serie con idéntica velocidad efectiva $c=3200$ m/s e idéntico coeficiente estructural $\varepsilon_s=m_s/(m_s+m_p)=0{,}11$. \studiumtask Calcule la relación de masas óptima por etapa $R$, la fracción de carga útil global $m_L/m_0$, la masa inicial total $m_0$, y demuestre si una única etapa (SSTO) sería físicamente viable con esos parámetros.
 
 \section{Rúbrica orientativa} En cada problema: 0{,}4 puntos por frontera, hipótesis y selección de modelo; 0{,}6 por ecuaciones y despejes; 0{,}6 por sustituciones, unidades y resultados; 0{,}4 por comprobación e interpretación. Un error aritmético arrastrado no se penaliza de nuevo si los pasos posteriores son coherentes. Esta rúbrica es una propuesta de autoevaluación.
 \chapter{Simulacro 5}
@@ -93,7 +97,7 @@ Un lanzador debe entregar una carga útil $m_L=500$ kg con un presupuesto total 
 Un motor de gas con $\gamma=1{,}28$, $R=340$ J/(kg K), $T_c=3100$ K y $p_c=5{,}0$ MPa emplea una tobera de $A_t=0{,}0055$ m$^2$ y $\varepsilon=12$. Suponiendo flujo adherido en todo el ascenso, calcule $F$, $C_F$ e $I_{sp}$ a nivel del mar ($101{,}325$ kPa), en la tropopausa ($22{,}632$ kPa) y en vacío, así como la ganancia porcentual total.
 
 \section{S5.2. Dimensionamiento preliminar de carcasa cilíndrica a presión · 2 puntos}
-La carcasa cilíndrica de un motor sólido de diámetro medio $D=0{,}6$ m y longitud cilíndrica $L=2{,}4$ m soporta una presión máxima esperada $p_{\max}=8$ MPa. Se construye en acero de alta resistencia ($\sigma_y=1250$ MPa, $\rho_m=7850$ kg/m$^3$) con factor de seguridad $\mathrm{FS}=1{,}35$. Determine el espesor mínimo de pared cilíndrica, las tensiones circunferencial y longitudinal en operación, y la masa estructural estimada incluyendo dos fondos semiesféricos de espesor $t/2$.
+La carcasa cilíndrica de un motor sólido de diámetro medio $D=0{,}6$ m y longitud cilíndrica $L=2{,}4$ m soporta una presión máxima esperada $p_{\max}=8$ MPa. Se construye en acero de alta resistencia ($\sigma_y=1250$ MPa, $\rho_m=7850$ kg/m$^3$) con factor de seguridad $\mathrm{FS}=1{,}35$. \studiumtask Determine el espesor mínimo de pared cilíndrica, las tensiones circunferencial y longitudinal en operación, y la masa estructural estimada incluyendo dos fondos semiesféricos de espesor $t/2$.
 
 \section{S5.3. Presurización por gas inerte (helio): masa y volumen de botella · 2 puntos}
 Un sistema alimentado por presión expulsa un volumen total de propulsante $V_p=1{,}35$ m$^3$ manteniendo una presión en depósitos $p_t=2{,}6$ MPa. El gas presurizante es helio ($\gamma=1{,}667$, $R_g=2077{,}1$ J/(kg K)) almacenado inicialmente a $p_0=28{,}0$ MPa y $T_0=295$ K. Bajo expansión adiabática sin transferencia de calor a las paredes, calcule la masa de helio necesaria $m_g$, el volumen de la botella $V_0$ y compárelo con el límite isotérmico.
@@ -108,19 +112,19 @@ Un lanzador despega hacia el este desde latitud $\varphi=28{,}5^\circ$ hacia una
 \chapter{Simulacro 6}
 \textbf{Tiempo orientativo: 150 minutos. Puntuación orientativa: 10 puntos.} Utilice $g_0=9{,}80665\,\mathrm{m\,s^{-2}}$, unidades SI y la hoja de fórmulas del manual. Identifique los supuestos, muestre despejes y compruebe al menos un balance por problema. Si detecta una limitación, explique su alcance sin inventar datos.
 \section{S6.1. \texorpdfstring{Desacoplamiento entre cámara ($c^*$) y tobera ($C_F$)}{Desacoplamiento entre cámara (c^*) y tobera (C_F)} · 2 puntos}
-En un ensayo estacionario en banco se miden presión de cámara $p_c=4{,}5$ MPa, área de garganta $A_t=0{,}003$ m$^2$, caudal másico $\dot m=8{,}8$ kg/s y empuje $F=25700$ N. Calcule la velocidad característica $c^*$, el coeficiente de empuje $C_F$, la velocidad efectiva $c$ y el impulso específico $I_{sp}$, comprobando la identidad fundamental $c=C_Fc^*$.
+En un ensayo estacionario en banco se miden presión de cámara $p_c=4{,}5$ MPa, área de garganta $A_t=0{,}003$ m$^2$, caudal másico $\dot m=8{,}8$ kg/s y empuje $F=25700$ N. \studiumtask Calcule la velocidad característica $c^*$, el coeficiente de empuje $C_F$, la velocidad efectiva $c$ y el impulso específico $I_{sp}$, comprobando la identidad fundamental $c=C_Fc^*$.
 
 \section{S6.2. Erosión de garganta y caída de presión en grano neutro · 2 puntos}
-Un motor sólido de combustión neutra ($A_b$ constante) parte con garganta de grafito de diámetro $D_{t,0}=70$ mm y presión $p_{c,0}=5{,}5$ MPa ($n=0{,}40$). Durante $t_b=45$ s la garganta se erosiona radialmente a ritmo medio $0{,}18$ mm/s. Calcule el diámetro final $D_{t,\mathrm{f}}$, la relación de áreas de garganta $\tau=A_{t,\mathrm{f}}/A_{t,0}$, la presión final $p_{c,\mathrm{f}}$ y la relación de empuje final respecto al inicial (con $C_F$ constante).
+Un motor sólido de combustión neutra ($A_b$ constante) parte con garganta de grafito de diámetro $D_{t,0}=70$ mm y presión $p_{c,0}=5{,}5$ MPa ($n=0{,}40$). Durante $t_b=45$ s la garganta se erosiona radialmente a ritmo medio $0{,}18$ mm/s. \studiumtask Calcule el diámetro final $D_{t,\mathrm{f}}$, la relación de áreas de garganta $\tau=A_{t,\mathrm{f}}/A_{t,0}$, la presión final $p_{c,\mathrm{f}}$ y la relación de empuje final respecto al inicial (con $C_F$ constante).
 
 \section{S6.3. \texorpdfstring{Ciclo de generador de gas: penalización de $I_{sp}$ efectivo}{Ciclo de generador de gas: penalización de I_sp efectivo} · 2 puntos}
-Un motor de propulsante líquido de ciclo abierto (generador de gas) quema $\dot m_{\mathrm{cam}}=140$ kg/s en la cámara principal con $I_{sp,\mathrm{cam}}=315$ s, mientras que $\dot m_{\mathrm{gg}}=5{,}2$ kg/s alimentan la turbina de la turbobomba y se descargan por un escape auxiliar con $I_{sp,\mathrm{gg}}=115$ s. Calcule el caudal total, el empuje total, el impulso específico efectivo del conjunto y la penalización porcentual respecto a un ciclo cerrado ideal.
+Un motor de propulsante líquido de ciclo abierto (generador de gas) quema $\dot m_{\mathrm{cam}}=140$ kg/s en la cámara principal con $I_{sp,\mathrm{cam}}=315$ s, mientras que $\dot m_{\mathrm{gg}}=5{,}2$ kg/s alimentan la turbina de la turbobomba y se descargan por un escape auxiliar con $I_{sp,\mathrm{gg}}=115$ s. \studiumtask Calcule el caudal total, el empuje total, el impulso específico efectivo del conjunto y la penalización porcentual respecto a un ciclo cerrado ideal.
 
 \section{S6.4. Transferencia en espiral de bajo empuje (Edelbaum LEO--GEO) · 2 puntos}
 Un satélite de masa inicial $m_0=2000$ kg emplea propulsión eléctrica con $I_{sp}=2800$ s y empuje continuo tangencial $F=0{,}32$ N para ascender en espiral coplanar desde una órbita circular de radio $r_1=6771$ km hasta órbita geoestacionaria ($r_2=42164{,}14$ km). Utilizando el resultado de Edelbaum para espirales cuasicirculares coplanares ($\Delta V=v_1-v_2$), calcule $\Delta V$, la masa de propulsante consumida y la duración de la transferencia en días.
 
 \section{S6.5. Maniobra orbital de Hohmann con etapa química (dos encendidos) · 2 puntos}
-Una etapa superior de propulsante líquido ($I_{sp}=360$ s) transfiere una masa final en órbita destino $m_f=1600$ kg desde una órbita circular de radio $r_1=6671$ km hasta $r_2=26560$ km mediante dos encendidos impulsivos de Hohmann. Calcule $\Delta V_1$, $\Delta V_2$, el propulsante consumido en el segundo encendido (circularización), el propulsante del primer encendido (inyección) y la masa inicial en LEO.
+Una etapa superior de propulsante líquido ($I_{sp}=360$ s) transfiere una masa final en órbita destino $m_f=1600$ kg desde una órbita circular de radio $r_1=6671$ km hasta $r_2=26560$ km mediante dos encendidos impulsivos de Hohmann. \studiumtask Calcule $\Delta V_1$, $\Delta V_2$, el propulsante consumido en el segundo encendido (circularización), el propulsante del primer encendido (inyección) y la masa inicial en LEO.
 
 \section{Rúbrica orientativa} En cada problema: 0{,}4 puntos por frontera, hipótesis y selección de modelo; 0{,}6 por ecuaciones y despejes; 0{,}6 por sustituciones, unidades y resultados; 0{,}4 por comprobación e interpretación. Un error aritmético arrastrado no se penaliza de nuevo si los pasos posteriores son coherentes. Esta rúbrica es una propuesta de autoevaluación.
 \part{Soluciones completas}
@@ -160,7 +164,7 @@ Una etapa superior de propulsante líquido ($I_{sp}=360$ s) transfiere una masa 
 \end{studiumworked}
 \section{S1.2. Superficie y garganta variables: modelo normalizado}
 \begin{studiumworked}{S1.2. Superficie y garganta variables: modelo normalizado · De examen}
-\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0{,}394$. Entre dos estados el área activa se multiplica por $1{,}49$ y la garganta por 1.02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
+\textbf{Enunciado.} En un modelo académico de regresión se conserva densidad, temperatura y $c^*$. La ley es $r_b/r_{ref}=(p_c/p_{ref})^n$, con $n=0{,}394$. Entre dos estados el área activa se multiplica por $1{,}49$ y la garganta por 1,02. Calcule razones de presión, regresión y caudal. Determine la razón de empuje si $C_F$ se mantiene.
 
 \textbf{Datos.} Exponente local: $0{,}394$; Razón de área activa: $1{,}49$; Razón de garganta: $1{,}02$.
 
@@ -491,7 +495,7 @@ Una etapa superior de propulsante líquido ($I_{sp}=360$ s) transfiere una masa 
 \end{studiumworked}
 \section{S3.3. Demanda de bomba y cierre de eje}
 \begin{studiumworked}{S3.3. Demanda de bomba y cierre de eje · De examen}
-\textbf{Enunciado.} Una bomba académica eleva presión en $2{,}16\,\mathrm{MPa}$ para caudal $6{,}8\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0.72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0,80 y transmisión 0.95. Halle potencia demandada y caudal de turbina para equilibrio de eje.
+\textbf{Enunciado.} Una bomba académica eleva presión en $2{,}16\,\mathrm{MPa}$ para un caudal de $6{,}8\,\mathrm{kg/s}$ de un líquido de densidad 1000 kg/m$^3$, con rendimiento 0,72. Una turbina dispone de salto isentrópico 220 kJ/kg, rendimiento 0,80 y transmisión 0.95. Halle potencia demandada y caudal de turbina para equilibrio de eje.
 
 \textbf{Datos.} Caudal líquido: $6{,}8\,\mathrm{kg/s}$; Salto presión: $2{,}160000\times10^{6}\,\mathrm{Pa}$; Densidad: $1000\,\mathrm{kg/m^3}$; Rendimiento bomba: $0{,}72$.
 

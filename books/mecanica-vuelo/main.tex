@@ -16,34 +16,80 @@ Manual original de estudio alineado con la guía docente pública de Mecánica d
 \mainmatter
 \part{Fundamentos y ecuaciones del movimiento}
 \input{content/c01}
+\studiumdecision{Qué modelo necesita la pregunta}{Si se pide el recorrido del centro de masas, empieza por las fuerzas externas. Si se pide cómo mantener una actitud o ajustar el mando, también hacen falta los momentos. Esta elección determina qué datos geométricos y qué incógnitas entran en el cálculo.}
+
 \input{content/c02}
+\studiumdecision{Cómo comprobar una rotación}{Una rotación cambia las componentes pero conserva el módulo del vector. Compara la suma de cuadrados antes y después. Para detectar una matriz transpuesta por error, transforma además un vector alineado con un eje en una actitud sencilla de giro conocido.}
+
 \input{content/c03}
+\studiumdecision{Dónde entra el viento}{Suma vectorialmente la velocidad del avión respecto al aire y la del aire respecto al suelo. Con viento cruzado, el módulo de la suma depende del ángulo. En ejes NED, ascender implica componente terrestre vertical negativa. El eje vertical del avión puede estar inclinado respecto de ella.}
+
 \input{content/c04}
+\studiumdecision{Cómo reconstruir la resistencia}{Con $q=\rho V^2/2$ y polar parabólica, $D=qSC_{D0}+kL^2/(qS)$. A sustentación y densidad fijas, el primer término crece como $V^2$ y el segundo decrece como $1/V^2$. Esta oposición explica la existencia de un mínimo.}
+
 \input{content/c05}
+\studiumdecision{Por qué aparece un producto vectorial}{Un vector constante en los ejes del avión puede cambiar de dirección para un observador inercial. Al derivarlo, suma a la derivada relativa el término $\boldsymbol{\omega}\times\mathbf v$. Para un giro perpendicular a la velocidad, el término cambia la dirección sin cambiar la rapidez.}
+
 \input{content/c06}
+\studiumdecision{Qué falta después de equilibrar las fuerzas}{En vuelo rectilíneo estacionario comprueba también el momento de cabeceo respecto al centro de gravedad. Si subsiste un momento, la actitud empezará a cambiar. Resuelve sustentación y momento de forma conjunta cuando tanto el ángulo de ataque como el mando afectan a ambos.}
+
 \part{Actuaciones de planeadores}
 \input{content/c07}
+\studiumdecision{Del triángulo de fuerzas al planeo}{En planeo estacionario sin viento, usa el valor positivo del ángulo de descenso. Al dividir $D=W\sin|\gamma|$ entre $L=W\cos|\gamma|$ se obtiene $\tan|\gamma|=D/L$. Por cada unidad de altura perdida se recorren horizontalmente $L/D$ unidades.}
+
 \input{content/c08}
+\studiumdecision{Qué cambia al pedir tiempo en vez de distancia}{En aire inmóvil el mejor alcance requiere maximizar $L/D$. Para permanecer más tiempo importa minimizar la velocidad de descenso, $VD/W$ en planeo estacionario. El factor adicional $V$ explica por qué las dos velocidades óptimas suelen diferir.}
+
 \input{content/c09}
+\studiumdecision{Cómo integrar un descenso por capas}{En cada capa aproxima el tiempo por la pérdida de altura dividida por la rapidez vertical media. Multiplica ese tiempo por la componente horizontal terrestre para obtener el avance. Suma tramos y repite con capas más finas para estimar la sensibilidad.}
+
 \part{Aerorreactores}
 \input{content/c10}
+\studiumdecision{Cómo convertir el consumo específico}{Con consumo másico por unidad de empuje, $\dot m_f=c_TT$. Si el dato viene en gramos por kilonewton y segundo, cada unidad equivale a $10^{-6}$ kg por newton y segundo. El consumo ponderal exige además multiplicar por la aceleración de la gravedad.}
+
 \input{content/c11}
+\studiumdecision{Cómo interpretar dos cortes de empuje}{Los cruces de empuje disponible y resistencia son candidatos de vuelo nivelado. Entre ellos comprueba el signo del exceso de empuje. Después contrasta el límite de baja velocidad con $C_{L,\max}$ para eliminar soluciones que exijan más sustentación de la disponible.}
+
 \input{content/c12}
+\studiumdecision{Por qué aparece un logaritmo}{Cuando la ecuación de alcance contiene $-dW/W$ y el resto de factores es constante, integrar entre pesos inicial y final produce $\ln(W_i/W_f)$. El cociente es adimensional y mayor que uno al consumir combustible. Si los pesos coinciden, ese tramo aporta alcance nulo.}
+
 \input{content/c13}
+\studiumdecision{Ángulo y velocidad de ascenso}{En ascenso rectilíneo a rapidez constante y con empuje tangente, $\sin\gamma=(T-D)/W$. Multiplica por $V$ para obtener la velocidad vertical. El mejor ángulo depende del exceso de empuje y la máxima subida por segundo, del exceso de potencia.}
+
 \input{content/c14}
+\studiumdecision{Cuánto aumenta la velocidad de pérdida}{En viraje coordinado horizontal, $L\cos\phi=W$. De aquí $n=1/\cos\phi$. Para igual configuración, peso y densidad, la velocidad de pérdida aumenta como $\sqrt n$. Con $60^\circ$ de alabeo se duplica la carga y la velocidad se multiplica por $\sqrt 2$.}
+
 \part{Aeronaves de hélice}
 \input{content/c15}
+\studiumdecision{Qué potencia llega al avión}{Para $V>0$, relaciona potencia al eje y potencia útil mediante $TV=\eta_p P_{\mathrm{eje}}$. Si empleas una curva de potencia útil, la eficiencia ya está incluida. En estático la división por $V$ deja de ser válida.}
+
 \input{content/c16}
+\studiumdecision{Cómo elegir el óptimo de una hélice}{Con consumo específico por potencia y rendimiento de hélice constantes, el gasto en vuelo nivelado es proporcional a $DV$. Para maximizar tiempo interesa minimizar $DV$. Para maximizar distancia sin viento divide el gasto entre $V$ y minimiza $D$.}
+
 \part{Operaciones}
 \input{content/c17}
+\studiumdecision{Cómo integrar la carrera de despegue}{Con aceleración longitudinal positiva dependiente de la velocidad terrestre, usa $a=V\,dV/ds$. Así, $ds=V\,dV/a(V)$. Si la aceleración es constante y se parte del reposo, recuperas $s=V_f^2/(2a)$. En las fuerzas aerodinámicas emplea velocidad respecto al aire.}
+
 \input{content/c18}
+\studiumdecision{Dónde comienza la frenada}{Marca por separado cruce del umbral, contacto e inicio efectivo de la deceleración. En el tramo de frenada con deceleración constante, la distancia crece con el cuadrado de la velocidad terrestre inicial. Suma aparte la distancia recorrida durante cualquier demora indicada.}
+
 \part{Estabilidad}
 \input{content/c19}
+\studiumdecision{Equilibrio y tendencia restauradora}{Lee primero el punto donde el momento de cabeceo se anula. Después aumenta ligeramente el ángulo de ataque a mando fijo. Con momento positivo de encabritado, una pendiente negativa produce un momento restaurador. La posición del cero y la pendiente responden a preguntas distintas.}
+
 \input{content/c20}
+\studiumdecision{Qué derivada corresponde a cada eje}{Dibuja el resbalamiento positivo según el convenio adoptado. Identifica el momento de alabeo y el de guiñada que induce y proyecta cada uno sobre su eje. Si se invierte el signo definido para el resbalamiento, cambian los signos de ambas derivadas respecto a él.}
+
 \input{content/c21}
+\studiumdecision{Cómo leer un par complejo}{En una respuesta libre lineal asociada a $\lambda=\sigma\pm i\omega$, la envolvente varía como $e^{\sigma t}$ y el período es $2\pi/|\omega|$. Con $\sigma<0$ la amplitud decae. Si $\omega=0$, deja de tener sentido asignar un período oscilatorio.}
+
 \part{Simulación y experimentación}
 \input{content/c22}
+\studiumdecision{Cómo aislar el efecto de un mando}{Ejecuta primero el estado de referencia sin perturbación y registra cualquier deriva. Repite con las mismas condiciones iniciales y una sola entrada modificada. Superpón las dos historias con unidades y marcas de tiempo comunes para separar deriva y respuesta.}
+
 \input{content/c23}
+\studiumdecision{Qué error estás midiendo}{Repite el cálculo con la mitad de paso y compara la misma magnitud en los mismos instantes. Si la diferencia numérica cae mientras persiste la discrepancia con el modelo analítico, revisa las hipótesis compartidas, los ejes y los parámetros de entrada.}
+
 
 \input{content/aplicaciones-main.tex}
 \input{content/appendices}

@@ -44,7 +44,7 @@
 \newcounter{studiumfigure}
 \makeatletter\@addtoreset{studiumfigure}{chapter}\makeatother
 \renewcommand{\thestudiumfigure}{\thechapter.\arabic{studiumfigure}}
-\newcommand{\studiumcaption}[2]{\refstepcounter{studiumfigure}\label{#1}\addcontentsline{lof}{figure}{\protect\numberline{\thestudiumfigure}#2}{\small\textcolor{studiumInk}{\textbf{Figura~\thestudiumfigure.}} #2\par}}
+\newcommand{\studiumcaption}[2]{\refstepcounter{studiumfigure}\label{#1}\addcontentsline{lof}{figure}{\protect\numberline{\thestudiumfigure}#2}{\small\raggedright\textcolor{studiumBlue}{\textbf{Figura~\thestudiumfigure.}} #2\par}}
 \newcommand{\Raire}{287{,}05287}
 \newcommand{\gzero}{9{,}80665}
 \definecolor{studiumGuideBack}{RGB}{242,248,251}
@@ -70,7 +70,7 @@ studiumcheck/.style={studiumfamily={studiumCheckBack}{studiumCheckFrame}}}
 \item Reproduce un desarrollo o un ejemplo sin consultar su solución y comprueba unidades, signos y condiciones de validez.
 \item Resuelve las preguntas o ejercicios disponibles y distingue el resultado calculado de su interpretación física.
 \end{enumerate}\end{tcolorbox}}
-\newcommand{\figura}[2]{\begin{figure}[tbp]\centering\includegraphics[width=.83\linewidth]{#1.pdf}\caption{#2}\label{fig:#1}\end{figure}\noindent La figura~\ref{fig:#1} ofrece una representación del modelo discutido.}
+\newcommand{\figura}[2]{\begin{figure}[htbp]\centering\includegraphics[width=.97\linewidth,height=.60\textheight,keepaspectratio]{#1.pdf}\caption{#2}\label{fig:#1}\end{figure}}
 \newsavebox{\studiumMathBox}
 \newcommand{\fitmath}[1]{\sbox{\studiumMathBox}{$\displaystyle #1$}\ifdim\wd\studiumMathBox>\linewidth\resizebox{\linewidth}{!}{\usebox{\studiumMathBox}}\else\usebox{\studiumMathBox}\fi}
 \lstdefinestyle{studium}{basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,showstringspaces=false,breaklines=true,breakatwhitespace=false,frame=leftline,framerule=1.15pt,rulecolor=\color{studiumCodeRule},backgroundcolor=\color{studiumCodeBack},xleftmargin=1.15em,framexleftmargin=.75em,aboveskip=.9em,belowskip=.7em,tabsize=4,keywordstyle=\ttfamily\bfseries,commentstyle=\ttfamily\itshape,stringstyle=\ttfamily}
@@ -95,3 +95,11 @@ studiumcheck/.style={studiumfamily={studiumCheckBack}{studiumCheckFrame}}}
 
 \noindent\textbf{Imagen de portada.} \studiumphotocredit
 }
+
+% Lectura de figuras, transferencia del modelo y separación del encargo.
+\captionsetup{font=small,labelfont={bf,color=studiumBlue},justification=raggedright,singlelinecheck=false,skip=6pt}
+\newcommand{\studiumdecision}[2]{%
+\par\begin{tcolorbox}[studiumtip,title={#1}]#2\end{tcolorbox}}
+\newcommand{\studiumtask}{\par\nobreak\smallskip\noindent
+  {\color{studiumBlue}\sffamily\bfseries Tarea.}\enspace\ignorespaces}
+\newcommand{\studiumlabel}[1]{{\sffamily\bfseries\color{studiumBlue}#1}}

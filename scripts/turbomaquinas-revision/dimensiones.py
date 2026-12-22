@@ -45,4 +45,3 @@ for row in rows:
   stats.append(dict(caso=i,origen='revision',variable=l,dim=list(map(str,v))))
 Path('dimensiones.json').write_text(json.dumps(stats,indent=2))
 print('Dimensiones compatibles',len(stats))
-

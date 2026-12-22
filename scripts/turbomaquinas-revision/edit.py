@@ -8,6 +8,9 @@ for c in cases:
  if c.id=='F04':
   c.steps[-1]=(c.steps[-1][0],c.steps[-1][1]+extra.diagrams([dict(x=.56*92/.68,y=y,U=92/.68) for y in [0,92]]))
 chapter=dict(zip([c.id for c in cases],[1,3,3,2,5,5,4,6,5,8,9,10,9,12,18,11,11,13,14,11,15,16,17,7,9,11]))
+def normalizar(s):
+ return '\n'.join(line.rstrip(' \t') for line in s.split('\n')).rstrip(' \t\r\n')+'\n'
+
 def clean(s):
  s=s.replace(chr(7)+'lpha',r'\alpha').replace(chr(9)+'heta',r'\theta')
  s=s.replace('etapas reales:', 'etapas reales.').replace('M1):','capítulo 1).').replace('q_s=','q_s=')
@@ -104,7 +107,7 @@ def theory(ch):
  return s
 def manual():
  s=expand(m)
- s=s.replace(r'\chapter{Soluciones de los ejercicios}',Path('mapa.tex').read_text()+'\n'+r'\chapter{Soluciones de los ejercicios}')
+ s=s.replace(r'\chapter{Soluciones de los ejercicios}',Path('mapa.tex').read_text()+'\n\n'+r'\chapter{Soluciones de los ejercicios}')
  s=re.sub(r'ficha (\d\d\.\d\d)\.',lambda mt:'ficha '+mt[1]+r' (pág.~\pageref{metodo:'+mt[1]+'}).',s)
  s=s.replace('Las soluciones se encuentran en el cuaderno separado para permitir un intento sin respuestas.', 'Las soluciones se encuentran en el apéndice y en el cuaderno de problemas.')
  s=s.replace('resolver ambos simulacros sin consultar respuestas.', 'resolver A y B y después practicar con C a L en el volumen de simulacros.')
@@ -141,6 +144,6 @@ if __name__=='__main__':
   results[i]['banco_v5']=final
  Path('contraste.json').write_text(json.dumps(results,indent=2))
  Path('controles-ampliacion.json').write_text(json.dumps(extra.checks,ensure_ascii=False,indent=2))
- (P/'problemas-resueltos.tex').write_text(workbook())
- (P/'turbomaquinas-ule-2026.tex').write_text(manual())
+ (P/'problemas-resueltos.tex').write_text(normalizar(workbook()))
+ (P/'turbomaquinas-ule-2026.tex').write_text(normalizar(manual()))
  print('Comprobados',len(results),'problemas y',len(extra.checks),'controles adicionales')

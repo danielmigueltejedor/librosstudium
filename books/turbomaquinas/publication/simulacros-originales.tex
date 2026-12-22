@@ -426,19 +426,19 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \noindent\textbf{Hipótesis}\enspace Gas perfecto, radio medio y Cx constantes, escalón adiabático.
 
 \noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textit{Calcule el trabajo real.} 
+\item \textit{Calcule el trabajo real.}
 \[\fitmath{w_c=U\cdot \left(C_{\theta s}-C_{\theta e}\right)\quad\Longrightarrow\quad 291\cdot \left(147-38\right)\simeq 31719\,\mathrm{J/kg}\;(31{,}719\,\mathrm{kJ/kg})}\]
-\item \textit{Aplique el primer principio.} 
+\item \textit{Aplique el primer principio.}
 \[\fitmath{T_{0s}=T_{0e}+\frac{w_c}{c_p}\quad\Longrightarrow\quad 302+\frac{31719}{1004{,}5}\simeq 333{,}5769039\,\mathrm{K}}\]
-\item \textit{Use el rendimiento del conjunto.} 
+\item \textit{Use el rendimiento del conjunto.}
 \[\fitmath{p_{0s}=p_{0e}\cdot {\left(1+\frac{\eta\cdot w_c}{c_p\cdot T_{0e}}\right)}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad 118000\cdot {\left(1+\frac{0{,}87\cdot 31719}{1004{,}5\cdot 302}\right)}^{\frac{1{,}4}{1{,}4-1}}\simeq 160037{,}614\,\mathrm{Pa}}\]
-\item \textit{Reste la energía cinética inicial.} 
+\item \textit{Reste la energía cinética inicial.}
 \[\fitmath{T_e=T_{0e}-\frac{{C_x}^{2}+{C_{\theta e}}^{2}}{2\cdot c_p}\quad\Longrightarrow\quad 302-\frac{{156}^{2}+{38}^{2}}{2\cdot 1004{,}5}\simeq 289{,}1677451\,\mathrm{K}}\]
-\item \textit{Recupere la presión estática.} 
+\item \textit{Recupere la presión estática.}
 \[\fitmath{p_e=p_{0e}\cdot {\frac{T_e}{T_{0e}}}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad 118000\cdot {\frac{289{,}1677451}{302}}^{\frac{1{,}4}{1{,}4-1}}\simeq 101363{,}6351\,\mathrm{Pa}}\]
-\item \textit{Calcule la densidad local.} 
+\item \textit{Calcule la densidad local.}
 \[\fitmath{\rho_e=\frac{p_e}{R_g\cdot T_e}\quad\Longrightarrow\quad \frac{101363{,}6351}{287\cdot 289{,}1677451}\simeq 1{,}221378952\,\mathrm{kg/m^3}}\]
-\item \textit{Despeje la sección corrigiendo el bloqueo.} 
+\item \textit{Despeje la sección corrigiendo el bloqueo.}
 \[\fitmath{A_{geom}=\frac{\dot m}{\rho_e\cdot C_x\cdot B}\quad\Longrightarrow\quad \frac{21}{1{,}221378952\cdot 156\cdot 0{,}96}\simeq 0{,}1148082328\,\mathrm{m^2}}\]
 \end{enumerate}
 
@@ -459,15 +459,15 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \noindent\textbf{Hipótesis}\enspace Repetitivo, mismo radio y Cx constantes, sin refrigeración.
 
 \noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textit{Combine Euler y reacción.} 
+\item \textit{Combine Euler y reacción.}
 \[\fitmath{\psi=2\cdot \left(1-\mathcal R\right)\quad\Longrightarrow\quad 2\cdot \left(1-0{,}48\right)\simeq 1{,}04}\]
-\item \textit{Desnormalice el trabajo.} 
+\item \textit{Desnormalice el trabajo.}
 \[\fitmath{w_t=\psi\cdot {U}^{2}\quad\Longrightarrow\quad 1{,}04\cdot {314}^{2}\simeq 102539{,}84\,\mathrm{J/kg}\;(102{,}54\,\mathrm{kJ/kg})}\]
-\item \textit{Reste la caída real.} 
+\item \textit{Reste la caída real.}
 \[\fitmath{T_{0s}=T_{0e}-\frac{w_t}{c_p}\quad\Longrightarrow\quad 1490-\frac{102539{,}84}{1156{,}69697}\simeq 1401{,}351164\,\mathrm{K}}\]
-\item \textit{Calcule la temperatura ideal inferior.} 
+\item \textit{Calcule la temperatura ideal inferior.}
 \[\fitmath{T_{0s}^{is}=T_{0e}-\frac{w_t}{\eta\cdot c_p}\quad\Longrightarrow\quad 1490-\frac{102539{,}84}{0{,}895\cdot 1156{,}69697}\simeq 1390{,}951021\,\mathrm{K}}\]
-\item \textit{Recupere la presión de salida.} 
+\item \textit{Recupere la presión de salida.}
 \[\fitmath{p_{0s}=p_{0e}\cdot {\frac{T_{0s}^{is}}{T_{0e}}}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad 940000\cdot {\frac{1390{,}951021}{1490}}^{\frac{1{,}33}{1{,}33-1}}\simeq 712401{,}5323\,\mathrm{Pa}}\]
 \end{enumerate}
 
@@ -488,11 +488,11 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \noindent\textbf{Hipótesis}\enspace Reacción reducida de escalón repetitivo; pala mecánica uniforme.
 
 \noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textit{Evalúe el salto de momento angular.} 
+\item \textit{Evalúe el salto de momento angular.}
 \[\fitmath{w_c=\Omega\cdot \left(K_s-K_e\right)\quad\Longrightarrow\quad 1090\cdot \left(44-14\right)\simeq 32700\,\mathrm{J/kg}\;(32{,}7\,\mathrm{kJ/kg})}\]
-\item \textit{Calcule el reparto en raíz.} 
+\item \textit{Calcule el reparto en raíz.}
 \[\fitmath{\mathcal R_h=1-\frac{K_e+K_s}{2\cdot \Omega\cdot {r_h}^{2}}\quad\Longrightarrow\quad 1-\frac{14+44}{2\cdot 1090\cdot {0{,}218}^{2}}\simeq 0{,}440166977}\]
-\item \textit{Integre la tracción hasta punta.} 
+\item \textit{Integre la tracción hasta punta.}
 \[\fitmath{\sigma_h=\frac{\rho\cdot {\Omega}^{2}\cdot \left({r_t}^{2}-{r_h}^{2}\right)}{2}\quad\Longrightarrow\quad \frac{8050\cdot {1090}^{2}\cdot \left({0{,}302}^{2}-{0{,}218}^{2}\right)}{2}\simeq 208882237{,}2\,\mathrm{Pa}\;(208{,}882\,\mathrm{MPa})}\]
 \end{enumerate}
 
@@ -514,13 +514,13 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \noindent\textbf{Hipótesis}\enspace Gas perfecto, salida radial ideal antes de slip; sin prerrotación.
 
 \noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textit{Convierta el régimen en velocidad exterior.} 
+\item \textit{Convierta el régimen en velocidad exterior.}
 \[\fitmath{U=\Omega\cdot r\quad\Longrightarrow\quad 2070\cdot 0{,}206\simeq 426{,}42\,\mathrm{m/s}}\]
-\item \textit{Use el remolino corregido.} 
+\item \textit{Use el remolino corregido.}
 \[\fitmath{w_c=\sigma_s\cdot {U}^{2}\quad\Longrightarrow\quad 0{,}875\cdot {426{,}42}^{2}\simeq 159104{,}7643\,\mathrm{J/kg}\;(159{,}105\,\mathrm{kJ/kg})}\]
-\item \textit{Halle la temperatura real.} 
+\item \textit{Halle la temperatura real.}
 \[\fitmath{T_{0s}=T_{0e}+\frac{w_c}{c_p}\quad\Longrightarrow\quad 296+\frac{159104{,}7643}{1004{,}5}\simeq 454{,}3920003\,\mathrm{K}}\]
-\item \textit{Invierta la relación isentrópica.} 
+\item \textit{Invierta la relación isentrópica.}
 \[\fitmath{\pi_c={\left(1+\frac{\eta\cdot w_c}{c_p\cdot T_{0e}}\right)}^{\frac{\gamma}{\gamma-1}}\quad\Longrightarrow\quad {\left(1+\frac{0{,}825\cdot 159104{,}7643}{1004{,}5\cdot 296}\right)}^{\frac{1{,}4}{1{,}4-1}}\simeq 3{,}595948824}\]
 \end{enumerate}
 
@@ -541,13 +541,13 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \noindent\textbf{Hipótesis}\enspace Indicador de difusión definido en referencia relativa.
 
 \noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textit{Reparta la circunferencia.} 
+\item \textit{Reparta la circunferencia.}
 \[\fitmath{s=\frac{2\cdot \pi\cdot r}{Z}\quad\Longrightarrow\quad \frac{2\cdot \pi\cdot 0{,}279}{43}\simeq 0{,}0407676442\,\mathrm{m}\;(40{,}7676\,\mathrm{mm})}\]
-\item \textit{Forme la solidez real.} 
+\item \textit{Forme la solidez real.}
 \[\fitmath{\sigma=\frac{c}{s}\quad\Longrightarrow\quad \frac{0{,}054}{0{,}0407676442}\simeq 1{,}324579849}\]
-\item \textit{Calcule la difusión por frenado.} 
+\item \textit{Calcule la difusión por frenado.}
 \[\fitmath{D_v=1-\frac{W_s}{W_e}\quad\Longrightarrow\quad 1-\frac{224}{296}\simeq 0{,}2432432432}\]
-\item \textit{Añada el giro por álabe.} 
+\item \textit{Añada el giro por álabe.}
 \[\fitmath{D=D_v+\frac{|\Delta W_\theta|}{2\cdot \sigma\cdot W_e}\quad\Longrightarrow\quad 0{,}2432432432+\frac{103}{2\cdot 1{,}324579849\cdot 296}\simeq 0{,}3745954502}\]
 \end{enumerate}
 
@@ -568,15 +568,15 @@ El compresor de F1 es accionado directamente por una turbina en eje único con r
 \noindent\textbf{Hipótesis}\enspace Red estacionaria unidimensional, propiedades constantes, sin radiación.
 
 \noindent\textbf{Desarrollo paso a paso}\enspace \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textit{Sume resistencias por área.} 
+\item \textit{Sume resistencias por área.}
 \[\fitmath{R_A=\frac{1}{h_g}+\frac{t}{k_m}+\frac{1}{h_c}\quad\Longrightarrow\quad \frac{1}{1540}+\frac{0{,}0012}{23}+\frac{1}{2320}\simeq 0{,}001132559045\,\mathrm{m^2\,K/W}}\]
-\item \textit{Calcule el flujo estacionario.} 
+\item \textit{Calcule el flujo estacionario.}
 \[\fitmath{q''=\frac{T_{aw}-T_c}{R_A}\quad\Longrightarrow\quad \frac{1580-720}{0{,}001132559045}\simeq 759342{,}3086\,\mathrm{W/m^2}}\]
-\item \textit{Reste la caída de la película exterior.} 
+\item \textit{Reste la caída de la película exterior.}
 \[\fitmath{T_{w,g}=T_{aw}-\frac{q''}{h_g}\quad\Longrightarrow\quad 1580-\frac{759342{,}3086}{1540}\simeq 1086{,}920579\,\mathrm{K}}\]
-\item \textit{Integre sobre la superficie.} 
+\item \textit{Integre sobre la superficie.}
 \[\fitmath{\dot Q=q''\cdot A\quad\Longrightarrow\quad 759342{,}3086\cdot 0{,}028\simeq 21261{,}58464\,\mathrm{W}\;(21{,}2616\,\mathrm{kW})}\]
-\item \textit{Despeje el caudal a calentamiento máximo.} 
+\item \textit{Despeje el caudal a calentamiento máximo.}
 \[\fitmath{\dot m_c=\frac{\dot Q}{c_p\cdot \Delta T_c}\quad\Longrightarrow\quad \frac{21261{,}58464}{1080\cdot 165}\simeq 0{,}1193130451\,\mathrm{kg/s}}\]
 \end{enumerate}
 

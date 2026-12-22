@@ -56,5 +56,4 @@ for k,t,a in exams:
   ans+='\n\\begin{studiumworked}{'+c.id+' · '+c.title+'}\n'+high(c,'ans')+txt('Puntuación por apartado.')+r' \quad '.join(l+') $'+num(int(x)*n/10)+'$ puntos' for l,x in marks)+'.\n\\end{studiumworked}\n'
 s=s.replace(r'\part{Soluciones completas',qs+'\n'+r'\part{Soluciones completas').replace(r'\end{document}',ans+'\n'+r'\end{document}')
 assert s.count(r'\begin{studiumworked}')==37 and s.count(r'\chapter{Simulacro ')==12
-(P/'simulacros-originales.tex').write_text(clean(s))
-
+(P/'simulacros-originales.tex').write_text(normalizar(clean(s)))

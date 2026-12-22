@@ -11,4 +11,3 @@ for row in bank:
  assert math.isclose(x,results[row['key']]['nuevo'],rel_tol=1e-8)
 Path('pasos-verificados.json').write_text(json.dumps(ok,indent=2))
 print(len(ok),'evaluaciones del banco reproducidas')
-

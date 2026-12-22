@@ -116,6 +116,36 @@ Controlar un motor supone coordinar caudales, presión, mezcla, orientación y c
 \input{../solutions/generated/M20-1.tex}
 \end{studiumworked}
 
+\section{De la cámara al impulso específico}
+\subsection*{Encontrar el estado de salida}
+En una tobera adiabática sin trabajo, la caída de entalpía acelera el gas. Con gas perfecto, propiedades constantes, energía cinética inicial incluida en $T_0$ y expansión isentrópica:
+\[
+ \frac{T_e}{T_0}=\left(\frac{p_e}{p_0}\right)^{(\gamma-1)/\gamma}
+ =\frac{1}{1+(\gamma-1)M_e^2/2},\qquad
+ V_e=\sqrt{2c_p(T_0-T_e)} .
+\]
+Use $c_p=\gamma R/(\gamma-1)$ del gas dado. En P59 se conoce presión y en P60 se conoce Mach. En el segundo caso calcule la temperatura antes de la presión y compruebe $V_e=M_e\sqrt{\gamma RT_e}$. Con área de salida conocida, $\dot m=p_e A_e V_e/(RT_e)$.
+\subsection*{Cuándo usar el área crítica}
+En la garganta sónica $M_*=1$. Sustituya $T_*/T_0=2/(\gamma+1)$ en la relación de presiones y en $\dot m=\rho_* A_*\sqrt{\gamma RT_*}$. Se obtiene
+\[
+ \dot m=A_*p_0\sqrt{\frac{\gamma}{RT_0}}
+ \left(\frac{2}{\gamma+1}\right)^{(\gamma+1)/[2(\gamma-1)]}.
+\]
+La rama supersónica ideal en una tobera convergente-divergente implica garganta bloqueada. En una instalación real la contrapresión y la geometría pueden introducir choques o separación. Una vez hallado el gasto, use continuidad para obtener $A_e$. El término de presión se evalúa en la salida.
+\[
+ F=\dot m V_e+(p_e-p_a)A_e,\qquad
+ I_{sp}=\frac{F}{g_0\dot m}.
+\]
+Con expansión adaptada $F=\dot mV_e$. En vacío, manteniendo el mismo estado de salida, se suman $p_eA_e$ newtons. El cociente entre ambos empujes es $1+1/(\gamma M_e^2)$. El cohete transporta su oxidante y no descuenta aire entrante.
+\section{Masa de etapas, depósitos y encendidos}
+La expulsión de una masa $-dm$ a velocidad efectiva $g_0 I_{sp}$ proporciona $m\,dv=-g_0I_{sp}\,dm$ sin fuerzas externas. Al integrar cada encendido queda $\Delta v=g_0I_{sp}\ln(m_i/m_f)$. Para dos etapas, forme la secuencia siguiente:
+\begin{enumerate}
+\item Incluya en $m_0$ toda la estructura, propelente y carga. Tras quemar el primer propelente queda $m_1=m_0-m_{p1}$.
+\item Al separar estructura queda $m_2=m_1-m_{s1}$. Un desprendimiento ideal sin velocidad relativa no aporta impulso.
+\item Tras la segunda combustión $m_3=m_2-m_{p2}$. Sume $g_0 I_1\ln(m_0/m_1)$ y $g_0 I_2\ln(m_2/m_3)$. En P61 compruebe el efecto de conservar la estructura inerte.
+\end{enumerate}
+\caja{P62 y P63}{Si se conoce impulso $Ft$, el propelente es $Ft/(g_0I_{sp})$. Con razón oxidante a combustible $r$, solo $1/(1+r)$ de esa masa corresponde al combustible. Divida por densidad y luego por área para obtener la longitud cilíndrica útil. En maniobras repetidas con igual impulso específico y sin separaciones, los cocientes de masa se multiplican. Resulta $m_f=m_i\exp[-\sum|\Delta v_j|/(g_0 I_{sp})]$. Cada corrección idéntica consume menos masa que la anterior.}
+
 \section{Ejercicios propuestos y autoevaluación}
 \begin{enumerate}
 \item Básico. Un motor produce $20\,\mathrm{kN}$ con $\dot m_p=8\,\mathrm{kg/s}$. Determine $c$ e $I_{sp}$.

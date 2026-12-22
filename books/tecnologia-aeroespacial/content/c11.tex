@@ -245,6 +245,44 @@ A peso y densidad dados, el máximo alcance específico de hélice se relaciona 
 \paragraph{12. Comprobación independiente.} Resolver la ecuación diferencial de peso da $W(t)=W_i\exp[-gc_mt/E]$; al sustituir el tiempo hallado se recupera $33000\,\mathrm N$. Una integración numérica del balance diferencial reproduce tiempo y alcance; sus resultados y residuo están en el informe científico.
 \paragraph{13. Limitaciones.} La eficiencia y consumo reales cambian, la subida de crucero no es estrictamente horizontal y otras fases consumen combustible. El balance energético completo de esa trayectoria queda fuera de esta estimación. Un cálculo de misión exige incluirlo junto a reservas y restricciones.
 
+\section{Del primer crucero al aterrizaje sin motor}
+\subsection*{1. Obtener la polar de dos puntos de vuelo}
+En cada crucero recto y horizontal, escriba $Q=qS$, $C_L=W/Q$ y $C_D=F/Q$. Aquí $Q$ tiene unidades de fuerza. Si se dan potencia útil y velocidad, $F=P_{\rm útil}/V$. Para un ajuste $C_D=C_{D0}+K C_L^2$:
+\[
+ K=\frac{C_{D2}-C_{D1}}{C_{L2}^2-C_{L1}^2},\qquad
+ C_{D0}=C_{D1}-K C_{L1}^2 .
+\]
+Los puntos deben tener distinto $C_L^2$. Dos velocidades distintas pueden producir el mismo $q$ si cambia la densidad. Una diferencia pequeña amplifica el error de medida. En P42 verifique la polar en los dos estados y compruebe que ambos parámetros sean positivos.
+\subsection*{2. Cambiar la incidencia y conservar el peso}
+Una variación angular modifica $C_L$ según $C_{L2}=C_{L1}+a_w\Delta\alpha$, en radianes. Para dos equilibrios al mismo peso y altitud se cumple
+\[
+ V_2=V_1\sqrt{C_{L1}/C_{L2}},\qquad
+ F_2=W(C_{D0}/C_{L2}+K C_{L2}).
+\]
+Si la sustentación por unidad de presión aumenta, la velocidad de equilibrio baja. Mantener también la velocidad produciría una aceleración normal. El empuje puede aumentar o disminuir según el lado de la curva de resistencia en que se parta.
+\subsection*{3. Fijar Mach y averiguar qué peso es admisible}
+Ahora se fija $Q=\gamma p M^2S/2$. Sustituya $C_L=W'/Q$ en la resistencia. Se obtiene una contribución que permanece incluso con sustentación nula y otra que crece con el cuadrado del peso:
+\[
+ F=C_{D0}Q+\frac{K W'^2}{Q},\qquad
+ W'=\sqrt{\frac{(F-C_{D0}Q)Q}{K}} .
+\]
+Para peso positivo exija $F>C_{D0}Q$. Si se pide descargar combustible, exija además $W'\le W$, masa extraída $(W-W')/g_0$ menor o igual que la disponible y $W'/Q\le C_{L\max}$ cuando se conozca ese dato. Un resultado negativo para la masa extraída indica que ese equilibrio exacto no se obtiene aligerando.
+\caja{¿Sobre qué empuje se aplica la pérdida?}{Suponga que dos equilibrios necesitan 60 y 45 kN. Al Mach impuesto la resistencia parásita vale 40 kN. Tras perder un 20\,\% del segundo empuje quedan 36 kN, insuficientes incluso sin carga. Si se aplica al primero quedan 48 kN y hay 8 kN para la inducida. Con $C_{D0}=0{,}02$ y $K=0{,}04$, $Q=2000$ kN y $W'=\sqrt{8\cdot2000/0{,}04}=632{,}46$ kN. Antes de calcular escriba el subíndice del empuje de referencia.}
+\subsection*{4. Permitir cualquier velocidad al peso que queda}
+A densidad y peso constantes, $D=AV^2+B/V^2$, con $A=\rho S C_{D0}/2$ y $B=2KW^2/(\rho S)$. Su mínimo ocurre al igualar los términos. Para empuje constante resuelva la cuadrática en $x=V^2$:
+\[
+ D_{\min}=2\sqrt{AB},\qquad x_\pm=\frac{F\pm\sqrt{F^2-4AB}}{2A}.
+\]
+Por debajo del mínimo no hay crucero. En el mínimo hay una velocidad doble. Por encima pueden existir dos. Para la pequeña use $x_-=2B/(F+\sqrt{F^2-4AB})$ si la resta pierde precisión. Descarte cualquier velocidad inferior a la de pérdida o fuera del intervalo de la polar. Es la comprobación de P44. Si el motor solo fija un máximo, los puntos con $D<F_{\max}$ requieren reducir empuje.
+\subsection*{5. Elegir entre alcance, permanencia y viraje}
+Sin empuje, en descenso rectilíneo uniforme de ángulo positivo hacia abajo, $L=W\cos\theta$ y $D=W\sin\theta$. Así $X/H=\cot\theta=L/D$. Para máximo alcance en aire quieto, maximice $C_L/(C_{D0}+KC_L^2)$:
+\[
+ C_{L,E}=\sqrt{C_{D0}/K},\quad E_{\max}=(2\sqrt{KC_{D0}})^{-1},
+ \qquad X_{\max}=(H_i-H_f)E_{\max}.
+\]
+Mantenga ese $C_L$ ajustando la velocidad con la densidad. Si se impone otro $C_L$, use su fineza real. Con viento horizontal de cola $u$, el cociente instantáneo respecto al terreno es $(V\cos\theta+u)/(V\sin\theta)$. El óptimo puede cambiar. Con motor residual, $D-F=W\sin\theta$ y el alcance sin motor ya no es el límite del caso propulsado.
+\caja{No confundir tres velocidades}{En planeo poco inclinado, minimizar el descenso equivale a minimizar $DV=AV^3+B/V$. Resulta $V_P=V_D/3^{1/4}$, inferior a la de máximo alcance. En viraje horizontal coordinado, $n=1/\cos\phi$ y $V_{s,\phi}=V_{s,0}\sqrt n$. A $60^\circ$, la velocidad de pérdida crece un 41\,\% y la resistencia inducida a igual velocidad se cuadruplica. Antes de usar $r=V^2/(g_0\tan\phi)$, confirme el margen de sustentación en P45.}
+
 \section{Ejercicios propuestos y guía de respuestas}
 \begin{enumerate}
 \item Si el peso aumenta un $21\%$, ¿cómo cambia $V_s$ con igual atmósfera y configuración? Respuesta: aumenta un $10\%$.

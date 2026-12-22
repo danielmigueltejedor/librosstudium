@@ -162,6 +162,22 @@ Finalmente, debe contarse la información de equilibrio. Con $W$, $\rho$, $S$ y 
 \input{../solutions/generated/M10-2.tex}
 \end{studiumworked}
 
+\section{Reconstruir un ala sin conocer la envergadura}
+En un ala trapezoidal de punta $c_t$ y raíz $c_r$, la cuerda decrece linealmente en cada semiala. Integre $2\int_0^{b/2}c(y)\,dy$ o sume los dos trapecios. Si $\lambda=c_t/c_r$ y $AR=b^2/S$:
+\[
+ c_g=\frac{S}{b}=c_r\frac{1+\lambda}{2},\qquad b=AR\,c_g,\qquad S=AR\,c_g^2 .
+\]
+La cuerda media aerodinámica pondera por área y usa $2\int_0^{b/2}c^2(y)\,dy/S$. Por eso vale $(2c_r/3)(1+\lambda+\lambda^2)/(1+\lambda)$. Ambas coinciden en el ala rectangular. Para calcular superficie a partir de la envergadura se necesita $c_g$.
+\subsection*{Qué se puede deducir de la polar}
+Los vórtices de estela inducen una velocidad descendente. Para ángulos pequeños la corriente efectiva gira $\alpha_i\simeq C_L/(\pi e_i AR)$. La sustentación inclinada aporta $C_{Di}\simeq C_L\alpha_i$. Si el perfil también aporta resistencia cuadrática $k_p C_L^2$, se obtiene
+\[
+ K=k_p+\frac{1}{\pi e_i AR},\quad
+ AR=\frac{1}{\pi e_i(K-k_p)},\quad
+ a_w=\frac{a_0}{1+a_0/(\pi e_i AR)} .
+\]
+La última expresión procede de introducir $\alpha-\alpha_i$ en la ley lineal del perfil con la misma corrección de eficiencia en este modelo. Un ajuste global de Oswald incorpora otros efectos. Para identificarlo con $e_i$ se necesita explicitar la aproximación. Si $k_p$ es desconocido, la pendiente cuadrática total y $e_i$ no bastan para hallar el alargamiento. Si $K\le k_p$, revise la identificación antes de invertir.
+\caja{Ejemplo de escala}{Para $c_r=3$ m, $\lambda=0{,}6$ y $AR=10$ resultan $c_g=2{,}4$ m, $b=24$ m y $S=57{,}6$ m$^2$. Si la cuerda medida fuera la de un modelo a media escala, usarla como raíz real reduciría el área calculada a la cuarta parte. En P43 se declara qué cuerda se mide.}
+
 \section{Ejercicios propuestos y guía de respuestas}
 \begin{enumerate}
 \item Un ala rectangular tiene $b=10\ \mathrm m$ y $c=1{,}25\ \mathrm m$. Calcule $S$ y $AR$. Respuesta: $12{,}5\ \mathrm{m^2}$ y $8$.

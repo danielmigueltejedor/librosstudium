@@ -96,6 +96,15 @@ Un ensayo a escala debe preservar los parámetros que dominan el fenómeno. Si e
 
 Las incertidumbres también se propagan. Para pequeñas variaciones independientes en magnitud, la sensibilidad relativa de Reynolds puede leerse de $d\ln Re=d\ln\rho+d\ln U+d\ln L-d\ln\mu$. Esta identidad no es una suma estadística de errores, pero muestra el sentido de cada influencia. Si temperatura cambia a la vez densidad y viscosidad, ambas variaciones están relacionadas y deben modelarse de forma coherente.
 
+\section{De la observación al modelo de flujo}
+Un sensor fijo registra una descripción euleriana. Una partícula marcada proporciona una trayectoria lagrangiana. Una línea de corriente es tangente al campo de velocidad en un instante. Un inyector continuo colorea todas las partículas que pasaron por él y forma una línea de traza. En flujo estacionario estas curvas coinciden para un mismo punto de paso.
+\[
+\frac{D\mathbf V}{Dt}=\frac{\partial\mathbf V}{\partial t}+(\mathbf V\cdot\nabla)\mathbf V .
+\]
+En una contracción estacionaria, $V(x)=10+2x$ en SI. En $x=3$ m la partícula lleva 16 m/s y acelera $V\,dV/dx=32$ m/s$^2$, aunque el sensor fijo siempre marque 16 m/s.
+\subsection*{Qué longitud entra en Reynolds}
+Compare inercia $\rho V^2/\ell$ con difusión viscosa $\mu V/\ell^2$. Su cociente es $Re=\rho V\ell/\mu=V\ell/\nu$. En un perfil se suele usar la cuerda. Si se busca esa cuerda, $c=Re\,\mu/(\rho V)$. Con viscosidad cinemática $\nu$ en m$^2$/s, use $Re\,\nu/V$. Una maqueta de escala 1:5 necesita cinco veces la rapidez para igualar Reynolds con el mismo fluido y estado. Eso cambia Mach y puede invalidar la semejanza compresible.
+
 \section{Ejercicios propuestos}
 \begin{enumerate}
 \item \textbf{Básico.} Determinar las unidades de $\mu$ a partir de la ley de Newton y de $\nu$ a partir de $\mu/\rho$.

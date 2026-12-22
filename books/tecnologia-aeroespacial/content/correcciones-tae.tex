@@ -1,0 +1,179 @@
+\chapter{Simulacro 7 · Del ensayo a la pérdida de empuje}
+\begin{studiumworked}{S7.1 · Del túnel al desvío de ruta}
+\par\smallskip\noindent\textbf{Paso 1. Reconstruir la geometría antes de entrar en crucero.}\enspace El Reynolds usa la densidad del ensayo. La cuerda del ensayo coincide aquí con la raíz por hipótesis. Con $T_t=284{,}575$ K y $\rho_t=1{,}16161$ kg/m$^3$,
+\[
+ c_r=\frac{Re\,\mu}{\rho_t V_t}=\frac{3{,}9\cdot10^6\cdot 1{,}73\cdot10^{-5}}{1{,}16161\cdot 16{,}8}=3{,}45732\ \mathrm m,\qquad
+ AR=\frac{1}{\pi e_i K}=12{,}6163 .
+\]
+La media geométrica es $c_g=c_r(1+\lambda)/2=2{,}83501$ m. De $S=bc_g$ y $AR=b^2/S$ salen $b=AR\,c_g=35{,}7674$ m y $S=AR\,c_g^2=101{,}401$ m$^2$. Sin la identificación de la cuerda o sin la hipótesis sobre $K$, la reconstrucción sería indeterminada.
+
+\par\smallskip\noindent\textbf{Paso 2. Cerrar las dos fuerzas del primer crucero.}\enspace A $8100$ m, $T=235{,}5$ K, $p=35{,}0878$ kPa y $a=307{,}638$ m/s. Luego $V=Ma=212{,}27$ m/s. Como $a^2=\gamma p/\rho$, resulta
+\[
+ q=0{,}7pM^2=11693{,}7\ \mathrm{Pa},\quad C_{L1}=\frac{66800\,g_0}{11693{,}7\cdot 101{,}401}=0{,}552464.
+\]
+El equilibrio horizontal exige
+\[
+ F_1=qS(C_{D0}+KC_{L1}^2)=37{,}7677\ \mathrm{kN}.
+\]
+
+\par\smallskip\noindent\textbf{Paso 3. Cambiar el ángulo sin violar el equilibrio.}\enspace La pendiente del ala es $a_w=a_0/(1+a_0K)=4{,}81762$ rad$^{-1}$ bajo las hipótesis dadas. El incremento se introduce en radianes. A igual peso, aumentar $C_L$ reduce $q$.
+\[
+ C_{L2}=0{,}552464+4{,}81762\,\frac{0{,}8\pi}{180}=0{,}619731,\quad
+ V_2=V_1\sqrt{C_{L1}/C_{L2}}=200{,}42\ \mathrm{m/s},\quad M_2=0{,}651478 .
+\]
+Ahora $F_2=W(C_{D0}/C_{L2}+KC_{L2})=36{,}0854$ kN. Conservar también el Mach habría producido $L>W$.
+
+\par\smallskip\noindent\textbf{Paso 4. Despejar el peso en la condición impuesta.}\enspace Con $Q=q_3S=0{,}7p M_3^2 S=809179$ N y $F_3=(1-0{,}15)F_2=30{,}6726$ kN, la ecuación de crucero es $F_3=C_{D0}Q+KW_3^2/Q$. Descuente primero la resistencia parásita. Si supera al empuje, ni siquiera descargar toda la masa resolvería el balance.
+\[
+ W_3=\sqrt{\frac{(F_3-C_{D0}Q)Q}{K}}=580127\ \mathrm N,\quad
+ m_3=W_3/g_0=59156{,}5\ \mathrm{kg},\qquad C_{L3}=0{,}716933.
+\]
+Se retiran $7643{,}52$ kg, equivalentes a $74{,}9573$ kN. Los empujes se sustituyen en N. La reserva de combustible real queda fuera del modelo.
+
+\par\smallskip\noindent\textbf{Paso 5. Comprobar si existe alguna velocidad y evaluar el planeo.}\enspace Tras la segunda pérdida, $F_4=(1-0{,}67)F_3=10{,}1219$ kN. Al minimizar $C_{D0}Q+KW_3^2/Q$ resulta $D_{\min}=2W_3\sqrt{KC_{D0}}=29{,}9651$ kN. Como $F_4<D_{\min}$, no hay velocidad de equilibrio horizontal. Con empuje nulo y $E_{\max}=1/(2\sqrt{KC_{D0}})=19{,}3601$, el alcance horizontal ideal es $8100\,E_{\max}/1000=156{,}817$ km. Queda dentro del alcance ideal solo la pista de 95 km.
+
+\par\smallskip\noindent\textbf{Paso 6. Verificación física.}\enspace Recomponga $Q(C_{D0}+KC_{L3}^2)$ y compare con $F_3$. El planeo se evalúa expresamente con motores parados. Con empuje residual el balance tangencial sería distinto.
+\end{studiumworked}
+\textbf{Autocorrección.} Dos puntos por apartado. En a) reserve uno a la geometría y otro al crucero. En b) valore el cambio de velocidad. En c) exija el control del radicando y en d) la comparación con la resistencia mínima.
+\caja{Razonamiento físico}{La ley de cuerda es $c(y)=c_r[1-(1-\lambda)2|y|/b]$. Con la posición adimensional se despeja $c_r$. Si $K=1/(\pi e_i AR)+k_p$ y solo se conoce $e_i$, también hay que conocer $k_p$ o medir $AR$. Con un Oswald global conocido sí se puede invertir $K$, pero la pendiente sigue requiriendo un modelo de inducción.}
+\textbf{Criterio.} Un punto por identificar la relación física y otro por justificar la conclusión.
+\chapter{Simulacro 8 · Medidas, flotación y propagación}
+\begin{studiumworked}{S8.1 · Toma de pared y sonda de remanso}
+\par\smallskip\noindent\textbf{Paso 1. Fijar la referencia.}\enspace $q_\infty=\rho V_\infty^2/2=1735{,}02$ Pa. De la definición de $C_p$ se obtiene $p_s=98200+(-0{,}74)1735{,}02=96916{,}1$ Pa. El signo negativo indica succión relativa.
+
+\par\smallskip\noindent\textbf{Paso 2. Aplicar Bernoulli por fuera de la capa límite.}\enspace Sin pérdidas apreciables ni desnivel, $p_s+\rho V_e^2/2=p_\infty+q_\infty$. Así $V_e=V_\infty\sqrt{1-C_p}=71{,}2309$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace $p_t=98200+1735{,}02=99935$ Pa coincide con $p_s+\rho V_e^2/2$. En la pared fija el aire viscoso cumple adherencia. La presión casi uniforme a través de una capa delgada permite inferir la velocidad de su borde.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S8.2 · Volumen de un aerostato flexible}
+\par\smallskip\noindent\textbf{Paso 1. Dibujar las fuerzas.}\enspace El empuje de Arquímedes compensa el peso del equipo y del helio. Dividir por $g$ deja $\rho_a V=m+\rho_{He}V$.
+
+\par\smallskip\noindent\textbf{Paso 2. Usar el mismo ambiente para los dos gases.}\enspace A $T=232{,}25$ K y $p=32616{,}4$ Pa se obtiene $\rho_a=0{,}489236$ y $\rho_{He}=p/(R_{He}T)=0{,}0676118$ kg/m$^3$. Cada metro cúbico soporta la diferencia de densidades en kg.
+
+\par\smallskip\noindent\textbf{Paso 3. Despejar y comprobar.}\enspace $V=275/(0{,}489236-0{,}0676118)=652{,}24$ m$^3$ y $m_{He}=\rho_{He}V=44{,}0991$ kg. Si la envolvente no admite ese volumen, no hay equilibrio con esos datos. Una sobrepresión cambiaría además la densidad del gas.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S8.3 · Retraso del estampido y cono de Mach}
+\par\smallskip\noindent\textbf{Paso 1. Localizar el vértice.}\enspace Al oír el estampido el avión ya ha avanzado $V\Delta t$. El cono que toca al observador cumple $\tan\mu=H/(V\Delta t)$. El sonido no ha recorrido simplemente la vertical desde el instante del paso.
+
+\par\smallskip\noindent\textbf{Paso 2. Eliminar el ángulo.}\enspace Como $\sin\mu=1/M$, $\tan\mu=1/\sqrt{M^2-1}$. Sustituya $V=Ma$ y eleve al cuadrado. Con $a=\sqrt{\gamma RT}=330{,}012$ m/s,
+\[a\Delta t/H=0{,}60263,\qquad M=[1-(a\Delta t/H)^2]^{-1/2}=1{,}2531.\]
+
+\par\smallskip\noindent\textbf{Paso 3. Volver a la geometría.}\enspace $V=413{,}538$ m/s y $\mu=\arcsin(1/M)=52{,}9415^\circ$. La altura reconstruida es $V\Delta t\tan\mu=2300$ m. Si $a\Delta t/H\geq1$ no hay Mach finito compatible.
+\end{studiumworked}
+\textbf{Autocorrección.} Medio punto por el modelo, uno por la resolución y medio por el control final.
+\caja{Razonamiento físico}{Es una línea de traza, formada por las partículas que pasaron por el inyector. Una trayectoria sigue una sola partícula. En flujo estacionario coinciden geométricamente trayectoria, traza y línea de corriente que pasan por el mismo punto.}
+\textbf{Criterio.} Un punto por identificar la relación física y otro por justificar la conclusión.
+\chapter{Simulacro 9 · Ensayo en vuelo y envolvente}
+\begin{studiumworked}{S9.1 · Reconstrucción de la polar con dos vuelos}
+\par\smallskip\noindent\textbf{Paso 1. Eliminar el efecto de la escala.}\enspace Forme $Q=\rho V^2S/2$. Los valores son $80429{,}8$ y $148868$ N. Como $L=W$ y $D=F$, los pares $(C_L,C_D)$ son $(0{,}622904,\,0{,}0455677)$ y $(0{,}33654,\,0{,}0310006)$.
+
+\par\smallskip\noindent\textbf{Paso 2. Ajustar una recta en el plano correcto.}\enspace La abscisa es $C_L^2$. Restando ecuaciones desaparece la ordenada.
+\[ K=\frac{0{,}0310006-0{,}0455677}{0{,}33654^2-0{,}622904^2}=0{,}0530194,\qquad C_{D0}=C_{D1}-K C_{L1}^2=0{,}0249957.\]
+
+\par\smallskip\noindent\textbf{Paso 3. Buscar el óptimo.}\enspace Minimice $D/L=C_{D0}/C_L+KC_L$. Se igualan los dos términos para $C_L=0{,}686618$, con $E_{\max}=1/(2\sqrt{KC_{D0}})=13{,}7347$. Si $Q_1=Q_2$, las dos filas del sistema coinciden. Dos alturas distintas no garantizan dos puntos independientes.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S9.2 · Viraje horizontal y margen de velocidad}
+\par\smallskip\noindent\textbf{Paso 1. Separar las proyecciones.}\enspace $L\cos\phi=W$ y $L\sin\phi=mV^2/r$. Al dividir, $n=1/\cos\phi=1{,}58902$ y $r=V^2/(g_0\tan\phi)=528{,}48$ m.
+
+\par\smallskip\noindent\textbf{Paso 2. Relacionar carga y pérdida.}\enspace Si $C_{L,\max}$ no varía, exigir $n$ veces la fuerza multiplica la velocidad mínima por $\sqrt n$. Sale $V_{s,\phi}=68{,}0703$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Invertir el límite.}\enspace Al imponer $V_{s,\phi}=V$, $\phi_{\max}=\arccos[(V_s/V)^2]=62{,}8948^\circ$. Es un límite del modelo de sustentación. Habría que comprobar empuje y resistencia estructural por separado.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S9.3 · Dos velocidades matemáticas, una admisible}
+\par\smallskip\noindent\textbf{Paso 1. Reducir el problema a una cuadrática.}\enspace Sustituya $C_L=W/(qS)$ en $D=qSC_D$. Así $D=AV^2+B/V^2$, con $A=\rho SC_{D0}/2=0{,}3325$ y $B=2KW^2/(\rho S)=8{,}84579\cdot10^{6}$ en SI. Para $x=V^2$ resuelva $Ax^2-Fx+B=0$.
+
+\par\smallskip\noindent\textbf{Paso 2. Interpretar el discriminante.}\enspace $D_{\min}=2\sqrt{AB}=3430$ N. Para el empuje inicial se obtienen $V_-=42{,}0055$ y $V_+=122{,}791$ m/s. Ambas raíces satisfacen el balance de empuje.
+
+\par\smallskip\noindent\textbf{Paso 3. Imponer sustentación máxima.}\enspace $V_s=\sqrt{2W/(\rho SC_{L,\max})}=50{,}4067$ m/s. Descarte la lenta. Con medio empuje ni siquiera se alcanza $D_{\min}$, por lo que la cuadrática no tiene raíces reales.
+\end{studiumworked}
+\textbf{Autocorrección.} Medio punto por el modelo, uno por la resolución y medio por el control final.
+\caja{Razonamiento físico}{En vuelo horizontal $D=AV^2+B/V^2$. La derivada de $D$ se anula si $AV^4=B$. Al minimizar $DV$ se exige $3AV^4=B$. La segunda velocidad es menor por el factor $3^{-1/4}$, si ambas son admisibles.}
+\textbf{Criterio.} Un punto por identificar la relación física y otro por justificar la conclusión.
+\chapter{Simulacro 10 · Propulsión por hélice y sustentación vertical}
+\begin{studiumworked}{S10.1 · Hélice con potencia conocida}
+\par\smallskip\noindent\textbf{Paso 1. Elegir la velocidad correcta.}\enspace $A=\pi D^2/4=4{,}52389$ m$^2$. Cruza el disco $\dot m=\rho A(V+v_i)$ y el salto hasta la estela es $2v_i$. Con $F=2\dot m v_i$, la potencia entregada al aire es $P=F(V+v_i)$.
+
+\par\smallskip\noindent\textbf{Paso 2. Encerrar la raíz.}\enspace Evalúe $2\rho A v_i(V+v_i)^2/1000$ en kW. A 5 m/s da $223{,}385$ y a 10 m/s da $515{,}941$. Es creciente para $v_i>0$. Pruebe el punto medio y sustituya el extremo cuya potencia esté del mismo lado que el ensayo. Repita hasta obtener $v_i=5{,}79343$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Comprobar el balance.}\enspace $\dot m=337{,}359$ kg/s, $F=1000\cdot 265/(62+5{,}79343)=3908{,}93$ N y $V_w=73{,}5869$ m/s. Se recupera el mismo empuje con $\dot m(V_w-V)$. La fracción útil es $\eta_p=V/(V+v_i)=0{,}914543$.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S10.2 · Potencia de sustentación con discos separados}
+\par\smallskip\noindent\textbf{Paso 1. Repartir el peso.}\enspace Cada disco soporta $F=mg_0/2=25007$ N y tiene $A=\pi D^2/4=63{,}6173$ m$^2$. En estacionario no hay avance, pero sí caudal.
+
+\par\smallskip\noindent\textbf{Paso 2. Cerrar cantidad de movimiento.}\enspace $F=2\rho A v_i^2$ da $v_i=13{,}0731$ m/s. Pasan $\rho A v_i=956{,}427$ kg/s por disco y la estela lejana lleva $2v_i=26{,}1462$ m/s respecto al rotor.
+
+\par\smallskip\noindent\textbf{Paso 3. Deshacer las pérdidas.}\enspace La potencia ideal conjunta es $2 Fv_i=653{,}838$ kW. La figura de mérito relaciona potencia ideal con la real en los discos. El motor debe entregar $P_m=653{,}838/(0{,}74\cdot 0{,}91)=970{,}95$ kW. Compruebe $2\dot m(2v_i)=mg_0$.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S10.3 · Ascenso axial y potencia inducida}
+\par\smallskip\noindent\textbf{Paso 1. Construir la referencia.}\enspace $F=mg_0=21084{,}3$ N. En estacionario $v_h=\sqrt{F/(2\rho A)}=9{,}77908$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 2. Resolver la rama de ascenso.}\enspace En el rotor el aire entra a $V_c+v_i$. De $v_i(V_c+v_i)=v_h^2$ se deduce $v_i=\sqrt{v_h^2+V_c^2/4}-V_c/2=7{,}59358$ m/s. La otra raíz contradice el flujo supuesto.
+
+\par\smallskip\noindent\textbf{Paso 3. Interpretar.}\enspace $P_i=Fv_i=160{,}105$ kW y $P_c=FV_c=105{,}421$ kW. La suma vale $265{,}527$ kW. Disminuye la velocidad inducida porque atraviesa el disco más masa de aire, pero ahora hay que ganar energía potencial. Para $V_c=0$ se recupera $v_h$.
+\end{studiumworked}
+\textbf{Autocorrección.} Medio punto por el modelo, uno por la resolución y medio por el control final.
+\caja{Razonamiento físico}{La estela recibe energía cinética incluso con el vehículo inmóvil. El cociente de potencia de avance a potencia de eje es cero. La figura de mérito compara potencia ideal inducida y real del rotor a igual empuje y área.}
+\textbf{Criterio.} Un punto por identificar la relación física y otro por justificar la conclusión.
+\chapter{Simulacro 11 · Banco de motores y vuelo propulsado}
+\begin{studiumworked}{S11.1 · Cilindrada, cámara, par y potencia al freno}
+\par\smallskip\noindent\textbf{Paso 1. Separar volúmenes.}\enspace El barrido de un cilindro es $V_u=\pi d^2s/4=534{,}41$ cm$^3$. El total es $2137{,}64$ cm$^3$. De $r_c=(V_u+V_c)/V_c$ sale $V_c=V_u/(r_c-1)=69{,}4039$ cm$^3$ por cilindro.
+
+\par\smallskip\noindent\textbf{Paso 2. Contar ciclos.}\enspace En cuatro tiempos hay $N/120$ ciclos por segundo. El banco da presión efectiva, por lo que las pérdidas mecánicas ya están descontadas.
+\[P_b=(10{,}3\cdot10^5)(2137{,}64\cdot10^{-6})2700/120=49{,}5398\cdot10^3\ \mathrm W=67{,}3554\ \mathrm{CV}.\]
+
+\par\smallskip\noindent\textbf{Paso 3. Contrastar el par.}\enspace $C=P_b/(2\pi N/60)=175{,}211$ N m. También se obtiene al repartir $p_{me}V_d$ entre $4\pi$ radianes por ciclo.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S11.2 · Turbofán de corrientes separadas}
+\par\smallskip\noindent\textbf{Paso 1. Resolver el reparto.}\enspace $B=\dot m_b/\dot m_c$ y $\dot m_a=\dot m_b+\dot m_c$ implican $\dot m_c=305/(1+6)=43{,}5714$ kg/s y $\dot m_b=261{,}429$ kg/s.
+
+\par\smallskip\noindent\textbf{Paso 2. Contar el combustible una sola vez.}\enspace El flujo frío proporciona $261{,}429(302-218)=21960$ N y el núcleo $43{,}5714[(1+0{,}024)556-218]=15308{,}6$ N. No hay término de presión.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace Se obtiene $F=37268{,}6$ N, un $58{,}9237\,\%$ del flujo frío y $F/\dot m_a=122{,}192$ m/s. Compruebe restando una sola vez $\dot m_a V$ al momento de las dos salidas.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S11.3 · Reparto óptimo entre hélice y chorro}
+\par\smallskip\noindent\textbf{Paso 1. Poner ambas contribuciones en las mismas unidades.}\enspace Por cada kg/s de aire se pueden extraer $(V_j^2-u^2)/2$ J/kg. Multiplicar por $\eta$ y dividir por la velocidad de vuelo convierte potencia útil específica en empuje específico.
+\[f_s(u)=u-V+\eta(V_j^2-u^2)/(2V).\]
+
+\par\smallskip\noindent\textbf{Paso 2. Derivar y comprobar el intervalo.}\enspace $f_s'=1-\eta u/V=0$ da $u=V/\eta=218{,}293$ m/s. Está entre los límites y $f_s''=-\eta/V<0$. En otro caso se comparan los extremos.
+
+\par\smallskip\noindent\textbf{Paso 3. Evaluar.}\enspace Se extraen $128526$ J/kg y llegan $105391$ J/kg a potencia útil de hélice. El total es $628{,}072$ m/s frente a $373$ m/s sin extracción. Conservar todo el salto en el chorro favorece velocidad de salida, no necesariamente empuje combinado.
+\end{studiumworked}
+\textbf{Autocorrección.} Medio punto por el modelo, uno por la resolución y medio por el control final.
+\caja{Razonamiento físico}{El trabajo por ciclo vale $p_{me}V_d$. Se reparte entre $4\pi$ rad, así que el par medio no cambia. El número de ciclos por segundo crece un 10\,\% y la potencia también.}
+\textbf{Criterio.} Un punto por identificar la relación física y otro por justificar la conclusión.
+\chapter{Simulacro 12 · Expansión y presupuesto orbital}
+\begin{studiumworked}{S12.1 · Tobera ideal y empuje no adaptado}
+\par\smallskip\noindent\textbf{Paso 1. Usar el estado sónico en la garganta.}\enspace El cociente de salida $p_e/p_0=0{,}0216667$ es menor que el crítico $0{,}554929$ y es compatible con la rama dada. Convierta $A_*=17\cdot10^{-4}$ m$^2$.
+\[\dot m=A_*p_0\sqrt{\frac{\gamma}{RT_0}}\left(\frac{2}{\gamma+1}\right)^{(\gamma+1)/(2(\gamma-1))}=2{,}6104\ \mathrm{kg/s}.\]
+
+\par\smallskip\noindent\textbf{Paso 2. Cerrar energía y continuidad.}\enspace $T_e=T_0(p_e/p_0)^{(\gamma-1)/\gamma}=1384{,}76$ K. Con $c_p=\gamma R/(\gamma-1)$, $V_e=\sqrt{2c_p(T_0-T_e)}=2379{,}73$ m/s, $M_e=3{,}03578$. Al sustituir $\rho_e=p_e/(RT_e)$ sale $A_e=\dot m RT_e/(p_eV_e)=0{,}01037$ m$^2$.
+
+\par\smallskip\noindent\textbf{Paso 3. Recuperar empuje e impulso.}\enspace $F=\dot mV_e+(52-29)1000A_e=6450{,}54$ N. El impulso específico es $F/(\dot m g_0)=251{,}982$ s. La sobrepresión suma empuje y $A_e>A_*$.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S12.2 · Dos etapas y separación de masa seca}
+\par\smallskip\noindent\textbf{Paso 1. Separar los instantes.}\enspace La primera combustión termina con $2890$ kg. La segunda comienza con $2140$ kg y acaba con $860$ kg. El salto de masa por separación no genera velocidad en este modelo.
+
+\par\smallskip\noindent\textbf{Paso 2. Aplicar un logaritmo por combustión.}\enspace $\Delta v_1=g_0\,287\ln(6100/2890)=2102{,}53$ m/s y $\Delta v_2=g_0\,323\ln(2140/860)=2887{,}63$ m/s. Se suman para dar $4990{,}16$ m/s.
+
+\par\smallskip\noindent\textbf{Paso 3. Contrastar.}\enspace Sin separación habría que usar $2890/(2890-1280)$ en el segundo logaritmo. El total baja a $3955{,}61$ m/s porque se acelera estructura inerte.
+\end{studiumworked}
+\textbf{Autocorrección.} Un punto por el modelo, uno por el desarrollo y uno por el resultado contrastado.
+\begin{studiumworked}{S12.3 · Presupuesto de maniobras repetidas}
+\par\smallskip\noindent\textbf{Paso 1. Usar razones de masa.}\enspace Cada maniobra multiplica la masa por $\exp[-\Delta v/(g_0 I_{sp})]$. Después de $8$ maniobras se obtiene $m_f=1150\exp[-8\cdot 16/(g_0\cdot 232)]=1087{,}09$ kg.
+
+\par\smallskip\noindent\textbf{Paso 2. Restar antes de calcular el tiempo.}\enspace Se consumen $62{,}9129$ kg. Como $\dot m=F/(g_0 I_{sp})$, el tiempo es $62{,}9129\cdot g_0\cdot 232/189=757{,}332$ s.
+
+\par\smallskip\noindent\textbf{Paso 3. Control.}\enspace La primera maniobra consume $8{,}05903$ kg. Multiplicarla por $8$ sobreestima el total porque la masa de partida disminuye en cada encendido.
+\end{studiumworked}
+\textbf{Autocorrección.} Medio punto por el modelo, uno por la resolución y medio por el control final.
+\caja{Razonamiento físico}{La derivada a salida fija es $-A_e$. Una caída de presión ambiente aumenta el empuje. Si cambia la sección efectiva ocupada por el chorro dejan de ser válidas las magnitudes de salida uniformes impuestas.}
+\textbf{Criterio.} Un punto por identificar la relación física y otro por justificar la conclusión.

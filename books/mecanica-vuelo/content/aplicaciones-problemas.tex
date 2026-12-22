@@ -1,0 +1,26 @@
+\chapter{Taller de límites y reservas}
+\section{Una raíz matemática fuera de la envolvente}
+Un reactor de ensayo pesa 12 kN. A la cota de prueba $\rho=1{,}20$ kg/m$^3$, $S=20$ m$^2$, $C_D=0{,}020+0{,}050C_L^2$ y $C_{L,\max}=1{,}0$. Dispone de hasta 1110 N de empuje constante con la velocidad. El ensayo limita la velocidad verdadera a 60 m/s. Determina el intervalo horizontal admisible y la regulación a 50 m/s.
+\begin{studiumworked}{Tres restricciones independientes}
+\textbf{1.} Con $L=W$ resulta $C_L=1000/V^2$ en SI. Sustituye en $D=12V^2 C_D$ para obtener $D=0{,}24V^2+600000/V^2$ en N.
+
+\textbf{2.} Para $x=V^2$ factoriza $0{,}24(x-625)(x-4000)=0$. Los extremos propulsivos son 25 y 63,25 m/s. Entre ambos, $D\leq1110$ N.
+
+\textbf{3.} A 25 m/s haría falta $C_L=1{,}6$. Como el máximo es 1, se exige $V\geq31{,}62$ m/s. El intervalo teórico final va de 31,62 a 60 m/s, sin margen adicional de pérdida.
+
+\textbf{4.} A 50 m/s se requieren $600+240=840$ N, un 75,7\,\% del empuje máximo. Con todo el empuje sobrarían 270 N y el vuelo horizontal uniforme dejaría de cumplir el balance.
+\end{studiumworked}
+\section{Dos objetivos tras el fallo del motor}
+Usa la aeronave anterior, con polar inalterada y motor parado. Dispone de 1850 m sobre el campo y debe llegar con 350 m. Sin viento y a densidad constante, estima la distancia máxima y decide si la velocidad de mínima caída es alcanzable.
+\begin{studiumworked}{Comprobar el óptimo antes de utilizarlo}
+Para alcance, $C_L=\sqrt{0{,}02/0{,}05}=0{,}6325$ y $C_D=0{,}040$. Por tanto $E=15{,}81$. Con 1500 m útiles se recorren 23,72 km. A ángulo pequeño, $V\simeq\sqrt{1000/0{,}6325}=39{,}76$ m/s.
+
+Para duración, $C_L=\sqrt{1{,}2}=1{,}095$ excede el máximo. El óptimo matemático correspondería a 30,21 m/s y queda fuera de la envolvente. En el modelo restringido el mínimo de caída se alcanza en la frontera $C_L=1$. Cualquier margen exigido elevaría la velocidad mínima.
+\end{studiumworked}
+\section{Combustible de ida con reserva protegida}
+Un avión de hélice debe cubrir 300 km en crucero sin viento. La masa sin combustible es 1150 kg y se exigen 50 kg al salir del crucero. Toma $\eta=0{,}80$, $E=15$, $c_p=0{,}24$ kg/(kW\,h) y $g=9{,}81$ m/s$^2$. ¿Bastan 70 kg al iniciar ese tramo?
+\begin{studiumworked}{Resolver desde la condición final}
+La masa final mínima es $1150+50=1200$ kg. El consumo equivale a $6{,}667\cdot10^{-8}$ kg/J. El exponente adimensional vale $9{,}81c_p(300000)/(0{,}80\cdot15)=0{,}01635$.
+
+Se necesitan $1200e^{0{,}01635}=1219{,}78$ kg iniciales, de los que 69,78 son combustible. Bastan en este modelo por solo 0,22 kg. Esa diferencia no cubre automáticamente rodaje, ascenso ni variaciones de viento.
+\end{studiumworked}

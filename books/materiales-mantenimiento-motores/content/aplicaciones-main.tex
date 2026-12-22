@@ -1,0 +1,30 @@
+\chapter{De la evidencia al mecanismo de daño}
+\section{Qué magnitud debe compararse con el límite}
+Imagina tres observaciones en un banco de ensayos. Una probeta agrietada se rompe durante una única subida de carga. Otra acumula miles de ciclos antes de agrietarse. Una tercera se alarga con carga sostenida y temperatura alta. La primera pregunta es qué cambia con el tiempo en cada ensayo.
+\begin{studiumworked}{Fractura frente a plastificación}
+Con una fisura de tamaño $a$ y factor geométrico $Y$, la mecánica elástica lineal da $K_I=Y\sigma\sqrt{\pi a}$. Si el régimen permite usar $K_{IC}$ y $Y$ es prácticamente constante, los despejes son
+\[
+ a_c=\frac{1}{\pi}\left(\frac{K_{IC}}{Y\sigma}\right)^2,\qquad
+ \sigma_c=\frac{K_{IC}}{Y\sqrt{\pi a}}.
+\]
+Con MPa y MPa$\sqrt{\mathrm m}$, $a$ sale en metros. Para una grieta central rotulada $2a$, utiliza la semilongitud. Si $Y$ depende de $a$, resuelve la igualdad con la geometría actualizada. Compara después con la fluencia plástica de la sección. Una zona plástica grande invalida la hipótesis lineal.
+\end{studiumworked}
+\section{Fatiga sin confundir rango y amplitud}
+A partir de los extremos del ciclo calcula $\sigma_a=(\sigma_{\max}-\sigma_{\min})/2$ y $\sigma_m=(\sigma_{\max}+\sigma_{\min})/2$. Comprueba que la curva corresponde a esa tensión media y condición superficial. Entre dos puntos $(N_1,S_1)$ y $(N_2,S_2)$ unidos por una recta en doble logaritmo, la pendiente y la ley son
+\[
+ b=\frac{\ln(S_2/S_1)}{\ln(N_2/N_1)},\qquad S=S_1(N/N_1)^b.
+\]
+La forma normalizada evita tomar logaritmos de cantidades con unidades. Para usarla a la inversa, $N=N_1(S/S_1)^{1/b}$. Verifica que la vida cae dentro del intervalo tabulado. Una meseta fuera de ese intervalo exige evidencia adicional.
+\section{Fluencia con presupuesto de deformación}
+Si el alargamiento límite se mide desde la longitud descargada a temperatura de ensayo, la parte elástica $\sigma/E$ ya consume holgura al aplicar la carga. Si se pone el comparador a cero después de cargar, ese descuento ya está hecho. Separa también la dilatación térmica cuando la referencia se mide en frío.
+\[
+ t\simeq\frac{\Delta L_{\max}/L_0-\sigma/E-\varepsilon_{\rm primaria}}{\dot\varepsilon_s}.
+\]
+Esta expresión supone referencia descargada, temperatura fija y velocidad secundaria constante tras una etapa primaria de duración despreciable. Un numerador negativo significa que el límite ya está rebasado. A igual tensión y mecanismo, Norton--Arrhenius da
+\[
+ \frac{\dot\varepsilon_2}{\dot\varepsilon_1}
+ =\exp\left[\frac{Q}{R}\left(\frac1{T_1}-\frac1{T_2}\right)\right].
+\]
+Con $T_2>T_1$ y $Q>0$ la velocidad aumenta. Introduce temperaturas absolutas y expresa $Q$ y $R$ en unidades energéticas compatibles.
+\section{Cómo razonar una pregunta de selección}
+\caja{Propiedad, mecanismo y observación}{En una pieza limitada por flecha y masa, compara rigidez específica $E/\rho$ si la geometría y el modelo de carga lo permiten. En una unión rota, distingue el fallo dentro del adhesivo, en la interfaz o en el sustrato. Un mapa térmico muestra diferencias de respuesta superficial. Espesor, emisividad y excitación pueden imitar una discontinuidad. Contrasta con una región de referencia antes de proponer una causa.}

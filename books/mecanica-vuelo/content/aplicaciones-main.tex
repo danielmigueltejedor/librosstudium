@@ -1,0 +1,24 @@
+\chapter{Cómo cerrar un problema de misión}
+\section{El diagrama de velocidades antes de la ruta}
+Divide el vuelo en tramos y anota en cada frontera altura, masa y velocidad. El combustible que queda al abandonar un tramo es el que entra en el siguiente. Para saber si un crucero es posible, coloca primero las fronteras de pérdida, propulsión y velocidad máxima permitida a la misma altura y con la misma definición de velocidad.
+
+En vuelo recto, horizontal y uniforme, con empuje tangente, $L=W=mg$. Al sustituir $C_L=2W/(\rho V^2 S)$ en la polar $C_D=C_{D0}+kC_L^2$ resulta
+\[
+ D=AV^2+B/V^2,\qquad A=\rho S C_{D0}/2,\quad B=2kW^2/(\rho S).
+\]
+El primer término crece con la rapidez. El segundo domina cuando se exige mucha sustentación a baja presión dinámica. La resistencia mínima vale $2\sqrt{AB}$ porque ambos términos se igualan en $V_D=(B/A)^{1/4}$.
+\begin{studiumworked}{Cómo interpretar dos raíces positivas}
+Con empuje máximo $T$ constante a la cota elegida, define $x=V^2$. La frontera es $Ax^2-Tx+B=0$. Si $T^2<4AB$, falta empuje incluso en el mínimo. Si hay dos raíces, el intervalo entre ellas admite vuelo nivelado con regulación de empuje. En los extremos se necesita todo el empuje.
+
+Corta ese intervalo por abajo en $V_s=\sqrt{2W/(\rho S C_{L,\max})}$ y por arriba en el límite de velocidad aplicable. Si se cruzan los límites, el tramo es inviable. En un avión de hélice con potencia útil constante compara $DV$ con la potencia disponible. Usar $T$ constante cambiaría la ecuación.
+\end{studiumworked}
+\section{Qué optimizar cuando el motor se para}
+En planeo uniforme sin viento, $\tan|\gamma|=D/L$. El alcance desde una altura útil $h$ es $hC_L/C_D$ a eficiencia constante. Maximizar ese cociente da $C_L=\sqrt{C_{D0}/k}$. Para permanecer más tiempo en el aire minimiza $V\sin|\gamma|$. A ángulo pequeño, $L\simeq W$ y el descenso es proporcional a $C_D/C_L^{3/2}$. La derivada se anula en $C_L=\sqrt{3C_{D0}/k}$. Comprueba siempre la pérdida.
+\caja{Viento y reserva de altura}{Con viento frontal uniforme $U$, el alcance sobre tierra es $(V\cos\gamma-U)h/(V|\sin\gamma|)$. Al cambiar $V$ cambia también $\gamma$. El óptimo sin viento deja de ser exacto. Si hay que llegar con altura de maniobra, réstala antes de calcular el tiempo disponible.}
+\section{Cerrar el balance desde el destino}
+Para una hélice de rendimiento $\eta$ y consumo específico másico $c_p$ referido al eje en kg/J, $\dot m=-c_pDV/\eta$. En crucero cuasiestacionario sin viento, $dx=Vdt$ y $D=mg/E$, con $E=L/D$. Separando variables e integrando a $E,\eta,c_p$ constantes,
+\[
+ X=\frac{\eta E}{gc_p}\ln\frac{m_i}{m_f},\qquad
+ m_i=m_f\exp\left(\frac{gc_p X}{\eta E}\right).
+\]
+La reserva exigida al aterrizar forma parte de $m_f$. Si el consumo viene en kg/(kW\,h), divide entre $3{,}6\cdot10^6$ para obtener kg/J. A densidad y $C_L$ constantes la velocidad desciende como $\sqrt m$. Mantener también la velocidad fija rompería esa hipótesis.

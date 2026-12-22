@@ -1,0 +1,22 @@
+\chapter{Prueba adicional de materiales en servicio}
+\section{Enunciados originales · 40 minutos}
+\textbf{1. Selección y diagnóstico (3 puntos).} Elige y justifica una respuesta en cada caso.
+\begin{enumerate}
+\item Dos barras de igual longitud e igual masa, de materiales distintos, soportan la misma fuerza axial. ¿Qué conviene maximizar para minimizar la extensión elástica, $E$, $E/\rho$ o $\rho/E$?
+\item Tras separar una junta se observa adhesivo fracturado en su interior en ambas caras de una zona. ¿Predomina allí fallo adhesivo interfacial, cohesivo o rotura de las fibras?
+\item Aparece una mancha en una termografía justo donde cambia la pintura. ¿Se puede afirmar que hay delaminación, que no hay defecto o que falta controlar la emisividad?
+\end{enumerate}
+\textbf{2. Grieta central (3 puntos).} En una placa ancha $2a=6$ mm. Toma $Y=1$, $K_{IC}=48$ MPa$\sqrt{\mathrm m}$ y límite elástico de 600 MPa. Bajo hipótesis de fractura lineal, halla la tensión crítica. Calcula qué saldría usando por error la longitud completa.
+
+\textbf{3. Dos bloques cíclicos (4 puntos).} A una misma tensión media se conocen 20\,000 ciclos a rotura a 420 MPa de amplitud y 180\,000 a 280 MPa. Se aplican 5000 ciclos del primer tipo y 45\,000 del segundo. Con la regla lineal de Miner y umbral unidad, estima los ciclos adicionales del segundo tipo y comenta el efecto de invertir el orden en este modelo.
+\clearpage
+\section{Corrección y razonamiento}
+\begin{studiumworked}{1 · Un punto por respuesta razonada}
+Como $A=m/(\rho L)$, la extensión $FL/(EA)=FL^2\rho/(Em)$ se reduce al maximizar $E/\rho$. En la junta el recorrido interior identifica fallo cohesivo local. En termografía la pintura puede alterar la emisividad. Hay que controlar la superficie y comparar la respuesta antes de atribuir una causa interna.
+\end{studiumworked}
+\begin{studiumworked}{2 · Un punto por convención, cálculo y comparación}
+Usa $a=0{,}003$ m. Resulta $\sigma_c=48/\sqrt{\pi\,0{,}003}=494{,}4$ MPa, inferior al límite elástico. Con $a=0{,}006$ m se obtendrían 349,6 MPa. Duplicar el tamaño divide el resultado por $\sqrt2$.
+\end{studiumworked}
+\begin{studiumworked}{3 · Un punto por cada contribución, saldo y limitación}
+El daño es $5000/20000+45000/180000=0{,}25+0{,}25=0{,}50$. Queda la mitad del umbral. A 280 MPa cabrían $0{,}50\cdot180000=90000$ ciclos más según Miner. El orden desaparece al sumar fracciones. Para estudiar una sobrecarga con efectos de secuencia haría falta otro modelo o evidencia experimental. Estos datos de probeta no fijan intervalos de mantenimiento.
+\end{studiumworked}

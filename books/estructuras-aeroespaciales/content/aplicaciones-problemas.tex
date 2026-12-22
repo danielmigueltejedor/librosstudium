@@ -1,0 +1,48 @@
+\chapter{Taller de vínculos y desplazamientos}
+\section{Una horquilla de dos barras}
+Dos barras idénticas articuladas en sus extremos unen los puntos fijos A y B con el pasador C. La semibase es 1,20 m y la altura 0,90 m. Cada barra tiene $EA=30000$ kN. Aplica en C una carga vertical de 12 kN hacia abajo. Calcula axiles y descenso de C en teoría lineal.
+\begin{center}
+\begin{tikzpicture}[x=2.5cm,y=2.5cm,thick,studiumInk]
+\draw[very thick,studiumBlue] (-1.2,0)--(0,.9)--(1.2,0);
+\draw[dashed] (-1.2,0)--(1.2,0) (0,0)--node[right]{0,90 m}(0,.9);
+\foreach \x in {-1.2,1.2}{\draw (\x,0)--++(-.09,-.13)--++(.18,0)--cycle;\draw (\x-.14,-.13)--(\x+.14,-.13);}
+\draw[<->] (-1.2,-.26)--node[below]{1,20 m}(0,-.26);
+\draw[-{Latex},very thick,studiumBlue] (0,1.35)--node[right]{12 kN}(0,.9);
+\foreach \x/\y in {-1.2/0,1.2/0,0/.9}{\filldraw[fill=white] (\x,\y) circle (1.7pt);}
+\node[left] at (-1.2,0){A};\node[right] at (1.2,0){B};\node[above left] at (0,.9){C};
+\end{tikzpicture}
+\end{center}
+\begin{studiumworked}{Primero las fuerzas, después la geometría deformada}
+\textbf{1.} Por Pitágoras $L=1{,}50$ m y $\sin\alpha=0{,}90/1{,}50=0{,}60$. La simetría iguala los axiles. Tomando tracción positiva, en C se tiene $-2N(0{,}60)-12=0$. Cada barra trabaja a $-10$ kN.
+
+\textbf{2.} Una fuerza unitaria descendente da $n=-1/1{,}2$. Los dos productos $Nn$ son positivos. Resulta $\delta=2(10)(1/1{,}2)(1{,}5)/30000=0{,}000833$ m hacia abajo.
+
+\textbf{3.} Cada barra se acorta $10\cdot1{,}50/30000=0{,}00050$ m. La proyección del descenso sobre la barra, $0{,}833\cdot0{,}60=0{,}500$ mm, coincide. La resistencia al pandeo requeriría datos adicionales.
+\end{studiumworked}
+\clearpage
+\section{Un apoyo con juego de montaje}
+Una viga horizontal empotrada en A mide 3 m y tiene $EI=6000$ kN\,m$^2$. Un tope vertical bajo la punta B deja 1 mm de juego. A 2 m de A actúan 8 kN hacia abajo. Calcula la reacción del tope y las acciones en A. Repite el diagnóstico de contacto con 7 mm de juego.
+\begin{center}
+\begin{tikzpicture}[x=2.4cm,y=1cm,thick,studiumInk]
+\fill[pattern=north east lines] (-.15,-.48) rectangle (0,.48);
+\draw (0,-.48)--(0,.48) node[above]{A};
+\draw[very thick,studiumBlue] (0,0)--(3,0) node[above]{B};
+\draw[-{Latex},very thick,studiumBlue] (2,1)--node[right]{8 kN}(2,0);
+\draw (3,-.4)--(2.9,-.76)--(3.1,-.76)--cycle;
+\draw[<->] (3.19,0)--node[right]{juego}(3.19,-.4);
+\draw[<->] (0,-1)--node[below]{2 m}(2,-1);
+\draw[<->] (2,-1)--node[below]{1 m}(3,-1);
+\end{tikzpicture}
+\end{center}
+\begin{studiumworked}{Probar la hipótesis de contacto}
+Sin el tope, $\delta_0=8\cdot2^2(9-2)/(6\cdot6000)=0{,}006222$ m. La punta libre bajaría más de 1 mm. La flexibilidad en B vale $27/(3\cdot6000)=0{,}0015$ m/kN.
+
+La compatibilidad en mm da $6{,}222-1{,}5R_B=1$. Por tanto $R_B=3{,}481$ kN hacia arriba. Equilibrando se obtienen $R_A=8-R_B=4{,}519$ kN y par de reacción antihorario $M_A=16-3R_B=5{,}556$ kN\,m. No hay reacción horizontal.
+
+Con 7 mm el tope no se alcanza. Quedan $R_B=0$, $R_A=8$ kN y $M_A=16$ kN\,m. Una reacción negativa exigiría que el tope tirase de la viga.
+\end{studiumworked}
+\section{Rigidez de una unión continua}
+Dos vigas empotradas en sus extremos alejados comparten un nudo sin traslación. A izquierda y derecha se tienen, respectivamente, $(EI,L)=(6000,3)$ y $(4000,4)$ en kN\,m$^2$ y m. Solo actúa un par antihorario de 18 kN\,m en el nudo. Obtén el giro y el reparto de momentos.
+\begin{studiumworked}{Una ecuación para un grado de libertad}
+Las rigideces son $4(6000)/3=8000$ y $4(4000)/4=4000$ kN\,m/rad. La compatibilidad impone un giro común $\theta=18/12000=0{,}0015$ rad. Las barras aplican al nudo pares horarios de 12 y 6 kN\,m. Su suma cancela el exterior. Repartir a partes iguales incumpliría la igualdad de giros.
+\end{studiumworked}

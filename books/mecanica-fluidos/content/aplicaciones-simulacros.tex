@@ -1,0 +1,18 @@
+\chapter{Prueba adicional de modelización}
+\section{Enunciados originales · 45 minutos}
+\textbf{1. Banco de remolque (3 puntos).} Una plataforma vence un peso tangencial de 60 N al subir. Con tracción constante alcanza 10 m/s en subida y 20 m/s en bajada. Solo hay resistencia $kV^2$. Obtén $k$, la fuerza y las dos potencias.
+
+\textbf{2. Viscosímetro (3 puntos).} Un cilindro largo de radio 0,05 m gira a 40 rad/s en un baño ilimitado en reposo a gran distancia. El motor entrega 10 W por metro al líquido. Deduce la viscosidad en régimen circular laminar y la potencia al duplicar el giro, si se conserva el régimen.
+
+\textbf{3. Chorro (4 puntos).} Un ensayo proporciona los pares $(G,Re_r)=(1,80),(8,120),(27,150)$ con $G=b\rho r^3/\mu^2$ y $Re_r=\rho U r/\mu$. Usa $b=100$ N/m$^3$, $\rho=1000$ kg/m$^3$, $\mu=0{,}01$ Pa\,s. Obtén la velocidad crítica para radios de 1 y 2 mm. Decide si cabe dar un resultado exacto para 4 mm.
+\clearpage
+\section{Corrección razonada}
+\begin{studiumworked}{1 · El dato que permanece fijo}
+$60+100k=-60+400k$ da $k=0{,}4$ kg/m. Comprueba con la bajada, $160-60=100$ N. Multiplica esa fuerza por cada velocidad y obtendrás 1 y 2 kW. Un punto por balance, otro por las magnitudes mecánicas y otro por ambas potencias.
+\end{studiumworked}
+\begin{studiumworked}{2 · De potencia a viscosidad}
+La condición lejana elimina $Ar$. La adherencia da $B=\Omega R^2$. La tensión en la pared tiene módulo $2\mu\Omega$. Multiplicar por perímetro, brazo y giro da $10=4\pi\mu R^2\Omega^2$, es decir $\mu=0{,}199$ Pa\,s. Al duplicar el giro se cuadruplica el consumo a 40 W/m. Un punto por perfil, balance y escalado, respectivamente.
+\end{studiumworked}
+\begin{studiumworked}{3 · La tabla decide el intervalo}
+$G=10^9r^3$ con $r$ expresado en metros. Las dos primeras abscisas son 1 y 8. Despeja $U=Re_r\mu/(\rho r)$, con lo que salen 0,80 y 0,60 m/s. Aunque el Reynolds crece, el radio se duplica. Con 4 mm se obtiene 64, fuera de tabla. Cualquier extrapolación requeriría justificar un modelo adicional. Un punto por los grupos, uno por cada velocidad y uno por el límite.
+\end{studiumworked}

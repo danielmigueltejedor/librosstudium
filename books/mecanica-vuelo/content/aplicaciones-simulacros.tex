@@ -1,0 +1,20 @@
+\chapter{Prueba adicional de actuaciones}
+\section{Enunciado original · 35 minutos}
+Una aeronave de 8000 N vuela en una atmósfera de densidad constante $\rho=1$ kg/m$^3$. Tiene $S=16$ m$^2$, polar $C_D=0{,}025+0{,}040C_L^2$, $C_{L,\max}=1{,}60$ y empuje regulable hasta 880 N independiente de la velocidad. Desprecia variaciones de peso y cambios de polar.
+
+\textbf{A (4 puntos).} Obtén los límites de vuelo horizontal uniforme con un margen de velocidad del 20\,\% sobre la pérdida. Comprueba el equilibrio a 40 m/s.
+
+\textbf{B (3 puntos).} Desde 1400 m sobre un aeródromo, tras perder el empuje, se quiere llegar a 200 m. Sin viento, calcula el máximo alcance y la velocidad aproximada de mejor planeo. Comprueba el margen anterior.
+
+\textbf{C (3 puntos).} Manteniendo ese régimen con 8 m/s de viento en cara, decide si se llega desde 15 km. Usa el modelo de ángulo pequeño. Explica qué parte del cálculo cambia al introducir viento.
+\clearpage
+\section{Solución y criterios de corrección}
+\begin{studiumworked}{A · Intersección de límites}
+$C_L=1000/V^2$ da $D=0{,}20V^2+320000/V^2$ en SI (1 punto). Con $x=V^2$, $0{,}2(x-400)(x-4000)=0$. Se obtienen 20 y 63,25 m/s (1 punto). La pérdida está en 25 m/s, por lo que el margen exige 30 m/s y el intervalo queda entre 30 y 63,25 m/s (1 punto). A 40 m/s se necesitan $320+200=520$ N, disponibles al regular el empuje (1 punto).
+\end{studiumworked}
+\begin{studiumworked}{B · Altura realmente utilizable}
+$C_L=\sqrt{0{,}025/0{,}040}=0{,}7906$ y $E=0{,}7906/0{,}050=15{,}81$. Resultan $1200E=18{,}97$ km y $V\simeq35{,}57$ m/s, superior al mínimo de 30. Un punto por óptimo, distancia y velocidad comprobada.
+\end{studiumworked}
+\begin{studiumworked}{C · Velocidad respecto al suelo}
+La caída es $V/E\simeq2{,}25$ m/s. Hay unos 533 s hasta la altura de llegada. La componente horizontal sobre tierra baja a $35{,}57-8=27{,}57$ m/s y se recorren unos 14,71 km. Faltan unos 290 m a este régimen. El viento horizontal uniforme cambia la velocidad sobre tierra, manteniendo la polar respecto al aire. Habría que optimizar de nuevo para decidir sobre otros regímenes. Un punto por tiempo, distancia e interpretación.
+\end{studiumworked}

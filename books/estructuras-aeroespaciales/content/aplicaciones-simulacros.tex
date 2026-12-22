@@ -1,0 +1,17 @@
+\chapter{Prueba adicional de compatibilidad}
+\section{Enunciados originales · 40 minutos}
+\textbf{A (6 puntos).} Una viga de 4 m está empotrada a la izquierda y descansa sin holgura sobre un rodillo en el extremo derecho. Tiene $EI=8000$ kN\,m$^2$ constante y soporta una carga uniforme descendente de 6 kN/m en toda la longitud. Desprecia cortante en el cálculo de flechas. Obtén la reacción redundante mediante carga unitaria, cierra el equilibrio y localiza el cambio de signo interior del flector.
+
+\textbf{B (4 puntos).} Dos barras articuladas iguales, de longitud 2 m, forman una V invertida con extremos inferiores fijos a la misma cota. Cada barra forma $30^\circ$ con la horizontal y tiene $EA=40000$ kN. El vértice soporta 10 kN verticales hacia abajo. Calcula axiles y flecha vertical. Si se duplica el área de ambas barras, explica qué cambia.
+\clearpage
+\section{Solución por etapas}
+\begin{studiumworked}{A · De la deformación al diagrama}
+Al retirar el rodillo quedan $M=-q(L-x)^2/2$ y $m=-(L-x)$ para una carga unitaria descendente en punta. Integrar $Mm/(EI)$ da $\delta_0=qL^4/(8EI)=0{,}024$ m (2 puntos).
+
+La flexibilidad es $L^3/(3EI)=0{,}002667$ m/kN. Imponer $\delta_0-R_B f=0$ da $R_B=3qL/8=9$ kN (1 punto). En el encastre $R_A=24-9=15$ kN y $M_A=24\cdot2-9\cdot4=12$ kN\,m antihorario (1 punto).
+
+Con flector positivo de flexión sagante, $M(x)=-12+15x-3x^2$ en kN\,m para $x$ en m desde el empotramiento. El par interno en el origen es opuesto al externo. Factorizar $-3(x-1)(x-4)$ da el cambio de signo a 1 m y el extremo de momento nulo a 4 m (2 puntos).
+\end{studiumworked}
+\begin{studiumworked}{B · Dos barras y una comprobación}
+Equilibrio vertical, $2N\sin30^\circ=-10$, luego $N=-10$ kN. Para la carga virtual unitaria descendente, $n=-1$ en ambas barras. Así $\delta=2(-10)(-1)2/40000=0{,}001$ m hacia abajo. Duplicar el área deja invariables los axiles por equilibrio y reduce el descenso a 0,50 mm. Un punto por equilibrio, sistema auxiliar, desplazamiento y variación.
+\end{studiumworked}

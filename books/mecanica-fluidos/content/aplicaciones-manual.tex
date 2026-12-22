@@ -1,0 +1,30 @@
+\chapter{De las medidas al modelo físico}
+\section{Dos ensayos para eliminar una incógnita}
+Un vehículo mantiene régimen estacionario en una rampa, sin viento. Toma el eje positivo según el movimiento en cada pasada. El arrastre siempre se opone al avance y la proyección del peso cambia de signo. Define $G=mg\sin\theta>0$, $k=\rho C_D A/2$ y llama $u$ y $v$ a las velocidades de subida y bajada.
+\[
+ F_u=G+ku^2,\qquad F_v=-G+kv^2.
+\]
+Con la misma tracción se igualan las fuerzas. Con la misma potencia útil se igualan sus productos por la velocidad. En este último caso la fuerza motriz disminuye al acelerar y cambia entre pasadas.
+\begin{studiumworked}{Cómo identificar el parámetro}
+Por tracción constante, $k=2G/(v^2-u^2)$. Por potencia constante, $k=G(u+v)/(v^3-u^3)$. Ambas razones tienen unidades de kg/m. Si el enunciado solo menciona el mismo motor, hay que declarar la hipótesis o pedir otra medida. Con $G=0$ y $u=v$ los ensayos son redundantes.
+\end{studiumworked}
+\section{Cuándo una corriente estacionaria acelera}
+Para una función de corriente plana usa $u=\partial_y\psi$, $v=-\partial_x\psi$. La continuidad se cumple por igualdad de derivadas cruzadas. Una partícula cambia de posición, así que, incluso en régimen estacionario,
+\[
+ a_x=u\,\partial_x u+v\,\partial_y u,\qquad
+ a_y=u\,\partial_x v+v\,\partial_y v.
+\]
+La fuerza neta por volumen es $\rho\mathbf a$. Para hallar únicamente la contribución de presión en un fluido newtoniano incompresible de viscosidad constante, resta la viscosidad $\mu\nabla^2\mathbf v$ y las fuerzas másicas $\rho\mathbf g$. Lo obtenido es $-\nabla p$. Una fuerza por masa se expresaría en N/kg.
+\section{Del perfil de giro al consumo de potencia}
+En flujo circular puro, laminar, estacionario y axisimétrico entre cilindros largos, sin efectos de borde, el balance tangencial se reduce a
+$v_\theta''+v_\theta'/r-v_\theta/r^2=0$. Prueba $r^n$ y obtendrás $n=\pm1$. Por tanto $v_\theta=Ar+B/r$. El término $Ar$ representa rotación rígida y debe dar tensión nula.
+\[
+ \tau_{r\theta}=\mu r\frac{d}{dr}\left(\frac{v_\theta}{r}\right)=-\frac{2\mu B}{r^2}.
+\]
+En la pared interior de radio $R$ multiplica el módulo por $2\pi R$ y por el brazo $R$. El par por longitud es $4\pi\mu|B|$. Si la pared exterior está fija, multiplica por la rapidez angular interior para hallar la potencia aportada por metro.
+\section{Usar una tabla de semejanza}
+Para una velocidad crítica $U$ que depende de radio $r$, densidad $\rho$, viscosidad dinámica $\mu$ y fuerza de flotación por volumen $b=|\Delta\rho|g$, hay cinco variables y tres dimensiones independientes. Con las escalas $r,\rho,\mu$, la escala de velocidad es $\mu/(\rho r)$ y la de fuerza por volumen es $\mu^2/(\rho r^3)$. De ahí
+\[
+ \frac{\rho U r}{\mu}=\Phi\left(\frac{b\rho r^3}{\mu^2}\right).
+\]
+\caja{Lectura correcta}{Busca primero el grupo de la derecha y luego lee la ordenada. Usar diámetro en ambos grupos cambia la abscisa por un factor ocho y la ordenada por dos. La curva solo vale bajo las hipótesis del experimento, incluida la orientación de la flotación.}

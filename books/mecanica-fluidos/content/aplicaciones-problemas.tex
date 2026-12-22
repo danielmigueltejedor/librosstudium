@@ -1,0 +1,30 @@
+\chapter{Taller de diagnóstico de modelos}
+\section{Dos pasadas del mismo vehículo}
+En un ensayo sin viento se registran 72 y 108 km/h al subir y bajar una pendiente. La componente del peso paralela a la pista vale 190 N. El controlador entrega la misma potencia a las ruedas. Desprecia rodadura y toma $\rho=1{,}2$ kg/m$^3$, $A=2$ m$^2$. Determina $C_D$, potencia y el efecto de confundir el modo de control.
+\begin{studiumworked}{Resolución por eliminación}
+\textbf{1.} Divide por 3,6 para trabajar con 20 y 30 m/s. La tracción compensa peso y arrastre al subir. Al bajar el peso ayuda. Por tanto
+\[
+ 20(190+400k)=30(-190+900k).
+\]
+\textbf{2.} Agrupa $9500=19000k$. Con $k=0{,}5$ kg/m se obtiene $C_D=2k/(\rho A)=0{,}417$.
+
+\textbf{3.} La tracción pasa de 390 a 260 N. Los productos por las velocidades dan 7800 W en ambos casos. Igualar fuerzas habría dado $k=380/500=0{,}76$ kg/m, incompatible con el controlador descrito.
+\end{studiumworked}
+\section{Un sensor de presión en un campo plano}
+Una corriente de agua se aproxima localmente por $\psi=2xy$ en SI. En el plano horizontal, toma $\rho=1000$ kg/m$^3$. Halla la fuerza neta por volumen en $(0{,}3;-0{,}2)$ m y el cambio de presión desde el origen.
+\begin{studiumworked}{Del campo a una medida}
+\textbf{1.} Resulta $(u,v)=(2x,-2y)$. Las derivadas diagonales son 2 y $-2$ s$^{-1}$ y las cruzadas se anulan. Así $\mathbf a=(4x,4y)$.
+
+\textbf{2.} Sustituye el punto después de derivar. La fuerza es $(1200,-800)$ N/m$^3$. El laplaciano es nulo porque las velocidades son lineales.
+
+\textbf{3.} De $\nabla p=-4000(x,y)$ resulta $p-p_0=-2000(x^2+y^2)=-260$ Pa. El signo coincide con el aumento de energía cinética por volumen.
+\end{studiumworked}
+\section{¿Se puede despreciar la carcasa?}
+Un rotor cilíndrico de radio 40 mm gira a 50 rad/s en aceite de $\mu=0{,}10$ Pa\,s. Una camisa fija de radio interior 80 mm lo rodea. Supón flujo laminar circular sin bordes. Calcula la potencia por metro y el sesgo al tratar el exterior como infinito.
+\begin{studiumworked}{Imponer las dos paredes}
+\textbf{1.} De $AR+B/R=\Omega R$ y $AS+B/S=0$ resulta $A=-B/S^2$ y $B=\Omega R^2/[1-(R/S)^2]=0{,}10667$ m$^2$/s.
+
+\textbf{2.} El par resistente por metro tiene módulo $4\pi\mu B=0{,}1340$ N. La potencia es $6{,}70$ W/m.
+
+\textbf{3.} Cuando $S$ tiende a infinito, $B$ baja a $0{,}08$ m$^2$/s y la potencia a $5{,}03$ W/m. La aproximación infravalora el resultado un 25\,\% respecto al valor con camisa.
+\end{studiumworked}

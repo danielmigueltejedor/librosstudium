@@ -1,0 +1,18 @@
+\chapter{Prueba adicional de dinámica del vehículo}
+\section{Enunciados originales · 40 minutos}
+\textbf{1. Registro de eventos (4 puntos).} Una maqueta de cálculo inicia la primera combustión con 1800 kg, consume 1200 kg, descarta 100 kg secos y consume otros 300 kg en la segunda combustión. Con $c_1=2500$ y $c_2=2800$ m/s, halla las masas en cada frontera y el incremento ideal. ¿Cuánta carga queda si la última etapa contiene 70 kg secos y no hay residuos?
+
+\textbf{2. Auditoría de pérdidas (3 puntos).} En otro caso, un ascenso vertical de 40 s con $c=3000$ m/s y razón de masas 2 acumula 55 m/s de pérdida por resistencia. Parte del reposo. Toma $g=9{,}81$ m/s$^2$. Calcula la velocidad final y el error de descontar dos veces la gravedad.
+
+\textbf{3. Viabilidad (3 puntos).} Para una sola etapa con $\epsilon=0{,}20$ y $c=2500$ m/s se solicita un incremento ideal de 4200 m/s. Demuestra si cabe carga positiva y determina el límite al que tiende la prestación al reducir la carga a cero.
+\clearpage
+\section{Corrección y comprobaciones}
+\begin{studiumworked}{1 · Dos masas finales diferentes}
+El primer apagado tiene 600 kg. El segundo encendido tiene 500 kg y el apagado final 200 kg (1 punto). La primera contribución es $2500\ln3=2746{,}5$ m/s y la segunda $2800\ln(2{,}5)=2565{,}6$ m/s, total 5312,1 m/s (2 puntos). La carga vale $200-70=130$ kg. Comprueba $1200+100+300+70+130=1800$ kg (1 punto).
+\end{studiumworked}
+\begin{studiumworked}{2 · Cada pérdida una vez}
+El término ideal es $3000\ln2=2079{,}44$ m/s. La gravedad resta $9{,}81\cdot40=392{,}4$ m/s y la resistencia resta 55 m/s. Quedan 1632,04 m/s. Descontar otra vez la gravedad produciría 1239,64 m/s, con defecto de 392,4 m/s. Un punto por término ideal, resultado y detección del error.
+\end{studiumworked}
+\begin{studiumworked}{3 · La estructura fija el límite}
+La fracción retenida exigida es $e^{-4200/2500}=0{,}1864$. Resulta inferior a 0,20 incluso antes de sumar carga. En efecto, $\phi=(0{,}1864-0{,}20)/0{,}80\simeq-0{,}017$. Con carga nula el techo ideal es $2500\ln5=4023{,}6$ m/s. Un punto por comparación, interpretación física y límite.
+\end{studiumworked}
